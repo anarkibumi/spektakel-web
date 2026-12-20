@@ -184,8 +184,10 @@ import '../styles/global.css';
             { name: 'reading_time', label: 'Estimasi Waktu Baca (menit)', type: 'number' },
             { name: 'featured', label: 'Jadikan Pilihan Utama', type: 'checkbox' },
             { name: 'cover_image', label: 'Foto Utama', type: 'image' },
-            { name: 'cover_credit', label: 'Kredit Foto (opsional)', type: 'text' },
+            { name: 'cover_caption', label: 'Caption Foto Utama (opsional)', type: 'text' },
+            { name: 'cover_credit', label: 'Kredit Foto Utama (opsional)', type: 'text' },
             { name: 'lead', label: 'Ringkasan / Lead', type: 'textarea', required: true },
+            { name: 'related_slugs', label: 'Artikel Terkait (Opsional — kosongkan untuk otomatis)', type: 'related_articles' },
           ],
           hasBody: true,
         },
@@ -201,7 +203,10 @@ import '../styles/global.css';
             { name: 'reading_time', label: 'Estimasi Waktu Baca (menit)', type: 'number' },
             { name: 'featured', label: 'Jadikan Esai Pilihan', type: 'checkbox' },
             { name: 'cover_image', label: 'Foto / Ilustrasi Utama', type: 'image' },
+            { name: 'cover_caption', label: 'Caption Foto Utama (opsional)', type: 'text' },
+            { name: 'cover_credit', label: 'Kredit Foto Utama (opsional)', type: 'text' },
             { name: 'lead', label: 'Tesis Singkat / Lead', type: 'textarea', required: true },
+            { name: 'related_slugs', label: 'Artikel Terkait (Opsional — kosongkan untuk otomatis)', type: 'related_articles' },
           ],
           hasBody: true,
         },
@@ -624,7 +629,7 @@ import '../styles/global.css';
           }
           if (val === undefined && f.name === 'status') val = 'published';
 
-          const fullSpan = f.type === 'textarea' || f.type === 'image' || f.name === 'title' ? 'sm:col-span-2' : '';
+          const fullSpan = f.type === 'textarea' || f.type === 'image' || f.type === 'related_articles' || f.name === 'title' ? 'sm:col-span-2' : '';
 
           if (f.type === 'select') {
             html += `
@@ -652,11 +657,27 @@ import '../styles/global.css';
               <div class="${fullSpan}">
                 <label class="block text-xs font-semibold text-[#171614] mb-1">${esc(f.label)}</label>
                 <div class="flex flex-wrap items-center gap-3">
-                  <input id="fld-img-${f.name}" type="text" name="${f.name}" value="${esc(imgVal)}" class="flex-1 min-w-[200px] px-3 py-2 rounded-lg border border-[#E5E4E2] text-xs font-mono" />
+                  <img id="preview-img-${f.name}" src="${esc(imgVal)}" alt="Pratinjau" class="w-16 h-12 rounded-lg object-cover border border-[#E5E4E2] bg-[#F2F2F1] shrink-0" />
+                  <input id="fld-img-${f.name}" type="text" name="${f.name}" value="${esc(imgVal)}" data-preview="preview-img-${f.name}" class="img-url-input flex-1 min-w-[200px] px-3 py-2 rounded-lg border border-[#E5E4E2] text-xs font-mono" />
                   <label class="px-3 py-2 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">
                     Unggah Foto
-                    <input type="file" accept="image/*" class="hidden img-uploader" data-target="fld-img-${f.name}" />
+                    <input type="file" accept="image/*" class="hidden img-uploader" data-target="fld-img-${f.name}" data-preview="preview-img-${f.name}" />
                   </label>
+                </div>
+              </div>`;
+          } else if (f.type === 'related_articles') {
+            const displayVal = Array.isArray(val) ? val.join(', ') : (val ?? '');
+            html += `
+              <div class="${fullSpan} p-3.5 rounded-xl border border-[#E5E4E2] bg-[#FAFAF9]">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <label class="block text-xs font-semibold text-[#171614]">${esc(f.label)}</label>
+                  <span class="text-[11px] text-[#657790]">Otomatis diisi oleh sistem jika dibiarkan kosong</span>
+                </div>
+                <input id="fld-related-${f.name}" type="hidden" name="${f.name}" value="${esc(displayVal)}" />
+                <div id="related-chips-${f.name}" class="flex flex-wrap gap-1.5 mb-2.5"></div>
+                <div class="relative">
+                  <input id="related-search-${f.name}" type="search" placeholder="Cari judul artikel Jurnal Budaya atau Gagasan untuk ditambahkan..." class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] bg-white text-xs focus:outline-none focus:border-[#EB4F27]" />
+                  <div id="related-results-${f.name}" class="hidden mt-1.5 max-h-44 overflow-y-auto rounded-lg border border-[#E5E4E2] bg-white divide-y divide-[#E5E4E2] shadow-sm"></div>
                 </div>
               </div>`;
           } else {
@@ -672,12 +693,62 @@ import '../styles/global.css';
 
         if (meta.hasBody) {
           html += `
-            <div>
-              <div class="flex items-center justify-between mb-1">
+            <div class="space-y-2.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
                 <label class="block text-xs font-semibold text-[#171614]">Isi Tulisan Lengkap (Markdown)</label>
-                <span class="text-[11px] text-[#657790]">Gunakan ## untuk subjudul, &gt; untuk kutipan</span>
+                <div class="flex flex-wrap items-center gap-2">
+                  <button type="button" id="btn-toggle-inline-photo" class="px-3 py-1.5 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] hover:border-[#EB4F27] text-xs font-semibold text-[#171614] cursor-pointer">
+                    + Sisipkan Foto &amp; Caption
+                  </button>
+                  <button type="button" id="btn-toggle-baca-juga" class="px-3 py-1.5 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] hover:border-[#EB4F27] text-xs font-semibold text-[#171614] cursor-pointer">
+                    + Sisipkan Baca Juga
+                  </button>
+                  <span class="text-[11px] text-[#657790] hidden sm:inline">## subjudul · &gt; kutipan</span>
+                </div>
               </div>
-              <textarea name="__body" rows="10" class="w-full px-3.5 py-3 rounded-lg border border-[#E5E4E2] text-xs sm:text-sm leading-relaxed font-sans">${esc(bodyText || '')}</textarea>
+
+              <!-- Panel Sisipkan Foto + Caption -->
+              <div id="panel-inline-photo" class="hidden p-4 rounded-xl border border-[#EB4F27]/40 bg-[#FBE6DC]/35 space-y-3">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-bold text-[#EB4F27]">Sisipkan Foto &amp; Caption di Dalam Artikel</span>
+                  <button type="button" id="btn-close-inline-photo" class="text-[11px] text-[#657790] hover:text-[#171614] cursor-pointer">Tutup</button>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div class="sm:col-span-2 flex flex-wrap items-center gap-3">
+                    <img id="inline-photo-preview" src="/images/design-2025/photo-6.jpg" alt="Pratinjau" class="w-16 h-12 rounded-lg object-cover border border-[#E5E4E2] bg-white shrink-0 hidden" />
+                    <input id="inline-photo-url" type="text" placeholder="/images/uploads/... atau tempel URL foto" class="flex-1 min-w-[200px] px-3 py-2 rounded-lg border border-[#E5E4E2] bg-white text-xs font-mono" />
+                    <label class="px-3 py-2 rounded-lg bg-[#EB4F27] hover:bg-[#C84520] text-white text-xs font-semibold cursor-pointer">
+                      Pilih &amp; Unggah Foto
+                      <input id="inline-photo-file" type="file" accept="image/*" class="hidden" />
+                    </label>
+                  </div>
+                  <div>
+                    <label class="block text-[11px] font-semibold text-[#171614] mb-1">Caption / Keterangan Foto</label>
+                    <input id="inline-photo-caption" type="text" placeholder="Contoh: Warga menata instalasi bambu di halaman balai desa." class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] bg-white text-xs" />
+                  </div>
+                  <div>
+                    <label class="block text-[11px] font-semibold text-[#171614] mb-1">Kredit Foto (opsional)</label>
+                    <input id="inline-photo-credit" type="text" placeholder="Contoh: Dokumentasi Spektakel / Nama Fotografer" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] bg-white text-xs" />
+                  </div>
+                </div>
+                <div class="flex justify-end">
+                  <button type="button" id="btn-insert-inline-photo" class="px-4 py-2 rounded-lg bg-[#171614] hover:bg-[#EB4F27] text-white text-xs font-semibold cursor-pointer transition">
+                    Masukkan ke Posisi Kursor
+                  </button>
+                </div>
+              </div>
+
+              <!-- Panel Sisipkan Baca Juga -->
+              <div id="panel-baca-juga" class="hidden p-4 rounded-xl border border-[#EB4F27]/40 bg-[#FBE6DC]/35 space-y-3">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-bold text-[#EB4F27]">Sisipkan Kotak &ldquo;Baca Juga&rdquo; di Tengah Artikel</span>
+                  <button type="button" id="btn-close-baca-juga" class="text-[11px] text-[#657790] hover:text-[#171614] cursor-pointer">Tutup</button>
+                </div>
+                <input id="baca-juga-search" type="search" placeholder="Ketik judul artikel Jurnal Budaya atau Gagasan yang ingin ditautkan..." class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] bg-white text-xs focus:outline-none focus:border-[#EB4F27]" />
+                <div id="baca-juga-results" class="max-h-44 overflow-y-auto rounded-lg border border-[#E5E4E2] bg-white divide-y divide-[#E5E4E2]"></div>
+              </div>
+
+              <textarea id="editor-body-textarea" name="__body" rows="12" class="w-full px-3.5 py-3 rounded-lg border border-[#E5E4E2] text-xs sm:text-sm leading-relaxed font-sans">${esc(bodyText || '')}</textarea>
             </div>`;
         }
 
@@ -729,13 +800,289 @@ import '../styles/global.css';
                 method: 'POST',
                 body: JSON.stringify({ filename: file.name, base64: b64 }),
               });
-              const target = document.getElementById(inp.getAttribute('data-target'));
+            const target = document.getElementById(inp.getAttribute('data-target'));
               if (target) target.value = res.path;
+              const previewEl = document.getElementById(inp.getAttribute('data-preview'));
+              if (previewEl) previewEl.src = res.path;
               showToast('Foto diunggah dan ukurannya otomatis dioptimalkan!');
             } catch (err) {
               showToast('Gagal mengunggah foto: ' + err.message, 'error');
             }
           });
+        });
+
+        form.querySelectorAll('.img-url-input').forEach((inp) => {
+          inp.addEventListener('input', () => {
+            const previewEl = document.getElementById(inp.getAttribute('data-preview'));
+            if (previewEl && inp.value.trim()) previewEl.src = inp.value.trim();
+          });
+        });
+
+        setupArticleEditorHelpers(form, col);
+      }
+
+      let articlePoolCache = null;
+      async function getArticlePool() {
+        if (articlePoolCache) return articlePoolCache;
+        try {
+          const [jRes, gRes] = await Promise.all([api('/items/jurnal'), api('/items/gagasan')]);
+          const combined = [
+            ...(jRes.items || []).map((i) => ({
+              slug: i.slug,
+              title: i.title || i.slug,
+              href: '/jurnal-budaya/' + i.slug,
+              badge: 'Jurnal · ' + (i.rubrik || 'sorotan'),
+              status: i.status || 'published',
+            })),
+            ...(gRes.items || []).map((i) => ({
+              slug: i.slug,
+              title: i.title || i.slug,
+              href: '/gagasan/' + i.slug,
+              badge: 'Gagasan',
+              status: i.status || 'published',
+            })),
+          ];
+          articlePoolCache = combined;
+          return combined;
+        } catch {
+          return [];
+        }
+      }
+
+      function insertAtCursor(textarea, snippet) {
+        if (!textarea) return;
+        const start = textarea.selectionStart ?? textarea.value.length;
+        const end = textarea.selectionEnd ?? textarea.value.length;
+        const before = textarea.value.slice(0, start);
+        const after = textarea.value.slice(end);
+        const prefix = before.length && !before.endsWith('\n\n') ? (before.endsWith('\n') ? '\n' : '\n\n') : '';
+        const suffix = after.length && !after.startsWith('\n\n') ? (after.startsWith('\n') ? '\n' : '\n\n') : '\n\n';
+        textarea.value = before + prefix + snippet + suffix + after;
+        const nextPos = (before + prefix + snippet + suffix).length;
+        textarea.focus();
+        textarea.setSelectionRange(nextPos, nextPos);
+      }
+
+      function setupArticleEditorHelpers(form, col) {
+        if (col !== 'jurnal' && col !== 'gagasan') return;
+
+        // 1. Setup Related Articles picker
+        const hiddenRelated = document.getElementById('fld-related-related_slugs');
+        const chipsBox = document.getElementById('related-chips-related_slugs');
+        const relatedSearch = document.getElementById('related-search-related_slugs');
+        const relatedResults = document.getElementById('related-results-related_slugs');
+
+        if (hiddenRelated && chipsBox && relatedSearch && relatedResults) {
+          let selectedSlugs = hiddenRelated.value
+            .split(',')
+            .map((s) => s.trim())
+            .filter(Boolean);
+
+          const syncHidden = () => {
+            hiddenRelated.value = selectedSlugs.join(', ');
+          };
+
+          const drawChips = async () => {
+            const pool = await getArticlePool();
+            const mapBySlug = new Map(pool.map((p) => [p.slug, p]));
+            if (!selectedSlugs.length) {
+              chipsBox.innerHTML = '<span class="text-[11px] text-[#657790] italic">Belum ada pilihan manual (mode otomatis aktif)</span>';
+              return;
+            }
+            chipsBox.innerHTML = selectedSlugs
+              .map((s) => {
+                const found = mapBySlug.get(s);
+                const label = found ? found.title : s;
+                return `<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#FBE6DC] text-[#EB4F27] text-[11px] font-semibold">
+                  <span class="max-w-[240px] truncate">${esc(label)}</span>
+                  <button type="button" data-remove-slug="${esc(s)}" class="hover:text-[#171614] font-bold cursor-pointer">&times;</button>
+                </span>`;
+              })
+              .join('');
+
+            chipsBox.querySelectorAll('[data-remove-slug]').forEach((btn) => {
+              btn.addEventListener('click', () => {
+                const rem = btn.getAttribute('data-remove-slug');
+                selectedSlugs = selectedSlugs.filter((x) => x !== rem);
+                syncHidden();
+                drawChips();
+              });
+            });
+          };
+
+          const drawSearch = async (term = '') => {
+            const pool = await getArticlePool();
+            const q = term.trim().toLowerCase();
+            const matches = pool
+              .filter((p) => p.slug !== editingState?.slug && !selectedSlugs.includes(p.slug))
+              .filter((p) => !q || p.title.toLowerCase().includes(q) || p.slug.toLowerCase().includes(q))
+              .slice(0, 12);
+
+            if (!matches.length) {
+              relatedResults.innerHTML = '<div class="px-3 py-2 text-[11px] text-[#657790]">Tidak ada artikel yang cocok.</div>';
+              return;
+            }
+            relatedResults.innerHTML = matches
+              .map(
+                (m) => `
+                <button type="button" data-pick-slug="${esc(m.slug)}" class="w-full text-left px-3 py-2 hover:bg-[#FAFAF9] flex items-center justify-between gap-2 cursor-pointer">
+                  <span class="text-xs font-medium text-[#171614] truncate">${esc(m.title)}</span>
+                  <span class="text-[10px] text-[#657790] shrink-0">${esc(m.badge)}</span>
+                </button>`
+              )
+              .join('');
+
+            relatedResults.querySelectorAll('[data-pick-slug]').forEach((btn) => {
+              btn.addEventListener('click', () => {
+                const slug = btn.getAttribute('data-pick-slug');
+                if (slug && !selectedSlugs.includes(slug)) {
+                  selectedSlugs.push(slug);
+                  syncHidden();
+                  drawChips();
+                  relatedResults.classList.add('hidden');
+                  relatedSearch.value = '';
+                }
+              });
+            });
+          };
+
+          drawChips();
+          relatedSearch.addEventListener('focus', () => {
+            relatedResults.classList.remove('hidden');
+            drawSearch(relatedSearch.value);
+          });
+          relatedSearch.addEventListener('input', () => {
+            relatedResults.classList.remove('hidden');
+            drawSearch(relatedSearch.value);
+          });
+        }
+
+        // 2. Setup Inline Photo + Caption drawer
+        const bodyTa = document.getElementById('editor-body-textarea');
+        const photoPanel = document.getElementById('panel-inline-photo');
+        const bacaPanel = document.getElementById('panel-baca-juga');
+
+        document.getElementById('btn-toggle-inline-photo')?.addEventListener('click', () => {
+          bacaPanel?.classList.add('hidden');
+          photoPanel?.classList.toggle('hidden');
+        });
+        document.getElementById('btn-close-inline-photo')?.addEventListener('click', () => {
+          photoPanel?.classList.add('hidden');
+        });
+
+        const inlinePhotoUrl = document.getElementById('inline-photo-url');
+        const inlinePhotoPreview = document.getElementById('inline-photo-preview');
+        const inlinePhotoFile = document.getElementById('inline-photo-file');
+        const inlinePhotoCaption = document.getElementById('inline-photo-caption');
+        const inlinePhotoCredit = document.getElementById('inline-photo-credit');
+
+        inlinePhotoUrl?.addEventListener('input', () => {
+          const val = inlinePhotoUrl.value.trim();
+          if (val && inlinePhotoPreview) {
+            inlinePhotoPreview.src = val;
+            inlinePhotoPreview.classList.remove('hidden');
+          }
+        });
+
+        inlinePhotoFile?.addEventListener('change', async () => {
+          const file = inlinePhotoFile.files?.[0];
+          if (!file) return;
+          showToast('Mengunggah foto artikel...');
+          try {
+            const b64 = await fileToBase64(file);
+            const res = await api('/upload-image', {
+              method: 'POST',
+              body: JSON.stringify({ filename: file.name, base64: b64 }),
+            });
+            if (inlinePhotoUrl) inlinePhotoUrl.value = res.path;
+            if (inlinePhotoPreview) {
+              inlinePhotoPreview.src = res.path;
+              inlinePhotoPreview.classList.remove('hidden');
+            }
+            showToast('Foto siap disisipkan! Tambahkan caption lalu klik Masukkan.');
+          } catch (err) {
+            showToast('Gagal mengunggah foto: ' + err.message, 'error');
+          }
+        });
+
+        document.getElementById('btn-insert-inline-photo')?.addEventListener('click', () => {
+          const url = inlinePhotoUrl?.value.trim();
+          if (!url) {
+            showToast('Unggah atau masukkan URL foto terlebih dahulu.', 'error');
+            return;
+          }
+          const cap = inlinePhotoCaption?.value.trim() || '';
+          const cred = inlinePhotoCredit?.value.trim() || '';
+          const alt = esc(cap || 'Dokumentasi artikel Spektakel');
+          let captionText = '';
+          if (cap && cred) captionText = `${esc(cap)} · Foto: ${esc(cred)}`;
+          else if (cap) captionText = esc(cap);
+          else if (cred) captionText = `Foto: ${esc(cred)}`;
+
+          const figureHtml = captionText
+            ? `<figure>\n  <img src="${esc(url)}" alt="${alt}" />\n  <figcaption>${captionText}</figcaption>\n</figure>`
+            : `<figure>\n  <img src="${esc(url)}" alt="${alt}" />\n</figure>`;
+
+          insertAtCursor(bodyTa, figureHtml);
+          if (inlinePhotoUrl) inlinePhotoUrl.value = '';
+          if (inlinePhotoCaption) inlinePhotoCaption.value = '';
+          if (inlinePhotoCredit) inlinePhotoCredit.value = '';
+          if (inlinePhotoPreview) inlinePhotoPreview.classList.add('hidden');
+          photoPanel?.classList.add('hidden');
+          showToast('Foto & caption disisipkan ke dalam naskah!');
+        });
+
+        // 3. Setup Inline "Baca Juga" drawer
+        const bacaSearch = document.getElementById('baca-juga-search');
+        const bacaResults = document.getElementById('baca-juga-results');
+
+        const drawBacaResults = async (term = '') => {
+          if (!bacaResults) return;
+          const pool = await getArticlePool();
+          const q = term.trim().toLowerCase();
+          const matches = pool
+            .filter((p) => p.slug !== editingState?.slug)
+            .filter((p) => !q || p.title.toLowerCase().includes(q) || p.slug.toLowerCase().includes(q))
+            .slice(0, 15);
+
+          if (!matches.length) {
+            bacaResults.innerHTML = '<div class="px-3 py-2 text-[11px] text-[#657790]">Tidak ada artikel yang cocok.</div>';
+            return;
+          }
+          bacaResults.innerHTML = matches
+            .map(
+              (m) => `
+              <button type="button" data-bj-href="${esc(m.href)}" data-bj-title="${esc(m.title)}" class="w-full text-left px-3 py-2 hover:bg-[#FAFAF9] flex items-center justify-between gap-2 cursor-pointer">
+                <span class="text-xs font-semibold text-[#171614] truncate">${esc(m.title)}</span>
+                <span class="text-[10px] text-[#EB4F27] font-semibold shrink-0">+ Sisipkan</span>
+              </button>`
+            )
+            .join('');
+
+          bacaResults.querySelectorAll('[data-bj-href]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              const href = btn.getAttribute('data-bj-href');
+              const title = btn.getAttribute('data-bj-title');
+              const asideHtml = `<aside class="baca-juga">\n  <span class="baca-juga-label">Baca Juga</span>\n  <a href="${esc(href)}">${esc(title)}</a>\n</aside>`;
+              insertAtCursor(bodyTa, asideHtml);
+              bacaPanel?.classList.add('hidden');
+              showToast('Kotak Baca Juga disisipkan ke dalam naskah!');
+            });
+          });
+        };
+
+        document.getElementById('btn-toggle-baca-juga')?.addEventListener('click', () => {
+          photoPanel?.classList.add('hidden');
+          bacaPanel?.classList.toggle('hidden');
+          if (!bacaPanel?.classList.contains('hidden')) {
+            drawBacaResults(bacaSearch?.value || '');
+          }
+        });
+        document.getElementById('btn-close-baca-juga')?.addEventListener('click', () => {
+          bacaPanel?.classList.add('hidden');
+        });
+        bacaSearch?.addEventListener('input', () => {
+          drawBacaResults(bacaSearch.value);
         });
       }
 
@@ -797,7 +1144,7 @@ import '../styles/global.css';
             data[f.name] = el.checked;
           } else if (f.type === 'number') {
             data[f.name] = el.value === '' ? null : Number(el.value);
-          } else if (f.type === 'list') {
+          } else if (f.type === 'list' || f.type === 'related_articles') {
             data[f.name] = el.value
               .split(',')
               .map((s) => s.trim())

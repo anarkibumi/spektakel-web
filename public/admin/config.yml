@@ -26,8 +26,10 @@ collections:
       - { label: "Fotografer", name: "photographers", widget: "list", required: false }
       - { label: "Ringkasan / Lead", name: "lead", widget: "text" }
       - { label: "Gambar Utama", name: "cover_image", widget: "image", default: "/images/design-2025/photo-6.jpg" }
+      - { label: "Keterangan / Caption Foto Utama", name: "cover_caption", widget: "string", required: false }
       - { label: "Kredit Foto", name: "cover_credit", widget: "string", required: false }
       - { label: "Topik / Tags", name: "tags", widget: "list", required: false }
+      - { label: "Artikel Terkait / Baca Juga (Slug Manual, opsional)", name: "related_slugs", widget: "list", required: false }
       - { label: "Estimasi Waktu Baca (menit)", name: "reading_time", widget: "number", value_type: "int", default: 5 }
       - { label: "Pilihan Beranda", name: "featured", widget: "boolean", default: false }
       - { label: "Isi Artikel", name: "body", widget: "markdown" }
@@ -45,7 +47,10 @@ collections:
       - { label: "Penulis", name: "authors", widget: "list", default: ["Redaksi"] }
       - { label: "Lead / Tesis Singkat", name: "lead", widget: "text" }
       - { label: "Gambar Utama", name: "cover_image", widget: "image", default: "/images/design-2025/photo-7.jpg" }
+      - { label: "Keterangan / Caption Foto Utama", name: "cover_caption", widget: "string", required: false }
+      - { label: "Kredit Foto", name: "cover_credit", widget: "string", required: false }
       - { label: "Topik / Tags", name: "tags", widget: "list", required: false }
+      - { label: "Artikel Terkait / Baca Juga (Slug Manual, opsional)", name: "related_slugs", widget: "list", required: false }
       - { label: "Estimasi Waktu Baca (menit)", name: "reading_time", widget: "number", value_type: "int", default: 6 }
       - { label: "Pilihan Beranda", name: "featured", widget: "boolean", default: false }
       - label: "Referensi / Rujukan"

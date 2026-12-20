@@ -2,18 +2,60 @@
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { formatTanggalID } from '../../utils/format';
+import { getRelatedArticles, type ArticleCandidate } from '../../utils/related';
 
 export async function getStaticPaths() {
   const items = (await getCollection('gagasan', ({ data }) => data.status === 'published'))
     .sort((a, b) => b.data.published_at.getTime() - a.data.published_at.getTime());
+  const jurnalItems = await getCollection('jurnal', ({ data }) => data.status === 'published');
 
-  return items.map((entry) => ({
-    params: { slug: entry.id },
-    props: {
-      entry,
-      related: items.filter((i) => i.id !== entry.id).slice(0, 2),
-    },
-  }));
+  const pool: ArticleCandidate[] = [
+    ...items.map((g) => ({
+      id: g.id,
+      collection: 'gagasan' as const,
+      title: g.data.title,
+      lead: g.data.lead,
+      cover_image: g.data.cover_image,
+      published_at: g.data.published_at,
+      reading_time: g.data.reading_time,
+      tags: g.data.tags,
+      authors: g.data.authors,
+    })),
+    ...jurnalItems.map((j) => ({
+      id: j.id,
+      collection: 'jurnal' as const,
+      title: j.data.title,
+      lead: j.data.lead,
+      cover_image: j.data.cover_image,
+      published_at: j.data.published_at,
+      reading_time: j.data.reading_time,
+      tags: j.data.tags,
+      authors: j.data.authors,
+      rubrik: j.data.rubrik,
+    })),
+  ];
+
+  return items.map((entry) => {
+    const current: ArticleCandidate = {
+      id: entry.id,
+      collection: 'gagasan',
+      title: entry.data.title,
+      lead: entry.data.lead,
+      cover_image: entry.data.cover_image,
+      published_at: entry.data.published_at,
+      reading_time: entry.data.reading_time,
+      tags: entry.data.tags,
+      authors: entry.data.authors,
+    };
+
+    return {
+      params: { slug: entry.id },
+      props: {
+        entry,
+        related: getRelatedArticles(current, pool, entry.data.related_slugs, 3),
+      },
+    };
+  });
 }
 
 const { entry, related } = Astro.props;
@@ -56,8 +98,15 @@ const { Content } = await render(entry);
 
       <figure class="mb-10">
         <div class="aspect-[16/9] rounded-xl overflow-hidden border border-border-subtle bg-surface-muted">
-          <img src={entry.data.cover_image} alt={entry.data.title} class="w-full h-full object-cover" />
+          <img src={entry.data.cover_image} alt={entry.data.cover_caption || entry.data.title} class="w-full h-full object-cover" />
         </div>
+        {(entry.data.cover_caption || entry.data.cover_credit) && (
+          <figcaption class="mt-2.5 text-xs text-ink-muted leading-relaxed">
+            {entry.data.cover_caption && <span class="text-ink-secondary">{entry.data.cover_caption}</span>}
+            {entry.data.cover_caption && entry.data.cover_credit && <span> · </span>}
+            {entry.data.cover_credit && <span>Foto: {entry.data.cover_credit}</span>}
+          </figcaption>
+        )}
       </figure>
 
       <div class="prose-spektakel mb-10">
@@ -87,13 +136,19 @@ const { Content } = await render(entry);
 
       {related.length > 0 && (
         <section class="pt-8 border-t border-border-subtle">
-          <h2 class="text-base font-bold text-ink-primary mb-4">Esai Terkait Lainnya</h2>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="flex items-center justify-between mb-4">
+            <h2 class="text-base font-bold text-ink-primary">Artikel Terkait</h2>
+            <a href="/gagasan" class="text-xs font-semibold text-brand-primary hover:underline">Lihat Semua →</a>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
             {related.map((rel) => (
-              <a href={`/gagasan/${rel.id}`} class="group p-4 rounded-xl border border-border-subtle hover:border-brand-primary transition bg-bg-subtle">
-                <span class="text-[11px] font-mono text-ink-muted block mb-1">{rel.data.reading_time} menit baca</span>
-                <h3 class="text-sm font-bold text-ink-primary group-hover:text-brand-primary transition mb-1">{rel.data.title}</h3>
-                <p class="text-xs text-ink-muted line-clamp-2">{rel.data.lead}</p>
+              <a href={rel.href} class="group p-4 rounded-xl border border-border-subtle hover:border-brand-primary transition bg-bg-subtle flex flex-col">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="px-2 py-0.5 rounded bg-surface-muted text-[10px] font-medium text-ink-secondary">{rel.badge}</span>
+                  <span class="text-[11px] font-mono text-ink-muted">{rel.reading_time} mnt</span>
+                </div>
+                <h3 class="text-sm font-bold text-ink-primary group-hover:text-brand-primary transition mb-1 line-clamp-2">{rel.title}</h3>
+                <p class="text-xs text-ink-muted line-clamp-2">{rel.lead}</p>
               </a>
             ))}
           </div>

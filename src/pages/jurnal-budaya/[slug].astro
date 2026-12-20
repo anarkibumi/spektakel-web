@@ -2,20 +2,63 @@
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { formatTanggalID, RUBRIK_LABELS } from '../../utils/format';
+import { getRelatedArticles, type ArticleCandidate } from '../../utils/related';
 
 export async function getStaticPaths() {
   const items = (await getCollection('jurnal', ({ data }) => data.status === 'published'))
     .sort((a, b) => b.data.published_at.getTime() - a.data.published_at.getTime());
+  const gagasanItems = await getCollection('gagasan', ({ data }) => data.status === 'published');
 
-  return items.map((entry, idx) => ({
-    params: { slug: entry.id },
-    props: {
-      entry,
-      prevEntry: idx < items.length - 1 ? items[idx + 1] : null,
-      nextEntry: idx > 0 ? items[idx - 1] : null,
-      related: items.filter((i) => i.id !== entry.id).slice(0, 3),
-    },
-  }));
+  const pool: ArticleCandidate[] = [
+    ...items.map((j) => ({
+      id: j.id,
+      collection: 'jurnal' as const,
+      title: j.data.title,
+      lead: j.data.lead,
+      cover_image: j.data.cover_image,
+      published_at: j.data.published_at,
+      reading_time: j.data.reading_time,
+      tags: j.data.tags,
+      authors: j.data.authors,
+      rubrik: j.data.rubrik,
+    })),
+    ...gagasanItems.map((g) => ({
+      id: g.id,
+      collection: 'gagasan' as const,
+      title: g.data.title,
+      lead: g.data.lead,
+      cover_image: g.data.cover_image,
+      published_at: g.data.published_at,
+      reading_time: g.data.reading_time,
+      tags: g.data.tags,
+      authors: g.data.authors,
+    })),
+  ];
+
+  return items.map((entry, idx) => {
+    const current: ArticleCandidate = {
+      id: entry.id,
+      collection: 'jurnal',
+      title: entry.data.title,
+      lead: entry.data.lead,
+      cover_image: entry.data.cover_image,
+      published_at: entry.data.published_at,
+      reading_time: entry.data.reading_time,
+      tags: entry.data.tags,
+      authors: entry.data.authors,
+      rubrik: entry.data.rubrik,
+    };
+
+    return {
+      params: { slug: entry.id },
+      props: {
+        entry,
+        prevEntry: idx < items.length - 1 ? items[idx + 1] : null,
+        nextEntry: idx > 0 ? items[idx - 1] : null,
+        related: getRelatedArticles(current, pool, entry.data.related_slugs, 3),
+      },
+    };
+  });
 }
 
 const { entry, prevEntry, nextEntry, related } = Astro.props;
@@ -44,11 +87,15 @@ const canonicalUrl = `https://www.spektakel.id/jurnal-budaya/${entry.id}`;
       <!-- Hero Image (mengikuti pola Detail Article 2025) -->
       <figure class="mb-8">
         <div class="aspect-[16/9] rounded-xl overflow-hidden border border-border-subtle bg-surface-muted">
-          <img src={entry.data.cover_image} alt={entry.data.title} class="w-full h-full object-cover" />
+          <img src={entry.data.cover_image} alt={entry.data.cover_caption || entry.data.title} class="w-full h-full object-cover" />
         </div>
-        {(entry.data.cover_credit || entry.data.photographers.length > 0) && (
-          <figcaption class="mt-2 text-xs text-ink-muted">
-            Foto: {entry.data.cover_credit ?? entry.data.photographers.join(', ')}
+        {(entry.data.cover_caption || entry.data.cover_credit || entry.data.photographers.length > 0) && (
+          <figcaption class="mt-2.5 text-xs text-ink-muted leading-relaxed">
+            {entry.data.cover_caption && <span class="text-ink-secondary">{entry.data.cover_caption}</span>}
+            {entry.data.cover_caption && (entry.data.cover_credit || entry.data.photographers.length > 0) && <span> · </span>}
+            {(entry.data.cover_credit || entry.data.photographers.length > 0) && (
+              <span>Foto: {entry.data.cover_credit ?? entry.data.photographers.join(', ')}</span>
+            )}
           </figcaption>
         )}
       </figure>
@@ -123,23 +170,26 @@ const canonicalUrl = `https://www.spektakel.id/jurnal-budaya/${entry.id}`;
       {related.length > 0 && (
         <section>
           <div class="flex items-center justify-between mb-5">
-            <h2 class="text-lg font-bold text-ink-primary">Bacaan Terkait</h2>
+            <h2 class="text-lg font-bold text-ink-primary">Artikel Terkait</h2>
             <a href="/jurnal-budaya" class="text-xs font-semibold text-brand-primary hover:underline">Lihat Semua →</a>
           </div>
           <div class="space-y-4">
             {related.map((rel) => (
-              <a href={`/jurnal-budaya/${rel.id}`} class="group flex gap-4 items-center p-3 rounded-xl border border-border-subtle hover:border-brand-primary transition bg-white">
+              <a href={rel.href} class="group flex gap-4 items-center p-3 rounded-xl border border-border-subtle hover:border-brand-primary transition bg-white">
                 <div class="w-24 sm:w-32 aspect-[4/3] rounded-lg overflow-hidden shrink-0 bg-surface-muted">
-                  <img src={rel.data.cover_image} alt={rel.data.title} class="w-full h-full object-cover" loading="lazy" />
+                  <img src={rel.cover_image} alt={rel.title} class="w-full h-full object-cover" loading="lazy" />
                 </div>
                 <div class="min-w-0">
-                  <span class="inline-block px-2 py-0.5 rounded bg-surface-muted text-[11px] font-medium mb-1">
-                    {RUBRIK_LABELS[rel.data.rubrik]}
-                  </span>
+                  <div class="flex items-center gap-2 mb-1">
+                    <span class="inline-block px-2 py-0.5 rounded bg-surface-muted text-[11px] font-medium">
+                      {rel.badge}
+                    </span>
+                    <span class="text-[11px] font-mono text-ink-muted">{rel.reading_time} mnt</span>
+                  </div>
                   <h3 class="text-sm font-bold text-ink-primary group-hover:text-brand-primary transition line-clamp-1">
-                    {rel.data.title}
+                    {rel.title}
                   </h3>
-                  <p class="text-xs text-ink-muted line-clamp-1 mt-0.5">{rel.data.lead}</p>
+                  <p class="text-xs text-ink-muted line-clamp-1 mt-0.5">{rel.lead}</p>
                 </div>
               </a>
             ))}
