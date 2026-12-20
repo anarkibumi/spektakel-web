@@ -93,11 +93,14 @@ collections:
       - { label: "Penerbit / Sumber", name: "publisher", widget: "string" }
       - { label: "Tahun", name: "year", widget: "number", value_type: "int" }
       - { label: "Wilayah", name: "region", widget: "select", options: ["Indonesia", "Internasional"] }
-      - { label: "Kategori", name: "category", widget: "select", options: ["Kebijakan Kebudayaan", "Tata Kelola", "Riset Ekosistem", "Sejarah & Tradisi"] }
+      - { label: "Bahasa", name: "language", widget: "select", options: ["ID", "EN"], default: "ID" }
+      - { label: "Kategori", name: "category", widget: "select", options: ["Kebijakan & Regulasi", "PPKD Daerah", "Tata Kelola", "Riset Ekosistem", "Sejarah & Tradisi", "Teknologi & Budaya"] }
       - { label: "Tags", name: "tags", widget: "list", required: false }
       - { label: "Lisensi", name: "license_type", widget: "select", options: ["Public Domain", "Open License", "External Reference"] }
       - { label: "Tipe Aksi", name: "action_type", widget: "select", options: ["download_pdf", "external_link"], default: "download_pdf" }
-      - { label: "File PDF (jika unggah langsung)", name: "file_or_url", widget: "file", media_folder: "/public/files/arsip", public_folder: "/files/arsip" }
+      - { label: "File PDF / URL R2", name: "file_or_url", widget: "string" }
+      - { label: "Ukuran File (MB)", name: "file_size_mb", widget: "number", value_type: "float", required: false }
+      - { label: "Jumlah Halaman", name: "page_count", widget: "number", value_type: "int", required: false }
       - { label: "Ringkasan", name: "summary", widget: "text" }
 
   - name: "kegiatan"

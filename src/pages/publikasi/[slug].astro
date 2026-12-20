@@ -12,6 +12,9 @@ export async function getStaticPaths() {
 }
 
 const { entry } = Astro.props;
+const driveMatch = entry.data.pdf_url.match(/(?:id=|\/d\/)([a-zA-Z0-9_-]+)/);
+const drivePreviewUrl = driveMatch ? `https://drive.google.com/file/d/${driveMatch[1]}/preview` : null;
+const openTabUrl = driveMatch ? `https://drive.google.com/file/d/${driveMatch[1]}/view` : entry.data.pdf_url;
 ---
 
 <BaseLayout
@@ -71,7 +74,7 @@ const { entry } = Astro.props;
               <span aria-hidden="true">↓</span>
             </a>
             <a
-              href={entry.data.pdf_url}
+              href={openTabUrl}
               target="_blank"
               rel="noopener noreferrer"
               class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md border border-border-subtle hover:border-brand-primary text-ink-primary text-xs font-semibold transition"
@@ -83,23 +86,31 @@ const { entry } = Astro.props;
         </div>
       </div>
 
-      <!-- Pratinjau PDF Embed (dengan fallback bersih bila berkas PDF belum diunggah ke /public/files/publikasi/) -->
+      <!-- Pratinjau PDF Embed (mendukung Google Drive Preview & file PDF langsung) -->
       <div class="rounded-xl border border-border-subtle bg-bg-subtle p-4 sm:p-6">
         <div class="flex items-center justify-between mb-3">
           <h2 class="text-sm font-bold text-ink-primary">Pratinjau Dokumen PDF</h2>
-          <span class="text-xs font-mono text-ink-muted">{entry.data.pdf_url}</span>
+          <a href={openTabUrl} target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-brand-primary hover:underline">
+            Buka Penuh ↗
+          </a>
         </div>
-        <div class="w-full h-[520px] rounded-lg border border-border-subtle bg-white overflow-hidden flex flex-col items-center justify-center text-center">
-          <object data={entry.data.pdf_url} type="application/pdf" class="w-full h-full">
-            <div class="p-8 max-w-md mx-auto">
-              <p class="text-sm font-semibold text-ink-primary mb-2">
-                Dokumen PDF siap disematkan di jalur <code class="font-mono text-xs bg-surface-muted px-1.5 py-0.5 rounded">{entry.data.pdf_url}</code>
-              </p>
-              <p class="text-xs text-ink-muted leading-relaxed mb-4">
-                Letakkan berkas PDF final ke folder <code>public/files/publikasi/</code> agar pembaca dapat membaca langsung di halaman ini atau mengunduhnya.
-              </p>
-            </div>
-          </object>
+        <div class="w-full h-[560px] rounded-lg border border-border-subtle bg-white overflow-hidden flex flex-col items-center justify-center text-center">
+          {drivePreviewUrl ? (
+            <iframe
+              src={drivePreviewUrl}
+              title={`Pratinjau ${entry.data.title}`}
+              class="w-full h-full border-0"
+              allow="autoplay"
+            />
+          ) : (
+            <object data={entry.data.pdf_url} type="application/pdf" class="w-full h-full">
+              <div class="p-8 max-w-md mx-auto">
+                <p class="text-sm font-semibold text-ink-primary mb-2">
+                  Dokumen PDF tersedia melalui tautan unduhan di atas.
+                </p>
+              </div>
+            </object>
+          )}
         </div>
       </div>
     </div>
