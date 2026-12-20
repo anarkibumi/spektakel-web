@@ -2,7 +2,7 @@ local_backend: true
 
 backend:
   name: github
-  repo: spektakel-id/spektakel-web
+  repo: anarkibumi/spektakel-web
   branch: main
 
 locale: id
