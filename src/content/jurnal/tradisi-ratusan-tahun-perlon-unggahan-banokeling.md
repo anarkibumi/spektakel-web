@@ -3,7 +3,7 @@ title: "Tradisi Ratusan Tahun Perlon Unggahan Banokeling"
 published_at: "2020-05-02"
 authors: ["Redaksi"]
 lead: "Perlon Unggahan dilaksanakan seminggu sebelum masuk bulan Ramadhan. Ritual ini biasanya dilakukan pada pagi hari saat matahari baru muncul, dengan memulai dengan melakukan caos bekti yang berarti salam penghormatan pada para tokoh pemangku yang paling dihormati dalam rumah adat pasemuan. Kemudian dilanjutkan dengan berjalan kaki dari Desa Adiraja, Cilacap menuju Desa Pekuncen, Banyumas. Jaraknya kurang lebih 20 kilometer."
-cover_image: "https://data.spektakel.id/images/20200502190228.jpg"
+cover_image: "/images/migrated/articles/20200502190228.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 3
 featured: false

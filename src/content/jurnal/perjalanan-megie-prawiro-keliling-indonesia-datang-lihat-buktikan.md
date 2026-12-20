@@ -3,7 +3,7 @@ title: "Perjalanan Megie Prawiro Keliling Indonesia: Datang, Lihat, Buktikan"
 published_at: "2021-06-29"
 authors: ["Shuliya Ratanavara"]
 lead: "Dunia tidak selebar daun kelor, maka Megie Prawiro memutuskan untuk memanaskan motor Astrea Grand miliknya dan memulai perjalanan keliling Indonesia. Misinya satu: membuktikan Indonesia yang katanya beragam, dan menilik seberapa beragamnya kita."
-cover_image: "https://data.spektakel.id/images/20210629140118.jpg"
+cover_image: "/images/migrated/articles/20210629140118.jpg"
 tags: []
 reading_time: 8
 featured: false

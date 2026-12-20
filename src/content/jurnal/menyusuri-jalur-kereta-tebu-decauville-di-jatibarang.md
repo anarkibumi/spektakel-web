@@ -3,7 +3,7 @@ title: "Menyusuri Jalur Kereta Tebu Decauville di Jatibarang"
 published_at: "2022-07-25"
 authors: ["Primagung Dary Riliananda"]
 lead: "Sejak lama, Primagung Dary Riliananda tertarik dengan jalur-jalur kereta di Pulau Jawa. Ia pun mulai menjawab rasa penasarannya, salah satunya dengan menelusuri jejak jalur kereta api industri (decauville) yang dulu menyokong operasional produksi beberapa pabrik di masa Kolonial Belanda. Kini jalur-jalur itu berubah wujud menjadi jalan atau permukiman."
-cover_image: "https://data.spektakel.id/images/20220725224240.jpg"
+cover_image: "/images/migrated/articles/20220725224240.jpg"
 tags: ["Situs"]
 reading_time: 5
 featured: false

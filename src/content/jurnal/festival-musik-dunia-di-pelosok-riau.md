@@ -3,7 +3,7 @@ title: "Festival Musik Dunia di Pelosok Riau"
 published_at: "2020-05-02"
 authors: ["Redaksi"]
 lead: "Jauh dari kebisingan kota, bahkan tak ada mobil, desa di Meranti, Riau ini hanya memiliki perahu, sepeda, motor, dan gerobak. Namun, di balik kesederhanaannya, Desa Bokor mempunyai sebuah festival musik berkelas internasional bertajuk “Bokor World Music Festival”."
-cover_image: "https://data.spektakel.id/images/20200502183526.jpg"
+cover_image: "/images/migrated/articles/20200502183526.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 1
 featured: false

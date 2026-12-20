@@ -3,7 +3,7 @@ title: "Bersua Sugianto, Juru Kunci Kenamaan Pasar Templek"
 published_at: "2022-10-23"
 authors: ["Dzakwan Edza", "Primagung Dary Riliananda"]
 lead: "Di di antara deretan penjaja sayur dan perangkat dapur Pasar Templek, terselip satu kios sederhana. Etalasenya dipenuhi ragam jenis kunci dan brankas tua. Sepintas kios itu lebih mirip museum mini ketimbang tempat duplikat kunci. Sugianto pemiliknya, si juru kunci kenamaan dari kota Proklamator."
-cover_image: "https://data.spektakel.id/images/20221023150840.jpg"
+cover_image: "/images/migrated/articles/20221023150840.jpg"
 tags: []
 reading_time: 4
 featured: false

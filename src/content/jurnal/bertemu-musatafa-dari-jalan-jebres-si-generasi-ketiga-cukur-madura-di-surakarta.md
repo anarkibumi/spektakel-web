@@ -3,7 +3,7 @@ title: "Bertemu Musatafa dari Jalan Jebres, Si Generasi Ketiga Cukur Madura di S
 published_at: "2022-10-23"
 authors: ["Dzakwan Edza", "Primagung Dary Riliananda"]
 lead: "Warga Ibukota mungkin lebih familiar dengan tukang cukur asal Garut dan Tasikmalaya. Tapi ada pula satu mazhab percukuran dari Madura. Kontributor kami Primagung Dary Riliananda bertemu dengan salah seorang dari mereka di Jalan Jebres, Surakarta."
-cover_image: "https://data.spektakel.id/images/20221023152050.jpg"
+cover_image: "/images/migrated/articles/20221023152050.jpg"
 tags: ["Situs"]
 reading_time: 3
 featured: false

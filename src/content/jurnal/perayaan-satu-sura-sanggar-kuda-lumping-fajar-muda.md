@@ -3,7 +3,7 @@ title: "Perayaan Satu Sura Sanggar Kuda Lumping Fajar Muda"
 published_at: "2021-03-17"
 authors: ["Redaksi"]
 lead: "Setahun sekali, para kasepuhan dan beberapa anggota kelompok Sanggar Kuda Lumping Fajar Muda melakukan perjalanan dari Kampung Waluran, Ciracap, Ujung Genteng, ke Kebumen, kampung halaman mereka. Perjalanan ini mereka tempuh dalam rangka persiapan perayaan satu Sura atau Suraan yang biasa jatuh pada bulan September."
-cover_image: "https://data.spektakel.id/images/20210317104014.jpg"
+cover_image: "/images/migrated/articles/20210317104014.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false

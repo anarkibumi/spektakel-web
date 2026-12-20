@@ -3,7 +3,7 @@ title: "Sayang, Izinkan Aku Plesir!"
 published_at: "2020-02-13"
 authors: ["Nyaman Agung"]
 lead: "Bagi masyarakat Bajo, laut adalah halaman rumah."
-cover_image: "https://data.spektakel.id/images/20200322172032.jpg"
+cover_image: "/images/migrated/articles/20200322172032.jpg"
 tags: []
 reading_time: 9
 featured: false

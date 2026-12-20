@@ -3,7 +3,7 @@ title: "Menikmati Pertunjukan Keindahan Otot di Majalengka"
 published_at: "2020-05-02"
 authors: ["Redaksi"]
 lead: "Bagi warga Jatiwangi, genteng bukan sekadar ornamen melainkan denyut kehidupan. Di hampir semua desa di Kecamatan Jatiwangi, terlihat hubungan erat antara warga dengan industri genteng, mulai dari atap dan dinding yang terlindungi genteng merah tua hingga cerobong asap tungku pembakaran pabrik genteng yang tampak menonjol di antara pemukiman warga."
-cover_image: "https://data.spektakel.id/images/20200502192310.jpg"
+cover_image: "/images/migrated/articles/20200502192310.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 1
 featured: false

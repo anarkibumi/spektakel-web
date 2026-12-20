@@ -3,7 +3,7 @@ title: "Ritual Seba Baduy"
 published_at: "2020-05-02"
 authors: ["Redaksi"]
 lead: "Saat Seba Baduy berlangsung, biasanya ribuan masyarakat Baduy Dalam dan Baduy Luar berbondong-bondong datang ke Kota Serang. Masyarakat Baduy Dalam yang mengenakan pakaian serba putih datang dengan jalan berjalan kaki. Sementara, rombongan masyarakat Baduy Luar datang menggunakan truk."
-cover_image: "https://data.spektakel.id/images/20200502182722.jpg"
+cover_image: "/images/migrated/articles/20200502182722.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false

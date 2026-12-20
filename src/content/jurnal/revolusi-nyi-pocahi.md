@@ -3,7 +3,7 @@ title: "Revolusi Nyi Pocahi"
 published_at: "2019-11-01"
 authors: ["Putu Fajar Arcana"]
 lead: "Kita tak tahu pasti di mana kini Nyi Pohaci yang cantik jelita, pemurah, dan penuh kasih sayang akan bersemayam. Nyi Pohaci, Dewi Sri, dan simbol kesuburan lainnya tinggal mitologi, tergusur oleh Revolusi Hijau."
-cover_image: "https://data.spektakel.id/images/20200322171830.jpg"
+cover_image: "/images/migrated/articles/20200322171830.jpg"
 tags: ["Tradisi"]
 reading_time: 6
 featured: false

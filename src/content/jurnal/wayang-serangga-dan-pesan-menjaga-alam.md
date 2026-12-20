@@ -3,7 +3,7 @@ title: "Wayang Serangga dan Pesan Menjaga Alam"
 published_at: "2021-04-12"
 authors: ["Angga Haksoro Ardhi"]
 lead: "Di desa-desa, doa adalah soal niat. Bahkan lewat bait-bait syair, langgam, atau cerita turut mengalir harap dan doa masyarakat memohon kesehatan, keselamatan, dan kemaslahatan. Pun pesan kepada sesama mereka untuk saling menjaga alam yang menjadi penghidupannya."
-cover_image: "https://data.spektakel.id/images/20210412132958.jpg"
+cover_image: "/images/migrated/articles/20210412132958.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 8
 featured: false

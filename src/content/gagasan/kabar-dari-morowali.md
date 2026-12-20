@@ -3,7 +3,7 @@ title: "Kabar Dari Morowali"
 published_at: "2020-03-31"
 authors: ["Azmy 'Abe' Alatas"]
 lead: "Kami di sini menyaksikan berita-berita dari jauh, coba memahami banyak istilah yang asing buat kami - tapi sedikit yang kami pahami. Jadi, mestinya orang seperti kami ini, mesti berbuat apa? Gamang."
-cover_image: "https://data.spektakel.id/images/20200331031546.jpg"
+cover_image: "/images/migrated/articles/20200331031546.jpg"
 tags: []
 reading_time: 3
 featured: false

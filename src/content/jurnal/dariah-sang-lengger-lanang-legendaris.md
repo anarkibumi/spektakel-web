@@ -3,7 +3,7 @@ title: "Dariah Sang Lengger Lanang Legendaris"
 published_at: "2020-01-21"
 authors: ["Cahyo Prihantoro"]
 lead: "Dari rumahnya di tepi Sungai Serayu, Dariah menggumam tembang sembari membuka plastik kresek hitam, berisikan kebaya hijau, sampur merah, serta perhiasan yang ia simpan puluhan tahun. Sekali lagi, ia ingin menari."
-cover_image: "https://data.spektakel.id/images/20200121153112.jpg"
+cover_image: "/images/migrated/articles/20200121153112.jpg"
 tags: []
 reading_time: 2
 featured: false

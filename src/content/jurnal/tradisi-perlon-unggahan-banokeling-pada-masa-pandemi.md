@@ -3,7 +3,7 @@ title: "Tradisi Perlon Unggahan Banokeling Pada Masa Pandemi"
 published_at: "2020-04-20"
 authors: ["Redaksi"]
 lead: "Ritual Perlon Unggahan yang biasanya dihadiri ribuan orang, kali ini dilaksanakan dengan sederhana. Suasana prihatin menyelimuti prosesi tahun ini, anak cucu Banokeling diminta untuk tidak pulang - sebuah keputusan yang berat namun harus diambil untuk kepentingan bersama."
-cover_image: "https://data.spektakel.id/images/20200420114416.jpg"
+cover_image: "/images/migrated/articles/20200420114416.jpg"
 tags: ["Ritual Adat"]
 reading_time: 5
 featured: false

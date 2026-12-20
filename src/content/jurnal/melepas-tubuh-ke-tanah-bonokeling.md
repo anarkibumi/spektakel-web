@@ -3,7 +3,7 @@ title: "Melepas Tubuh ke Tanah Bonokeling"
 published_at: "2020-03-03"
 authors: ["Widodo Setyo"]
 lead: "Ritual pemakaman masyarakat Bonokeling tak sekadar menguburkan, tetapi juga memastikan segala yang melekat pada tubuh jenazah ketika dimakamkan akan turut luruh melebur dengan tanah."
-cover_image: "https://data.spektakel.id/images/20200303171744.jpg"
+cover_image: "/images/migrated/articles/20200303171744.jpg"
 tags: ["Tradisi"]
 reading_time: 5
 featured: false

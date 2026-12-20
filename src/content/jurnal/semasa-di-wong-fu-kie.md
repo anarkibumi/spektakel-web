@@ -3,7 +3,7 @@ title: "Semasa di Wong Fu Kie"
 published_at: "2019-07-03"
 authors: ["Andrea Lidwina"]
 lead: "Masakan khas Hakka memang mengutamakan penggunaan bawang putih dan tapai, mungkin karena dulu kelompok Hakka sering berpindah tempat sehingga membutuhkan pengawet makanan."
-cover_image: "https://data.spektakel.id/images/image4-e1515609140698.jpg"
+cover_image: "/images/migrated/articles/image4-e1515609140698.jpg"
 tags: ["Kuliner"]
 reading_time: 3
 featured: false

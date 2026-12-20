@@ -3,7 +3,7 @@ title: "Putu Pancanaka: Pengrawit Cilik Kebanggaan Pasirpanjang"
 published_at: "2021-04-25"
 authors: ["Shuliya Ratanavara"]
 lead: "Harimau mati meninggalkan belang. Gajah mati meninggalkan gading. Tapi bagi dalang Ekaryadinata Cakrasuwangsa, manusia mati tidak hanya meninggalkan nama. Melainkan juga warisan yang sepatutnya jadi kebanggaan. Warisan itu kini tengah ia siapkan, dengan memupuk talenta-talenta muda di Desa Pasirpanjang, Kecamatan Ciracap, Sukabumi Selatan."
-cover_image: "https://data.spektakel.id/images/20210425200837.jpg"
+cover_image: "/images/migrated/articles/20210425200837.jpg"
 tags: ["Komunitas"]
 reading_time: 5
 featured: false

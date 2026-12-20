@@ -3,7 +3,7 @@ title: "Merayakan Ruwat Gimbal di Dieng Culture Festival"
 published_at: "2020-05-29"
 authors: ["Redaksi"]
 lead: "Keberadaan bocah gembel di dataran tinggi Dieng dipercaya sebagai penanda kesejahteraan masyarakat di sana dari tahun ke tahun. Semakin banyak, semakin sejahtera. Sebab konon anak-anak berambut gimbal itu merupakan titisan dari Kyai Kolo Dete dan Nini Roro Rence, dua penjaga masyarakat Dieng di masa yang telah lampau."
-cover_image: "https://data.spektakel.id/images/20200529161827.jpg"
+cover_image: "/images/migrated/articles/20200529161827.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false

@@ -3,7 +3,7 @@ title: "Bara Mimpi Sangkanparan"
 published_at: "2019-09-29"
 authors: ["Redaksi"]
 lead: "Sejak tahun 2008, Sangkanparan mengadakan program ‘Praktek Kerja Industri’ (Prakerin) yang ditujukan bagi siswa SMK, utamanya jurusan Broadcast, dari wilayah Cilacap, Kebumen, Gombong, Banyumas, hingga Banjarnegara. Tak kurang 60 siswa dikelola tiap tahunnya."
-cover_image: "https://data.spektakel.id/images/Sangkanparan-Teras-2.jpg"
+cover_image: "/images/migrated/articles/Sangkanparan-Teras-2.jpg"
 tags: ["Komunitas"]
 reading_time: 7
 featured: false

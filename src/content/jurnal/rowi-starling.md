@@ -3,7 +3,7 @@ title: "Rowi Starling"
 published_at: "2020-03-02"
 authors: ["Dimas Jayasrana"]
 lead: "Tidak ada upeti bagi Si Bos, tetapi komitmen dan rasa saling percaya untuk tidak mengkhianati satu sama lain. Si Bos mengurus tempat tinggal mereka, membantu mereparasi sepeda bila ada kerusakan, hingga menyediakan barang dagangan. Kesemuanya dilakukan secara organik, dengan ikatan primordial sebagai orang Madura—menjadikan musyarawarah sebagai tempat pengambilan keputusan tertinggi."
-cover_image: "https://data.spektakel.id/images/20200317115652.jpg"
+cover_image: "/images/migrated/articles/20200317115652.jpg"
 tags: []
 reading_time: 4
 featured: false

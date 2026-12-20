@@ -3,7 +3,7 @@ title: "Gema Semangat Mbah Gepuk"
 published_at: "2020-03-02"
 authors: ["Asep Triyatno"]
 lead: "Jika kembali ke masa silam, mungkin seorang petani dari Desa Bantarbarang tak akan terpikir ketertarikan dan hobinya bisa menular dan berdampak yang signifikan bagi orang-orang di desanya kemudian. Ia adalah Mbah Gepuk dan wayang suket buatannya."
-cover_image: "https://data.spektakel.id/images/20200302125706."
+cover_image: "/images/migrated/articles/20200302125706."
 tags: []
 reading_time: 7
 featured: false

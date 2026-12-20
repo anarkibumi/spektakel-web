@@ -3,7 +3,7 @@ title: "Festival Mbok Sri Mulih; Merayakan Petani dan Hati"
 published_at: "2019-11-02"
 authors: ["Dimas Jayasrana"]
 lead: "Anggap saja festival ini adalah sebuah proyek besar yang ditawarkan kepada warga untuk digarap bersama-sama; sebuah ajang untuk menguatkan nilai-nilai guyub rukun khas masyarakat pertanian yang semakin kemari cenderung luntur."
-cover_image: "https://data.spektakel.id/images/20200322171934.jpg"
+cover_image: "/images/migrated/articles/20200322171934.jpg"
 tags: []
 reading_time: 10
 featured: false

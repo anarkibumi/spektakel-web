@@ -3,7 +3,7 @@ title: "Partai Derep Indonesia"
 published_at: "2024-11-26"
 authors: ["Ignasius Satrio Krissuseno"]
 lead: "“Mas, kalau kemarin nanya nama kelompoknya apa, sebut saja Partai Derep Indonesia. 'Derep', bukan 'demokrasi'.” canda Pak Paijo (47), bersiap menyalakan mesin tleser perontok gabah."
-cover_image: "https://data.spektakel.id/images/20241126082302.jpg"
+cover_image: "/images/migrated/articles/20241126082302.jpg"
 tags: ["Komunitas"]
 reading_time: 7
 featured: false

@@ -3,7 +3,7 @@ title: "Masa Keemasan Tembakau di Purbalingga (Bagian I)"
 published_at: "2021-04-06"
 authors: ["Igo Saputra"]
 lead: "Ada masanya Purbalingga menjadi salah satu sentra penghasil tembakau. Pada masa kolonial Belanda, kota kecil ini menyumbang 37% dari total ekspor tembakau Karesidenan Banyumas ke Belanda pada 1904. Pada periode ini, Purbalingga juga merupakan lokasi dua dari empat pengusaha perkebunan tembakau di Karesidenan Banyumas. Jejak puncak kejayaan Purbalingga sebagai kota penghasil tembakau kelas wahid tercatat dalam perjalanan PT. Gading Mas Indonesian Tobacco (GMIT)"
-cover_image: "https://data.spektakel.id/images/20210406134927.jpg"
+cover_image: "/images/migrated/articles/20210406134927.jpg"
 tags: ["Situs"]
 reading_time: 9
 featured: false

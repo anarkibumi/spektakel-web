@@ -3,7 +3,7 @@ title: "Seteguk Cap Tikus di Pengujung Gerimis"
 published_at: "2020-09-17"
 authors: ["Anastasia Ika Wulandari"]
 lead: "Mata pencaharian Arnold Luntungan ada tiga: kopra, jagung, dan cap tikus. Ketiganya punya posisi setara dalam menopang hidup lelaki Minahasa itu. Ketiganya berpusat di gubuk sederhana di tengah kebun. Tapi seiring harga sayur-mayur dan produk turunannya terus merosot, yang belakangan disebut jadi andalan Arnold tuk menyambung hidup."
-cover_image: "https://data.spektakel.id/images/20200917091354.jpg"
+cover_image: "/images/migrated/articles/20200917091354.jpg"
 tags: []
 reading_time: 5
 featured: false

@@ -3,7 +3,7 @@ title: "Ayunan Jodoh Kabuenga"
 published_at: "2020-09-01"
 authors: ["Redaksi"]
 lead: "Zaman dahulu kala, sulit bagi muda-mudi di Pulau Wangi-Wangi, Wakatobi untuk bertemu dan saling mengenal. Maka diciptakanlah Kabuenga, sebagai wadah pertemuan itu. Sekaligus juga perjodohan."
-cover_image: "https://data.spektakel.id/images/20200901121153.jpg"
+cover_image: "/images/migrated/articles/20200901121153.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false

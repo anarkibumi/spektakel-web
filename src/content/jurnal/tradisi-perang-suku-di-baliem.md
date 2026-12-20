@@ -3,7 +3,7 @@ title: "Tradisi Perang Suku di Baliem"
 published_at: "2020-05-02"
 authors: ["Redaksi"]
 lead: "Suku Dani terbiasa berperang untuk mempertahankan desa mereka atau untuk membalas dendam bagi anggota suku yang tewas. Menurut antropolog, perang suku di Lembah Baliem lebih merupakan tampilan kehebatan dan kemewahan pakaian dengan dekorasinya daripada perang untuk membunuh musuh, lebih menampilkan kompetensi dan antusiasme daripada keinginan untuk membunuh."
-cover_image: "https://data.spektakel.id/images/20200502184537.jpg"
+cover_image: "/images/migrated/articles/20200502184537.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false

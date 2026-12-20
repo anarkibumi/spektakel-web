@@ -3,7 +3,7 @@ title: "Nyai Hawo dan Lapik Terakhir: Menyusuri Jejak Anyaman di Muaro Jambi"
 published_at: "2025-07-24"
 authors: ["Surini Widyawati"]
 lead: "Di balik megahnya reruntuhan Candi Muaro Jambi, tersimpan warisan yang tak terbuat dari batu bata: anyaman-anyaman halus dari daun pandan dan rumbai yang ditenun oleh tangan-tangan tua. Di tengah perubahan zaman, seorang perempuan sepuh bernama Nyai Hawo tetap setia pada anyamannya: sebuah pengetahuan turun-temurun yang perlahan nyaris punah, namun masih hidup di antara tikar-tikar, tudung kepala, dan lagu-lagu lama yang ia dendangkan di teras rumah panggungnya."
-cover_image: "https://data.spektakel.id/images/20250724205023.png"
+cover_image: "/images/migrated/articles/20250724205023.png"
 tags: ["Tradisi"]
 reading_time: 6
 featured: false

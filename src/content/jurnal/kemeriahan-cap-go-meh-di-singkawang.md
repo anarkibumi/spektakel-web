@@ -3,7 +3,7 @@ title: "Kemeriahan Cap Go Meh di Singkawang"
 published_at: "2020-05-18"
 authors: ["Dari berbagai sumber"]
 lead: "Ada alasan Singkawang punya julukan Kota Seribu Kelenteng. Di kota ini, budaya etnis Tionghoa begitu kental terasa. Apalagi pada saat perayaan Cap Go Meh, 15 hari setelah Imlek. Setiap tahunnya, ada kota ini menggelar pawai untuk ratusan Tatung sebagai ritual tolak bala. Ritual yang berlangsung sejak sekitar empat abad silam itu pun kini menjadi salah satu ikon kota di Singkawang."
-cover_image: "https://data.spektakel.id/images/20200518151757.jpg"
+cover_image: "/images/migrated/articles/20200518151757.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false

@@ -3,7 +3,7 @@ title: "Tafsir Spiritual Festival Lima Gunung di Masa Pandemi"
 published_at: "2021-05-05"
 authors: ["Angga Haksoro Ardhi"]
 lead: "Di saat banyak gelaran buyar dan berguguran saat pandemi melanda, Festival Lima Gunung justru tetap digelar. Segala keterbatasan yang ada justru melahirkan kreativitas baru bagi para pelakunya. Dari festival yang biasa digelar dengan perencanaan matang, ia bertransformasi menjadi sesuatu yang liar, penuh kejutan, dan segar. Bukan hanya bagi para penonton, tetapi juga penampil."
-cover_image: "https://data.spektakel.id/images/20210505155011.jpg"
+cover_image: "/images/migrated/articles/20210505155011.jpg"
 tags: ["Komunitas"]
 reading_time: 8
 featured: false

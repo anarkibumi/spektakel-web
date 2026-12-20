@@ -3,7 +3,7 @@ title: "Nopia Asli Ting Lie Liang"
 published_at: "2019-10-29"
 authors: ["Cahyo Prihantoro"]
 lead: "Penganan yang identik dengan Banyumas Raya. Diperkenalkan oleh masyarakat Tionghoa dipenghujung abad 18, hingga kini masih dimasak dengan cara tradisional."
-cover_image: "https://data.spektakel.id/images/20200322171734.jpg"
+cover_image: "/images/migrated/articles/20200322171734.jpg"
 tags: ["Kuliner"]
 reading_time: 2
 featured: false

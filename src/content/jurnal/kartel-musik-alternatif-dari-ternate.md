@@ -3,7 +3,7 @@ title: "Kartel Musik Alternatif dari Ternate"
 published_at: "2022-09-17"
 authors: ["Dzakwan Edza"]
 lead: "Pasar bisa diciptakan adalah jargon yang lebih mudah diucap ketimbang dilakoni. Apalagi dalam konteks ekosistem kreatif. Untuk mewujudkannya, mantra itu mestilah dibarengi berbagai ikhtiar. Pun tentu saja, mental yang jauh dari kata kalah. Mari kita terbang lebih jauh ke timur Indonesia, tepatnya ke Ternate. Tempat di mana sekumpulan anak muda berikhtiar menciptakan pasarnya sendiri. Jauh dan lepas dari hiruk-pikuk “industri” Ibukota."
-cover_image: "https://data.spektakel.id/images/20220917200816.jpg"
+cover_image: "/images/migrated/articles/20220917200816.jpg"
 tags: ["Komunitas"]
 reading_time: 9
 featured: false

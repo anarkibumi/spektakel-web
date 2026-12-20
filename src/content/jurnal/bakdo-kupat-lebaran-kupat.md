@@ -3,7 +3,7 @@ title: "Bakdo Kupat (Lebaran Kupat)"
 published_at: "2022-05-15"
 authors: ["Eksan Hartanto"]
 lead: "Perayaan Idul Fitri di Delanggu, tidak hanya bergulir pada tanggal 1 Syawal. Tapi juga berlanjut tujuh hari setelahnya dengan Ketupat Kenduri serta ragam sajian pertunjukan tradisional."
-cover_image: "https://data.spektakel.id/images/20220515091642.jpg"
+cover_image: "/images/migrated/articles/20220515091642.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 1
 featured: false

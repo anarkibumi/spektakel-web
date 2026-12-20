@@ -3,7 +3,7 @@ title: "Part 1: Rasan-rasan Tutupan Pameran Eko Nugroho: Jogja, Seni, dan Ekspre
 published_at: "2024-09-02"
 authors: ["Ignasius Satrio Krissuseno"]
 lead: "Terselip di tengah hiruk-pikuk Galeri ROH Jakarta, Eko Nugroho menyempatkan bertemu dengan seorang teman lama yang sudah cukup lama tidak bertemu. Kebetulan hari itu merupakan hari terakhir pameran tunggalnya di sana. Dalam pertemuan itu, perupa kelahiran 1977 yang berkesenian lewat bermacam medium termasuk lukis, patung, desain, dan komik ini rasan-rasan bersama sang teman, Dimas Jayasrana. Sebuah sesi tukar rasa dan cerita melihat kembali sepak-terjang menjadi pelaku di ekosistem seni dari masa-masa pergantian milenium sampai dewasa ini."
-cover_image: "https://data.spektakel.id/images/20240902115828.jpg"
+cover_image: "/images/migrated/articles/20240902115828.jpg"
 tags: ["Komunitas"]
 reading_time: 8
 featured: false

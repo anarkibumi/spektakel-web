@@ -3,7 +3,7 @@ title: "Joget dengan Senang Bersama OM Lorenza!"
 published_at: "2025-03-28"
 authors: ["Eksan Hartanto"]
 lead: "Beberapa minggu belakangan ini, berseliweran konten gigs dangdut yang agak berbeda dengan yang sedang menjamur sejak kemunculan Inul Daratista di tahun 2003. Sekumpulan orang tengah berjoget ria dengan santuy-nya. Gurat-gurat kebahagiaan terlihat lewat senyum sumringah mereka saat bergoyang dalam balutan kostum-kostum lawas nan jenaka, diiringi ketukan kendang dangdut yang membawa para penggemarnya ke era Evie Tamala. Cuplikan-cuplikan video itu diambil dari berbagai pelosok Solo Raya. Apa gerangan yang tengah mewabah di sana? Ternyata bibit siklon dangdut lawasan yang dibawakan oleh OM Lorenza."
-cover_image: "https://data.spektakel.id/images/20250328103735.jpg"
+cover_image: "/images/migrated/articles/20250328103735.jpg"
 tags: ["Komunitas"]
 reading_time: 8
 featured: false

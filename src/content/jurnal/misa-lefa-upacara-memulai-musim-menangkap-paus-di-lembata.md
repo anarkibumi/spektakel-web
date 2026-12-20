@@ -3,7 +3,7 @@ title: "Misa Lefa, Upacara Memulai Musim Menangkap Paus di Lembata"
 published_at: "2019-07-16"
 authors: ["Suryo Sumarahadi"]
 lead: "Penangkapan baleo 'paus' merupakan wujud syukur masyarakat Lamalera atas berkah para leluhur dan mereka berusaha dengan sebaiknya memaknai pemberian Tuhan Yang Maha Esa yang tersedia untuk mereka. Karenanya, mereka bersikeras menggunakan istilah “menangkap”, bukan “berburu”."
-cover_image: "https://data.spektakel.id/images/20200322170052.JPG"
+cover_image: "/images/migrated/articles/20200322170052.JPG"
 tags: ["Kegiatan Budaya"]
 reading_time: 4
 featured: false

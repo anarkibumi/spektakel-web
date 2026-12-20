@@ -3,7 +3,7 @@ title: "Wayang Orang Padepokan Tjipta Boedaja, Sepenggal Doa dari Tutup Ngisor"
 published_at: "2020-12-14"
 authors: ["Bani Hakiki"]
 lead: "Di Tutup Ngisor, tembang, wayang, dan gamelan bukan cuma warisan kebudayaan. Melainkan juga warisan keluarga, di mana ada sepenggal doa yang mereka titipkan dari generasi ke generasi untuk menghalau marabahaya."
-cover_image: "https://data.spektakel.id/images/20201214142434.jpg"
+cover_image: "/images/migrated/articles/20201214142434.jpg"
 tags: ["Komunitas"]
 reading_time: 5
 featured: false

@@ -3,7 +3,7 @@ title: "Legenda Panggung Dangdut: Pakde Ngemut Rokok"
 published_at: "2020-05-30"
 authors: ["Bryan Barcelona"]
 lead: "Asiknya konser dangdut bisa bikin yang datang lupa daratan. Tak jarang, dari goyang berujung baku hantam. Dan di tiap situasi genting itu, hampir pasti ada sosok pakde-pakde yang siap nan sigap melerai. Siapa mereka? Apa fungsinya? Bagaimana polanya?"
-cover_image: "https://data.spektakel.id/images/20200530081104.jpg"
+cover_image: "/images/migrated/articles/20200530081104.jpg"
 tags: ["Komunitas"]
 reading_time: 2
 featured: false

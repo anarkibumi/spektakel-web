@@ -3,7 +3,7 @@ title: "Darman, Pengrajin Wayang VS Pandemi"
 published_at: "2020-04-11"
 authors: ["Insan Indah Pribadi"]
 lead: "Hari ini Darman tidak mungkin disuruh memilih antara membeli kuota internet untuk tugas sekolah anak atau beli beras untuk makan. Di saat bersamaan, kita mungkin yang berlimpah kuota menghabiskan bandwith untuk pamer kegiatan Work From Home atau sekedar posting sumpah serapah serta khotbah."
-cover_image: "https://data.spektakel.id/images/20200411231445.jpg"
+cover_image: "/images/migrated/articles/20200411231445.jpg"
 tags: []
 reading_time: 2
 featured: false

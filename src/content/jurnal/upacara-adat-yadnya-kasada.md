@@ -3,7 +3,7 @@ title: "Upacara Adat Yadnya Kasada"
 published_at: "2020-05-02"
 authors: ["Redaksi"]
 lead: "Selain ritual pelemparan hasil bumi dan ternak ke kawah, upacara Yadnya Kasada juga menampilkan ragam pertunjukan. Sebelum upacara dimulai, diselenggarkaan malam resepsi Yadnya Kasada dengan pementasan tari Sembilan Dewa serta tari Roro Anteng dan Joko Seger. Tarian yang dianggap sakral oleh masyarakat Tengger ini mengisahkan legenda asal usul masyarakat Tengger."
-cover_image: "https://data.spektakel.id/images/20200502183126.jpg"
+cover_image: "/images/migrated/articles/20200502183126.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false

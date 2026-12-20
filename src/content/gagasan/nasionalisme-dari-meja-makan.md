@@ -3,7 +3,7 @@ title: "Nasionalisme dari Meja Makan"
 published_at: "2022-04-09"
 authors: ["Imam Cahyono"]
 lead: "Buat apa kita membikin grondwet, apa gunanya grondwet itu kalau ia tidak dapat mengisi perutnya orang yang hendak mati kelaparan. (Soekarno)"
-cover_image: "https://data.spektakel.id/images/20220409163930.jpg"
+cover_image: "/images/migrated/articles/20220409163930.jpg"
 tags: ["Kuliner"]
 reading_time: 5
 featured: false

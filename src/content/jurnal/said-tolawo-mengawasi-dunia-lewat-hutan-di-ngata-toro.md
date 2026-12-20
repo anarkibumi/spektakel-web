@@ -3,7 +3,7 @@ title: "Said Tolawo: Mengawasi Dunia Lewat Hutan di Ngata Toro"
 published_at: "2020-01-21"
 authors: ["Redaksi"]
 lead: "Said Tolawo membangun sebuah sekolah alam tepat di samping rumahnya pada 2016 silam. Berbentuk rumah panggung, terletak lersis bersebelahan dengan rumah tempatnya tinggal, ia beri nama sekolah itu “Sekolah Alam Tondo Lino Ngata Toro”"
-cover_image: "https://data.spektakel.id/images/20200121152634.jpg"
+cover_image: "/images/migrated/articles/20200121152634.jpg"
 tags: []
 reading_time: 1
 featured: false

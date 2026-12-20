@@ -3,7 +3,7 @@ title: "Pacu Jawi; Balap Sapi Masyarakat Minang"
 published_at: "2020-05-02"
 authors: ["Redaksi"]
 lead: "Berbeda dengan Karapan Sapi di Madura, Pacu Jawi dilaksanakan di lahan sawah sehabis panen. Sebelum Jawi diperlombakan, ada rangkaian tradisi yang dijalankan. Jawi biasanya terlebih dahulu didandani, dipakaikan baju dan suntiang. Jawi kemudian diarak ke arena, diiringi para ibu yang membawa berbagai makanan. Sebelum lomba dimulai, pemuka adat memimpin doa dan seluruh warga makan bersama."
-cover_image: "https://data.spektakel.id/images/20200502190640.jpg"
+cover_image: "/images/migrated/articles/20200502190640.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 1
 featured: false

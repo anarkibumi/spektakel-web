@@ -3,7 +3,7 @@ title: "Masa Keemasan Tembakau di Purbalingga: Kisah Para Peladen (Bagian II)"
 published_at: "2021-04-06"
 authors: ["Igo Saputra"]
 lead: "Tembakau kelas wahid yang dihasilkan PT Gading Mas Indonesian Tobaco (GMIT) merupakan hasil kerja ratusan kuli mbako yang mengampu beragam tugas. Sentuhan nenek moyang pun tak luput dari prosesnya. Terutama untuk menjamin datangnya hujan di bulan Agustus demi menghasilkan tembakau jawara."
-cover_image: "https://data.spektakel.id/images/20210406141023.jpg"
+cover_image: "/images/migrated/articles/20210406141023.jpg"
 tags: ["Situs"]
 reading_time: 5
 featured: false

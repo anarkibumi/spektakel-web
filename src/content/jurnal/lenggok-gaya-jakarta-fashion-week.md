@@ -3,7 +3,7 @@ title: "Lenggok Gaya Jakarta Fashion Week"
 published_at: "2020-05-29"
 authors: ["Redaksi"]
 lead: "Jakarta Fashion Week menghadirkan ratusan brand dan desainer dengan koleksi anyar mereka. Selama sepekan penuh, pengunjung bisa mendapatkan prediksi tren selama sepekan ke depan sekaligus mencari insight baru dari industri mode Tanah Air."
-cover_image: "https://data.spektakel.id/images/20200529162823.jpg"
+cover_image: "/images/migrated/articles/20200529162823.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false

@@ -3,7 +3,7 @@ title: "Tembakau dan Tradisi Warga Lamuk Legok"
 published_at: "2020-03-11"
 authors: ["Elva Laily"]
 lead: "Masyarakat Dusun Lamuk Legok merupakan penganut Islam Aboge. Penganut Islam Aboge menjalankan syariat Islam pada umumnya, namun biasanya disertai tradisi-tradisi lokal. Islam Aboge bukanlah suatu aliran keagamaan. Aboge, yang merupakan akronim dari Alip–Rebo–Wage, merupakan jenis perhitungan kalender Jawa yang didasarkan peredaran windu, dan bukan sebuah bentuk ajaran."
-cover_image: "https://data.spektakel.id/images/20200311115005.jpg"
+cover_image: "/images/migrated/articles/20200311115005.jpg"
 tags: ["Ritual Adat"]
 reading_time: 24
 featured: false

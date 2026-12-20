@@ -3,7 +3,7 @@ title: "Upacara Semana Santa Larantuka"
 published_at: "2020-05-02"
 authors: ["Redaksi"]
 lead: "Tradisi warisan Portugis yang berlangsung sejak 500 tahun lalu ini meleburkan ritus agama dan adat. Semana Santa bermula saat Patung Tuan Ma ditemukan oleh seorang pemuda di Pantai Larantuka."
-cover_image: "https://data.spektakel.id/images/20200502182144.jpg"
+cover_image: "/images/migrated/articles/20200502182144.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 1
 featured: false

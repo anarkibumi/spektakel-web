@@ -3,7 +3,7 @@ title: "Pedagang Asongan: Wajah Gig Economy Kita"
 published_at: "2021-04-29"
 authors: ["M. Fachrizal Helmi"]
 lead: "Gig economy konon lahir dari Lembah Silikon di Amerika Serikat sana. Anggaplah pernyataan kami ini sebagai pseudo-nasionalisme; Nusantara ini sudah lebih dulu akrab dengan gig economy."
-cover_image: "https://data.spektakel.id/images/20210429170426.jpg"
+cover_image: "/images/migrated/articles/20210429170426.jpg"
 tags: []
 reading_time: 5
 featured: false

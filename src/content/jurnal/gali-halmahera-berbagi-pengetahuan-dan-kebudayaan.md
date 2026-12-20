@@ -3,7 +3,7 @@ title: "Gali Halmahera; Berbagi Pengetahuan Dan Kebudayaan"
 published_at: "2020-03-15"
 authors: ["Nyaman Agung", "Suryo Sumarahadi"]
 lead: "Halmahera memiliki sejuta pesona yang bisa digali menjadi sumber pariwisata tanpa melupakan pelestarian budaya dan lingkungan. Kerja bersama adalah kata kuncinya. Sejuta pesona yang lestari dan abadi, sehingga Halmahera dapat kembali tampil ke muka, lalu berjaya."
-cover_image: "https://data.spektakel.id/images/20200322173723.jpg"
+cover_image: "/images/migrated/articles/20200322173723.jpg"
 tags: []
 reading_time: 10
 featured: false

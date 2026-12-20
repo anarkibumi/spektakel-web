@@ -3,7 +3,7 @@ title: "Mendoan Itu Harus Setengah Matang, Titik."
 published_at: "2024-12-07"
 authors: ["Asep Triyatno"]
 lead: "Mending neng desa, egin teyeng mangan mendoan, nyigit cengis karo ndelengna ko (Lebih enak di desa, masih bisa makan mendoan dan cabai sambil lihat kamu)."
-cover_image: "https://data.spektakel.id/images/20241207104426.jpg"
+cover_image: "/images/migrated/articles/20241207104426.jpg"
 tags: ["Kuliner"]
 reading_time: 6
 featured: false

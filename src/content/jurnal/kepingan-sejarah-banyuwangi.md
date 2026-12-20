@@ -3,7 +3,7 @@ title: "Kepingan Sejarah Banyuwangi"
 published_at: "2023-02-26"
 authors: ["Redaksi"]
 lead: "Bila ada satu wilayah di pulau Jawa yang beberapa tahun belakangan ini jadi salah satu destinasi wisata favorit, wilayah itu bernama Banyuwangi. Kawah Ijen, Taman Nasional Alas Purwo, Pantai Boom, Pantai Pulau Merah, dan masih banyak lagi lokasi wisata yang menjadi rujukan. Namun Banyuwangi juga memiliki banyak cerita sejarah dan budaya – tidak melulu menyenangkan, tetapi jelas membuat Banyuwangi memiliki identitas yang kuat. Spektakel diajak Goodscript untuk mengeksplorasi Banyuwangi beberapa waktu lalu."
-cover_image: "https://data.spektakel.id/images/20230226204628.jpg"
+cover_image: "/images/migrated/articles/20230226204628.jpg"
 tags: ["Komunitas"]
 reading_time: 9
 featured: false

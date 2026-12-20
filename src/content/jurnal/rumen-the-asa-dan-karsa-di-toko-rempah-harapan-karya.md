@@ -3,7 +3,7 @@ title: "Rumen The, Asa, dan Karsa di Toko Rempah Harapan Karya"
 published_at: "2025-06-15"
 authors: ["Fadriah Syuaib"]
 lead: "Deretan karung-karung goni itu terisi penuh pala dan cengkeh. Berjejer di sepanjang Toko Harapan Karya yang terletak di Pasar Gamalama, Ternate. Tidak seperti toko-toko rempah tetangganya, toko milik Rumen The itu tampil mencolok bak galeri. Rempah-rempah ditata mengikuti karsa sang saudagar. Biji pala dengan segala lapisan dan cengkeh dengan warnanya mengikuti jenis."
-cover_image: "https://data.spektakel.id/images/20250615203033.png"
+cover_image: "/images/migrated/articles/20250615203033.png"
 tags: ["Profil"]
 reading_time: 12
 featured: false

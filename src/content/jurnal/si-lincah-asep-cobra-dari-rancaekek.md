@@ -3,7 +3,7 @@ title: "Si Lincah Asep Cobra dari Rancaekek"
 published_at: "2020-10-25"
 authors: ["Abyan Zaki Nabilio"]
 lead: "Ia bergerak ke segala arah dengan keliaran seorang yang kesetanan. Ekor di kepala bergaya rambut mullet khas Orba melayang-layang ditiup angin yang timbul dari kecepatan geraknya. Footwork-nya nampak bisa bersaing dengan Ren McCormack dari film Footloose dan gerak tangannya menyerupai jurus ular Jackie Chan di Snake in the Eagle’s Shadow. Begitulah kira-kira gambaran Asep Cobra (41) saat sedang beraksi dengan tarian khasnya, Goyang Gibrig."
-cover_image: "https://data.spektakel.id/images/20201025085947.jpg"
+cover_image: "/images/migrated/articles/20201025085947.jpg"
 tags: []
 reading_time: 5
 featured: false

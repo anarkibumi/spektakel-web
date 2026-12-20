@@ -3,7 +3,7 @@ title: "Jalur Kurima, Kehangatan di Dinginnya Sisi Selatan Lembah Baliem"
 published_at: "2020-02-18"
 authors: ["Suryo Sumarahadi"]
 lead: "Jalur ini terkenal di luar Indonesia. Informasi untuk pergi menjelajahi jalur ini mudah ditemukan di internet, tetapi tentu saja dalam bahasa Inggris. Tidak banyak yang berbagi informasi soal penjelajahan jalur ini dalam bahasa Indonesia."
-cover_image: "https://data.spektakel.id/images/20200218124928.jpg"
+cover_image: "/images/migrated/articles/20200218124928.jpg"
 tags: []
 reading_time: 10
 featured: false

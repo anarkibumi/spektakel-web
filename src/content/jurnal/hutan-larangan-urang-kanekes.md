@@ -3,7 +3,7 @@ title: "Hutan Larangan Urang Kanekes"
 published_at: "2019-07-16"
 authors: ["Suryo Sumarahadi"]
 lead: "Sepertiga dari luas wilayah Kanekes adalah Hutan Larangan. Hutan yang dititipkan oleh leluhur mereka untuk dijaga dengan sebaiknya. Hutan yang sejatinya terus memberi, namun tak pernah mereka curi. Suatu konsep purna tentang pelestarian yang telah lama digariskan dan begitu ditaati."
-cover_image: "https://data.spektakel.id/images/20200322170144.jpg"
+cover_image: "/images/migrated/articles/20200322170144.jpg"
 tags: ["Komunitas"]
 reading_time: 4
 featured: false

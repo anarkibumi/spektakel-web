@@ -3,7 +3,7 @@ title: "Tumis Karuk; Kembang Duren Rasa Paten"
 published_at: "2019-08-13"
 authors: ["Dimas Jayasrana"]
 lead: "Bagi pembenci durian, bisa jadi pendapatnya berubah bila sudah mencicipi tumis ini."
-cover_image: "https://data.spektakel.id/images/20200322170517.jpg"
+cover_image: "/images/migrated/articles/20200322170517.jpg"
 tags: ["Kuliner"]
 reading_time: 2
 featured: false

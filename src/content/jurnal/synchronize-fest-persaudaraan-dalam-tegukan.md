@@ -3,7 +3,7 @@ title: "Synchronize Fest; Persaudaraan Dalam Tegukan"
 published_at: "2019-10-13"
 authors: ["Shuliya Ratanavara"]
 lead: "Festival musik yang satu ini spesialis festival untuk merayakan musisi-musisi lokal. Mulai yang paling obscure hingga yang paling mainstream. Jadi jangan heran kalau berbagai macam manusia dalam spektrum “anak indie” tumpah ruah di festival ini. Mulai dari anak indie kopi senja, aktivis skena ibukota, hingga anak-anak Senoparty semua hadir tanpa pretensi."
-cover_image: "https://data.spektakel.id/images/20200322171131.jpg"
+cover_image: "/images/migrated/articles/20200322171131.jpg"
 tags: []
 reading_time: 4
 featured: false

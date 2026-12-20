@@ -3,7 +3,7 @@ title: "Seni Budaya dan Konektivitas"
 published_at: "2020-02-13"
 authors: ["Dimas Jayasrana"]
 lead: "Mari kita bayangkan hari ini kita sudah mampu membuat kombinasi perangkat yang terhubung internet untuk menghadirkan kegiatan seni budaya dalam bentuk pertunjukan atau lainnya dan menyajikannya sebagai sebuah moda pengajaran."
-cover_image: "https://data.spektakel.id/images/20200213101136.jpg"
+cover_image: "/images/migrated/articles/20200213101136.jpg"
 tags: []
 reading_time: 3
 featured: false

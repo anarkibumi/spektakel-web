@@ -3,7 +3,7 @@ title: "Aceh Harus Menulis Dirinya Sendiri"
 published_at: "2025-09-14"
 authors: ["Ari Palawi"]
 lead: "Refleksi atas Makalah “To Place Aceh on the Map: Diplomasi Budaya, Regenerasi Seni, dan Etika Representasi di Era Global”"
-cover_image: "https://data.spektakel.id/images/20250914173135.png"
+cover_image: "/images/migrated/articles/20250914173135.png"
 tags: ["Tradisi"]
 reading_time: 5
 featured: false

@@ -3,7 +3,7 @@ title: "Juru Asap Ikan: Antara Tradisi dan Gengsi"
 published_at: "2025-03-22"
 authors: ["Primagung Dary Riliananda"]
 lead: "Ada konsekuensi dari kemajuan zaman, yaitu tradisi dan keluhuran budaya yang kian ditinggalkan apapun bidangnya. Atas nama prestise, semua orang berlomba mencari bentuk terbaik sesuai dengan standar sosial yang sudah ada. Sebagian berpikir, lebih baik mencari penghidupan pasti daripada menopang diri dengan menjaga tradisi. Benar atau tidak jelas subjektif, namun tradisi yang sudah hilang tentu susah untuk direkonstruksi lagi. Terlebih, para pelaku awal yang mulai menua mulai menanti penerusnya."
-cover_image: "https://data.spektakel.id/images/20250322094027.png"
+cover_image: "/images/migrated/articles/20250322094027.png"
 tags: ["Kuliner"]
 reading_time: 9
 featured: false

@@ -3,7 +3,7 @@ title: "Di Bawah Bendera Diplomasi."
 published_at: "2025-07-24"
 authors: ["Redaksi"]
 lead: "Pada suatu hari yang cerah di X—seperti biasa, tempat paling jujur kedua setelah mimbar pengajian—muncullah sebuah surat yang bocor (entah kenapa surat pejabat kita suka sekali bocor, mungkin karena kebanyakan lubang)."
-cover_image: "https://data.spektakel.id/images/20250724210605.png"
+cover_image: "/images/migrated/articles/20250724210605.png"
 tags: []
 reading_time: 4
 featured: false

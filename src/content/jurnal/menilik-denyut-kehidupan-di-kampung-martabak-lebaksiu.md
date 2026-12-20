@@ -3,7 +3,7 @@ title: "Menilik Denyut Kehidupan di Kampung Martabak Lebaksiu"
 published_at: "2022-09-17"
 authors: ["Primagung Dary Riliananda"]
 lead: "Kota batik di Pekalongan. Bukan Yogya, bukan Solo. Begitu pula kampung martabak di Lebaksiu. Bukan Bandung, apalagi Bangka. Konon di desa inilah martabak yang sebagaimana kita kenal lahir dan kemudian disebarkan oleh para maestronya ke seantero Indonesia, layaknya para misionaris menyebarkan kabar kasih ke penjuru dunia."
-cover_image: "https://data.spektakel.id/images/20220917145710.jpg"
+cover_image: "/images/migrated/articles/20220917145710.jpg"
 tags: ["Komunitas"]
 reading_time: 6
 featured: false

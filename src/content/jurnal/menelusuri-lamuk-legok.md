@@ -3,7 +3,7 @@ title: "Menelusuri Lamuk Legok"
 published_at: "2020-03-11"
 authors: ["Elva Laily"]
 lead: "Dusun Lamuk terkenal sebagai penghasil Srinthil, tembakau berkualitas tinggi. Berbagai aksi penolakan terhadap tembakau sepertinya menjadi salah satu ancaman bagi mereka. Tak salah jika warga merapatkan barisan, seperti dalam posisi ‘siap perang’."
-cover_image: "https://data.spektakel.id/images/20200311111807.jpg"
+cover_image: "/images/migrated/articles/20200311111807.jpg"
 tags: []
 reading_time: 18
 featured: false

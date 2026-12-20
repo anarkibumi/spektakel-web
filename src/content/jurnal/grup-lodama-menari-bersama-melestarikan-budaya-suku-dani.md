@@ -3,7 +3,7 @@ title: "Grup Lodama: Menari Bersama, Melestarikan Budaya Suku Dani"
 published_at: "2019-07-20"
 authors: ["Suryo Sumarahadi"]
 lead: "Meski Grup Lodama fokus pada pelestarian budaya masyarakat Dani, mereka tak akan keberatan melakukan berbagai eksperimen, mencari hasil terbaik yang dapat ditampilkan. Perpaduan kreasi yang mungkin dapat dimasukkan ke dalam ranah seni kontemporer."
-cover_image: "https://data.spektakel.id/images/20200322170328.JPG"
+cover_image: "/images/migrated/articles/20200322170328.JPG"
 tags: ["Komunitas"]
 reading_time: 4
 featured: false

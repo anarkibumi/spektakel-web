@@ -3,7 +3,7 @@ title: "Dataran Tinggi Lore: Saya Lihat, Terpikat, Lalu Terjerat (Bagian I)"
 published_at: "2020-02-13"
 authors: ["Suryo Sumarahadi"]
 lead: "Sulawesi. Pulau yang bentuknya mirip huruf K ini selalu mampu menampillkan kejutan tersendiri. Saat kamu mengira bahwa dirimu telah banyak menyibak lapisannya, selalu ada lapisan baru yang muncul ke muka. Lapisan-lapisan yang tanpa akhir sepertinya."
-cover_image: "https://data.spektakel.id/images/20200213094422.jpg"
+cover_image: "/images/migrated/articles/20200213094422.jpg"
 tags: []
 reading_time: 7
 featured: false

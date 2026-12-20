@@ -3,7 +3,7 @@ title: "Jalan Berliku Nita, Biduan Dangdut dari Cilacap"
 published_at: "2020-04-16"
 authors: ["Zacky Mochammad"]
 lead: "Nita adalah salah satu biduanita ternama di Cilacap. Jalan panjang ditempuhnya untuk jadi salah satu yang paling ditunggu di berbagai hajatan. Sampai COVID-19 menjungkirbalikkan dunianya. Membuat ratu panggung kita mencari bisnis lapis tiga demi memastikan aliran pemasukan tak terhenti."
-cover_image: "https://data.spektakel.id/images/20200416053046.jpg"
+cover_image: "/images/migrated/articles/20200416053046.jpg"
 tags: []
 reading_time: 4
 featured: false

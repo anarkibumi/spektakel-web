@@ -3,7 +3,7 @@ title: "Banggai dan Berbagai Hal Menyenangkan yang Kita Lupa Soal Menjadi Masyar
 published_at: "2020-02-17"
 authors: ["Suryo Sumarahadi"]
 lead: "Selama Anda hidup di Nusantara, dari mana pun Anda berasal, hasrat kelautan harus tetap terjaga."
-cover_image: "https://data.spektakel.id/images/20200322172840.jpg"
+cover_image: "/images/migrated/articles/20200322172840.jpg"
 tags: []
 reading_time: 7
 featured: false

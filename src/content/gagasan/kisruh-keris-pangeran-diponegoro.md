@@ -3,7 +3,7 @@ title: "Kisruh Keris Pangeran Diponegoro"
 published_at: "2020-03-12"
 authors: ["Meiriko Nazamudin"]
 lead: "Raja Belanda Willem-Alexander dan Ratu Maxima Zorreguieta Cerruti melakukan kunjungan kenegaraan ke Indonesia 10 Maret 2020 lalu. Terjadi sejumlah hal menarik dari kunjungan ini, mulai dari permintaan maaf Raja Willem-Alexander, serta pengembalian keris Pangeran Diponegoro dari Raja Belanda ke Presiden Joko Widodo - yang kemudian memunculkan kontroversi; benarkah keris tersebut Nogo Siluman pusaka Pangeran Diponegoro?"
-cover_image: "https://data.spektakel.id/images/20200312120212.jpg"
+cover_image: "/images/migrated/articles/20200312120212.jpg"
 tags: []
 reading_time: 3
 featured: false

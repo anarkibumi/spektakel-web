@@ -3,7 +3,7 @@ title: "Mentawai, Guru Kehidupan di Ujung Barat Nusantara"
 published_at: "2020-02-13"
 authors: ["Kukuh Sukmana"]
 lead: "Saya membayangkan akan bertemu orang-orang pinggiran yang nihil kemajuan – tidak berpendidikan, kolot, dan sangat tradisional – ketika menyusuri sungai Siraraget menuju pemukiman suku Mentawai awal Agustus lalu. Saya berangkat dari Jakarta bersama Rengga dan Andrew. Kami semua fotografer lepas."
-cover_image: "https://data.spektakel.id/images/20200213092833.jpg"
+cover_image: "/images/migrated/articles/20200213092833.jpg"
 tags: []
 reading_time: 8
 featured: false

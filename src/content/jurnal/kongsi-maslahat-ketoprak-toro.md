@@ -3,7 +3,7 @@ title: "Kongsi Maslahat Ketoprak Toro"
 published_at: "2019-10-25"
 authors: ["Redaksi"]
 lead: "Di Jakarta, Toro tidak sendiri. Ia bersama 11 orang yang masih sanak-familinya, kesemuanya berjualan ketoprak - tinggal bersama di rumah kontrak petakan. Semacam kongsi keluarga dan kerabat dekat yang ingin mengadu untung di Jakarta."
-cover_image: "https://data.spektakel.id/images/20200322171524.jpg"
+cover_image: "/images/migrated/articles/20200322171524.jpg"
 tags: ["Tradisi"]
 reading_time: 4
 featured: false

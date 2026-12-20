@@ -3,7 +3,7 @@ title: "Pangleukeunna Petani Kopi Sarongge dan Tunggilis Pojok"
 published_at: "2020-09-23"
 authors: ["Anastasia Ika Wulandari"]
 lead: "Di kemiringan lereng Sarongge menguar harum aroma buah kopi, yang tanahnya tak henti-henti dirawat para petani sayur. Yang setiap bulirnya dimuliakan petani kopi. Meski hidup mereka, barangkali, sedang pahit-pahitnya."
-cover_image: "https://data.spektakel.id/images/20200923134055.jpg"
+cover_image: "/images/migrated/articles/20200923134055.jpg"
 tags: ["Komunitas"]
 reading_time: 6
 featured: false

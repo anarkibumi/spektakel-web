@@ -3,7 +3,7 @@ title: "Jalan Jauh ke Tidore (Bagian I)"
 published_at: "2020-04-27"
 authors: ["Rizki Hesananda"]
 lead: "Perjalanan ke Tidore meninggalkan serangkaian kesan yang sensasinya boleh diadu dengan cinta pertama. Inilah kali pertama saya menginjakkan kaki di luar Pulau Jawa, menumpangi pesawat terbang, hingga menikmati sajian ikan segede Gaban!"
-cover_image: "https://data.spektakel.id/images/20200427111919.jpg"
+cover_image: "/images/migrated/articles/20200427111919.jpg"
 tags: []
 reading_time: 6
 featured: false

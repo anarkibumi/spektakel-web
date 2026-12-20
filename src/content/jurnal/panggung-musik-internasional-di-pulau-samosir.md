@@ -3,7 +3,7 @@ title: "Panggung Musik Internasional di Pulau Samosir"
 published_at: "2020-06-11"
 authors: ["Redaksi"]
 lead: "Setiap tahun, puluhan musisi lokal, nasional, hingga internasional berkumpul di Pulau Samosir untuk gelaran Samosir Music Festival. Inilah ajang perayaan musik Batak. Panggung diberikan bukan hanya kepada bintang-bintang tenar, tetapi juga para pendatang baru di kancah musik Batak dari segala penjuru."
-cover_image: "https://data.spektakel.id/images/20200611090143.jpg"
+cover_image: "/images/migrated/articles/20200611090143.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false

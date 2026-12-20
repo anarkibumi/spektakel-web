@@ -3,7 +3,7 @@ title: "Rampai Bahasa Indonesia dan Tagalog"
 published_at: "2019-10-03"
 authors: ["Redaksi"]
 lead: "Berbagai legenda Filipina juga menyebut Indonesia sebagai tempat asal leluhur. Menurut cerita rakyat Visayan, selama pendudukan Dinasti Chola di Sumatera, seorang pangeran bernama Rajamuda Lumaya dikirim untuk mendirikan negara pengikut dan membangun sebuah pangkalan."
-cover_image: "https://data.spektakel.id/images/20200322170847.jpg"
+cover_image: "/images/migrated/articles/20200322170847.jpg"
 tags: ["Tradisi"]
 reading_time: 4
 featured: false

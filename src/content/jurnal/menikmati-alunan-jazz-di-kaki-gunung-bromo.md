@@ -3,7 +3,7 @@ title: "Menikmati Alunan Jazz di Kaki Gunung Bromo"
 published_at: "2020-05-02"
 authors: ["Redaksi"]
 lead: "Jazz Gunung merupakan pagelaran musik internasional yang menampilkan komposisi jazz bernuansa etnik. Di ketinggian 2.000 mdpl pegunungan Bromo-Tengger-Semeru, berbagai musisi jazz dari lokal hingga mancanegara akan menyajikan suatu pertunjukan musik nan indah di atas panggung terbuka berdekor bambu beratap langit dengan sejuknya alam pegunungan."
-cover_image: "https://data.spektakel.id/images/20200502191520.jpg"
+cover_image: "/images/migrated/articles/20200502191520.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 1
 featured: false

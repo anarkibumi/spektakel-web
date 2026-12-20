@@ -3,7 +3,7 @@ title: "Banda Neira; Tanah Legenda"
 published_at: "2019-10-02"
 authors: ["Redaksi"]
 lead: "Salah satu pulau di Banda, bahkan menjadi catatan penting sejarah dunia. Pada tahun 1616, Inggris tiba di Pulau Run dan melakukan kontrak dagang dengan penduduk setempat yang menyatakan Inggris membeli rempah-rempah, khususnya pala, di pulau tersebut. Namun, pada akhirnya Inggris menyatakan bahwa Pulau Run merupakan wilayah koloni mereka."
-cover_image: "https://data.spektakel.id/images/20200322170646.jpg"
+cover_image: "/images/migrated/articles/20200322170646.jpg"
 tags: ["Situs"]
 reading_time: 3
 featured: false

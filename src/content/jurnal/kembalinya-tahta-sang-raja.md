@@ -3,7 +3,7 @@ title: "Kembalinya Tahta Sang Raja"
 published_at: "2025-09-14"
 authors: ["Risna Anggaresa"]
 lead: "Semenjak sekolah dasar, saya sudah akrab dipopor dengan citra beras dari Delanggu. Varietasnya pun spesifik, Rojolele disebut pertama, selepasnya IR64 baru disematkan. Saya sendiri belum pernah secara sadar mengonsumsi beras rojolele meskipun saya selalu punya bayangan tentang aroma, dan kenikmatannya yang meningkat ketika dipadukan dengan tempe goreng hangat dan sambal terasi. Saya dulu juga belum terpikir mengapa beras ini dinamakan Rojolele. Hemat saya, nama itu berasal dari bentuk anatomi gabahnya yang memiliki sungut seperti lele karena orang Jawa zaman dahulu terkadang sesederhana itu menamai segala sesuatu. Perjalanan singkat saya ke Sanggar Rojolele-lah yang mengoreksi imajinasi saya."
-cover_image: "https://data.spektakel.id/images/20250914102654.png"
+cover_image: "/images/migrated/articles/20250914102654.png"
 tags: ["Kegiatan Budaya"]
 reading_time: 8
 featured: false

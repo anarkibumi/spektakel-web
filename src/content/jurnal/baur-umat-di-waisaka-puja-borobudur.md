@@ -3,7 +3,7 @@ title: "Baur Umat di Waisaka Puja Borobudur"
 published_at: "2020-05-19"
 authors: ["Redaksi"]
 lead: "Borobudur adalah salah satu situs budaya penting bagi peradaban Nusantara. Ditilik dari sejarahnya, ia adalah peninggalan Dinasti Syailendra yang berkuasa di Kerajaan Sriwijaya. Dan hingga hari ini Borobudur tetap bertahan dengan kemegahannya, menjadi tuan rumah Waisaka Puja terbesar di Asia Tenggara serta tempat berbaurnya berbagai umat di perayaan penting bagi penganut ajaran Buddha tersebut."
-cover_image: "https://data.spektakel.id/images/20200519162142.jpg"
+cover_image: "/images/migrated/articles/20200519162142.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false

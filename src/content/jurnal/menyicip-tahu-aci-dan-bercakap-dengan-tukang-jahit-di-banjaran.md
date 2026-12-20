@@ -3,7 +3,7 @@ title: "Menyicip Tahu Aci dan Bercakap dengan Tukang Jahit di Banjaran"
 published_at: "2022-06-28"
 authors: ["Primagung Dary Riliananda"]
 lead: "Seperti banyak kota-kota perbatasan, Tegal identik sebagai titik perlintasan alih-alih persinggahan. Toh kota ini tetap menawarkan karismanya bagi mereka yang mau mampir. Ini adalah cerita Primagung Dary Riliananda berkeliling kota Tegal menyicip Tahu Aci dan berbincang dengan tukang jahit eks-penjahit konveksi di daerah Banjaran."
-cover_image: "https://data.spektakel.id/images/20220628221401.jpg"
+cover_image: "/images/migrated/articles/20220628221401.jpg"
 tags: ["Situs"]
 reading_time: 4
 featured: false

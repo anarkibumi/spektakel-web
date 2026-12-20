@@ -3,7 +3,7 @@ title: "Saya Belum Jadi Guru yang Baik"
 published_at: "2020-04-18"
 authors: ["Avan Faturrahman"]
 lead: "Bagi guru yang bisa bekerja dari rumah; mengajari siswa secara virtual, dan menerima kiriman fail atau foto tugas siswa lewat WhatsApp, atau aplikasi lain, memang kelihatannya nyaman. Tapi tidak bagi Avan yang mesti berkeliling ke rumah-rumah siswanya demi memberikan materi pengajaran karena minim akses teknologi."
-cover_image: "https://data.spektakel.id/images/20200418150602.jpg"
+cover_image: "/images/migrated/articles/20200418150602.jpg"
 tags: []
 reading_time: 3
 featured: false

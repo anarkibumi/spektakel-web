@@ -3,7 +3,7 @@ title: "Kisah yang Hidup dalam Tari Seka Besar di Pulau Masela"
 published_at: "2025-04-26"
 authors: ["Adipatra Kenaro Wicaksana"]
 lead: "Di Pulau Masela, Maluku Barat Daya, ada sebuah tradisi yang sudah lama hidup di tengah masyarakatnya. Tari Seka Besar bukan sekadar pertunjukan seni. Bagi masyarakat yang menghidupinya, tarian ini adalah bagian dari sejarah dan identitas mereka. Melakoninya adalah sebuah cara untuk menjaga dan meneruskan nilai-nilai yang telah ada sejak lama agar tetap hidup di setiap generasi."
-cover_image: "https://data.spektakel.id/images/20250426094714.png"
+cover_image: "/images/migrated/articles/20250426094714.png"
 tags: ["Tradisi"]
 reading_time: 5
 featured: false

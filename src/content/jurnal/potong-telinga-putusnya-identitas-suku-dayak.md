@@ -3,7 +3,7 @@ title: "Potong Telinga, Putusnya Identitas Suku Dayak"
 published_at: "2020-03-15"
 authors: ["Ati Bachtiar"]
 lead: "Beberapa suku Dayak memiliki tradisi telinga panjang serta rajah. Pada akhir 70an, mulai terjadi pemotongan telinga panjang, akibat propaganda pemerintah kala itu. Hari ini, hanya sedikit yang tersisa."
-cover_image: "https://data.spektakel.id/images/20200322173640.jpg"
+cover_image: "/images/migrated/articles/20200322173640.jpg"
 tags: ["Komunitas"]
 reading_time: 5
 featured: false

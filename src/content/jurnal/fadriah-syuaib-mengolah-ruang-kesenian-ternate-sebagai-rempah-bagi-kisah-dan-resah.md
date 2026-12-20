@@ -3,7 +3,7 @@ title: "Fadriah Syuaib, Mengolah Ruang Kesenian Ternate Sebagai Rempah Bagi Kisa
 published_at: "2025-03-22"
 authors: ["Ignasius Satrio Krissuseno"]
 lead: "Fadriah Syuaib merupakan seorang perupa perempuan asli Ternate yang telah aktif berkarya sejak awal 2000-an. Selain membuat karya-karya seni rupa, Fadriah juga merambah beberapa medium bercerita, seperti salah satunya tulisan. Beberapa tulisannya tentang Ternate akan dapat ditemui di Spektakel. Untuk berkenalan lebih dekat, Spektakel menyelipkan sebuah obrolan tentang Ternate dan geliat-geliat seni yang ia perjuangkan di sana."
-cover_image: "https://data.spektakel.id/images/20250322075532.png"
+cover_image: "/images/migrated/articles/20250322075532.png"
 tags: ["Profil"]
 reading_time: 7
 featured: false

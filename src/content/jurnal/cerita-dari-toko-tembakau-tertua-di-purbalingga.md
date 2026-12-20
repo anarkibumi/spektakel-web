@@ -3,7 +3,7 @@ title: "Cerita dari Toko Tembakau Tertua di Purbalingga"
 published_at: "2021-04-06"
 authors: ["Igo Saputra"]
 lead: "Tembakau asal Purbalingga memang tersohor sebagai bahan pembuatan cerutu kualitet tinggi. Di luar itu, industri tembakau yang moncer juga menumbuhkan budaya ngudud yang khas di kalangan masyarakat umum. Kegiatan ini bukan sekadar untuk mengisap tembakau di waktu luang, tetapi menjadi wadah interaksi sosial masyarakat."
-cover_image: "https://data.spektakel.id/images/20210406142320.jpg"
+cover_image: "/images/migrated/articles/20210406142320.jpg"
 tags: ["Situs"]
 reading_time: 4
 featured: false

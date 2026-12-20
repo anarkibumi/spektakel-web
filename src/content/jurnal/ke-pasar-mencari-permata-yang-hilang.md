@@ -3,7 +3,7 @@ title: "Ke Pasar Mencari “Permata” yang Hilang"
 published_at: "2025-05-10"
 authors: ["Pitut Saputra"]
 lead: "Di zaman sekarang yang serba cepat dan nyaman, belanja online dan transaksi digital sudah menjadi kebiasaan. Pasar tradisional jadi semakin jarang ditemui. Padahal, di sana kita bisa merasakan keterhubungan dan pengalaman-pengalaman yang hanya bisa kita rasakan di pasar tradisional."
-cover_image: "https://data.spektakel.id/images/20250510091007.png"
+cover_image: "/images/migrated/articles/20250510091007.png"
 tags: ["Komunitas"]
 reading_time: 6
 featured: false

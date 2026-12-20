@@ -3,7 +3,7 @@ title: "Stanley Tulung: Mencari & Merawat Musik-Musik Masa Lalu."
 published_at: "2024-10-03"
 authors: ["Ignasius Satrio Krissuseno"]
 lead: "Pengetahuan dan kekayaan intelektual yang tersusun dari waktu ke waktu tersebut seperti kumpulan perpustakaan yang sedang terbakar seiring waktu. Jangan sampai kita membiarkannya dan hanya tinggal kebagian abu."
-cover_image: "https://data.spektakel.id/images/20241003193012.jpg"
+cover_image: "/images/migrated/articles/20241003193012.jpg"
 tags: ["Komunitas"]
 reading_time: 6
 featured: false

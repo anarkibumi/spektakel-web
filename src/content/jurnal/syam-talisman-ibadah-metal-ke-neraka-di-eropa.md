@@ -3,7 +3,7 @@ title: "Syam Talisman: Ibadah Metal ke Neraka di Eropa"
 published_at: "2021-09-01"
 authors: ["Syam Talisman"]
 lead: "Sebagai seorang fans Iron Maiden dan metalhead, Syam Talisman sudah “naik haji”. Berbekal niat dan nekad, Syam mengejar penampilan idolanya hingga jauh ke Utara: Bergan, Norwegia. Bukan hanya pertunjukan Iron Maiden yang membekas bagi Syam, pula perjalanannya itu sendiri. Semua itu ia tumpahkan dalam buku ‘Neraka di Eropa’."
-cover_image: "https://data.spektakel.id/images/20210901140632.jpg"
+cover_image: "/images/migrated/articles/20210901140632.jpg"
 tags: ["Komunitas"]
 reading_time: 11
 featured: false

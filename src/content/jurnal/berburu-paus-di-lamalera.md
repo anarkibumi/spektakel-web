@@ -3,7 +3,7 @@ title: "Berburu Paus di Lamalera"
 published_at: "2020-05-02"
 authors: ["Redaksi"]
 lead: "Ritual menangkap baleo tidak hanya memiliki nilai sosial dan budaya tetapi juga religius di setiap aspeknya. Mulai dari persiapan, pembuatan kapal, pengangkatan layar sampai pelemparan tombak, semuanya diawali dengan doa. Menjelang penangkapan, diadakan upacara adat sekaligus misa untuk memohon berkah dari sang leluhur serta mengenang arwah nenek moyang yang gugur di medan bahari bergelut dengan paus."
-cover_image: "https://data.spektakel.id/images/20200502184224.jpg"
+cover_image: "/images/migrated/articles/20200502184224.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false

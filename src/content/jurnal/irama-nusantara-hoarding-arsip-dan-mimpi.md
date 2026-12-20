@@ -3,7 +3,7 @@ title: "Irama Nusantara: Hoarding Arsip dan Mimpi"
 published_at: "2023-07-30"
 authors: ["Dimas Jayasrana"]
 lead: "Ibu selalu menunjukan kemarahannya melihat ayah saya senang mengumpulkan dan menyimpan barang-barang bekas. Ayah saya berkeyakinan, suatu hari nanti barang-barang itu akan berdaya guna. Bahasa kerennya; hoarding, yang juga dianggap indikasi gangguan jiwa - bentuk dari obsessive compulsive disorder (OCD)."
-cover_image: "https://data.spektakel.id/images/20230730114224.jpg"
+cover_image: "/images/migrated/articles/20230730114224.jpg"
 tags: ["Komunitas"]
 reading_time: 7
 featured: false

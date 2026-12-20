@@ -3,7 +3,7 @@ title: "Menjaga Napas Koripan, Desa Imajiner dalam Hembus Napas Ubub"
 published_at: "2025-09-14"
 authors: ["Ignasius Satrio Krissuseno"]
 lead: "Nyala api di atas 1000° C dalam jumlah yang masif dan tersebar di banyak titik, mungkin dapat berarti bencana bila ada dalam sebuah desa; entah itu letusan gunung berapi, atau kebakaran. Tapi tidak begitu kasusnya di salah satu sudut Jawa Tengah yang ini. Bukan membuat luluh-lantak, api malah menjadi nafas sang desa. Ia dijaga dan dihidupi, juga menghidupi orang-orangnya dalam banyak generasi."
-cover_image: "https://data.spektakel.id/images/20250914164208.png"
+cover_image: "/images/migrated/articles/20250914164208.png"
 tags: ["Komunitas"]
 reading_time: 8
 featured: false

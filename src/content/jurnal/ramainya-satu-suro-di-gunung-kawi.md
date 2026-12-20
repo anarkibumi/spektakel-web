@@ -3,7 +3,7 @@ title: "Ramainya Satu Suro di Gunung Kawi"
 published_at: "2020-05-02"
 authors: ["Redaksi"]
 lead: "Gunung Kawi terkenal dengan mistisismenya. Sepanjang tahun orang berdatangan untuk mengalap berkah, terlebih di momen Satu Suro. Ribuan orang hadir mengikuti kirab saji."
-cover_image: "https://data.spektakel.id/images/20200502185452.jpg"
+cover_image: "/images/migrated/articles/20200502185452.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false

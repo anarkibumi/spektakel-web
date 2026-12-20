@@ -3,7 +3,7 @@ title: "Sumber Pangan Jaya: Laki-laki Tidak Bercerita, Tapi Jualan Sayur"
 published_at: "2025-03-22"
 authors: ["Ignasius Satrio Krissuseno"]
 lead: "“Pangan itu seperti roh dalam perjalanan hidup kita. Ketika kita butuh makan, sama seperti tubuh, kita butuh roh untuk membimbing perjalanan.” – Krisna, anggota tim Sumber Pangan Jaya."
-cover_image: "https://data.spektakel.id/images/20250322082026.png"
+cover_image: "/images/migrated/articles/20250322082026.png"
 tags: ["Profil"]
 reading_time: 12
 featured: false

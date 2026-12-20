@@ -3,7 +3,7 @@ title: "Lampurio: Terbentuk, Terbentuk, Membentuk"
 published_at: "2025-02-11"
 authors: ["Primagung Dary Riliananda"]
 lead: "Identitas seorang pengkarya kerap kali dibentuk oleh latar belakang lingkungan dan peristiwa yang dialaminya. Begitu pula dengan Rio Simatupang. Di dalam studionya, pemilik nama kanvas Lampurio ini bercerita banyak tentang proses kehidupannya dan juga ketertarikannya pada kearifan lokal kampung halamannya, yang menjadi akar dari proses pengkaryaan yang telah dijalani sejak belasan tahun silam."
-cover_image: "https://data.spektakel.id/images/20250211085954.png"
+cover_image: "/images/migrated/articles/20250211085954.png"
 tags: ["Profil"]
 reading_time: 8
 featured: false

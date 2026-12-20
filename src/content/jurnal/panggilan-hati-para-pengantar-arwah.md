@@ -3,7 +3,7 @@ title: "“Panggilan Hati” Para Pengantar Arwah"
 published_at: "2021-03-23"
 authors: ["Shuliya Ratanavara"]
 lead: "Hidup adalah serangkaian hajatan. Sejak hari kelahiran sampai saat kita pulang ke haribaan-Nya. Dipandu oleh mereka yang memilih mendalami ritual tradisi sebagai jalan hidup. Entah karena himpitan situasi, atau murni panggilan hati. Tokong, misalnya. Para pengurus jenazah dan persembahyangan kematian etnis Cina. Merekalah para pengantar arwah almarhum agar bisa berpulang dalam keadaan selayak-layaknya."
-cover_image: "https://data.spektakel.id/images/20210323121423.jpg"
+cover_image: "/images/migrated/articles/20210323121423.jpg"
 tags: ["Tradisi"]
 reading_time: 6
 featured: false

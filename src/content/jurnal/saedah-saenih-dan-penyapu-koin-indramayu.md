@@ -3,7 +3,7 @@ title: "Saedah, Saenih, dan Penyapu Koin Indramayu"
 published_at: "2023-04-25"
 authors: ["Dimas Jayasrana"]
 lead: "Pengelana jalur pantura tentu sudah tak asing dengan pemandangan sekelompok orang berjejer di pinggir jalan, menenteng sapu jerami padi dengan gagang panjang. Laki – perempuan, tua-muda, siang-malam, di ruas Jembatan Sewo, jalan Pantura Raya. Mereka ini disebut Penyapu Koin, selalu ada dan jumlahnya berlipat ganda di waktu-waktu jelang Hari Raya."
-cover_image: "https://data.spektakel.id/images/20230425201910.jpg"
+cover_image: "/images/migrated/articles/20230425201910.jpg"
 tags: ["Situs"]
 reading_time: 4
 featured: false

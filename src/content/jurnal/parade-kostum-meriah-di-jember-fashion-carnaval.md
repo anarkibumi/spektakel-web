@@ -3,7 +3,7 @@ title: "Parade Kostum Meriah di Jember Fashion Carnaval"
 published_at: "2020-05-29"
 authors: ["Redaksi"]
 lead: "Terinspirasi dari arak-arakan Reog Ponorogo yang selalu meriah, Jember Fashion Carnaval pun hadir. Parade ini lantas menjelma menjadi salah satu festival kebudayaan terbesar dan yang paling ditunggu setiap tahunnya. Tak hanya oleh peserta dari dalam negeri, melainkan juga di tingkat internasional."
-cover_image: "https://data.spektakel.id/images/20200529162321.jpg"
+cover_image: "/images/migrated/articles/20200529162321.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false

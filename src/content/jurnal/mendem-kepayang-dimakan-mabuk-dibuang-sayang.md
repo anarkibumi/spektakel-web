@@ -3,7 +3,7 @@ title: "Mendem Kepayang: Dimakan Mabuk, Dibuang Sayang"
 published_at: "2025-09-14"
 authors: ["Maria Stephanie"]
 lead: "Pernah dengar istilah “mabuk kepayang”? Mungkin tak banyak orang tahu, ternyata kepayang adalah nama sebuah pohon yang biji buahnya banyak diolah di Nusantara sebagai bumbu aneka masakan yang lezat-lezat. Di Jawa, biji buah kepayang disebut kluwek. Sekarang saat kita sudah mudheng ternyata itu kluwek, masih tersisa pertanyaan: apa hubungannya dengan cinta-cintaan?"
-cover_image: "https://data.spektakel.id/images/20250914104658.png"
+cover_image: "/images/migrated/articles/20250914104658.png"
 tags: ["Kuliner"]
 reading_time: 7
 featured: false

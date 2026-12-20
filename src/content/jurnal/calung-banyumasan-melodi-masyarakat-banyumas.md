@@ -3,7 +3,7 @@ title: "Calung Banyumasan: Melodi Masyarakat Banyumas"
 published_at: "2024-09-18"
 authors: ["Asep Triyatno"]
 lead: "“Calung sudah seperti nyawa saya, bagi saya calung sumber ketentraman jiwa saya.” Kalimat itu dengan bangga diucapkan oleh Sukendar, seniman Calung Banyumasan saat di penghujung obrolan kami."
-cover_image: "https://data.spektakel.id/images/20240918083756.jpg"
+cover_image: "/images/migrated/articles/20240918083756.jpg"
 tags: ["Tradisi"]
 reading_time: 5
 featured: false

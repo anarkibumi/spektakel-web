@@ -3,7 +3,7 @@ title: "Pergeseran Nilai Tradisi Wairaki Di Ende"
 published_at: "2020-03-22"
 authors: ["Timoti Tirta"]
 lead: "Perubahan zaman bisa menggeser makna serta nilai tradisi. Seperti yang terjadi di Nusa Tenggara Timur, budaya Wairaki yang mulanya sebagai simbol saling membantu, kini dirasa hanya sebagai ajang adu gengsi. Benarkah?"
-cover_image: "https://data.spektakel.id/images/20200322153018.jpg"
+cover_image: "/images/migrated/articles/20200322153018.jpg"
 tags: ["Tradisi"]
 reading_time: 5
 featured: false

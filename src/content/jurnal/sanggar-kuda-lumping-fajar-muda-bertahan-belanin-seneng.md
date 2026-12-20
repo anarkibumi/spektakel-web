@@ -3,7 +3,7 @@ title: "Sanggar Kuda Lumping Fajar Muda: “Bertahan Belanin Seneng”"
 published_at: "2021-04-25"
 authors: ["Shuliya Ratanavara"]
 lead: "Di ujung selatan Sukabumi, ada satu kampung tempat permukiman orang Kebumen yang “nyasar”. Bersama mereka, dibawa juga berbagai ragam kesenian asal kampung halaman. Tak ada yang rumit dari alasan mereka berkesenian: semata untuk hiburan dan hobi, lantas menurun sampai berpuluh tahun setelahnya."
-cover_image: "https://data.spektakel.id/images/20210425195342.jpg"
+cover_image: "/images/migrated/articles/20210425195342.jpg"
 tags: ["Komunitas"]
 reading_time: 7
 featured: false

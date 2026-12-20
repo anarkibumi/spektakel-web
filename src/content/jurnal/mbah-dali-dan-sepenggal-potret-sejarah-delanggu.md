@@ -3,7 +3,7 @@ title: "Mbah Dali dan Sepenggal Potret Sejarah Delanggu"
 published_at: "2025-06-25"
 authors: ["Risna Anggaresa"]
 lead: "Saya tidak mempunyai banyak pengalaman berbincang dengan tetua, terlebih mereka yang sudah melalui beragam zaman. Mbah Dali adalah tetua pertama yang saya kenal, yang lahir di masa penjajahan Jepang, mengalami era kemerdekaan, geger landhi (agresi militer Belanda), geger 65 (Gestapu), dan reformasi. Mbah Dali saat ini menekuni dunia pertanian sebagai petani. Sebelumnya, beliau pernah menjadi buruh pabrik karung goni Delanggu dan menjadi kusir di Pasar Delanggu."
-cover_image: "https://data.spektakel.id/images/20250625192942.png"
+cover_image: "/images/migrated/articles/20250625192942.png"
 tags: []
 reading_time: 10
 featured: false

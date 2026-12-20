@@ -3,7 +3,7 @@ title: "Menjahit Budaya dalam Rancang Kebaya"
 published_at: "2025-02-01"
 authors: ["Ignasius Satrio Krissuseno"]
 lead: "Kebaya merupakan salah satu jenis busana yang telah telah melintasi rekam sejarah Nusantara. Bagi Lenny Agustin, pakaian ini bukan sekadar artefak kebudayaan dari sebuah zaman yang lampau. Sepanjang kariernya, ia menghayati kebaya sebagai kanvas karya, sebuah “fashion item” yang bisa menembus bangsa dan era."
-cover_image: "https://data.spektakel.id/images/20250201130121.png"
+cover_image: "/images/migrated/articles/20250201130121.png"
 tags: ["Profil"]
 reading_time: 10
 featured: false

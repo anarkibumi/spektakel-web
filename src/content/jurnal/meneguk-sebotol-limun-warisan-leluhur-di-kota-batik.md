@@ -3,7 +3,7 @@ title: "Meneguk Sebotol Limun Warisan Leluhur di Kota Batik"
 published_at: "2022-10-23"
 authors: ["Primagung Dary Riliananda"]
 lead: "Segarnya limun segar ampuh jadi pemuas dahaga di kala panas. Di Pekalongan, ada Limun Oriental Cap Nyonya yang jadi primadona. Rasanya masih autentik, kedainya pun ciamik. Ikuti perjalanan Primagung melepas dahaga dengan siraman limun yang segar mengguyur tenggorokan."
-cover_image: "https://data.spektakel.id/images/20221023145917.jpg"
+cover_image: "/images/migrated/articles/20221023145917.jpg"
 tags: ["Situs"]
 reading_time: 6
 featured: false

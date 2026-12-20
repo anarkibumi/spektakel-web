@@ -3,7 +3,7 @@ title: "Prasmanan Musik di Synchronize Fest"
 published_at: "2020-06-11"
 authors: ["Redaksi"]
 lead: "Festival musik yang satu ini jadi ajang tumpah ruah berbagai musik lintas generasi. Sejak diselenggarakan pertama kali pada 2016, Synchronize Fest terus berkembang hingga menjadi salah satu gelaran yang paling ditunggu dan menjadi ruang sosial baru bagi muda-mudi Jakarta dan sekitarnya."
-cover_image: "https://data.spektakel.id/images/20200611101546.jpg"
+cover_image: "/images/migrated/articles/20200611101546.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false

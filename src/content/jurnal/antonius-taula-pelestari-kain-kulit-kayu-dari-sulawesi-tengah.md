@@ -3,7 +3,7 @@ title: "Antonius Taula, Pelestari Kain Kulit Kayu dari Sulawesi Tengah"
 published_at: "2020-01-21"
 authors: ["Suryo Sumarahadi"]
 lead: "Kain kulit kayu yang konon sudah dibuat sejak jaman prasejarah ini biasanya dibuat oleh para perempuan di jeda penanaman padi hingga waktu panen tiba dengan metode yang masih sangat tradisional."
-cover_image: "https://data.spektakel.id/images/20200121154950.jpg"
+cover_image: "/images/migrated/articles/20200121154950.jpg"
 tags: []
 reading_time: 2
 featured: false

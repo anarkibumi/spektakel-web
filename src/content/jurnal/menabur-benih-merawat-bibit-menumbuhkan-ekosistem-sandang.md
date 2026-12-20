@@ -3,7 +3,7 @@ title: "Menabur Benih, Merawat Bibit, Menumbuhkan Ekosistem Sandang"
 published_at: "2025-02-11"
 authors: ["Ignasius Satrio Krissuseno"]
 lead: "Dua dekade perjalanan Lenny Agustin dipandu sebuah visi yang mantap. Bukan hanya tentang pengembangan karyanya, tetapi juga pembentukan ekosistem fesyen yang berkelanjutan."
-cover_image: "https://data.spektakel.id/images/20250211085518.png"
+cover_image: "/images/migrated/articles/20250211085518.png"
 tags: ["Profil"]
 reading_time: 5
 featured: false

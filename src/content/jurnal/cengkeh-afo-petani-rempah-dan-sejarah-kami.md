@@ -3,7 +3,7 @@ title: "Cengkeh Afo, Petani Rempah, dan Sejarah Kami"
 published_at: "2025-01-12"
 authors: ["Fadriah Syuaib"]
 lead: "Negeri-negeri rempah, penamaan yang indah dan harum. Wangi cengkeh, pala, dan kayu manis seolah memasuki rongga penciuman saya, menenangkan jiwa. Namun, sejurus kemudian bayang masa silam hadir dan berbagai perasaan berkecamuk dalam diri."
-cover_image: "https://data.spektakel.id/images/20250112173403.png"
+cover_image: "/images/migrated/articles/20250112173403.png"
 tags: ["Tradisi"]
 reading_time: 6
 featured: false

@@ -3,7 +3,7 @@ title: "Lagu Rindu, Pasar Minggu"
 published_at: "2019-08-13"
 authors: ["Dimas Jayasrana"]
 lead: "Hingga tahun 70an, Pasar Minggu konon menjelma menjadi sentra perdagangan buah terbesar di Asia Tenggara."
-cover_image: "https://data.spektakel.id/images/Pedagang-5.jpg"
+cover_image: "/images/migrated/articles/Pedagang-5.jpg"
 tags: ["Situs"]
 reading_time: 4
 featured: false

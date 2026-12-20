@@ -3,7 +3,7 @@ title: "Rasi Bintang Dan Perkara Nasib"
 published_at: "2020-02-18"
 authors: ["Shuliya Ratanavara"]
 lead: "Berdasarkan laporan American Psychological Association generasi milenial menjadi generasi yang paling stres dengan berbagai macam krisis yang dihadapi dunia sekarang. Astrologi menjadi jawaban atas stres mereka, cara mereka mencari afirmasi akan sesuatu yang lebih baik. Bahwa semua krisis akan berlalu dan dunia akan menjadi lebih positif."
-cover_image: "https://data.spektakel.id/images/20200322173105.jpg"
+cover_image: "/images/migrated/articles/20200322173105.jpg"
 tags: ["Tradisi"]
 reading_time: 7
 featured: false

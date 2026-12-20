@@ -3,7 +3,7 @@ title: "Baur Rasa di Tanah Ramah, Kampung Adat Rende, Sumba Timur"
 published_at: "2020-02-18"
 authors: ["Yongki Hermawan"]
 lead: "Padang sabana yang mengering di kanan kiri menjadi selendang panjang bagi para wisatawan yang baru keluar dari Waingapu. Jalanan beraspal mulus nirgelombang membujur sepanjang perjalanan."
-cover_image: "https://data.spektakel.id/images/20200322172926.jpg"
+cover_image: "/images/migrated/articles/20200322172926.jpg"
 tags: []
 reading_time: 4
 featured: false

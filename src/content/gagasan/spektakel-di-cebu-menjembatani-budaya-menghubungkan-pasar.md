@@ -3,7 +3,7 @@ title: "Spektakel di Cebu: Menjembatani Budaya, Menghubungkan Pasar"
 published_at: "2025-09-03"
 authors: ["Redaksi"]
 lead: "29–30 Agustus lalu, Spektakel bersama Luze Studio sebagai delegasi Indonesia, diundang untuk menghadiri sekaligus presentasi di Cebu Creative Entertainment Business Forum (CEB Forum). Acara ini diinisiasi oleh Cebu Chamber of Commerce & Industry, menghadirkan pembicara dari Asia Tenggara serta Jepang dengan latar belakang beragam—mulai dari animasi, game, investasi, musik, hingga teknologi imersif."
-cover_image: "https://data.spektakel.id/images/20250903203938.jpg"
+cover_image: "/images/migrated/articles/20250903203938.jpg"
 tags: ["Komunitas"]
 reading_time: 6
 featured: false

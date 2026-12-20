@@ -3,7 +3,7 @@ title: "Sanggar Pencak Silat Garuda Mas: Berbagi dan Beribadah"
 published_at: "2021-04-25"
 authors: ["Shuliya Ratanavara"]
 lead: "Setelah tiga bulan perencanaan dan tujuh jam perjalanan dari Jakarta, kami akhirnya sampai di Kampung Budaya Cikawung, Ciracap. Ini menjadi titik awal kami menjelajah Ciracap, tempat kami berjumpa dengan Kang Sukandar dan Sanggar Pencak Silat Garuda Mas binaannya. Wadah di mana ia beribadah lewat berbagi ilmu."
-cover_image: "https://data.spektakel.id/images/20210425192938.jpg"
+cover_image: "/images/migrated/articles/20210425192938.jpg"
 tags: ["Komunitas"]
 reading_time: 5
 featured: false

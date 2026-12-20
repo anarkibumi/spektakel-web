@@ -3,7 +3,7 @@ title: "Cikini Di Gondangdia, Aku Begini Karena Dia"
 published_at: "2019-10-19"
 authors: ["Redaksi"]
 lead: "Stasiun Gondangdia adalah salah satu pusat kuliner penting di Pusat Jakarta. Area seputaran stasiun ini dipenuhi tempat makan serta jajanan untuk berbagai kelas; mulai dari gerobakan, warungan, hingga restoran."
-cover_image: "https://data.spektakel.id/images/20200322171341.jpg"
+cover_image: "/images/migrated/articles/20200322171341.jpg"
 tags: ["Kuliner"]
 reading_time: 3
 featured: false

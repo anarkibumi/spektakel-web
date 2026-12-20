@@ -3,7 +3,7 @@ title: "Kuliner Indonesia dan Petualangan Rasa Chef Ragil"
 published_at: "2019-07-02"
 authors: ["Redaksi"]
 lead: "Kira-kira apa sih masakan autentik Indonesia? Menjawab hal itu, Chef Ragil Imam Wibowo dari Nusa Indonesian Gastronomy membagi petualangan rasa yang ia alami selama menggeluti kuliner Indonesia."
-cover_image: "https://data.spektakel.id/images/chef-ragil-1.jpg"
+cover_image: "/images/migrated/articles/chef-ragil-1.jpg"
 tags: ["Kuliner"]
 reading_time: 5
 featured: false

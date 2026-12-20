@@ -3,7 +3,7 @@ title: "Nelayan Dan Petani Cilacap Yang Bertahan"
 published_at: "2020-03-31"
 authors: ["Insan Indah Pribadi"]
 lead: "\"Kehidupan nelayan itu keras. Kalau sampai terjadi pengangguran besar-besaran, mungkin penjarahan akan terjadi di mana-mana\"."
-cover_image: "https://data.spektakel.id/images/20200331161819.jpg"
+cover_image: "/images/migrated/articles/20200331161819.jpg"
 tags: []
 reading_time: 2
 featured: false

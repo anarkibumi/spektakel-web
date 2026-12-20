@@ -3,7 +3,7 @@ title: "Dimabuk Kepayang Ciu Ginseng"
 published_at: "2020-09-09"
 authors: ["Zacky Mochammad"]
 lead: "Ciu sudah tercatat dalam sejarah Nusantara dan dikenal para pelaut Eropa setidaknya sejak abad ke-18. Ia menjadi pencair dan penghangat suasana bagi masyarakat Banyumas. Sudah jaminan, suasana tegang macam apa pun bisa lumer karenanya. Apalagi jika yang disuguhkan ciu istimewa dengan kualitas unggul."
-cover_image: "https://data.spektakel.id/images/20200909123753.jpg"
+cover_image: "/images/migrated/articles/20200909123753.jpg"
 tags: ["Kuliner"]
 reading_time: 7
 featured: false

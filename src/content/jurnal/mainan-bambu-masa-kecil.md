@@ -3,7 +3,7 @@ title: "Mainan Bambu Masa Kecil"
 published_at: "2019-08-14"
 authors: ["Redaksi"]
 lead: "Konvoi mobil etek sampai kampung sebelah, ujung-ujungnya jadi baku hantam."
-cover_image: "https://data.spektakel.id/images/Mobil-Etek-BG.jpg"
+cover_image: "/images/migrated/articles/Mobil-Etek-BG.jpg"
 tags: ["Tradisi"]
 reading_time: 2
 featured: false

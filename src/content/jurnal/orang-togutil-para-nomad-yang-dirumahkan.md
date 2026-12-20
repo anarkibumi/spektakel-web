@@ -3,7 +3,7 @@ title: "Orang Togutil, Para Nomad yang Dirumahkan"
 published_at: "2019-07-11"
 authors: ["Suryo Sumarahadi"]
 lead: "Masyarakat Togutil sejatinya adalah para nomad yang menjalani hidup dengan berburu dan meramu. Namun, semenjak era 1990-an banyak orang Togutil yang telah menukar gaya hidup nomaden mereka dengan tinggal di rumah-rumah dalam perkampungan buatan Pemerintah atau sekadar tinggal berdekatan dengan kampung modern itu."
-cover_image: "https://data.spektakel.id/images/Togutil1.JPG"
+cover_image: "/images/migrated/articles/Togutil1.JPG"
 tags: ["Komunitas"]
 reading_time: 4
 featured: false

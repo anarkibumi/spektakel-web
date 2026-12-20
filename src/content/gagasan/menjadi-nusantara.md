@@ -3,7 +3,7 @@ title: "Menjadi Nusantara"
 published_at: "2020-02-13"
 authors: ["Redaksi"]
 lead: "Indonesia hari ini adalah pilihan ganda tanpa ada celah untuk esai."
-cover_image: "https://data.spektakel.id/images/20200213101445.jpg"
+cover_image: "/images/migrated/articles/20200213101445.jpg"
 tags: []
 reading_time: 2
 featured: false

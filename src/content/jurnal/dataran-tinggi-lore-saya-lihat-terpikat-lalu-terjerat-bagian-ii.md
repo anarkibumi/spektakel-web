@@ -3,7 +3,7 @@ title: "Dataran Tinggi Lore: Saya Lihat, Terpikat, Lalu Terjerat! (Bagian II)"
 published_at: "2020-02-13"
 authors: ["Suryo Sumarahadi"]
 lead: "Kalamba dalam berbagai ukuran tampak terserak berdekatan di Pokekea. Kalamba paling besar yang tercatat di seantero Plato Lore pun ada di sini."
-cover_image: "https://data.spektakel.id/images/20200213095349.jpg"
+cover_image: "/images/migrated/articles/20200213095349.jpg"
 tags: []
 reading_time: 7
 featured: false

@@ -3,7 +3,7 @@ title: "Wayang Orang Bharata, Bertahan Bertarung Melawan Zaman"
 published_at: "2020-04-09"
 authors: ["Dimas Jayasrana"]
 lead: "Paguyuban Wayang Orang Bharata adalah satu dari sedikit kelompok seni tradisi yang bertahan. Paguyuban ini bertarung dengan zaman, dipersenjatai keinginan kuat untuk mempertahankan jati diri."
-cover_image: "https://data.spektakel.id/images/20200409083014.jpg"
+cover_image: "/images/migrated/articles/20200409083014.jpg"
 tags: ["Komunitas"]
 reading_time: 4
 featured: false

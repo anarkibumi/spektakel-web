@@ -3,7 +3,7 @@ title: "Part 2: Eko Nugroho: Dihidupi & Menghidupi Seni"
 published_at: "2024-09-02"
 authors: ["Ignasius Satrio Krissuseno"]
 lead: "Laku berkesenian dalam kehidupan Eko Nugroho sendiri merupakan sebuah jalinan yang sudah dibangun cukup lama; perjalanan penuh jatuh-bangun, berkembang-berjuang. Saat merintis di awal 2000an, ia sebetulnya masih merasa kurang mumpuni di ranah seni lukis, sebagaimana ia masih banyak bereksperimen dengan karya-karya yang cenderung tidak mainstream kala itu. “Tidak seperti Masriadi, misalnya.” ia mengambil karya-karya Masriadi sebagai contoh tonggak di masa merintisnya. Bila dibandingkan dengan karya-karyanya, karya Eko Nugroho cenderung abstrak. Ia mengakui bahwa karyanya dapat dibilang kurang laku kala itu."
-cover_image: "https://data.spektakel.id/images/20240902121537.jpg"
+cover_image: "/images/migrated/articles/20240902121537.jpg"
 tags: ["Komunitas"]
 reading_time: 11
 featured: false

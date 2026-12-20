@@ -3,7 +3,7 @@ title: "Kota, Desa, Dan Corona"
 published_at: "2020-04-17"
 authors: ["Farid Gaban"]
 lead: "Wabah corona membuka kedok ketimpangan desa dan kota. Membuka borok ketimpangan ekonomi nasional secara keseluruhan, serta motif tersembunyi mengorbankan desa untuk menopang kota-kota yang mentereng."
-cover_image: "https://data.spektakel.id/images/20200417083719.jpg"
+cover_image: "/images/migrated/articles/20200417083719.jpg"
 tags: []
 reading_time: 7
 featured: false

@@ -3,7 +3,7 @@ title: "Ramuan Nusantara: Lupa Diri Di Tanah Sendiri"
 published_at: "2025-09-08"
 authors: ["Redaksi"]
 lead: "Tulisan ini disusun berdasarkan riset awal dengan data sekunder—dari publikasi akademik, laporan lembaga budaya, hingga dokumentasi media. Fokusnya bukan pada uji medis, melainkan pembacaan kritis atas praktik pengobatan tradisional Nusantara, dalam perspektif global hari ini."
-cover_image: "https://data.spektakel.id/images/20250908232242.jpg"
+cover_image: "/images/migrated/articles/20250908232242.jpg"
 tags: ["Tradisi"]
 reading_time: 10
 featured: false

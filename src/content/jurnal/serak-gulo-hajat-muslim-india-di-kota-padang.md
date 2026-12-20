@@ -3,7 +3,7 @@ title: "Serak Gulo; Hajat Muslim India di Kota Padang"
 published_at: "2024-10-28"
 authors: ["Redaksi"]
 lead: "Orang India di Kota Padang mulai terlihat sekitar abad IX Masehi. Persamaan agama Islam membuat orang-orang India ini cepat terintegrasi ke dalam unsur pribumi. Eksistensi mereka di Padang sudah sejak lama ditandai dengan adanya Kampung Keling dan sebuah Masjid Keling yang sudah didirikan sejak masa pemerintahan Inggris di Padang."
-cover_image: "https://data.spektakel.id/images/20241028155415.jpg"
+cover_image: "/images/migrated/articles/20241028155415.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 5
 featured: false

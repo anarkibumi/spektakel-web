@@ -3,7 +3,7 @@ title: "Konon Katanya Seni Budaya Itu Penting"
 published_at: "2021-04-25"
 authors: ["Dimas Jayasrana"]
 lead: "Konon katanya sebuah perjalanan akan memberikan ruang dan waktu untuk perenungan. Kadang juga memberikan kesempatan untuk kegundahan. Perjalanan tim Spektakel ke Ciracap – Sukabumi tampaknya tak luput dari perenungan dan kegundahan. Kisah klasik nan klise tentang kerja-kerja kebudayaan yang dilakukan secara mandiri oleh masyarakat; linglung dan terasa getir."
-cover_image: "https://data.spektakel.id/images/20210425201222.jpg"
+cover_image: "/images/migrated/articles/20210425201222.jpg"
 tags: []
 reading_time: 5
 featured: false

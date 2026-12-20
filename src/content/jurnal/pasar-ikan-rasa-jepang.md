@@ -3,7 +3,7 @@ title: "Pasar Ikan Rasa Jepang"
 published_at: "2020-03-04"
 authors: ["Dewi Rachmanita Syiam"]
 lead: "PIM Muara Baru ini adalah “kado” dari bekas Menteri Kelautan dan Perikanan Susi Pudjiastuti untuk Presiden Joko Widodo yang menginginkan pasar ikan modern layaknya Tsukiji. Keinginannya itu ia sampaikan suatu hari pada 2016 silam melalui Instagram dan baru diwujudkan Susi pada pertengahan 2019, dua setengah tahun setelahnya."
-cover_image: "https://data.spektakel.id/images/20200304122205.jpg"
+cover_image: "/images/migrated/articles/20200304122205.jpg"
 tags: ["Situs"]
 reading_time: 4
 featured: false

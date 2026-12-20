@@ -3,7 +3,7 @@ title: "Lutfi Dan Batik Tengger"
 published_at: "2020-02-17"
 authors: ["Dimas Jayasrana"]
 lead: "Lutfi berjalan keliling Jakarta sembari menjajakan batik kerajinan masyarakat Tengger. Jakarta tidak seperti yang ia lihat di televisi."
-cover_image: "https://data.spektakel.id/images/20200217133906.jpg"
+cover_image: "/images/migrated/articles/20200217133906.jpg"
 tags: []
 reading_time: 3
 featured: false

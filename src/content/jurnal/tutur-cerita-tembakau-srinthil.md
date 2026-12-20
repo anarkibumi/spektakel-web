@@ -3,7 +3,7 @@ title: "Tutur Cerita Tembakau Srinthil"
 published_at: "2020-03-11"
 authors: ["Elva Laily"]
 lead: "Dalam obrolan tentang tembakau, di warung kopi, di pertemuan menjelang dan sesudah kenduri, di ruang tunggu kelurahan atau klinik kesehatan, atau bahkan pembicaraan di forum seminar, kerap terselip dan terdengar kata ‘srinthil’. Hampir semua orang tahu kalau kata ini merujuk pada suatu jenis tembakau yang tinggi mutunya dan karena itu juga mahal harganya."
-cover_image: "https://data.spektakel.id/images/20200311094310.jpg"
+cover_image: "/images/migrated/articles/20200311094310.jpg"
 tags: ["Tradisi"]
 reading_time: 8
 featured: false

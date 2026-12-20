@@ -3,7 +3,7 @@ title: "Di Antara Kepulan Asap Mbako Mbah Marto"
 published_at: "2020-12-18"
 authors: ["Fahri Abdillah"]
 lead: "Di antara hiruk-pikuk Pasar Manis Karangmoncol - Purbalingga, terlihat kepulan asap dari tiga titik. Di situlah para penjual mbako garangan atau tembakau bakar membuka lapaknya. Di lapak-lapak ini, mereka tidak sekadar melakukan transaksi jual-beli. Tetapi juga menjadi tempat pertukaran percakapan. Mulai dari hal remeh-temeh, hingga urusan negara."
-cover_image: "https://data.spektakel.id/images/20201218203752.jpg"
+cover_image: "/images/migrated/articles/20201218203752.jpg"
 tags: ["Tradisi"]
 reading_time: 5
 featured: false

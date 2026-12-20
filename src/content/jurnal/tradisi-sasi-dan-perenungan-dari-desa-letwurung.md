@@ -3,7 +3,7 @@ title: "Tradisi Sasi dan Perenungan dari Desa Letwurung"
 published_at: "2025-06-03"
 authors: ["Adipatra Kenaro Wicaksana"]
 lead: "Tradisi dan pembangunan umumnya dibicarakan sebagai dikotomi. Seolah-olah yang satu menihilkan yang lain. Perjalanan saya ke Desa Letwurung dan perkenalan saya dengan tradisi Sasi akhirnya cukup banyak membongkar perspektif saya mengenai kedua hal tersebut."
-cover_image: "https://data.spektakel.id/images/20250603072224.png"
+cover_image: "/images/migrated/articles/20250603072224.png"
 tags: ["Tradisi"]
 reading_time: 8
 featured: false

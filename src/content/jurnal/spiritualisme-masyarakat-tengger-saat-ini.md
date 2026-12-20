@@ -3,7 +3,7 @@ title: "Spiritualisme Masyarakat Tengger Saat Ini"
 published_at: "2019-07-11"
 authors: ["Suryo Sumarahadi"]
 lead: "Agama bagi masyarakat Tengger adalah hubungan harmonis antara kehidupan yang sedang dilakoni saat ini, alam roh para leluhur, dan Sang Pencipta; konsep yang memang tidak lagi mudah dipahami bagi manusia yang dekat dengan hingar bingar modernitas ataupun mereka yang paradigmanya terkungkung kepicikan interpretasi dogmatik agamanya sendiri."
-cover_image: "https://data.spektakel.id/images/20200322165909.JPG"
+cover_image: "/images/migrated/articles/20200322165909.JPG"
 tags: ["Ritual Adat"]
 reading_time: 4
 featured: false

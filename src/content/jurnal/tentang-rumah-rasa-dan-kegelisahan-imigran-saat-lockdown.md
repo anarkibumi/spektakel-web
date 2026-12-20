@@ -3,7 +3,7 @@ title: "Tentang Rumah, Rasa, dan Kegelisahan Imigran Saat Lockdown"
 published_at: "2020-03-23"
 authors: ["Surya Islami"]
 lead: "Pandemi COVID-19, kebijakan lockdown, dan kelangkaan tempe membuat seorang ekspatriat Indonesia di Negeri Jiran merenungkan kerinduannya akan rumah dan makna pulang."
-cover_image: "https://data.spektakel.id/images/20200323004419.jpg"
+cover_image: "/images/migrated/articles/20200323004419.jpg"
 tags: ["Komunitas"]
 reading_time: 5
 featured: false

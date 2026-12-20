@@ -3,7 +3,7 @@ title: "Menunggang Ombak di Sungai Kampar"
 published_at: "2020-06-04"
 authors: ["Redaksi"]
 lead: "Setiap jelang purnama, di Sungai Kampar, Riau terdengar suara ombak dahsyat. Menggelegar macam hantaman tsunami. Tentu bukan tsunami betulan, melainkan fenomena alam yang terjadi akibat medan gravitasi bulan. Masyarakat menyebutnya bono. Kini mereka merayakan fenomena alam yang unik itu lewat Festival Bekudo Bono."
-cover_image: "https://data.spektakel.id/images/20200604103242.jpg"
+cover_image: "/images/migrated/articles/20200604103242.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false

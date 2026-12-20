@@ -3,7 +3,7 @@ title: "Ramu Jamu Nusantara"
 published_at: "2020-03-04"
 authors: ["Dimas Jayasrana"]
 lead: "Bicara soal jamu ajaib yang bisa bikin kuat, di Nusantara ini punya kepercayaan akan ramuan-ramuan jamu yang dapat meningkatkan kesehatan serta vitalitas. Jamu-jamu ini terasosiasikan dengan urusan seks kaum pria, walau sesungguhnya bahan-bahannya juga berguna untuk perihal-perihal lain."
-cover_image: "https://data.spektakel.id/images/20200322173451.jpg"
+cover_image: "/images/migrated/articles/20200322173451.jpg"
 tags: ["Tradisi"]
 reading_time: 6
 featured: false

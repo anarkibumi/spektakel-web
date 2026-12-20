@@ -3,7 +3,7 @@ title: "Menemukan Indonesia di Meja Makan"
 published_at: "2020-02-13"
 authors: ["Dimas Jayasrana"]
 lead: "Sewaktu saya masih kanak-kanak, hari Minggu adalah hari dimana ibu menyajikan makan siang yang aduhai. Segenap daya upaya beliau kerahkan untuk menyajikan yang terbaik untuk kami. Salah satu momen yang bisa membuat saya menggila adalah ketika ibu nyeruit."
-cover_image: "https://data.spektakel.id/images/20200213101706.jpg"
+cover_image: "/images/migrated/articles/20200213101706.jpg"
 tags: []
 reading_time: 4
 featured: false

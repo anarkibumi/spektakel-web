@@ -3,7 +3,7 @@ title: "Ciu Later! Kisah Sommelier Ciu Banyumas"
 published_at: "2020-04-13"
 authors: ["Zacky Mochammad"]
 lead: "Wawie bukan sekedar penjual, tetapi dianggap ahlinya ciu. Pilihannya akan rasa serta kualitas, membuatnya memiliki pelanggan setia. Kini mereka was-was, karena Pak Bupati punya program membuat hand sanitizer berbahan ciu. Ada ketegangan antara kesenangan dengan kesehatan."
-cover_image: "https://data.spektakel.id/images/20200413103133.jpg"
+cover_image: "/images/migrated/articles/20200413103133.jpg"
 tags: []
 reading_time: 4
 featured: false

@@ -3,7 +3,7 @@ title: "Nyasar ke Desa Sentra Batu Bata Merah di Pekalongan"
 published_at: "2022-06-28"
 authors: ["Primagung Dary Riliananda"]
 lead: "Batu bata merah adalah salah satu bahan bangunan tertua yang dikenal peradaban manusia. Di Indonesia, jumlah pengrajin dan penggunanya masih menjamur hingga menjadi sentra-sentra industri seperti daerah Karangdadap, Pekalongan."
-cover_image: "https://data.spektakel.id/images/20220628213707.jpg"
+cover_image: "/images/migrated/articles/20220628213707.jpg"
 tags: ["Situs"]
 reading_time: 4
 featured: false

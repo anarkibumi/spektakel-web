@@ -3,7 +3,7 @@ title: "Legitnya Jenang Perekat Tradisi Jawa"
 published_at: "2025-01-19"
 authors: ["Shuliya Ratanavara", "Pitut Saputra"]
 lead: "Jenang adalah salah satu kuliner sederhana dari Tanah Jawa yang telah melintas zaman selama lebih dari satu milenium. Sejarahnya dalam budaya Jawa terlacak jauh ke belakang hingga ke kitab-kitab kuno. Hingga kini jenang masih menjadi bagian yang tak bisa dilepaskan bagi masyarakat di berbagai daerah di Jawa Tengah dan Jawa Timur. Entah itu sebagai ubarampe ritual tradisi ataupun sebagai kudapan."
-cover_image: "https://data.spektakel.id/images/20250119153412.png"
+cover_image: "/images/migrated/articles/20250119153412.png"
 tags: ["Kuliner"]
 reading_time: 7
 featured: false

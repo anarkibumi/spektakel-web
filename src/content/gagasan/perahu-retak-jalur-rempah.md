@@ -3,7 +3,7 @@ title: "Perahu Retak Jalur Rempah"
 published_at: "2025-03-28"
 authors: ["Fadriah Syuaib"]
 lead: "Di Indonesia, penerjemahan program-program kebudayaan oleh negara sering kali jauh api dari panggangnya. Pemerintah sering kali gagap dalam membuat rencana implementasi atas programnya sendiri. Hasilnya tak jarang sekadar untuk membuat laporan pertanggungjawaban atas serapan anggaran ketimbang memastikan dampak berkelanjutan yang diharapkan dari program tersebut. Muhibah Budaya Jalur Rempah salah satunya."
-cover_image: "https://data.spektakel.id/images/20250328114123.png"
+cover_image: "/images/migrated/articles/20250328114123.png"
 tags: ["Kegiatan Budaya"]
 reading_time: 10
 featured: false

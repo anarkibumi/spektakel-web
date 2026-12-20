@@ -3,7 +3,7 @@ title: "Temu Komunitas di Pesta Film Solo"
 published_at: "2020-05-29"
 authors: ["Redaksi"]
 lead: "Ajang Temu Komunitas merupakan salah satu daya pikat Pesta Film Solo. Selama tiga hari, komunitas-komunitas film dari berbagai daerah di Indonesia berkumpul, berjejaring, dan berdiskusi untuk mendapatkan perspektif baru."
-cover_image: "https://data.spektakel.id/images/20200529161001.jpg"
+cover_image: "/images/migrated/articles/20200529161001.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false

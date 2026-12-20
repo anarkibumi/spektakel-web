@@ -3,7 +3,7 @@ title: "Sang Juragan, Pengrajin Ciu Asli Cilacap"
 published_at: "2020-12-29"
 authors: ["Bani Hakiki"]
 lead: "“Hidup ini memang keras. Apa salahnya kujual miras?” Sebait lirik lagu “Sang Juragan” dari grup musik Silampukau itu kurang lebih merangkum lika-liku hidup Pak Jasmadi dan Bu Rempi. Mereka adalah pasangan suami istri pengrajin ciu di Desa Cikakak, salah satu sentra penghasil ciu kualitas wahid di seantero Banyumas Raya."
-cover_image: "https://data.spektakel.id/images/20201229232844.jpg"
+cover_image: "/images/migrated/articles/20201229232844.jpg"
 tags: ["Tradisi"]
 reading_time: 7
 featured: false

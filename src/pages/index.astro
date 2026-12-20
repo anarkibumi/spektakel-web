@@ -65,16 +65,17 @@ const arsipList = (await getCollection('arsip', ({ data }) => data.status === 'p
 
   <!-- Hero Documentary Image + Floating Intro Card (Pernyataan Identitas Baru) -->
   <section class="relative bg-bg-page">
-    <div class="w-full h-64 sm:h-80 md:h-[420px] overflow-hidden bg-ink-primary">
+    <div class="w-full h-64 sm:h-80 md:h-[460px] overflow-hidden bg-ink-primary relative">
       <img
-        src="/images/design-2025/hero-2025.jpg"
-        alt="Dokumentasi kerja lapangan dan tradisi Nusantara — Spektakel"
-        class="w-full h-full object-cover object-center"
+        src="/images/design-2025/hero-bonokeling.jpg"
+        alt="Dokumentasi komunitas tradisi Unggah-unggahan Bonokeling, Banyumas — Spektakel"
+        class="w-full h-full object-cover object-[center_35%]"
       />
+      <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/25 to-transparent pointer-events-none"></div>
     </div>
 
-    <div class="max-w-[1280px] mx-auto px-5 md:px-10 -mt-14 md:-mt-20 pb-12 md:pb-14 relative z-10">
-      <div class="max-w-3xl mx-auto rounded-xl bg-brand-tint border border-brand-primary/15 px-6 py-7 md:px-10 md:py-9 text-center">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 -mt-12 md:-mt-16 pb-12 md:pb-14 relative z-10">
+      <div class="max-w-3xl mx-auto rounded-xl bg-brand-tint border border-brand-primary/15 px-6 py-7 md:px-10 md:py-9 text-center shadow-sm">
         <p class="text-sm md:text-base leading-relaxed font-medium text-ink-primary">
           Spektakel adalah studio riset dan tata kelola yang mendampingi komunitas, inisiatif budaya, dan lembaga di Indonesia untuk merancang arsitektur program serta sistem organisasi yang berkelanjutan. Berangkat dari kerja lapangan sejak 2017, kami mengubah pembacaan konteks budaya menjadi fondasi kerja yang mandiri, bukan sekadar perayaan sesaat.
         </p>

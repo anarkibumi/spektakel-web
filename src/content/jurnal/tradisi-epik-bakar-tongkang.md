@@ -3,7 +3,7 @@ title: "Tradisi Epik Bakar Tongkang"
 published_at: "2020-05-02"
 authors: ["Redaksi"]
 lead: "Acara adat Tionghoa yang sudah menyatu dengan masyarakat Bagansiapiapi ini menarik minat wisatawan nusantara dan mancanegara yang umumnya keturunan Tionghoa dan memiliki keluarga di Rokanhilir. Selama acara Bakar Tongkang, pemerintah daerah setempat menggelar bazar yang berpusat di Pujasera Bagansiapiapi."
-cover_image: "https://data.spektakel.id/images/20200502183900.jpg"
+cover_image: "/images/migrated/articles/20200502183900.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false

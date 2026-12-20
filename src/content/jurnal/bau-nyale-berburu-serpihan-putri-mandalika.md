@@ -3,7 +3,7 @@ title: "Bau Nyale, Berburu Serpihan Putri Mandalika"
 published_at: "2020-05-18"
 authors: ["Redaksi"]
 lead: "Konon di suatu masa masyarakat Sasak punya putri yang begitu jelita. Putri Mandalika namanya. Raja-raja dan pangeran dari seantero negeri pun datang berbondong berusaha mendapatkan hati Sang Putri. Namun, yang dipinang malah memilih lompat ke laut dan dipercaya menjelma menjadi nyale. Sejak saat itu masyarakat Sasak berkumpul di pinggir pantai untuk berburu cacing laut yang menurut legenda ialah serpihan Putri Mandalika dan hanya keluar satu tahun sekali."
-cover_image: "https://data.spektakel.id/images/20200518155742.jpg"
+cover_image: "/images/migrated/articles/20200518155742.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false

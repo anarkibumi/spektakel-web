@@ -3,7 +3,7 @@ title: "Heru Hikayat dan Platform Indonesiana: (Proyeksi) Beton Penyangga Kebuda
 published_at: "2026-08-28"
 authors: ["Ignasius Satrio Krissuseno"]
 lead: "Jika sebuah bangsa dilihat sebagai bangunan berpondasi tanah, air, dan udara, sepertinya cukup adil bila kebudayaan dilihat sebagai pilar penting yang membuatnya berdiri. Spektakel berkesempatan berbincang dengan Heru Hikayat, seorang kurator seni rupa kelahiran 1974 yang telah berkarir selama lebih dari 20 tahun. Ia berkesempatan mengalami, mempelajari, dan mengembangkan pilar tersebut dari sudut pandang warga, juga mengintip dari sudut pandang negara melalui Platform Indonesiana."
-cover_image: "https://data.spektakel.id/images/20260828181654.jpg"
+cover_image: "/images/migrated/articles/20260828181654.jpg"
 tags: ["Profil"]
 reading_time: 6
 featured: false

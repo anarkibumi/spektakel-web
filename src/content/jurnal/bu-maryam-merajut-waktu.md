@@ -3,7 +3,7 @@ title: "Bu Maryam: Merajut Waktu"
 published_at: "2020-02-17"
 authors: ["Dimas Jayasrana"]
 lead: "\"Ya begitu saja mas, lihat orang mondar-mandir. Kendaraannya berubah, tetapi orangnya sama\", ujarnya sembari terkekeh."
-cover_image: "https://data.spektakel.id/images/20200217134520.jpg"
+cover_image: "/images/migrated/articles/20200217134520.jpg"
 tags: []
 reading_time: 2
 featured: false

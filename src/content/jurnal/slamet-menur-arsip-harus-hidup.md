@@ -3,7 +3,7 @@ title: "Slamet Menur; Arsip Harus Hidup"
 published_at: "2023-02-26"
 authors: ["Redaksi"]
 lead: "Hangat, ramah, dan renyah. Itu kesan yang segera kami dapatkan ketika bersua dengan Slamet Menur (82) di kediamannya yang sederhana di Desa Olehsari, Glagah - Banyuwangi. Slamet Menur dikenal sebagai “sisa-sisa” maestro seni tradisi Banyuwangi yang di usia senjanya tetap aktif melakukan kerja-kerja kesenian serta kebudayaan tanpa pamrih."
-cover_image: "https://data.spektakel.id/images/20230226213742.jpg"
+cover_image: "/images/migrated/articles/20230226213742.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 6
 featured: false

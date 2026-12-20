@@ -3,7 +3,7 @@ title: "Nada Sumbang Festival Musik Di Indonesia"
 published_at: "2023-01-20"
 authors: ["Zacky Mochammad"]
 lead: "Pertengahan hingga akhir tahun 2022, para festival-goers Indonesia disuguhkan berita-berita tak enak soal penyelenggaraan festival musik. Ada yang dihentikan di tengah penyelenggaraan, hingga ditinggal kabur penyelenggara."
-cover_image: "https://data.spektakel.id/images/20230120213659.jpg"
+cover_image: "/images/migrated/articles/20230120213659.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 6
 featured: false

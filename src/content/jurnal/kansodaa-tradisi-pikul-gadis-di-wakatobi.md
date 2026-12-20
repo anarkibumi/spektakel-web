@@ -3,7 +3,7 @@ title: "Kansoda'a, Tradisi Pikul Gadis di Wakatobi"
 published_at: "2020-09-01"
 authors: ["Redaksi"]
 lead: "Anak perempuan punya nilai yang begitu tinggi di mata masyarakat Wakatobi. Dan Kansoda'a menjadi simbol kebanggaan keluarga akan anak gadisnya yang telah beranjak dewasa serta tumbuh di lingkungan yang baik."
-cover_image: "https://data.spektakel.id/images/20200901002502.jpg"
+cover_image: "/images/migrated/articles/20200901002502.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false

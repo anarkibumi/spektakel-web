@@ -3,7 +3,7 @@ title: "Ancaman Geopolitik Pangan"
 published_at: "2022-04-09"
 authors: ["Imam Cahyono"]
 lead: "Setiap malam, satu dari tujuh penduduk bumi beranjak tidur sembari menahan lapar. Satu di antara empat anak di negara berkembang menderita kurang gizi. Mereka yang lapar lebih besar dari gabungan total warga Amerika Serikat, Kanada, dan Uni Eropa."
-cover_image: "https://data.spektakel.id/images/20220409165540.jpg"
+cover_image: "/images/migrated/articles/20220409165540.jpg"
 tags: ["Kuliner"]
 reading_time: 4
 featured: false

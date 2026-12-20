@@ -3,7 +3,7 @@ title: "Menyoal Data, Fungsi Asosiasi, dan Relasinya dengan Negara"
 published_at: "2020-04-12"
 authors: ["Redaksi"]
 lead: "Bangunan kepercayaan antara masyarakat sipil dengan negara memang belum pernah mencapai titik terkuatnya. Program pemerintah sering dianggap mengulang hal yang sama tanpa hasil yang bisa menjadi tolok ukur. Program yang sama, hari yang berbeda."
-cover_image: "https://data.spektakel.id/images/20200412140947.jpg"
+cover_image: "/images/migrated/articles/20200412140947.jpg"
 tags: []
 reading_time: 7
 featured: false

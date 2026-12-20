@@ -3,7 +3,7 @@ title: "Jazz Calung; Escargot Bertemu Kraca"
 published_at: "2024-10-21"
 authors: ["Redaksi"]
 lead: "Kolaborasi jazz - calung ibarat menyuguhkan kraca dengan escargot, serta mencampurkan wine dengan ciu. Spektakel bersama Caping Park, Banyumas, mempersembahkan proyek residensi dan konser band jazz Prancis, Ozma yang berkolaborasi dengan grup Calung Banyumas Kencana Laras, Baturraden - Purwokerto."
-cover_image: "https://data.spektakel.id/images/20241021171619.jpg"
+cover_image: "/images/migrated/articles/20241021171619.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 9
 featured: false

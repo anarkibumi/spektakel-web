@@ -3,7 +3,7 @@ title: "Kota dan Kontra: Pantura dalam Senyap dan Bising"
 published_at: "2022-09-19"
 authors: ["Galih Nugraha Su"]
 lead: "Sayup-sayup bebunyian kelompok tarling yang berlatih bergema dari kampung-kampung nelayan setiap harinya. Semenjak lepas siang hingga sore. Namun sayup musik terbawa angin kering hangat bergaram khas wilayah pantai itu hanya terjadi di masa lalu di salah satu kota tarling. Indramayu."
-cover_image: "https://data.spektakel.id/images/20220919225111.jpg"
+cover_image: "/images/migrated/articles/20220919225111.jpg"
 tags: ["Komunitas"]
 reading_time: 5
 featured: false

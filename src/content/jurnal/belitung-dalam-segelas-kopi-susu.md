@@ -3,7 +3,7 @@ title: "Belitung dalam Segelas Kopi Susu"
 published_at: "2019-07-02"
 authors: ["Andrea Lidwina"]
 lead: "Di Belitung, saya tentu tak ingin melewatkan kesempatan untuk merasakan Belitung di warung-warung kopinya."
-cover_image: "https://data.spektakel.id/images/image3-1-e1512836231643.jpg"
+cover_image: "/images/migrated/articles/image3-1-e1512836231643.jpg"
 tags: ["Kuliner"]
 reading_time: 4
 featured: false

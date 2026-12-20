@@ -3,7 +3,7 @@ title: "Kampung Jawa Di Paris"
 published_at: "2024-10-20"
 authors: ["Redaksi"]
 lead: "Tahun 1889 menjadi peringatan 100 tahun Revolusi Prancis, dan negara tersebut merayakannya dengan mega-event Exposition Universelle de 1889 di Paris. Salah satu penanda epik perhelatan ini adalah pembangunan Menara Eiffel yang didirikan khusus untuk acara tersebut. Indonesia yang pada saat itu notabene bagian dari koloni Belanda, hadir di Paris sebagai “rombongan sirkus” dari tanah eksotis. Rombongan pemusik gamelan serta penari Jawa, ditaruh di ‘Village Javanais’ alias Kampung Jawa."
-cover_image: "https://data.spektakel.id/images/20241020202118.jpg"
+cover_image: "/images/migrated/articles/20241020202118.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 8
 featured: false

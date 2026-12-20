@@ -3,7 +3,7 @@ title: "Karpet Merah di Atas Tanah Adat"
 published_at: "2025-07-24"
 authors: ["Ari Palawi"]
 lead: "Sebagai bangsa, kita memiliki kekayaan tradisi yang tak terhitung—dari ritual padi di Tanah Batak, doa laut di pesisir Jawa, hingga syair dan tarian penyambut tamu di Aceh. Tapi semua kekayaan itu bisa terkikis jika terus-menerus dikompromikan oleh tata urut protokol dan dominasi simbolik."
-cover_image: "https://data.spektakel.id/images/20250724201239.png"
+cover_image: "/images/migrated/articles/20250724201239.png"
 tags: []
 reading_time: 7
 featured: false

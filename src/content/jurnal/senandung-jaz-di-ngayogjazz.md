@@ -3,7 +3,7 @@ title: "Senandung Jaz di Ngayogjazz"
 published_at: "2020-06-04"
 authors: ["Redaksi"]
 lead: "Ngayogjazz menawarkan suasana yang berbeda dalam menikmati jaz. Alih-alih di gedung pertunjukan berkelas internasional, festival musik jaz ini membawa musik jaz masuk ke desa-desa di Yogyakarta untuk dinikmati publik yang lebih luas. Dalam perkembangannya, Ngayogjazz juga menjadi sarana penghubung berbagai komunitas kreatif di wilayah desa yang menjadi lokasi festival."
-cover_image: "https://data.spektakel.id/images/20200604104407.jpg"
+cover_image: "/images/migrated/articles/20200604104407.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false

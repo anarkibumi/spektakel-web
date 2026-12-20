@@ -3,7 +3,7 @@ title: "Lampurio, Seniman Tukang Kipas Bara Kolektivitas"
 published_at: "2025-02-02"
 authors: ["Primagung Dary Riliananda"]
 lead: "Bicara tentang seni, kita tidak bisa serta-merta mengesampingkan upaya kolektif. Ia ibarat bongkahan arang agar api dapat membara lebih lama lagi. Namun, butuh kacamata lain jika upaya tersebut terjegal hal-hal di luar prediksi. Jawaban itu mungkin telah saya dapatkan saat berkunjung ke Studio Pakaroso milik Rio Simatupang di Bekasi, Jawa Barat."
-cover_image: "https://data.spektakel.id/images/20250202133150.png"
+cover_image: "/images/migrated/articles/20250202133150.png"
 tags: ["Profil"]
 reading_time: 8
 featured: false

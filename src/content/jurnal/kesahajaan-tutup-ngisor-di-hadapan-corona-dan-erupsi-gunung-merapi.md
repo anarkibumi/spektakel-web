@@ -3,7 +3,7 @@ title: "Kesahajaan Tutup Ngisor di Hadapan Corona dan Erupsi Gunung Merapi"
 published_at: "2020-04-03"
 authors: ["Eka Pradhaning"]
 lead: "Bagi warga Dusun Tutup Ngisor, tembang macam macapat Dhandhanggula adalah napas kehidupan mereka sehari-hari. Tembang, gamelan, tarian, dan laku spiritual memang bagian yang tak terpisahkan. Apalagi sudah sedari dulu biasa hidup berdampingan dengan dua hal: bahaya dan budaya."
-cover_image: "https://data.spektakel.id/images/20200403150743.jpg"
+cover_image: "/images/migrated/articles/20200403150743.jpg"
 tags: ["Tradisi"]
 reading_time: 4
 featured: false

@@ -3,7 +3,7 @@ title: "Renungan Imlek: Semoga Kamu Jadi Kaya!"
 published_at: "2021-02-10"
 authors: ["Shuliya Ratanavara"]
 lead: "Bagi orang Cina, menjadi kaya bukan hanya soal naik kelas sosial atau kepemilikan aset. Kekayaan dan kemakmuran dalam nilai kekeluargaan masyarakat Cina adalah bentuk dedikasi terhadap keluarga. Sebuah tanda kasih yang praktikal."
-cover_image: "https://data.spektakel.id/images/20210210143155.jpg"
+cover_image: "/images/migrated/articles/20210210143155.jpg"
 tags: ["Tradisi"]
 reading_time: 5
 featured: false

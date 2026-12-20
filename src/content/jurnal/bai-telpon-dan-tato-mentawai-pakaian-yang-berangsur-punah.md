@@ -3,7 +3,7 @@ title: "Bai Telpon dan Tato Mentawai: \"Pakaian\" yang Berangsur Punah"
 published_at: "2020-01-21"
 authors: ["Redaksi"]
 lead: "Beberapa waktu lalu kami mendengar kabar bahwa Bai Telpon telah ditato. Telah lama sebenarnya Bai Telpon menginginkannya terlebih setelah suaminya menjadi seorang Kerei."
-cover_image: "https://data.spektakel.id/images/20200121141930.jpg"
+cover_image: "/images/migrated/articles/20200121141930.jpg"
 tags: []
 reading_time: 2
 featured: false

@@ -3,7 +3,7 @@ title: "Petualangan Tembakau Garangan"
 published_at: "2020-09-03"
 authors: ["Zacky Mochammad"]
 lead: "Serat Subasita karangan Ki Padmasusastra (1914) menjelaskan budaya mengolah tembakau menjadi rokok kretek adalah cerminan dari perilaku kesantunan orang Jawa. Sedangkan serat Centhini mengisahkan bahwa tembakau adalah hidangan wajib bagi para tamu di Jawa karena dengan menghisap tembakau (rokok kretek) segala jarak dan perbedaan diri dapat dihilangkan. Obrolan menjadi lebih cair dan memunculkan aspek kekeluargaan yang kental."
-cover_image: "https://data.spektakel.id/images/20200903061710.jpg"
+cover_image: "/images/migrated/articles/20200903061710.jpg"
 tags: ["Situs"]
 reading_time: 5
 featured: false

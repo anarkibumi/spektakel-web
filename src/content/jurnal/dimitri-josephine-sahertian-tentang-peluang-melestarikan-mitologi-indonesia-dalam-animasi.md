@@ -3,7 +3,7 @@ title: "Dimitri Josephine Sahertian: Tentang Peluang Melestarikan Mitologi Indon
 published_at: "2025-03-01"
 authors: ["Primagung Dary Riliananda"]
 lead: "Evolusi teknologi dalam bidang kreatif dan seni sejatinya bukan barang baru. Ia biasanya menjelma dalam wujud alat bantu, yang akan mempermudah pengkarya menciptakan aneka ragam rupa dan bentuk. Pada momen, kebutuhan, dan hal-hal tertentu, kejelian para pengkarya dalam melihat peluang di ranah ini akan memperluas potensinya ke tingkat yang lebih jauh."
-cover_image: "https://data.spektakel.id/images/20250301024936.jpg"
+cover_image: "/images/migrated/articles/20250301024936.jpg"
 tags: ["Profil"]
 reading_time: 7
 featured: false

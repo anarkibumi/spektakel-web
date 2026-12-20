@@ -3,7 +3,7 @@ title: "Kretek dan Saya"
 published_at: "2019-10-25"
 authors: ["Dimas Jayasrana"]
 lead: "“I smell kretek! I can recognize it, there’s nothing smell like kretek! So I was looking around and I saw you – well, just a wild guess when I call and ask you if you’re from Indonesia!”,"
-cover_image: "https://data.spektakel.id/images/20200322171621.jpg"
+cover_image: "/images/migrated/articles/20200322171621.jpg"
 tags: ["Tradisi"]
 reading_time: 6
 featured: false

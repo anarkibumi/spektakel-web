@@ -3,7 +3,7 @@ title: "Dini Hari ke Pagi di Pasar Legi"
 published_at: "2025-03-22"
 authors: ["Ignasius Satrio Krissuseno"]
 lead: "“Ning omah kula pingin napa-napa ndadak njaluk, nek tesih dodolan teng pasar nggih saget tuku dewe. (Jika di rumah, saya ingin apa-apa harus minta. Kalau masih berjualan di pasar kan bisa beli sendiri).” Mbah Pun (80), penjual tauge di Pasar Legi."
-cover_image: "https://data.spektakel.id/images/20250322100058.png"
+cover_image: "/images/migrated/articles/20250322100058.png"
 tags: ["Situs"]
 reading_time: 12
 featured: false

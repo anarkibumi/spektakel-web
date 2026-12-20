@@ -3,7 +3,7 @@ title: "Em He Tah!: Pembelajaran Kontekstual Melalui Pangan Lokal"
 published_at: "2025-09-14"
 authors: ["Maria Stephanie"]
 lead: "“Kami putra dan putri Indonesia menjunjung bahasa persatuan, bahasa Indonesia.” Familiar dengan kalimat ini? Ini adalah butir ketiga dari Sumpah Pemuda yang lahir pada tahun 1928. Ini artinya bahasa Indonesia sudah dipakai sebagai bahasa pemersatu bangsa Indonesia, dari Sabang sampai Merauke, hampir 100 tahun. Bagi kita yang tinggal di Indonesia Barat, terutama di Sumatra, Jawa, dan Bali, menggunakan bahasa Indonesia yang (relatif) baik dan benar sudah jadi kebiasaan sehari-hari. Mungkin, kalian sama seperti saya dulu: berasumsi bahwa saudara-saudara kita di Indonesia Timur punya level kemampuan bahasa Indonesia yang setara. Ternyata, saya salah…"
-cover_image: "https://data.spektakel.id/images/20250914161745.png"
+cover_image: "/images/migrated/articles/20250914161745.png"
 tags: ["Komunitas"]
 reading_time: 6
 featured: false

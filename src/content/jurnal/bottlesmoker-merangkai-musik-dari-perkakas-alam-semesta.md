@@ -3,7 +3,7 @@ title: "Bottlesmoker, Merangkai Musik dari Perkakas Alam Semesta"
 published_at: "2025-01-12"
 authors: ["Ignasius Satrio Krissuseno"]
 lead: "Duo musisi asal Bandung kini punya misi menggali ilmu dan bentuk dari kosmologi musik Nusantara, untuk diterapkan di dalam alunan musik elektroniknya. Berikut cerita mereka, temuan-temuan dan penyadaran yang terjadi selama telah 17 tahun lebih berkarya; mendengar, mencecap, dan menjadi bagian dari khasanah musik Nusantara."
-cover_image: "https://data.spektakel.id/images/20250112185540.png"
+cover_image: "/images/migrated/articles/20250112185540.png"
 tags: ["Profil"]
 reading_time: 5
 featured: false

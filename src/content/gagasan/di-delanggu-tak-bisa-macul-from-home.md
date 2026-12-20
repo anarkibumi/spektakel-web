@@ -3,7 +3,7 @@ title: "Di Delanggu Tak Bisa Macul From Home"
 published_at: "2020-03-31"
 authors: ["Eksan Hartanto"]
 lead: "Situasi krisis karena wabah Covid-19 ini terasa sekali bagi warga desa yang jauh dari kota besar. Tapi seperti biasa, mereka tidak pernah punya tempat mengadu, atau bahkan didengarkan. Media sosial riuh dengan soal ini-itu, mulai dari tarung pendapat hingga konser dari rumah. Celakanya, para petani tidak bisa macul from home."
-cover_image: "https://data.spektakel.id/images/20200331155957.jpg"
+cover_image: "/images/migrated/articles/20200331155957.jpg"
 tags: []
 reading_time: 2
 featured: false

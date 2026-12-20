@@ -3,7 +3,7 @@ title: "Festival Lembah Baliem, Perayaan Kebanggaan Para Highlanders"
 published_at: "2019-03-14"
 authors: ["Suryo Sumarahadi"]
 lead: "Segala macam suara dan warna meruap ke udara, berlatarkan lansekap Lembah Baliem yang selalu menawan. Riuh-rendah kebisingan para peserta membuat kita seakan berada di dunia lain. Belum lagi berbagai atribut adat yang mereka gunakan. Dahsyat!"
-cover_image: "https://data.spektakel.id/images/Festival-Baliem-3.jpg"
+cover_image: "/images/migrated/articles/Festival-Baliem-3.jpg"
 tags: []
 reading_time: 4
 featured: false

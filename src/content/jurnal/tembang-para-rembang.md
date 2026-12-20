@@ -3,7 +3,7 @@ title: "Tembang Para Rembang"
 published_at: "2023-09-18"
 authors: ["Ignasius Satrio Krissuseno"]
 lead: "Antara bulan Mei sampai Desember, untuk beberapa malam, dari sebuah sudut kampung saya sayup terdengar canda dan cengkrama sekelompok bapak-bapak. Diiringi ritmis suara mengasah arit, dan bau rokok klembak menyan yang menguar."
-cover_image: "https://data.spektakel.id/images/20230918122935.jpg"
+cover_image: "/images/migrated/articles/20230918122935.jpg"
 tags: ["Komunitas"]
 reading_time: 3
 featured: false

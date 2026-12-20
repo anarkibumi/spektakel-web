@@ -3,7 +3,7 @@ title: "Ahmad Tohari: Joran & Mesin Tik Bekas"
 published_at: "2020-12-23"
 authors: ["Shuliya Ratanavara", "M. Fachrizal Helmi"]
 lead: "Pastinya sudah tak terhingga wawancara yang dihadapi seorang Ahmad Tohari, dan bisa dipastikan semua merayakan pencapaiannya di dunia sastra. Tetapi sedikit yang tahu bila beliau juga punya pencapaian di dunia memancing ikan. Kepala editor kami, Shuliya Ratatatata, mendapatkan kesempatan untuk bercengkrama di rumahnya, Desa Tinggarjaya, Kecamatan Jatilawang – Banyumas."
-cover_image: "https://data.spektakel.id/images/20201224092123.jpg"
+cover_image: "/images/migrated/articles/20201224092123.jpg"
 tags: []
 reading_time: 20
 featured: false

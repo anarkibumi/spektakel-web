@@ -3,7 +3,7 @@ title: "Dolanan Nang Mojolaban"
 published_at: "2022-06-28"
 authors: ["Primagung Dary Riliananda"]
 lead: "Kerja sambil main, main sambil kerja. Begitulah Primagung Dary Riliananda saat ditugaskan memotret di Mojolaban. Ini adalah cerita petualangannya menggali cerita tentang sederet hasil hasta karya lokal dari sebuah kecamatan di Sukoharjo."
-cover_image: "https://data.spektakel.id/images/20220628200957.jpg"
+cover_image: "/images/migrated/articles/20220628200957.jpg"
 tags: ["Situs"]
 reading_time: 7
 featured: false

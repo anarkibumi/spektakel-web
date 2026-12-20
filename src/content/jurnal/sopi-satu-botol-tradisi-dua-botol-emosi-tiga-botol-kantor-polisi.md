@@ -3,7 +3,7 @@ title: "Sopi: Satu Botol Tradisi, Dua Botol Emosi, Tiga Botol Kantor Polisi"
 published_at: "2019-07-20"
 authors: ["Suryo Sumarahadi"]
 lead: "Berasal dari bahasa Belanda “zoopje” yang berarti alkohol cair, sopi merupakan elemen penting bagi masyarakat timur Nusantara. Selain sebagai suguhan formal saat menyambut tamu, sopi juga selalu hadir dalam ritus-ritus adat setempat."
-cover_image: "https://data.spektakel.id/images/20200322170234.JPG"
+cover_image: "/images/migrated/articles/20200322170234.JPG"
 tags: ["Kuliner"]
 reading_time: 4
 featured: false

@@ -3,7 +3,7 @@ title: "Jalan Jauh ke Tidore (Bagian II)"
 published_at: "2020-04-27"
 authors: ["Rizki Hesananda"]
 lead: "Tidore. Destinasi yang dengan sejuta kesan dan kejutan. Bukan cuma karena makanan, lanskap alam, dan ritme kehidupannya yang berbeda. Tapi juga karena di sini saya menemukan persaudaraan."
-cover_image: "https://data.spektakel.id/images/20200427115134.jpg"
+cover_image: "/images/migrated/articles/20200427115134.jpg"
 tags: []
 reading_time: 8
 featured: false

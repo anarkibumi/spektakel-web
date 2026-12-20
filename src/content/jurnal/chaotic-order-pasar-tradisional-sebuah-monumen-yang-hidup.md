@@ -3,7 +3,7 @@ title: "Chaotic Order Pasar Tradisional, Sebuah Monumen yang Hidup"
 published_at: "2025-05-25"
 authors: ["Ignasius Satrio Krissuseno"]
 lead: "“Menarik menurutku datang ke pasar satu dan yang lain. Bagaimana perhatian pemerintah terhadap satu kota, salah satunya bisa kita lihat dari pasarnya.” – Tiead alias Jagad Sayur (penyuplai sayur, pendiri Sumber Pangan Jaya)"
-cover_image: "https://data.spektakel.id/images/20250525134925.png"
+cover_image: "/images/migrated/articles/20250525134925.png"
 tags: ["Situs"]
 reading_time: 12
 featured: false

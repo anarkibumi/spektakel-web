@@ -3,7 +3,7 @@ title: "Menggaris Penghidupan dan Eskapisme Melalui Ilustrasi, Obrolan Pagi Bers
 published_at: "2025-01-12"
 authors: ["Ignasius Satrio Krissuseno"]
 lead: "Mengisi sebuah sudut kafe di Purwokerto pada pukul 10 pagi, Adan Fajar, atau yang lebih dikenal dalam dunia kreatif sebagai Maruciel duduk menghadap laptop. Ia menyempatkan waktunya bertemu dan mengobrol tentang kehidupan menjadi pekerja kreatif di Purwokerto. Salah satu kota di Jawa Tengah yang lekat dengan sebutan ‘kota pensiunan’ dan sedang santer dihembuskan gelar sebagai kota slow living."
-cover_image: "https://data.spektakel.id/images/20250112194611.png"
+cover_image: "/images/migrated/articles/20250112194611.png"
 tags: ["Profil"]
 reading_time: 11
 featured: false

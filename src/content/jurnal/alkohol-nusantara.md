@@ -3,7 +3,7 @@ title: "Alkohol Nusantara"
 published_at: "2019-10-18"
 authors: ["Dimas Jayasrana"]
 lead: "Dari kumpulan catatan naskah serta prasasti, tergambarkan bila minuman beralkohol menjadi bagian keseharian masyarakat Nusantara, terutama pada hajat-hajat ritual. Aturan tentang minol baru ada saat Belanda menjajah Nusantara."
-cover_image: "https://data.spektakel.id/images/20200322171236.jpg"
+cover_image: "/images/migrated/articles/20200322171236.jpg"
 tags: ["Kuliner"]
 reading_time: 5
 featured: false

@@ -3,7 +3,7 @@ title: "Cerita Sunyi di Tenda Nasi Goreng Tirung"
 published_at: "2022-10-23"
 authors: ["Dzakwan Edza", "Primagung Dary Riliananda"]
 lead: "Tenda nasi goreng di tengah malam sering menjadi pemadam kelaparan sekaligus muara cerita di akhir hari yang panjang. Ada yang menenangkan dari desingan suara spatula beradu dengan wajan nan lebar. Begitu pula aroma harum nasi bercampur bumbu yang menguar mengiringi percakapan. Setidaknya begitu rasanya bagi Primagung Dary Riliananda saat tengah mampir ke warung nasi goreng sederhana milik Pak Tirung di Pemalang."
-cover_image: "https://data.spektakel.id/images/20221030202118.jpg"
+cover_image: "/images/migrated/articles/20221030202118.jpg"
 tags: ["Kuliner"]
 reading_time: 5
 featured: false

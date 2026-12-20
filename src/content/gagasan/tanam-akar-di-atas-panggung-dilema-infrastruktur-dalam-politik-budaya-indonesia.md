@@ -3,7 +3,7 @@ title: "Tanam Akar di Atas Panggung: Dilema Infrastruktur dalam Politik Budaya I
 published_at: "2026-03-20"
 authors: ["Redaksi"]
 lead: "Kebudayaan Indonesia hari ini bukan lagi sekadar pelestarian benda-benda masa lalu, melainkan sebuah medan tempur strategis yang melibatkan dimensi sosial, ekonomi, hingga diplomasi internasional. Dengan lahirnya Kementerian Kebudayaan dan instrumen seperti Dana Indonesiana, negara tampak ingin menaruh perhatian serius pada sektor ini. Namun, sebuah pertanyaan menggantung: apakah kita sedang membangun fondasi yang kokoh, atau sekadar merayakan keriuhan yang akan segera sunyi begitu anggaran habis?"
-cover_image: "https://data.spektakel.id/images/20260320111005.jpg"
+cover_image: "/images/migrated/articles/20260320111005.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 5
 featured: false

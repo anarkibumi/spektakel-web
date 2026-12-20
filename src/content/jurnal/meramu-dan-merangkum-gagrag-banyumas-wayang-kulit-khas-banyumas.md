@@ -3,7 +3,7 @@ title: "Meramu dan Merangkum Gagrag Banyumas, Wayang Kulit Khas Banyumas"
 published_at: "2023-07-22"
 authors: ["Asep Triyatno"]
 lead: "Budayawan sekaligus dalang wayang kulit dari Banyumas, Sungging Suharto, berbagi ceritanya tentang Gagrag Banyumas. Gagrag Banyumas adalah sebuah gaya pedalangan hasil akulturasi budaya keraton yang hierarkis dengan kultur egaliter masyarakat Banyumas."
-cover_image: "https://data.spektakel.id/images/20230722151342.jpg"
+cover_image: "/images/migrated/articles/20230722151342.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 8
 featured: false

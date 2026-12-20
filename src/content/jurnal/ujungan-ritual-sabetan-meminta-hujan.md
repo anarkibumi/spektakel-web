@@ -3,7 +3,7 @@ title: "Ujungan; Ritual Sabetan Meminta Hujan"
 published_at: "2019-10-07"
 authors: ["Redaksi"]
 lead: "Ritual yang sebenarnya berupa tarian ini dipadu dengan gerakan-gerakan estetis. Para peserta akan saling memukul pada bagian paha ke bawah. Konon, semakin banyak darah yang keluar, semakin cepat hujan akan turun."
-cover_image: "https://data.spektakel.id/images/20200322171017.jpg"
+cover_image: "/images/migrated/articles/20200322171017.jpg"
 tags: ["Ritual Adat"]
 reading_time: 2
 featured: false

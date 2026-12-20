@@ -3,7 +3,7 @@ title: "Menuju Infrastruktur Kebudayaan: Jalan Panjang Memperkuat Akar"
 published_at: "2026-03-20"
 authors: ["Redaksi"]
 lead: "Di berbagai sudut Indonesia, denyut kebudayaan sebenarnya tidak pernah berhenti. Ia hidup dari keringat kolektif komunitas, ruang-ruang seni independen, serta lembaga budaya yang bergerak dengan sumber daya terbatas namun memiliki napas yang sangat panjang. Merekalah yang menjaga festival tetap menyala, ruang belajar tetap terbuka, dan produksi karya tetap relevan bagi masyarakatnya."
-cover_image: "https://data.spektakel.id/images/20260320110118.jpg"
+cover_image: "/images/migrated/articles/20260320110118.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 6
 featured: false

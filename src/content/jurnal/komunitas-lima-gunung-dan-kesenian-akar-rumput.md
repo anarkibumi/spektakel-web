@@ -3,7 +3,7 @@ title: "Komunitas Lima Gunung dan Kesenian Akar Rumput"
 published_at: "2021-06-02"
 authors: ["Angga Haksoro Ardhi"]
 lead: "“Orang desa pergi ke kota, mencari ilmu untuk bekerja. Orang kota pergi ke desa, mencari ilmu untuk hidup.” — Sitras Anjilin, pemimpin Padepokan Seni Tjipta Boedaja."
-cover_image: "https://data.spektakel.id/images/20210602132525.jpg"
+cover_image: "/images/migrated/articles/20210602132525.jpg"
 tags: ["Komunitas"]
 reading_time: 6
 featured: false

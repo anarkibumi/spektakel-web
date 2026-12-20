@@ -3,7 +3,7 @@ title: "Festival Film Purbalingga: Nonton Layar Tancep di Desa"
 published_at: "2020-05-02"
 authors: ["Redaksi"]
 lead: "Selama tiga minggu penuh, FFP berkeliling desa-desa seantero 5 kabupaten Banyumas Raya; Purbalingga, Banjarnegara, Banyumas, Cilacap dan Kebumen. Kurang-lebih 20 desa disambangi tiap tahunnya, melibatkan langsung kelompok masyarakat di desa tersebut untuk mengelola program Layar Tanjleb di desa mereka masing-masing. Pada program ini diputar film Indonesia panjang serta pendek."
-cover_image: "https://data.spektakel.id/images/20200502191830.jpg"
+cover_image: "/images/migrated/articles/20200502191830.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 1
 featured: false

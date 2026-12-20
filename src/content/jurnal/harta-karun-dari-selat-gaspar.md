@@ -3,7 +3,7 @@ title: "Harta Karun dari Selat Gaspar"
 published_at: "2022-09-06"
 authors: ["Shuliya Ratanavara"]
 lead: "Ratusan keramik Cina yang karam di Selat Gaspar bekas bersama Kapal Tek Sing kembali ke Indonesia. Artifak-artifak inilah saksi arus manusia dan perdagangan dari negeri Tiongkok ke Indonesia, tepatnya ke Nusantara."
-cover_image: "https://data.spektakel.id/images/20220906005659.jpg"
+cover_image: "/images/migrated/articles/20220906005659.jpg"
 tags: ["Situs"]
 reading_time: 3
 featured: false

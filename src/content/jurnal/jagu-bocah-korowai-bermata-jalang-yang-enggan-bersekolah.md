@@ -3,7 +3,7 @@ title: "Jagu, Bocah Korowai Bermata Jalang yang Enggan Bersekolah"
 published_at: "2020-01-21"
 authors: ["Redaksi"]
 lead: "Jagu memilih berhenti sekolah setelah mencapai kelas 3 sekolah dasar. Ia kesal karena gurunya jarang hadir. Pun jika hadir, ia tak mengerti apa yang diajarkan."
-cover_image: "https://data.spektakel.id/images/20200121142633.jpg"
+cover_image: "/images/migrated/articles/20200121142633.jpg"
 tags: []
 reading_time: 1
 featured: false

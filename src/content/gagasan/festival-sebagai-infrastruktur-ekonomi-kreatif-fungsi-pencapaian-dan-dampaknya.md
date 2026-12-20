@@ -3,7 +3,7 @@ title: "Festival sebagai Infrastruktur Ekonomi Kreatif: Fungsi, Pencapaian, dan 
 published_at: "2025-06-25"
 authors: ["Redaksi"]
 lead: "Di tengah arus perubahan budaya, sosial, dan teknologi, festival bukan sekadar “perayaan.” Ia adalah struktur sosial dan budaya yang menghubungkan gagasan, komunitas, karya seni, pasar, dan transformasi. Di sinilah festival mengambil peran strategis sebagai infrastruktur ekonomi kreatif—memungkinkan pertumbuhan, inovasi, dan keberlanjutan lintas sektor."
-cover_image: "https://data.spektakel.id/images/20250625162122.jpg"
+cover_image: "/images/migrated/articles/20250625162122.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 5
 featured: false

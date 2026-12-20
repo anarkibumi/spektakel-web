@@ -3,7 +3,7 @@ title: "Arcida Gentayangan"
 published_at: "2020-03-02"
 authors: ["Dimas Jayasrana"]
 lead: "Nama 'Gentayangan' bukan sembarang nama. Gentayangan adalah nama kelompok mereka—berasal dari pekerjaan mereka yang membuat mereka keliling kota Jakarta secara acak, layaknya hantu gentayangan, mereka hadir di waktu dan tempat tanpa dapat diduga."
-cover_image: "https://data.spektakel.id/images/20200302121012.jpg"
+cover_image: "/images/migrated/articles/20200302121012.jpg"
 tags: []
 reading_time: 5
 featured: false

@@ -3,7 +3,7 @@ title: "Festival Mbok Sri 2023: Kalis Ing Rubedo Nir Ing Sambikalo"
 published_at: "2023-09-14"
 authors: ["Redaksi"]
 lead: "Festival yang sejak awal dibuat untuk merayakan budaya agraria di Delanggu, Klaten - Jawa Tengah. Melibatkan masyarakat desa Delanggu, baik sebagai pengisi serta penyelenggara festival. Dulunya festival ini bernama Festival Mbok Sri Mulih yang per tahun ini, kata \"mulih\" dihilangkan karena Mbok Sri sudah tiba di rumahnya dan masyarakat desa Delanggu bermufakat untuk menjaga dan merawat Mbok Sri agar betah di rumah."
-cover_image: "https://data.spektakel.id/images/20230914180309.jpg"
+cover_image: "/images/migrated/articles/20230914180309.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 3
 featured: false

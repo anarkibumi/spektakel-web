@@ -3,7 +3,7 @@ title: "Mbah Kadal: Sang Seniman Kerakyatan dan Resep Awet Mudanya"
 published_at: "2020-02-17"
 authors: ["Citra Megasari"]
 lead: "Resepnya ada tiga ujarnya sambil tertawa lepas terbahak-bahak..."
-cover_image: "https://data.spektakel.id/images/20200217135327.jpg"
+cover_image: "/images/migrated/articles/20200217135327.jpg"
 tags: []
 reading_time: 1
 featured: false

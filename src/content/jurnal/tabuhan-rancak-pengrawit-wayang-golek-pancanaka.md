@@ -3,7 +3,7 @@ title: "Tabuhan Rancak Pengrawit Wayang Golek Pancanaka"
 published_at: "2021-03-17"
 authors: ["Redaksi"]
 lead: "Sejak 2019, Sanggar Wayang Golek Pancanaka merayakan riwayat keberadaannya di Desa Pasirpanjang, Ciracap, Sukabumi. Dalam perayaan Milangkala Pancanaka ini, anggota sanggar mempertunjukkan ragam tari jaipong serta penampilan kelompok pengrawit Putu Pancanaka."
-cover_image: "https://data.spektakel.id/images/20210406132020.jpg"
+cover_image: "/images/migrated/articles/20210406132020.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 1
 featured: false

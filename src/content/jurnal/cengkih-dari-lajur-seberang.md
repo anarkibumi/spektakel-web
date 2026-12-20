@@ -3,7 +3,7 @@ title: "Cengkih dari Lajur Seberang"
 published_at: "2025-06-15"
 authors: ["Aiya Lee"]
 lead: "Di lereng Gamalama, Dayo, seorang petani cengkih menyimpan kisah tentang komoditas yang dulu jadi rebutan dunia, tapi kini harganya tak cukup untuk memastikan dapur tetap menyala. Di tengah ritual adat dan siklus panen yang sakral, Dayo terus bertanya: ke mana sebenarnya cengkih-cengkih itu pergi?"
-cover_image: "https://data.spektakel.id/images/20250615210131.png"
+cover_image: "/images/migrated/articles/20250615210131.png"
 tags: []
 reading_time: 5
 featured: false

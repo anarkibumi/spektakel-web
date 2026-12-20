@@ -3,7 +3,7 @@ title: "Demonstrasi di Pabrik Goni Delanggu, Pergerakan Buruh Pertama di Awal Ke
 published_at: "2025-04-30"
 authors: ["Risna Anggaresa"]
 lead: "Hari ini Delanggu dikenal sebagai salah satu desa agraris penghasil Beras Rojolele yang tersohor itu. Namun, pernah ada masa Delanggu menjadi salah satu pusat manufaktur di Indonesia—serta menjadi saksi pergerakan buruh pertama di Indonesia pascakemerdekaan."
-cover_image: "https://data.spektakel.id/images/20250430220901.png"
+cover_image: "/images/migrated/articles/20250430220901.png"
 tags: ["Situs"]
 reading_time: 6
 featured: false

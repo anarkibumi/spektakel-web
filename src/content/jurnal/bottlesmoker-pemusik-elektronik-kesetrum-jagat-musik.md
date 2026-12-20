@@ -3,7 +3,7 @@ title: "Bottlesmoker, Pemusik Elektronik Kesetrum Jagat Musik"
 published_at: "2025-01-12"
 authors: ["Ignasius Satrio Krissuseno"]
 lead: "Berkuliah diploma di jurusan Teknik Penyiaran Radio dan Televisi Universitas Padjadjaran, Angkuy dan Nobie sering membuat lagu-lagu dan jingle untuk keperluan tugas kuliah. Langsung tidak langsung, hal tersebut membawa kedua teman ini untuk mulai aktif di skena musik elektronik Bandung. Mulai tahun 2006, beberapa karya musik yang mereka lahirkan akhirnya dilepas ke dunia menggunakan nama Bottlesmoker yang kemudian tersetrum jagat musik tradisional Nusantara."
-cover_image: "https://data.spektakel.id/images/20250112183037.png"
+cover_image: "/images/migrated/articles/20250112183037.png"
 tags: ["Profil"]
 reading_time: 5
 featured: false

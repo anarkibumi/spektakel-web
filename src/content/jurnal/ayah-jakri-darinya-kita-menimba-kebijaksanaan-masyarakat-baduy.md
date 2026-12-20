@@ -3,7 +3,7 @@ title: "Ayah Jakri, Darinya Kita Menimba Kebijaksanaan Masyarakat Baduy"
 published_at: "2020-01-21"
 authors: ["Redaksi"]
 lead: "Ketegasan pengelolaan persoalan adat dan tradisi Kanekes telah dipelajari Ayah Jakri melalui jabatan Jaro Angklung. Salah satu tugas utamanya adalah memberi tahu generasi muda tentang adat dan tradisi Kanekes."
-cover_image: "https://data.spektakel.id/images/20200121143315.jpg"
+cover_image: "/images/migrated/articles/20200121143315.jpg"
 tags: []
 reading_time: 1
 featured: false

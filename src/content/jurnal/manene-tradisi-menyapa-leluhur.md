@@ -3,7 +3,7 @@ title: "Manene, Tradisi Menyapa Leluhur"
 published_at: "2020-05-02"
 authors: ["Redaksi"]
 lead: "Ritual Manene sudah berlangsung sejak zaman dahulu dan waktu pelaksanaannya berdasarkan kesepakatan bersama keluarga dan tetua adat melalui musyawarah desa. Ritual disepakati digelar tiga tahun sekali di masing-masing desa ataupun klan masyarakat Toraja, dengan pertimbangan agar keluarga yang di perantauan bisa hadir mengikuti prosesi sekaligus bertemu orang tua dan keluarga besar di kampung halaman."
-cover_image: "https://data.spektakel.id/images/20200502191224.jpg"
+cover_image: "/images/migrated/articles/20200502191224.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false

@@ -3,7 +3,7 @@ title: "Layar Besar Yang Tak Tergenggam"
 published_at: "2026-03-23"
 authors: ["Dimas Jayasrana"]
 lead: "“Film sebagai wahana hiburan dan film sebagai media ekspresi dramatik, bukanlah satu dikotomi yang terpisah serta saling berhadapan – melainkan dua unsur dalam film yang tidak terpisahkan dari perkembangan yang terjadi dalam masyarakat.” — Umar Kayam."
-cover_image: "https://data.spektakel.id/images/20260323095440.jpeg"
+cover_image: "/images/migrated/articles/20260323095440.jpeg"
 tags: ["Kegiatan Budaya"]
 reading_time: 6
 featured: false

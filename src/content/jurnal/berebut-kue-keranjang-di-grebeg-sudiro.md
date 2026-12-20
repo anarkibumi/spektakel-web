@@ -3,7 +3,7 @@ title: "Berebut Kue Keranjang di Grebeg Sudiro"
 published_at: "2020-06-08"
 authors: ["Redaksi"]
 lead: "Tradisi ini memang terbilang muda, tetapi gelaran ini merupakan pengembangan dari \"Buk Teko\", tradisi perayaan menyambut Imlek sejak zaman Paku Buwono X (1893-1939). Kini bentuknya terinspirasi dari perayaan Grebeg Suro di Ponorogo, lengkap dengan agenda rebutan gunungan yang disusun dari hasil bumi, makanan, dan tentunya kue keranjang."
-cover_image: "https://data.spektakel.id/images/20200608124608.jpg"
+cover_image: "/images/migrated/articles/20200608124608.jpg"
 tags: ["Kegiatan Budaya"]
 reading_time: 2
 featured: false
