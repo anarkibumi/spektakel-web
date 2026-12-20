@@ -1,0 +1,107 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { formatTanggalID } from '../../utils/format';
+
+export async function getStaticPaths() {
+  const pubs = await getCollection('publikasi', ({ data }) => data.status === 'published');
+  return pubs.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+---
+
+<BaseLayout
+  title={`${entry.data.title} — Publikasi Spektakel`}
+  description={entry.data.synopsis}
+  currentPath={`/publikasi/${entry.id}`}
+>
+  <section class="bg-bg-page">
+    <div class="max-w-[1120px] mx-auto px-5 md:px-10 py-10 md:py-14">
+      <nav class="flex items-center gap-2 text-xs text-ink-muted mb-6" aria-label="Breadcrumb">
+        <a href="/publikasi" class="text-brand-primary font-semibold hover:underline">← Kembali ke Katalog Publikasi</a>
+      </nav>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-10">
+        <div class="lg:col-span-4">
+          <div class="aspect-[3/4] rounded-xl overflow-hidden border border-border-subtle bg-brand-tint max-w-xs mx-auto lg:max-w-none">
+            <img src={entry.data.cover_image} alt={entry.data.title} class="w-full h-full object-cover" />
+          </div>
+        </div>
+
+        <div class="lg:col-span-8">
+          <div class="flex flex-wrap items-center gap-2 text-xs mb-3">
+            <span class="px-2.5 py-1 rounded bg-brand-tint text-brand-primary font-semibold">{entry.data.category}</span>
+            <span class="px-2.5 py-1 rounded bg-surface-muted font-mono text-ink-muted">Terbit {entry.data.published_year}</span>
+            {entry.data.page_count && (
+              <span class="px-2.5 py-1 rounded bg-surface-muted font-mono text-ink-muted">{entry.data.page_count} halaman</span>
+            )}
+            <span class="px-2.5 py-1 rounded bg-surface-muted font-mono text-ink-muted">{entry.data.file_size}</span>
+          </div>
+
+          <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-ink-primary leading-tight mb-4">
+            {entry.data.title}
+          </h1>
+
+          <p class="text-sm sm:text-base text-ink-muted leading-relaxed mb-6">
+            {entry.data.synopsis}
+          </p>
+
+          <dl class="grid grid-cols-1 sm:grid-cols-2 gap-4 p-4 rounded-xl bg-bg-subtle border border-border-subtle text-xs mb-6">
+            <div>
+              <dt class="text-ink-muted mb-0.5">Penyusun / Penulis</dt>
+              <dd class="font-semibold text-ink-primary">{entry.data.authors.join(', ')}</dd>
+            </div>
+            <div>
+              <dt class="text-ink-muted mb-0.5">Tanggal Rilis</dt>
+              <dd class="font-semibold text-ink-primary">{formatTanggalID(entry.data.published_at)}</dd>
+            </div>
+          </dl>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <a
+              href={entry.data.pdf_url}
+              download
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-brand-primary hover:bg-brand-hover text-white text-xs font-semibold transition"
+            >
+              <span>Unduh Dokumen PDF ({entry.data.file_size})</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a
+              href={entry.data.pdf_url}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md border border-border-subtle hover:border-brand-primary text-ink-primary text-xs font-semibold transition"
+            >
+              <span>Buka di Tab Baru</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pratinjau PDF Embed (dengan fallback bersih bila berkas PDF belum diunggah ke /public/files/publikasi/) -->
+      <div class="rounded-xl border border-border-subtle bg-bg-subtle p-4 sm:p-6">
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="text-sm font-bold text-ink-primary">Pratinjau Dokumen PDF</h2>
+          <span class="text-xs font-mono text-ink-muted">{entry.data.pdf_url}</span>
+        </div>
+        <div class="w-full h-[520px] rounded-lg border border-border-subtle bg-white overflow-hidden flex flex-col items-center justify-center text-center">
+          <object data={entry.data.pdf_url} type="application/pdf" class="w-full h-full">
+            <div class="p-8 max-w-md mx-auto">
+              <p class="text-sm font-semibold text-ink-primary mb-2">
+                Dokumen PDF siap disematkan di jalur <code class="font-mono text-xs bg-surface-muted px-1.5 py-0.5 rounded">{entry.data.pdf_url}</code>
+              </p>
+              <p class="text-xs text-ink-muted leading-relaxed mb-4">
+                Letakkan berkas PDF final ke folder <code>public/files/publikasi/</code> agar pembaca dapat membaca langsung di halaman ini atau mengunduhnya.
+              </p>
+            </div>
+          </object>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

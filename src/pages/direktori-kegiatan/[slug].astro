@@ -1,0 +1,84 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { formatRentangTanggalID, formatTanggalID } from '../../utils/format';
+
+export async function getStaticPaths() {
+  const items = await getCollection('kegiatan', ({ data }) => data.status === 'published');
+  return items.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+---
+
+<BaseLayout
+  title={`${entry.data.title} — Direktori Kegiatan Budaya Spektakel`}
+  description={entry.data.description}
+  currentPath={`/direktori-kegiatan/${entry.id}`}
+>
+  <article class="bg-bg-page">
+    <div class="max-w-[920px] mx-auto px-5 md:px-10 py-10 md:py-14">
+      <nav class="flex items-center gap-2 text-xs text-ink-muted mb-6" aria-label="Breadcrumb">
+        <a href="/direktori-kegiatan" class="text-brand-primary font-semibold hover:underline">← Direktori Kegiatan Budaya</a>
+      </nav>
+
+      <div class="aspect-[16/9] rounded-xl overflow-hidden border border-border-subtle bg-surface-muted mb-7">
+        <img src={entry.data.cover_image} alt={entry.data.title} class="w-full h-full object-cover" />
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2 text-xs mb-3">
+        <span class="px-2.5 py-1 rounded bg-brand-tint text-brand-primary font-semibold">{entry.data.category}</span>
+        <span class="px-2.5 py-1 rounded bg-surface-muted text-ink-primary">{entry.data.ticket_type}</span>
+      </div>
+
+      <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-ink-primary mb-5">
+        {entry.data.title}
+      </h1>
+
+      <dl class="grid grid-cols-1 sm:grid-cols-2 gap-4 p-5 rounded-xl border border-border-subtle bg-bg-subtle text-xs mb-6">
+        <div>
+          <dt class="text-ink-muted mb-0.5">Tanggal &amp; Jam</dt>
+          <dd class="font-semibold text-ink-primary font-mono">
+            {formatRentangTanggalID(entry.data.start_date, entry.data.end_date)}
+            {entry.data.time_display ? ` · ${entry.data.time_display}` : ''}
+          </dd>
+        </div>
+        <div>
+          <dt class="text-ink-muted mb-0.5">Lokasi</dt>
+          <dd class="font-semibold text-ink-primary">
+            {entry.data.venue ? `${entry.data.venue}, ` : ''}{entry.data.city}, {entry.data.province}
+          </dd>
+        </div>
+        <div>
+          <dt class="text-ink-muted mb-0.5">Penyelenggara</dt>
+          <dd class="font-semibold text-ink-primary">{entry.data.organizer}</dd>
+        </div>
+        <div>
+          <dt class="text-ink-muted mb-0.5">Terakhir Diverifikasi</dt>
+          <dd class="font-mono text-ink-primary">{formatTanggalID(entry.data.last_verified_at)}</dd>
+        </div>
+      </dl>
+
+      <div class="p-3.5 rounded-lg bg-surface-muted text-xs text-ink-muted mb-6">
+        Informasi jadwal dan lokasi mengacu pada pengumuman resmi penyelenggara. Selalu periksa tautan sumber asli sebelum berkunjung.
+      </div>
+
+      <p class="text-sm sm:text-base leading-relaxed text-ink-primary mb-8">
+        {entry.data.description}
+      </p>
+
+      <a
+        href={entry.data.source_url}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-brand-primary hover:bg-brand-hover text-white text-xs font-semibold transition"
+      >
+        <span>Buka Tautan Sumber Asli</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </article>
+</BaseLayout>

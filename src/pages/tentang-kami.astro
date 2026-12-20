@@ -1,0 +1,192 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+
+const featuredProjects = (await getCollection('rekam-jejak', ({ data }) => data.status === 'published'))
+  .sort((a, b) => b.data.sort_year - a.data.sort_year)
+  .slice(0, 3);
+---
+
+<BaseLayout
+  title="Tentang Kami — Spektakel"
+  description="Spektakel adalah studio riset dan tata kelola yang mendampingi komunitas, inisiatif budaya, dan lembaga di Indonesia sejak 2017."
+  currentPath="/tentang-kami"
+>
+  <!-- Page Header -->
+  <section class="border-b border-border-subtle bg-bg-subtle">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-14">
+      <p class="text-xs font-semibold uppercase tracking-wider text-brand-primary mb-2">
+        Spektakel — Studio Riset & Tata Kelola
+      </p>
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-ink-primary max-w-3xl leading-[1.08]">
+        Mitra berpikir bagi ekosistem seni, budaya, dan komunitas kreatif Indonesia.
+      </h1>
+    </div>
+  </section>
+
+  <!-- Pernyataan Identitas & Sejarah Singkat -->
+  <section class="bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-7 space-y-5 text-sm md:text-base leading-relaxed text-ink-primary">
+          <p class="text-base md:text-lg font-medium leading-relaxed">
+            Spektakel adalah studio riset dan tata kelola yang mendampingi komunitas, inisiatif budaya, dan lembaga di Indonesia untuk merancang arsitektur program serta sistem organisasi yang berkelanjutan.
+          </p>
+          <p class="text-ink-muted">
+            Berangkat dari kerja lapangan dan jejaring lintas disiplin sejak 2017—mulai dari pendataan agenda seni budaya daerah, penerbitan jurnal humaniora, hingga pendampingan langsung komunitas desa dan kampung kota—Spektakel bekerja sebagai mitra berpikir (<em>thinking partner</em>): mengubah pembacaan konteks budaya menjadi fondasi kerja yang mandiri, bukan sekadar perayaan sesaat.
+          </p>
+          <p class="text-ink-muted">
+            Pada fase kerjanya saat ini, Spektakel beroperasi secara ramping dengan prinsip <em>slow publishing</em>. Website ini berfungsi sebagai perpustakaan hidup, ruang resonansi gagasan, dan rujukan terbuka ekosistem budaya Indonesia.
+          </p>
+
+          <!-- Ruang Lingkup Kerja Studio -->
+          <div class="pt-4">
+            <div class="rounded-xl border border-border-subtle bg-bg-subtle p-6">
+              <h2 class="text-xs font-bold uppercase tracking-wider text-brand-primary mb-3">
+                Ruang Lingkup Kerja
+              </h2>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2.5 text-sm text-ink-primary">
+                <li class="flex gap-2">
+                  <span class="text-brand-primary font-bold">·</span>
+                  <span>Riset konteks lokal &amp; pemetaan ekosistem seni budaya</span>
+                </li>
+                <li class="flex gap-2">
+                  <span class="text-brand-primary font-bold">·</span>
+                  <span>Perancangan arsitektur program &amp; arah kurasi</span>
+                </li>
+                <li class="flex gap-2">
+                  <span class="text-brand-primary font-bold">·</span>
+                  <span>Penyusunan kerangka tata kelola organisasi, pendanaan, &amp; regenerasi</span>
+                </li>
+                <li class="flex gap-2">
+                  <span class="text-brand-primary font-bold">·</span>
+                  <span>Pendampingan berkala (<em>advisory / mentoring</em>) bagi penggerak lokal</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual Dokumenter & Penggerak Studio -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="aspect-[4/3] rounded-xl overflow-hidden border border-border-subtle bg-surface-muted">
+            <img
+              src="/images/design-2025/photo-6.jpg"
+              alt="Dokumentasi kerja lapangan Spektakel"
+              class="w-full h-full object-cover"
+            />
+          </div>
+
+          <div class="rounded-xl border border-border-subtle bg-brand-tint/60 p-6">
+            <p class="text-xs font-semibold uppercase tracking-wider text-brand-primary mb-2">
+              Kontak &amp; Dialog
+            </p>
+            <p class="text-sm text-ink-primary leading-relaxed mb-4">
+              Untuk menjajaki dialog riset, pendampingan tata kelola, atau berbagi informasi untuk direktori, silakan hubungi kami melalui surat elektronik.
+            </p>
+            <div class="space-y-1.5 text-sm">
+              <p>
+                <span class="text-ink-muted">Email:</span>{' '}
+                <a href="mailto:kontak@spektakel.id" class="font-semibold text-brand-primary hover:underline">
+                  kontak@spektakel.id
+                </a>
+              </p>
+              <p><span class="text-ink-muted">Domisili Kerja:</span> Jakarta, Indonesia (jangkauan kerja lapangan nasional)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Profil Pendiri / Principal (diringkas & disesuaikan dari Company Profile) -->
+  <section class="border-t border-border-subtle bg-bg-subtle">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
+      <SectionHeading eyebrow="Jejak Kepemimpinan" title="Penggerak Utama & Co-Founders" />
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="bg-white rounded-xl border border-border-subtle p-6 flex flex-col sm:flex-row gap-5 items-start">
+          <img
+            src="/images/design-2025/dimas-jayasrana.jpg"
+            alt="Dimas Jayasrana"
+            class="w-20 h-20 rounded-full object-cover border-2 border-brand-primary shrink-0"
+          />
+          <div>
+            <h3 class="text-base font-bold text-ink-primary">Dimas Jayasrana</h3>
+            <p class="text-xs font-semibold text-brand-primary mb-2">Principal · Co-founder (Strategi, Riset &amp; Tata Kelola)</p>
+            <p class="text-xs text-ink-muted leading-relaxed">
+              Mendalami teater, film, dan manajemen kebudayaan—termasuk pernah bertugas sebagai Wakil Atase Kebudayaan di Institut Prancis di Jakarta (2012) sebelum mendirikan Spektakel pada 2017 untuk memperkuat kemandirian organisasi seni dan komunitas daerah.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl border border-border-subtle p-6 flex flex-col sm:flex-row gap-5 items-start">
+          <img
+            src="/images/design-2025/shuliya-ratanavara.jpg"
+            alt="Shuliya Ratanavara"
+            class="w-20 h-20 rounded-full object-cover border-2 border-brand-primary shrink-0"
+          />
+          <div>
+            <h3 class="text-base font-bold text-ink-primary">Shuliya Ratanavara</h3>
+            <p class="text-xs font-semibold text-brand-primary mb-2">Co-founder (Editorial, Narasi &amp; Jejaring Komunitas)</p>
+            <p class="text-xs text-ink-muted leading-relaxed">
+              Berlatar belakang jurnalisme dan penerbitan (Kepustakaan Populer Gramedia, Dewi Magazine, LaSalle College Indonesia), berperan membangun fondasi penceritaan, fotografi analog, serta penguatan jejaring komunitas lintas subkultur sejak pendirian Spektakel.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pratinjau Rekam Jejak (Tautan ke Sub-halaman /rekam-jejak) -->
+  <section class="border-t border-border-subtle bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
+      <SectionHeading
+        eyebrow="Studi Kasus Pendampingan & Riset"
+        title="Rekam Jejak Terpilih"
+        ctaLabel="Lihat Semua Rekam Jejak"
+        ctaHref="/rekam-jejak"
+      />
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+        {featuredProjects.map((pr) => (
+          <a
+            href={`/rekam-jejak/${pr.id}`}
+            class="group rounded-xl border border-border-subtle hover:border-brand-primary transition overflow-hidden bg-white flex flex-col"
+          >
+            <div class="aspect-[16/10] bg-surface-muted overflow-hidden border-b border-border-subtle">
+              <img
+                src={pr.data.cover_image}
+                alt={pr.data.title}
+                class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between text-xs mb-2">
+                  <span class="px-2 py-0.5 rounded bg-brand-tint text-brand-primary font-semibold">
+                    {pr.data.role_scope[0]}
+                  </span>
+                  <span class="font-mono text-ink-muted">{pr.data.year_range}</span>
+                </div>
+                <h3 class="text-base font-bold text-ink-primary group-hover:text-brand-primary transition mb-1.5">
+                  {pr.data.title}
+                </h3>
+                <p class="text-xs text-ink-muted mb-3">Mitra: {pr.data.partner}</p>
+                <p class="text-xs text-ink-muted line-clamp-3 leading-relaxed">
+                  {pr.data.context_challenge}
+                </p>
+              </div>
+              <span class="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-brand-primary">
+                <span>Baca Studi Tata Kelola</span>
+                <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

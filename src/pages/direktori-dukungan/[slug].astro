@@ -1,0 +1,100 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { formatTanggalID } from '../../utils/format';
+
+export async function getStaticPaths() {
+  const items = await getCollection('dukungan', ({ data }) => data.status === 'published');
+  return items.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+---
+
+<BaseLayout
+  title={`${entry.data.title} — Direktori Dukungan Spektakel`}
+  description={entry.data.summary}
+  currentPath={`/direktori-dukungan/${entry.id}`}
+>
+  <article class="bg-bg-page">
+    <div class="max-w-[840px] mx-auto px-5 md:px-10 py-10 md:py-14">
+      <nav class="flex items-center gap-2 text-xs text-ink-muted mb-6" aria-label="Breadcrumb">
+        <a href="/direktori-dukungan" class="text-brand-primary font-semibold hover:underline">← Direktori Dukungan</a>
+      </nav>
+
+      <div class="flex flex-wrap items-center gap-2 text-xs mb-3">
+        <span class="px-2.5 py-1 rounded bg-surface-muted font-semibold text-ink-primary">{entry.data.support_type}</span>
+        <span class="px-2.5 py-1 rounded bg-surface-muted text-ink-muted">{entry.data.scope}</span>
+        <span
+          id="detail-duk-status"
+          class="px-2.5 py-1 rounded font-semibold bg-emerald-50 text-emerald-700"
+          data-deadline={entry.data.deadline_date ?? ''}
+          data-rolling={String(entry.data.is_rolling)}
+        >
+          {entry.data.is_rolling ? 'Aktif · Terbuka Sepanjang Tahun' : 'Aktif'}
+        </span>
+      </div>
+
+      <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-ink-primary mb-5">
+        {entry.data.title}
+      </h1>
+
+      <dl class="grid grid-cols-1 sm:grid-cols-3 gap-4 p-5 rounded-xl border border-border-subtle bg-bg-subtle text-xs mb-7">
+        <div>
+          <dt class="text-ink-muted mb-0.5">Penyelenggara</dt>
+          <dd class="font-semibold text-ink-primary">{entry.data.provider}</dd>
+        </div>
+        <div>
+          <dt class="text-ink-muted mb-0.5">Tenggat Pendaftaran</dt>
+          <dd class="font-semibold font-mono text-ink-primary">
+            {entry.data.is_rolling
+              ? 'Sepanjang Tahun'
+              : entry.data.deadline_date
+              ? formatTanggalID(entry.data.deadline_date)
+              : '-'}
+          </dd>
+        </div>
+        <div>
+          <dt class="text-ink-muted mb-0.5">Diverifikasi</dt>
+          <dd class="font-mono text-ink-primary">{formatTanggalID(entry.data.last_verified_at)}</dd>
+        </div>
+      </dl>
+
+      <div class="space-y-5 text-sm sm:text-base leading-relaxed text-ink-primary mb-8">
+        <p>{entry.data.summary}</p>
+        {entry.data.eligibility_notes && (
+          <div class="p-4 rounded-xl bg-brand-tint/50 border border-brand-primary/15 text-xs sm:text-sm">
+            <strong class="block text-brand-primary mb-1">Catatan Kelayakan</strong>
+            <p class="text-ink-primary">{entry.data.eligibility_notes}</p>
+          </div>
+        )}
+      </div>
+
+      <a
+        href={entry.data.source_url}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-brand-primary hover:bg-brand-hover text-white text-xs font-semibold transition"
+      >
+        <span>Buka Pengumuman Resmi</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </article>
+
+  <script>
+    const badge = document.getElementById('detail-duk-status');
+    if (badge) {
+      const today = new Date().toISOString().slice(0, 10);
+      const isRolling = badge.getAttribute('data-rolling') === 'true';
+      const deadline = badge.getAttribute('data-deadline') || '';
+      if (!isRolling && deadline && today > deadline) {
+        badge.textContent = 'Ditutup';
+        badge.className = 'px-2.5 py-1 rounded font-semibold bg-stone-100 text-stone-600';
+      }
+    }
+  </script>
+</BaseLayout>

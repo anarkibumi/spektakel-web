@@ -1,0 +1,474 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import { formatTanggalID, formatRentangTanggalID, RUBRIK_LABELS } from '../utils/format';
+
+const gagasanList = (await getCollection('gagasan', ({ data }) => data.status === 'published'))
+  .sort((a, b) => b.data.published_at.getTime() - a.data.published_at.getTime())
+  .slice(0, 3);
+
+const publikasiList = (await getCollection('publikasi', ({ data }) => data.status === 'published'))
+  .sort((a, b) => b.data.published_at.getTime() - a.data.published_at.getTime())
+  .slice(0, 3);
+
+const jurnalList = (await getCollection('jurnal', ({ data }) => data.status === 'published'))
+  .sort((a, b) => b.data.published_at.getTime() - a.data.published_at.getTime())
+  .slice(0, 4);
+
+const featuredJurnal = jurnalList[0];
+const secondaryJurnal = jurnalList.slice(1, 4);
+
+const kegiatanList = (await getCollection('kegiatan', ({ data }) => data.status === 'published'))
+  .sort((a, b) => a.data.start_date.localeCompare(b.data.start_date))
+  .slice(0, 3);
+
+const dukunganRaw = await getCollection('dukungan', ({ data }) => data.status === 'published');
+const dukunganList = dukunganRaw
+  .sort((a, b) => {
+    if (a.data.is_rolling && !b.data.is_rolling) return 1;
+    if (!a.data.is_rolling && b.data.is_rolling) return -1;
+    return (a.data.deadline_date || '9999-12-31').localeCompare(b.data.deadline_date || '9999-12-31');
+  })
+  .slice(0, 2);
+
+const arsipList = (await getCollection('arsip', ({ data }) => data.status === 'published'))
+  .sort((a, b) => b.data.year - a.data.year)
+  .slice(0, 5);
+---
+
+<BaseLayout currentPath="/">
+  <!-- 1. HERO BANNER (Visual 2025 dipertahankan, Copy Studio Riset & Tata Kelola) -->
+  <section class="bg-brand-primary text-white">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 pt-8 pb-12 md:pt-10 md:pb-14">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
+        <div class="lg:col-span-7">
+          <h1 class="text-5xl sm:text-6xl md:text-[4.5rem] font-extrabold tracking-tight leading-[0.94] uppercase">
+            Merajut<br />Budaya
+          </h1>
+        </div>
+        <div class="lg:col-span-5 pt-1">
+          <p class="text-sm md:text-[15px] leading-relaxed text-white/95 mb-5">
+            <strong>Spektakel</strong> adalah studio riset dan tata kelola seni, budaya, dan ekosistem kreatif di Indonesia. Sejak 2017, kami bekerja sebagai mitra berpikir untuk mengubah pembacaan konteks lokal menjadi arsitektur program dan sistem organisasi yang mandiri.
+          </p>
+          <a
+            href="/tentang-kami"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-brand-hover hover:bg-ink-primary text-white text-xs font-semibold transition"
+          >
+            <span>Tentang Kami</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hero Documentary Image + Floating Intro Card (Pernyataan Identitas Baru) -->
+  <section class="relative bg-bg-page">
+    <div class="w-full h-64 sm:h-80 md:h-[420px] overflow-hidden bg-ink-primary">
+      <img
+        src="/images/design-2025/hero-2025.jpg"
+        alt="Dokumentasi kerja lapangan dan tradisi Nusantara — Spektakel"
+        class="w-full h-full object-cover object-center"
+      />
+    </div>
+
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 -mt-14 md:-mt-20 pb-12 md:pb-14 relative z-10">
+      <div class="max-w-3xl mx-auto rounded-xl bg-brand-tint border border-brand-primary/15 px-6 py-7 md:px-10 md:py-9 text-center">
+        <p class="text-sm md:text-base leading-relaxed font-medium text-ink-primary">
+          Spektakel adalah studio riset dan tata kelola yang mendampingi komunitas, inisiatif budaya, dan lembaga di Indonesia untuk merancang arsitektur program serta sistem organisasi yang berkelanjutan. Berangkat dari kerja lapangan sejak 2017, kami mengubah pembacaan konteks budaya menjadi fondasi kerja yang mandiri, bukan sekadar perayaan sesaat.
+        </p>
+        <div class="mt-5">
+          <a
+            href="/rekam-jejak"
+            class="inline-flex items-center gap-2 px-5 py-2 rounded-md bg-white border border-border-subtle text-xs font-semibold text-ink-primary hover:border-brand-primary hover:text-brand-primary transition"
+          >
+            <span>Rekam Jejak</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. BLOK GAGASAN (Paruh Atas — mengadopsi Grid 3 Kartu eks-Folklor) -->
+  <section class="border-t border-border-subtle bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
+      <SectionHeading
+        eyebrow="Esai Kritis & Politik Kebudayaan"
+        title="Gagasan"
+        ctaLabel="Lihat Semua"
+        ctaHref="/gagasan"
+      />
+      <p class="text-sm text-ink-muted max-w-2xl -mt-3 mb-8">
+        Telaah mendalam berbasis data dan pengalaman lapangan mengenai regulasi, infrastruktur kebudayaan, ruang solidaritas warga, serta tata kelola ekosistem.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+        {gagasanList.map((item) => (
+          <article class="group flex flex-col">
+            <a href={`/gagasan/${item.id}`} class="block aspect-[16/10] rounded-lg overflow-hidden border border-border-subtle mb-3.5 bg-surface-muted">
+              <img
+                src={item.data.cover_image}
+                alt={item.data.title}
+                class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                loading="lazy"
+              />
+            </a>
+            <div class="flex items-center justify-between gap-2 text-xs mb-2">
+              <span class="px-2.5 py-0.5 rounded bg-surface-muted font-medium text-ink-primary">
+                {item.data.tags[0] ?? 'Politik Budaya'}
+              </span>
+              <span class="font-mono text-ink-muted">{item.data.reading_time} mnt baca</span>
+            </div>
+            <h3 class="text-base font-bold leading-snug text-ink-primary group-hover:text-brand-primary transition mb-1.5">
+              <a href={`/gagasan/${item.id}`}>{item.data.title}</a>
+            </h3>
+            <p class="text-xs text-ink-muted leading-relaxed line-clamp-2 mb-3 flex-1">
+              {item.data.lead}
+            </p>
+            <div class="text-xs text-ink-muted flex items-center justify-between pt-2 border-t border-border-subtle/70">
+              <span>{item.data.authors[0]}</span>
+              <time datetime={item.data.published_at.toISOString()}>{formatTanggalID(item.data.published_at)}</time>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. BLOK PUBLIKASI (Mengadopsi Tata Letak Kartu Sampul Vertikal eks-Video) -->
+  <section class="border-t border-border-subtle bg-bg-subtle">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
+      <SectionHeading
+        eyebrow="Terbitan Orisinal Spektakel"
+        title="Publikasi"
+        ctaLabel="Lihat Semua"
+        ctaHref="/publikasi"
+      />
+      <p class="text-sm text-ink-muted max-w-2xl -mt-3 mb-8">
+        Katalog dokumen PDF terbitan Spektakel—mulai dari e-zine <em>Tukak Lambung</em>, laporan riset tematik, hingga kerangka tata kelola.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {publikasiList.map((pub) => (
+          <a
+            href={`/publikasi/${pub.id}`}
+            class="group bg-white rounded-xl border border-border-subtle hover:border-brand-primary transition p-4 flex gap-4 items-center"
+          >
+            <div class="w-24 aspect-[3/4] rounded-md overflow-hidden shrink-0 border border-border-subtle bg-brand-tint">
+              <img
+                src={pub.data.cover_image}
+                alt={`Sampul ${pub.data.title}`}
+                class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                loading="lazy"
+              />
+            </div>
+            <div class="min-w-0 flex-1">
+              <div class="flex items-center gap-2 text-xs mb-1.5">
+                <span class="px-2 py-0.5 rounded bg-surface-muted font-medium text-ink-primary">{pub.data.category}</span>
+                <span class="font-mono text-ink-muted">{pub.data.published_year}</span>
+              </div>
+              <h3 class="text-sm font-bold leading-snug text-ink-primary group-hover:text-brand-primary transition mb-1.5 line-clamp-2">
+                {pub.data.title}
+              </h3>
+              <p class="text-xs text-ink-muted mb-2.5">
+                {pub.data.page_count ? `${pub.data.page_count} halaman · ` : ''}{pub.data.file_size}
+              </p>
+              <span class="inline-flex items-center gap-1 text-xs font-semibold text-brand-primary">
+                <span>Baca / Unduh PDF</span>
+                <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. BLOK JURNAL BUDAYA (Layout Asimetris 2025: 1 Fitur Besar + 3 Daftar Kanan, Tanpa NFT) -->
+  <section class="border-t border-border-subtle bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
+      <SectionHeading
+        eyebrow="Sorotan · Ini Indonesia! · Eksplorasi"
+        title="Artikel: Jurnal Budaya"
+        ctaLabel="Lihat Semua"
+        ctaHref="/jurnal-budaya"
+      />
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+        {featuredJurnal && (
+          <article class="lg:col-span-6 group">
+            <a href={`/jurnal-budaya/${featuredJurnal.id}`} class="block aspect-[16/10] rounded-lg overflow-hidden border border-border-subtle mb-4 bg-surface-muted">
+              <img
+                src={featuredJurnal.data.cover_image}
+                alt={featuredJurnal.data.title}
+                class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                loading="lazy"
+              />
+            </a>
+            <div class="flex items-center gap-2 text-xs mb-2">
+              <span class="px-2.5 py-0.5 rounded bg-surface-muted font-medium text-ink-primary">
+                {RUBRIK_LABELS[featuredJurnal.data.rubrik]}
+              </span>
+              {featuredJurnal.data.tags.slice(0, 1).map((tag) => (
+                <span class="px-2.5 py-0.5 rounded bg-surface-muted text-ink-muted">{tag}</span>
+              ))}
+            </div>
+            <h3 class="text-xl font-bold leading-snug text-ink-primary group-hover:text-brand-primary transition mb-2">
+              <a href={`/jurnal-budaya/${featuredJurnal.id}`}>{featuredJurnal.data.title}</a>
+            </h3>
+            <p class="text-sm text-ink-muted leading-relaxed mb-4">
+              {featuredJurnal.data.lead}
+            </p>
+            <div class="flex items-center justify-between text-xs text-ink-muted pt-3 border-t border-border-subtle">
+              <span>Oleh <strong class="font-medium text-ink-primary">{featuredJurnal.data.authors.join(', ')}</strong></span>
+              <time datetime={featuredJurnal.data.published_at.toISOString()}>{formatTanggalID(featuredJurnal.data.published_at)}</time>
+            </div>
+          </article>
+        )}
+
+        <div class="lg:col-span-6 flex flex-col divide-y divide-border-subtle">
+          {secondaryJurnal.map((art) => (
+            <article class="group py-4 first:pt-0 last:pb-0 flex gap-4 items-start">
+              <a href={`/jurnal-budaya/${art.id}`} class="w-28 sm:w-40 aspect-[4/3] rounded-lg overflow-hidden shrink-0 border border-border-subtle bg-surface-muted">
+                <img
+                  src={art.data.cover_image}
+                  alt={art.data.title}
+                  class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                  loading="lazy"
+                />
+              </a>
+              <div class="min-w-0 flex-1">
+                <span class="inline-block px-2 py-0.5 rounded bg-surface-muted text-[11px] font-medium text-ink-primary mb-1.5">
+                  {RUBRIK_LABELS[art.data.rubrik]}
+                </span>
+                <h4 class="text-sm sm:text-base font-bold leading-snug text-ink-primary group-hover:text-brand-primary transition mb-1">
+                  <a href={`/jurnal-budaya/${art.id}`}>{art.data.title}</a>
+                </h4>
+                <p class="text-xs text-ink-muted line-clamp-2 mb-2">{art.data.lead}</p>
+                <div class="text-xs text-ink-muted flex flex-wrap items-center gap-x-3 gap-y-1">
+                  <span>{art.data.authors[0]}</span>
+                  <span>· {formatTanggalID(art.data.published_at)}</span>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. DIREKTORI KEGIATAN BUDAYA & DIREKTORI DUKUNGAN -->
+  <section class="border-t border-border-subtle bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
+      <SectionHeading
+        eyebrow="Kalender Ekosistem Nusantara"
+        title="Direktori Kegiatan Budaya"
+        ctaLabel="Lihat Semua"
+        ctaHref="/direktori-kegiatan"
+      />
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7 mb-12">
+        {kegiatanList.map((ev) => (
+          <article class="group">
+            <a href={`/direktori-kegiatan/${ev.id}`} class="block aspect-[4/3] rounded-lg overflow-hidden border border-border-subtle mb-3.5 bg-surface-muted">
+              <img
+                src={ev.data.cover_image}
+                alt={ev.data.title}
+                class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                loading="lazy"
+              />
+            </a>
+            <span class="inline-block px-2.5 py-0.5 rounded bg-surface-muted text-xs font-medium text-ink-primary mb-2">
+              {ev.data.category}
+            </span>
+            <h3 class="text-base font-bold leading-snug text-ink-primary group-hover:text-brand-primary transition mb-1">
+              <a href={`/direktori-kegiatan/${ev.id}`}>{ev.data.title}</a>
+            </h3>
+            <p class="text-xs text-ink-muted font-mono mb-0.5">
+              {formatRentangTanggalID(ev.data.start_date, ev.data.end_date)}
+              {ev.data.time_display ? ` · ${ev.data.time_display}` : ''}
+            </p>
+            <p class="text-xs text-ink-muted">{ev.data.city}, {ev.data.province}</p>
+          </article>
+        ))}
+      </div>
+
+      <!-- Panel Oranye Direktori Dukungan (eks-Open Calls) -->
+      <div class="rounded-xl bg-brand-primary text-white p-6 sm:p-8 md:p-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-5">
+            <span class="inline-block px-3 py-1 rounded bg-white text-brand-primary text-xs font-bold mb-3">
+              Direktori Dukungan
+            </span>
+            <h2 class="text-2xl md:text-3xl font-bold leading-tight mb-3">
+              Informasi hibah, residensi, kompetisi, dan lokakarya seni budaya
+            </h2>
+            <p class="text-xs sm:text-sm text-white/90 leading-relaxed mb-5">
+              Dikurasi berkala dengan validasi sumber resmi serta indikator status aktif otomatis berdasarkan tenggat waktu.
+            </p>
+            <a
+              href="/direktori-dukungan"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-brand-hover hover:bg-ink-primary text-white text-xs font-semibold transition"
+            >
+              <span>Eksplor Direktori Dukungan</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {dukunganList.map((sup) => (
+              <a
+                href={`/direktori-dukungan/${sup.id}`}
+                class="bg-white text-ink-primary rounded-lg p-5 hover:shadow-lg transition flex flex-col justify-between"
+              >
+                <div>
+                  <div class="flex items-center justify-between gap-2 text-xs mb-3">
+                    <span class="px-2 py-0.5 rounded bg-surface-muted font-medium">{sup.data.support_type}</span>
+                    <span
+                      class="dukungan-status-badge px-2 py-0.5 rounded font-semibold bg-emerald-50 text-emerald-700"
+                      data-deadline={sup.data.deadline_date ?? ''}
+                      data-rolling={String(sup.data.is_rolling)}
+                    >
+                      {sup.data.is_rolling ? 'Aktif · Terbuka' : 'Aktif'}
+                    </span>
+                  </div>
+                  <h3 class="text-sm font-bold leading-snug mb-2">{sup.data.title}</h3>
+                  <p class="text-xs text-ink-muted mb-3">{sup.data.provider}</p>
+                </div>
+                <div class="text-xs font-mono text-ink-muted pt-3 border-t border-border-subtle flex items-center justify-between">
+                  <span>
+                    {sup.data.is_rolling
+                      ? 'Sepanjang Tahun'
+                      : sup.data.deadline_date
+                      ? `Tenggat: ${formatTanggalID(sup.data.deadline_date)}`
+                      : '-'}
+                  </span>
+                  <span class="text-brand-primary font-sans font-semibold">Detail →</span>
+                </div>
+              </a>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. BLOK ARSIP (Mengadopsi Format Tabel blok Warta desain 2025) -->
+  <section class="border-t border-border-subtle bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
+      <SectionHeading
+        eyebrow="Perpustakaan Rujukan Terbuka"
+        title="Arsip"
+        ctaLabel="Buka Semua Arsip"
+        ctaHref="/arsip"
+      />
+      <p class="text-sm text-ink-muted max-w-2xl -mt-3 mb-7">
+        Dokumen rujukan kebijakan dan ekosistem seni budaya dari dalam dan luar negeri yang berstatus <em>public domain</em> atau lisensi terbuka.
+      </p>
+
+      <div class="overflow-x-auto border border-border-subtle rounded-lg">
+        <table class="w-full text-left text-xs sm:text-sm border-collapse">
+          <thead class="bg-bg-subtle text-brand-primary border-b border-border-subtle text-xs">
+            <tr>
+              <th class="py-3.5 px-4 font-semibold">Judul Dokumen</th>
+              <th class="py-3.5 px-4 font-semibold">Penerbit / Sumber</th>
+              <th class="py-3.5 px-4 font-semibold">Tahun</th>
+              <th class="py-3.5 px-4 font-semibold">Kategori</th>
+              <th class="py-3.5 px-4 font-semibold text-right">Aksi</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border-subtle bg-white">
+            {arsipList.map((doc) => (
+              <tr class="hover:bg-bg-subtle/80 transition">
+                <td class="py-3.5 px-4 font-semibold text-ink-primary">{doc.data.title}</td>
+                <td class="py-3.5 px-4 text-ink-muted">{doc.data.publisher}</td>
+                <td class="py-3.5 px-4 font-mono text-ink-muted">{doc.data.year}</td>
+                <td class="py-3.5 px-4">
+                  <span class="inline-block px-2.5 py-0.5 rounded bg-surface-muted text-xs text-ink-primary">
+                    {doc.data.category}
+                  </span>
+                </td>
+                <td class="py-3.5 px-4 text-right whitespace-nowrap">
+                  <a
+                    href={doc.data.file_or_url}
+                    download={doc.data.action_type === 'download_pdf' ? '' : undefined}
+                    target={doc.data.action_type === 'download_pdf' ? undefined : '_blank'}
+                    rel={doc.data.action_type === 'download_pdf' ? undefined : 'noopener noreferrer'}
+                    class="text-xs font-semibold text-brand-primary hover:underline"
+                  >
+                    {doc.data.action_type === 'download_pdf' ? 'Unduh PDF ↓' : 'Buka Sumber ↗'}
+                  </a>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. AJAKAN DIALOG PENUTUP (Revisi Copy Dewasa & Reflektif dari blok Yuk Kolaborasi) -->
+  <section class="border-t border-border-subtle bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-12">
+      <div class="rounded-xl overflow-hidden border border-border-subtle grid grid-cols-1 lg:grid-cols-12">
+        <div class="lg:col-span-5 h-56 lg:h-auto bg-ink-primary">
+          <img
+            src="/images/design-2025/photo-1.jpg"
+            alt="Dialog dan riset lapangan Spektakel"
+            class="w-full h-full object-cover"
+            loading="lazy"
+          />
+        </div>
+        <div class="lg:col-span-7 bg-brand-primary text-white p-7 sm:p-10 md:p-12 flex flex-col justify-center">
+          <p class="text-xs font-semibold uppercase tracking-wider text-white/80 mb-2">
+            Mitra Berpikir & Pendampingan
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-bold leading-snug mb-3">
+            Sedang merancang arah program atau membenahi tata kelola inisiatif budaya?
+          </h2>
+          <p class="text-sm text-white/90 leading-relaxed mb-6 max-w-xl">
+            Spektakel terbuka untuk berdialog mengenai riset konteks lokal, arsitektur program, kerangka regenerasi, maupun pendampingan organisasi budaya.
+          </p>
+          <div class="flex flex-wrap items-center gap-3">
+            <a
+              href="mailto:kontak@spektakel.id"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-white text-ink-primary hover:bg-brand-tint text-xs font-bold transition"
+            >
+              <span>Hubungi Kami · kontak@spektakel.id</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a
+              href="/tentang-kami"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md border border-white/40 text-white hover:bg-white/10 text-xs font-semibold transition"
+            >
+              <span>Tentang Studio &amp; Ruang Lingkup</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sinkronisasi status aktif otomatis pada kartu Direktori Dukungan di browser -->
+  <script>
+    const today = new Date().toISOString().slice(0, 10);
+    document.querySelectorAll('.dukungan-status-badge').forEach((el) => {
+      const isRolling = el.getAttribute('data-rolling') === 'true';
+      const deadline = el.getAttribute('data-deadline');
+      if (isRolling) {
+        el.textContent = 'Aktif · Terbuka';
+        return;
+      }
+      if (!deadline) return;
+      if (today <= deadline) {
+        const diff = Math.ceil((new Date(deadline).getTime() - new Date(today).getTime()) / 86400000);
+        el.textContent = diff <= 30 ? `Aktif · ${diff} hari lagi` : 'Aktif';
+      } else {
+        el.textContent = 'Ditutup';
+        el.className = 'dukungan-status-badge px-2 py-0.5 rounded font-semibold bg-stone-100 text-stone-600';
+      }
+    });
+  </script>
+</BaseLayout>

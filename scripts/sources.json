@@ -1,0 +1,24 @@
+{
+  "description": "Daftar sumber terkurasi untuk ingestion semi-otomatis Direktori Kegiatan & Dukungan Spektakel (Human-in-the-Loop).",
+  "kegiatan_sources": [
+    {
+      "id": "kemendikbud-agenda",
+      "name": "Kalender Kebudayaan Kementerian Kebudayaan",
+      "type": "rss_or_html",
+      "url": "https://kebudayaan.kemdikbud.go.id/",
+      "default_category": "Festival",
+      "active": true
+    }
+  ],
+  "dukungan_sources": [
+    {
+      "id": "dana-indonesiana",
+      "name": "Dana Indonesiana — LPDP Kebudayaan",
+      "type": "official_portal",
+      "url": "https://danaindonesiana.kemdikbud.go.id/",
+      "default_support_type": "Hibah",
+      "default_scope": "Nasional",
+      "active": true
+    }
+  ]
+}

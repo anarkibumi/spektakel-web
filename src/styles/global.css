@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@import "@fontsource/plus-jakarta-sans/400.css";
+@import "@fontsource/plus-jakarta-sans/500.css";
+@import "@fontsource/plus-jakarta-sans/600.css";
+@import "@fontsource/plus-jakarta-sans/700.css";
+@import "@fontsource/plus-jakarta-sans/800.css";
+@import "@fontsource/lora/400.css";
+@import "@fontsource/lora/400-italic.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+
+@theme {
+  --color-brand-primary: #EB4F27;
+  --color-brand-hover: #C84520;
+  --color-brand-tint: #FBE6DC;
+  --color-bg-page: #FFFFFF;
+  --color-bg-subtle: #FAFAF9;
+  --color-surface-muted: #F2F2F1;
+  --color-border-subtle: #E5E4E2;
+  --color-ink-primary: #171614;
+  --color-ink-muted: #657790;
+
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Lora", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink-primary);
+    background-color: var(--color-bg-page);
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    line-height: 1.6;
+  }
+}
+
+/* Reading prose rhythm for long-form essays & track records */
+.prose-spektakel {
+  font-size: 1rem;
+  line-height: 1.78;
+  color: var(--color-ink-primary);
+}
+.prose-spektakel h2 {
+  font-size: 1.375rem;
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.01em;
+}
+.prose-spektakel p {
+  margin-bottom: 1.15rem;
+}
+.prose-spektakel blockquote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.075rem;
+  border-left: 3px solid var(--color-brand-primary);
+  padding: 0.35rem 0 0.35rem 1.25rem;
+  margin: 1.5rem 0;
+  color: var(--color-ink-muted);
+}

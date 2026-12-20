@@ -1,0 +1,228 @@
+---
+interface Props {
+  currentPath?: string;
+}
+
+const { currentPath = '/' } = Astro.props;
+
+const navLinks = [
+  { label: 'Jurnal Budaya', href: '/jurnal-budaya' },
+  { label: 'Gagasan', href: '/gagasan' },
+  { label: 'Publikasi', href: '/publikasi' },
+  { label: 'Arsip', href: '/arsip' },
+  { label: 'Direktori', href: '/direktori-kegiatan', matchPrefix: '/direktori' },
+  { label: 'Tentang Kami', href: '/tentang-kami', matchGroup: ['/tentang-kami', '/rekam-jejak'] },
+];
+
+function isActive(link: (typeof navLinks)[number]): boolean {
+  if (link.matchGroup) {
+    return link.matchGroup.some((prefix) => currentPath.startsWith(prefix));
+  }
+  if (link.matchPrefix) {
+    return currentPath.startsWith(link.matchPrefix);
+  }
+  return currentPath.startsWith(link.href);
+}
+---
+
+<header class="bg-brand-primary text-white border-b border-white/15 sticky top-0 z-40">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-10 h-16 flex items-center justify-between gap-4">
+    <!-- Logo Spektakel -->
+    <a href="/" class="flex items-center gap-2.5 font-extrabold tracking-tight text-xl shrink-0" aria-label="Spektakel Beranda">
+      <svg class="w-6 h-6 shrink-0" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+        <rect width="28" height="28" rx="4" fill="#FFFFFF" />
+        <path d="M7.5 7H20.5V21H7.5L12.5 14L7.5 7Z" fill="#EB4F27" />
+      </svg>
+      <span>spektakel</span>
+    </a>
+
+    <!-- Navigasi Utama Desktop -->
+    <nav class="hidden lg:flex items-center gap-7 text-sm font-medium" aria-label="Navigasi Utama">
+      {navLinks.map((link) => (
+        <a
+          href={link.href}
+          class:list={[
+            'transition-opacity hover:opacity-100 py-1',
+            isActive(link) ? 'opacity-100 underline underline-offset-4 font-semibold' : 'opacity-90',
+          ]}
+        >
+          {link.label}
+        </a>
+      ))}
+    </nav>
+
+    <!-- Kanan: Hanya Ikon Search (+ Toggle Menu Mobile) -->
+    <div class="flex items-center gap-2">
+      <button
+        id="search-trigger"
+        type="button"
+        class="inline-flex items-center gap-2 px-3 py-2 rounded-md bg-white/15 hover:bg-white/25 transition text-xs font-medium cursor-pointer"
+        aria-label="Buka pencarian"
+      >
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="7" />
+          <path stroke-linecap="round" d="M21 21l-4.35-4.35" />
+        </svg>
+        <span class="hidden sm:inline">Cari</span>
+      </button>
+
+      <button
+        id="mobile-menu-trigger"
+        type="button"
+        class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-md bg-white/15 hover:bg-white/25 transition cursor-pointer"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-menu-drawer" class="hidden lg:hidden border-t border-white/15 bg-brand-primary px-5 py-4">
+    <nav class="flex flex-col gap-3 text-sm font-medium" aria-label="Navigasi Mobile">
+      <a href="/jurnal-budaya" class="py-1.5 hover:underline">Jurnal Budaya</a>
+      <a href="/gagasan" class="py-1.5 hover:underline">Gagasan</a>
+      <a href="/publikasi" class="py-1.5 hover:underline">Publikasi</a>
+      <a href="/arsip" class="py-1.5 hover:underline">Arsip</a>
+      <div class="border-t border-white/15 pt-2 flex flex-col gap-2">
+        <span class="text-xs uppercase tracking-wider text-white/70">Direktori</span>
+        <a href="/direktori-kegiatan" class="py-1 pl-2 hover:underline">Direktori Kegiatan Budaya</a>
+        <a href="/direktori-dukungan" class="py-1 pl-2 hover:underline">Direktori Dukungan</a>
+      </div>
+      <div class="border-t border-white/15 pt-2 flex flex-col gap-2">
+        <span class="text-xs uppercase tracking-wider text-white/70">Studio</span>
+        <a href="/tentang-kami" class="py-1 pl-2 hover:underline">Tentang Kami</a>
+        <a href="/rekam-jejak" class="py-1 pl-2 hover:underline">Rekam Jejak</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- Search Modal Overlay (Client-side quick search placeholder until full index in Phase 4) -->
+<div
+  id="search-overlay"
+  class="hidden fixed inset-0 z-50 bg-ink-primary/60 backdrop-blur-xs flex items-start justify-center pt-20 px-4"
+  role="dialog"
+  aria-modal="true"
+  aria-label="Pencarian Spektakel"
+>
+  <div class="w-full max-w-xl bg-white rounded-xl border border-border-subtle shadow-xl overflow-hidden text-ink-primary">
+    <form action="/arsip" method="get" class="flex items-center border-b border-border-subtle px-4 py-3 gap-3">
+      <svg class="w-4 h-4 text-ink-muted shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="7" />
+        <path stroke-linecap="round" d="M21 21l-4.35-4.35" />
+      </svg>
+      <input
+        id="global-search-input"
+        name="q"
+        type="search"
+        placeholder="Cari jurnal, gagasan, publikasi, arsip, atau direktori..."
+        class="w-full text-sm focus:outline-none bg-transparent"
+      />
+      <button
+        id="search-close"
+        type="button"
+        class="text-xs px-2 py-1 rounded bg-surface-muted text-ink-muted hover:text-ink-primary cursor-pointer"
+      >
+        Tutup
+      </button>
+    </form>
+    <div id="search-results" class="p-4 max-h-80 overflow-y-auto text-xs text-ink-muted">
+      <div class="flex flex-wrap gap-2">
+        <span>Telusuri cepat:</span>
+        <a href="/jurnal-budaya" class="px-2 py-0.5 rounded bg-surface-muted text-ink-primary hover:bg-brand-tint">Jurnal Budaya</a>
+        <a href="/gagasan" class="px-2 py-0.5 rounded bg-surface-muted text-ink-primary hover:bg-brand-tint">Gagasan</a>
+        <a href="/publikasi" class="px-2 py-0.5 rounded bg-surface-muted text-ink-primary hover:bg-brand-tint">Publikasi PDF</a>
+        <a href="/direktori-kegiatan" class="px-2 py-0.5 rounded bg-surface-muted text-ink-primary hover:bg-brand-tint">Kegiatan Budaya</a>
+        <a href="/direktori-dukungan" class="px-2 py-0.5 rounded bg-surface-muted text-ink-primary hover:bg-brand-tint">Dukungan</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const menuBtn = document.getElementById('mobile-menu-trigger');
+  const menuDrawer = document.getElementById('mobile-menu-drawer');
+  menuBtn?.addEventListener('click', () => {
+    const isHidden = menuDrawer?.classList.toggle('hidden');
+    menuBtn.setAttribute('aria-expanded', String(!isHidden));
+  });
+
+  const searchTrigger = document.getElementById('search-trigger');
+  const searchOverlay = document.getElementById('search-overlay');
+  const searchClose = document.getElementById('search-close');
+  const searchInput = document.getElementById('global-search-input') as HTMLInputElement | null;
+  const searchResults = document.getElementById('search-results');
+
+  type SearchItem = { type: string; title: string; summary: string; url: string; meta: string };
+  let searchCache: SearchItem[] | null = null;
+  const defaultHints = searchResults?.innerHTML || '';
+
+  async function ensureIndex() {
+    if (searchCache) return searchCache;
+    try {
+      const res = await fetch('/search-index.json');
+      searchCache = await res.json();
+    } catch {
+      searchCache = [];
+    }
+    return searchCache || [];
+  }
+
+  function escapeHtml(s: string) {
+    return s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c] || c));
+  }
+
+  async function renderSearch() {
+    if (!searchInput || !searchResults) return;
+    const q = searchInput.value.trim().toLowerCase();
+    if (q.length < 2) {
+      searchResults.innerHTML = defaultHints;
+      return;
+    }
+    const items = await ensureIndex();
+    const hits = items
+      .filter((i) => `${i.title} ${i.summary} ${i.meta} ${i.type}`.toLowerCase().includes(q))
+      .slice(0, 8);
+
+    if (!hits.length) {
+      searchResults.innerHTML = '<p class="py-4 text-center text-ink-muted">Tidak ditemukan hasil untuk kata kunci tersebut.</p>';
+      return;
+    }
+
+    searchResults.innerHTML = hits
+      .map(
+        (h) => `
+        <a href="${escapeHtml(h.url)}" class="block p-2.5 rounded-lg hover:bg-bg-subtle border-b border-border-subtle last:border-b-0">
+          <div class="flex items-center justify-between gap-2 mb-0.5">
+            <span class="px-1.5 py-0.5 rounded bg-brand-tint text-brand-primary font-semibold text-[11px]">${escapeHtml(h.type)}</span>
+            <span class="text-[11px] text-ink-muted truncate">${escapeHtml(h.meta)}</span>
+          </div>
+          <div class="font-bold text-ink-primary text-xs sm:text-sm">${escapeHtml(h.title)}</div>
+        </a>`
+      )
+      .join('');
+  }
+
+  function openSearch() {
+    searchOverlay?.classList.remove('hidden');
+    ensureIndex();
+    setTimeout(() => searchInput?.focus(), 50);
+  }
+  function closeSearch() {
+    searchOverlay?.classList.add('hidden');
+  }
+
+  searchTrigger?.addEventListener('click', openSearch);
+  searchClose?.addEventListener('click', closeSearch);
+  searchInput?.addEventListener('input', renderSearch);
+  searchOverlay?.addEventListener('click', (e) => {
+    if (e.target === searchOverlay) closeSearch();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeSearch();
+  });
+</script>

@@ -1,0 +1,170 @@
+local_backend: true
+
+backend:
+  name: github
+  repo: spektakel-id/spektakel-web
+  branch: main
+
+locale: id
+
+media_folder: "public/images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "jurnal"
+    label: "Jurnal Budaya"
+    folder: "src/content/jurnal"
+    create: true
+    slug: "{{slug}}"
+    summary: "{{title}} ({{rubrik}} · {{status}})"
+    fields:
+      - { label: "Judul", name: "title", widget: "string" }
+      - { label: "Rubrik", name: "rubrik", widget: "select", options: ["sorotan", "ini-indonesia", "eksplorasi"] }
+      - { label: "Status", name: "status", widget: "select", options: ["draft", "published"], default: "draft" }
+      - { label: "Tanggal Terbit", name: "published_at", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { label: "Penulis", name: "authors", widget: "list", default: ["Redaksi"] }
+      - { label: "Fotografer", name: "photographers", widget: "list", required: false }
+      - { label: "Ringkasan / Lead", name: "lead", widget: "text" }
+      - { label: "Gambar Utama", name: "cover_image", widget: "image", default: "/images/design-2025/photo-6.jpg" }
+      - { label: "Kredit Foto", name: "cover_credit", widget: "string", required: false }
+      - { label: "Topik / Tags", name: "tags", widget: "list", required: false }
+      - { label: "Estimasi Waktu Baca (menit)", name: "reading_time", widget: "number", value_type: "int", default: 5 }
+      - { label: "Pilihan Beranda", name: "featured", widget: "boolean", default: false }
+      - { label: "Isi Artikel", name: "body", widget: "markdown" }
+
+  - name: "gagasan"
+    label: "Gagasan (Esai Kritis)"
+    folder: "src/content/gagasan"
+    create: true
+    slug: "{{slug}}"
+    summary: "{{title}} ({{status}})"
+    fields:
+      - { label: "Judul Esai", name: "title", widget: "string" }
+      - { label: "Status", name: "status", widget: "select", options: ["draft", "published"], default: "draft" }
+      - { label: "Tanggal Terbit", name: "published_at", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { label: "Penulis", name: "authors", widget: "list", default: ["Redaksi"] }
+      - { label: "Lead / Tesis Singkat", name: "lead", widget: "text" }
+      - { label: "Gambar Utama", name: "cover_image", widget: "image", default: "/images/design-2025/photo-7.jpg" }
+      - { label: "Topik / Tags", name: "tags", widget: "list", required: false }
+      - { label: "Estimasi Waktu Baca (menit)", name: "reading_time", widget: "number", value_type: "int", default: 6 }
+      - { label: "Pilihan Beranda", name: "featured", widget: "boolean", default: false }
+      - label: "Referensi / Rujukan"
+        name: "references"
+        widget: "list"
+        required: false
+        fields:
+          - { label: "Label Rujukan", name: "label", widget: "string" }
+          - { label: "URL (opsional)", name: "url", widget: "string", required: false }
+      - { label: "Isi Esai", name: "body", widget: "markdown" }
+
+  - name: "publikasi"
+    label: "Publikasi (PDF)"
+    folder: "src/content/publikasi"
+    extension: "json"
+    format: "json"
+    create: true
+    slug: "{{slug}}"
+    summary: "{{title}} ({{published_year}})"
+    fields:
+      - { label: "Judul Terbitan", name: "title", widget: "string" }
+      - { label: "Status", name: "status", widget: "select", options: ["draft", "published"], default: "draft" }
+      - { label: "Tahun Terbit", name: "published_year", widget: "number", value_type: "int", default: 2026 }
+      - { label: "Tanggal Rilis", name: "published_at", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { label: "Kategori", name: "category", widget: "select", options: ["E-Zine", "Riset Tematik", "Studi Tata Kelola", "Kerangka Kerja"] }
+      - { label: "Penyusun", name: "authors", widget: "list", default: ["Tim Riset Spektakel"] }
+      - { label: "Sinopsis", name: "synopsis", widget: "text" }
+      - { label: "Sampul (Rasio Potret 3:4)", name: "cover_image", widget: "image" }
+      - { label: "File PDF", name: "pdf_url", widget: "file", media_folder: "/public/files/publikasi", public_folder: "/files/publikasi" }
+      - { label: "Ukuran File (mis. 4,2 MB)", name: "file_size", widget: "string", default: "PDF" }
+      - { label: "Jumlah Halaman", name: "page_count", widget: "number", value_type: "int", required: false }
+      - { label: "Tampilkan di Beranda", name: "featured", widget: "boolean", default: false }
+
+  - name: "arsip"
+    label: "Arsip (Rujukan Publik)"
+    folder: "src/content/arsip"
+    extension: "json"
+    format: "json"
+    create: true
+    slug: "{{slug}}"
+    summary: "{{title}} ({{year}})"
+    fields:
+      - { label: "Judul Dokumen", name: "title", widget: "string" }
+      - { label: "Status", name: "status", widget: "select", options: ["draft", "published"], default: "published" }
+      - { label: "Penerbit / Sumber", name: "publisher", widget: "string" }
+      - { label: "Tahun", name: "year", widget: "number", value_type: "int" }
+      - { label: "Wilayah", name: "region", widget: "select", options: ["Indonesia", "Internasional"] }
+      - { label: "Kategori", name: "category", widget: "select", options: ["Kebijakan Kebudayaan", "Tata Kelola", "Riset Ekosistem", "Sejarah & Tradisi"] }
+      - { label: "Tags", name: "tags", widget: "list", required: false }
+      - { label: "Lisensi", name: "license_type", widget: "select", options: ["Public Domain", "Open License", "External Reference"] }
+      - { label: "Tipe Aksi", name: "action_type", widget: "select", options: ["download_pdf", "external_link"], default: "download_pdf" }
+      - { label: "File PDF (jika unggah langsung)", name: "file_or_url", widget: "file", media_folder: "/public/files/arsip", public_folder: "/files/arsip" }
+      - { label: "Ringkasan", name: "summary", widget: "text" }
+
+  - name: "kegiatan"
+    label: "Direktori Kegiatan Budaya"
+    folder: "src/content/kegiatan"
+    extension: "json"
+    format: "json"
+    create: true
+    slug: "{{slug}}"
+    summary: "{{title}} [{{status}}] ({{start_date}})"
+    fields:
+      - { label: "Nama Kegiatan", name: "title", widget: "string" }
+      - { label: "Status Kurasi", name: "status", widget: "select", options: ["draft", "published", "archived"], default: "draft" }
+      - { label: "Jenis Kegiatan", name: "category", widget: "select", options: ["Festival", "Pameran", "Pertunjukan", "Lokakarya", "Ritual & Tradisi", "Diskusi & Forum"] }
+      - { label: "Tanggal Mulai (YYYY-MM-DD)", name: "start_date", widget: "string" }
+      - { label: "Tanggal Selesai (YYYY-MM-DD)", name: "end_date", widget: "string" }
+      - { label: "Jam (opsional)", name: "time_display", widget: "string", required: false }
+      - { label: "Kota / Kabupaten", name: "city", widget: "string" }
+      - { label: "Provinsi", name: "province", widget: "string" }
+      - { label: "Lokasi / Venue", name: "venue", widget: "string", required: false }
+      - { label: "Penyelenggara", name: "organizer", widget: "string" }
+      - { label: "Tiket", name: "ticket_type", widget: "select", options: ["Gratis", "Berbayar", "Pendaftaran"], default: "Gratis" }
+      - { label: "Deskripsi", name: "description", widget: "text" }
+      - { label: "Poster / Foto", name: "cover_image", widget: "image", default: "/images/design-2025/photo-6.jpg" }
+      - { label: "Tautan Sumber Asli (Wajib)", name: "source_url", widget: "string" }
+      - { label: "Terakhir Diverifikasi (YYYY-MM-DD)", name: "last_verified_at", widget: "string" }
+
+  - name: "dukungan"
+    label: "Direktori Dukungan"
+    folder: "src/content/dukungan"
+    extension: "json"
+    format: "json"
+    create: true
+    slug: "{{slug}}"
+    summary: "{{title}} [{{status}}] (Tenggat: {{deadline_date}})"
+    fields:
+      - { label: "Nama Program Dukungan", name: "title", widget: "string" }
+      - { label: "Status Kurasi", name: "status", widget: "select", options: ["draft", "published", "archived"], default: "draft" }
+      - { label: "Jenis Dukungan", name: "support_type", widget: "select", options: ["Hibah", "Residensi", "Kompetisi", "Lokakarya", "Beasiswa"] }
+      - { label: "Wilayah / Cakupan", name: "scope", widget: "select", options: ["Nasional", "Internasional", "Regional"] }
+      - { label: "Lembaga Penyelenggara", name: "provider", widget: "string" }
+      - { label: "Tanggal Tenggat (YYYY-MM-DD, kosongkan jika rolling)", name: "deadline_date", widget: "string", required: false }
+      - { label: "Terbuka Sepanjang Tahun (Rolling)", name: "is_rolling", widget: "boolean", default: false }
+      - { label: "Ringkasan", name: "summary", widget: "text" }
+      - { label: "Catatan Kelayakan", name: "eligibility_notes", widget: "text", required: false }
+      - { label: "Tautan Pengumuman Resmi (Wajib)", name: "source_url", widget: "string" }
+      - { label: "Terakhir Diverifikasi (YYYY-MM-DD)", name: "last_verified_at", widget: "string" }
+
+  - name: "rekam-jejak"
+    label: "Rekam Jejak & Proyek"
+    folder: "src/content/rekam-jejak"
+    create: true
+    slug: "{{slug}}"
+    summary: "{{title}} ({{year_range}})"
+    fields:
+      - { label: "Judul Proyek", name: "title", widget: "string" }
+      - { label: "Status", name: "status", widget: "select", options: ["draft", "published"], default: "published" }
+      - { label: "Rentang Tahun", name: "year_range", widget: "string" }
+      - { label: "Tahun Urut (Angka)", name: "sort_year", widget: "number", value_type: "int" }
+      - { label: "Mitra", name: "partner", widget: "string" }
+      - { label: "Lokasi", name: "location", widget: "string", required: false }
+      - { label: "Lingkup Peran", name: "role_scope", widget: "select", multiple: true, options: ["Riset Konteks", "Arsitektur Program", "Tata Kelola", "Pendampingan"] }
+      - { label: "Tampilkan di Tentang Kami", name: "featured", widget: "boolean", default: false }
+      - { label: "Foto Proyek", name: "cover_image", widget: "image" }
+      - { label: "Keterangan Foto", name: "cover_caption", widget: "string", required: false }
+      - { label: "1. Konteks & Tantangan", name: "context_challenge", widget: "text" }
+      - { label: "2. Pendekatan Tata Kelola & Riset", name: "governance_approach", widget: "text" }
+      - { label: "3. Dampak & Pembelajaran", name: "impact_learnings", widget: "text" }
+      - { label: "Poin Hasil Utama", name: "key_outcomes", widget: "list", required: false }
+      - { label: "Catatan Tambahan", name: "body", widget: "markdown", required: false }

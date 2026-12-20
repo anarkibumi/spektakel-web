@@ -1,0 +1,186 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { formatRentangTanggalID } from '../../utils/format';
+
+const events = (await getCollection('kegiatan', ({ data }) => data.status === 'published'))
+  .sort((a, b) => a.data.start_date.localeCompare(b.data.start_date));
+
+const years = Array.from(new Set(events.map((e) => e.data.start_date.slice(0, 4)))).sort().reverse();
+const categories = Array.from(new Set(events.map((e) => e.data.category))).sort();
+const provinces = Array.from(new Set(events.map((e) => e.data.province))).sort();
+
+const months = [
+  { val: '01', label: 'Januari' },
+  { val: '02', label: 'Februari' },
+  { val: '03', label: 'Maret' },
+  { val: '04', label: 'April' },
+  { val: '05', label: 'Mei' },
+  { val: '06', label: 'Juni' },
+  { val: '07', label: 'Juli' },
+  { val: '08', label: 'Agustus' },
+  { val: '09', label: 'September' },
+  { val: '10', label: 'Oktober' },
+  { val: '11', label: 'November' },
+  { val: '12', label: 'Desember' },
+];
+---
+
+<BaseLayout
+  title="Direktori Kegiatan Budaya — Spektakel"
+  description="Kalender kegiatan seni dan budaya sepanjang tahun di Indonesia, dilengkapi filter tahun, bulan, jenis kegiatan, dan lokasi."
+  currentPath="/direktori-kegiatan"
+>
+  <section class="border-b border-border-subtle bg-bg-subtle">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-14">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-brand-primary mb-2">
+            Kalender Ekosistem Nusantara
+          </p>
+          <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink-primary mb-3">
+            Direktori Kegiatan Budaya
+          </h1>
+          <p class="text-sm md:text-base text-ink-muted max-w-2xl leading-relaxed">
+            Daftar kegiatan seni dan budaya sepanjang tahun di Indonesia—dikelola melalui kurasi semi-otomatis dengan verifikasi tanggal dan tautan sumber asli penyelenggara.
+          </p>
+        </div>
+        <a
+          href="/direktori-dukungan"
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-brand-primary text-brand-primary hover:bg-brand-primary hover:text-white text-xs font-semibold transition shrink-0"
+        >
+          <span>Buka Direktori Dukungan</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-12">
+      <!-- 4 Filter Wajib: Tahun, Bulan, Jenis Kegiatan, Lokasi -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 pb-6 mb-8 border-b border-border-subtle">
+        <div>
+          <label for="filter-year" class="block text-[11px] font-semibold uppercase tracking-wider text-ink-muted mb-1">Tahun</label>
+          <select id="filter-year" class="w-full px-3 py-2 rounded-md border border-border-subtle bg-surface-muted text-xs focus:outline-none focus:border-brand-primary">
+            <option value="semua">Semua Tahun</option>
+            {years.map((y) => <option value={y}>{y}</option>)}
+          </select>
+        </div>
+
+        <div>
+          <label for="filter-month" class="block text-[11px] font-semibold uppercase tracking-wider text-ink-muted mb-1">Bulan</label>
+          <select id="filter-month" class="w-full px-3 py-2 rounded-md border border-border-subtle bg-surface-muted text-xs focus:outline-none focus:border-brand-primary">
+            <option value="semua">Semua Bulan</option>
+            {months.map((m) => <option value={m.val}>{m.label}</option>)}
+          </select>
+        </div>
+
+        <div>
+          <label for="filter-category" class="block text-[11px] font-semibold uppercase tracking-wider text-ink-muted mb-1">Jenis Kegiatan</label>
+          <select id="filter-category" class="w-full px-3 py-2 rounded-md border border-border-subtle bg-surface-muted text-xs focus:outline-none focus:border-brand-primary">
+            <option value="semua">Semua Jenis</option>
+            {categories.map((c) => <option value={c}>{c}</option>)}
+          </select>
+        </div>
+
+        <div>
+          <label for="filter-location" class="block text-[11px] font-semibold uppercase tracking-wider text-ink-muted mb-1">Lokasi (Provinsi)</label>
+          <select id="filter-location" class="w-full px-3 py-2 rounded-md border border-border-subtle bg-surface-muted text-xs focus:outline-none focus:border-brand-primary">
+            <option value="semua">Semua Lokasi</option>
+            {provinces.map((p) => <option value={p}>{p}</option>)}
+          </select>
+        </div>
+      </div>
+
+      <!-- Grid Kartu Kegiatan 3 Kolom -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+        {events.map((ev) => (
+          <article
+            class="kegiatan-card rounded-xl border border-border-subtle bg-white p-4 flex flex-col justify-between hover:border-brand-primary transition"
+            data-year={ev.data.start_date.slice(0, 4)}
+            data-month={ev.data.start_date.slice(5, 7)}
+            data-category={ev.data.category}
+            data-province={ev.data.province}
+          >
+            <div>
+              <a href={`/direktori-kegiatan/${ev.id}`} class="block aspect-[4/3] rounded-lg overflow-hidden border border-border-subtle mb-3.5 bg-surface-muted">
+                <img src={ev.data.cover_image} alt={ev.data.title} class="w-full h-full object-cover" loading="lazy" />
+              </a>
+
+              <div class="flex items-center justify-between gap-2 text-xs mb-2">
+                <span class="px-2.5 py-0.5 rounded bg-brand-tint text-brand-primary font-semibold">
+                  {ev.data.category}
+                </span>
+                <span class="px-2 py-0.5 rounded bg-surface-muted text-ink-muted">
+                  {ev.data.ticket_type}
+                </span>
+              </div>
+
+              <h2 class="text-base font-bold text-ink-primary leading-snug mb-1.5">
+                <a href={`/direktori-kegiatan/${ev.id}`} class="hover:text-brand-primary transition">{ev.data.title}</a>
+              </h2>
+
+              <div class="space-y-1 text-xs text-ink-muted mb-3">
+                <p class="font-mono text-ink-primary">
+                  {formatRentangTanggalID(ev.data.start_date, ev.data.end_date)}
+                  {ev.data.time_display ? ` · ${ev.data.time_display}` : ''}
+                </p>
+                <p>{ev.data.city}, {ev.data.province}</p>
+                <p>Penyelenggara: <strong class="font-medium text-ink-primary">{ev.data.organizer}</strong></p>
+              </div>
+            </div>
+
+            <div class="pt-3 border-t border-border-subtle flex items-center justify-between text-xs">
+              <a href={`/direktori-kegiatan/${ev.id}`} class="font-semibold text-ink-primary hover:text-brand-primary">
+                Detail Kegiatan →
+              </a>
+              <a
+                href={ev.data.source_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-semibold text-brand-primary hover:underline"
+              >
+                Sumber Asli ↗
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <p id="kegiatan-empty" class="hidden py-12 text-center text-sm text-ink-muted">
+        Tidak ada kegiatan budaya yang cocok dengan kombinasi filter tersebut.
+      </p>
+    </div>
+  </section>
+
+  <script>
+    const fy = document.getElementById('filter-year') as HTMLSelectElement | null;
+    const fm = document.getElementById('filter-month') as HTMLSelectElement | null;
+    const fc = document.getElementById('filter-category') as HTMLSelectElement | null;
+    const fl = document.getElementById('filter-location') as HTMLSelectElement | null;
+    const cards = document.querySelectorAll('.kegiatan-card');
+    const empty = document.getElementById('kegiatan-empty');
+
+    function applyFilters() {
+      const y = fy?.value || 'semua';
+      const m = fm?.value || 'semua';
+      const c = fc?.value || 'semua';
+      const l = fl?.value || 'semua';
+      let vis = 0;
+
+      cards.forEach((card) => {
+        const ok =
+          (y === 'semua' || card.getAttribute('data-year') === y) &&
+          (m === 'semua' || card.getAttribute('data-month') === m) &&
+          (c === 'semua' || card.getAttribute('data-category') === c) &&
+          (l === 'semua' || card.getAttribute('data-province') === l);
+        card.classList.toggle('hidden', !ok);
+        if (ok) vis += 1;
+      });
+      empty?.classList.toggle('hidden', vis > 0);
+    }
+
+    [fy, fm, fc, fl].forEach((el) => el?.addEventListener('change', applyFilters));
+  </script>
+</BaseLayout>

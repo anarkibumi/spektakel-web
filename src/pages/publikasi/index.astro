@@ -1,0 +1,115 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const pubs = (await getCollection('publikasi', ({ data }) => data.status === 'published'))
+  .sort((a, b) => b.data.published_at.getTime() - a.data.published_at.getTime());
+
+const categories = Array.from(new Set(pubs.map((p) => p.data.category)));
+---
+
+<BaseLayout
+  title="Publikasi — Spektakel"
+  description="Katalog dokumen publikasi orisinal Spektakel dalam format PDF, seperti e-zine Tukak Lambung, riset tematik, dan studi kasus tata kelola."
+  currentPath="/publikasi"
+>
+  <section class="border-b border-border-subtle bg-bg-subtle">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-14">
+      <p class="text-xs font-semibold uppercase tracking-wider text-brand-primary mb-2">
+        Terbitan Orisinal Spektakel
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink-primary mb-3">
+        Publikasi
+      </h1>
+      <p class="text-sm md:text-base text-ink-muted max-w-2xl leading-relaxed">
+        Dokumen-dokumen publikasi terbitan Spektakel dalam format PDF—mulai dari e-zine <em>Tukak Lambung</em>, laporan riset tematik, hingga studi kasus tata kelola ekosistem seni budaya.
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-12">
+      <!-- Filter Kategori -->
+      <div class="flex flex-wrap gap-2 pb-6 mb-8 border-b border-border-subtle">
+        <button type="button" data-pub-cat="semua" class="pub-cat-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-brand-primary text-white cursor-pointer">
+          Semua Terbitan
+        </button>
+        {categories.map((cat) => (
+          <button type="button" data-pub-cat={cat} class="pub-cat-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-surface-muted border border-border-subtle text-ink-primary hover:border-brand-primary cursor-pointer">
+            {cat}
+          </button>
+        ))}
+      </div>
+
+      <!-- Portrait Cover Grid (mengadopsi proporsi kartu vertikal desain 2025) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        {pubs.map((pub) => (
+          <article
+            class="pub-card rounded-xl border border-border-subtle bg-white p-5 flex flex-col justify-between hover:border-brand-primary transition"
+            data-cat={pub.data.category}
+          >
+            <div>
+              <a href={`/publikasi/${pub.id}`} class="block aspect-[3/4] rounded-lg overflow-hidden border border-border-subtle mb-4 bg-brand-tint">
+                <img
+                  src={pub.data.cover_image}
+                  alt={`Sampul ${pub.data.title}`}
+                  class="w-full h-full object-cover hover:scale-[1.02] transition-transform duration-300"
+                  loading="lazy"
+                />
+              </a>
+              <div class="flex items-center justify-between text-xs mb-2">
+                <span class="px-2.5 py-0.5 rounded bg-brand-tint text-brand-primary font-semibold">
+                  {pub.data.category}
+                </span>
+                <span class="font-mono text-ink-muted">
+                  {pub.data.published_year} · {pub.data.file_size}
+                </span>
+              </div>
+              <h2 class="text-lg font-bold text-ink-primary leading-snug mb-2">
+                <a href={`/publikasi/${pub.id}`} class="hover:text-brand-primary transition">{pub.data.title}</a>
+              </h2>
+              <p class="text-xs text-ink-muted leading-relaxed mb-4">
+                {pub.data.synopsis}
+              </p>
+            </div>
+
+            <div class="flex items-center gap-2 pt-3 border-t border-border-subtle">
+              <a
+                href={`/publikasi/${pub.id}`}
+                class="flex-1 text-center py-2 px-3 rounded-md bg-brand-primary hover:bg-brand-hover text-white text-xs font-semibold transition"
+              >
+                Baca / Pratinjau PDF
+              </a>
+              <a
+                href={pub.data.pdf_url}
+                download
+                class="py-2 px-3 rounded-md border border-border-subtle hover:border-brand-primary text-xs font-semibold text-ink-primary transition"
+              >
+                Unduh
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const btns = document.querySelectorAll('.pub-cat-btn');
+    const cards = document.querySelectorAll('.pub-card');
+    btns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const chosen = btn.getAttribute('data-pub-cat') || 'semua';
+        btns.forEach((b) => {
+          const act = b.getAttribute('data-pub-cat') === chosen;
+          b.className = act
+            ? 'pub-cat-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-brand-primary text-white cursor-pointer'
+            : 'pub-cat-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-surface-muted border border-border-subtle text-ink-primary hover:border-brand-primary cursor-pointer';
+        });
+        cards.forEach((c) => {
+          c.classList.toggle('hidden', chosen !== 'semua' && c.getAttribute('data-cat') !== chosen);
+        });
+      });
+    });
+  </script>
+</BaseLayout>

@@ -1,0 +1,94 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const projects = (await getCollection('rekam-jejak', ({ data }) => data.status === 'published'))
+  .sort((a, b) => b.data.sort_year - a.data.sort_year);
+---
+
+<BaseLayout
+  title="Rekam Jejak — Spektakel"
+  description="Daftar proyek riset, arsitektur program, dan pendampingan tata kelola yang dikerjakan Spektakel sejak 2017."
+  currentPath="/rekam-jejak"
+>
+  <section class="border-b border-border-subtle bg-bg-subtle">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-14">
+      <div class="flex items-center gap-2 text-xs text-ink-muted mb-3">
+        <a href="/tentang-kami" class="hover:text-brand-primary">Tentang Kami</a>
+        <span>/</span>
+        <span class="text-ink-primary font-medium">Rekam Jejak</span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink-primary mb-3">
+        Rekam Jejak &amp; Studi Kasus
+      </h1>
+      <p class="text-sm md:text-base text-ink-muted max-w-2xl leading-relaxed">
+        Dokumentasi kerja pendampingan dan riset Spektakel bersama komunitas, pegiat seni, lembaga publik, dan mitra lintas sektor—disusun untuk memetakan tantangan, pendekatan tata kelola, serta pembelajaran jangka panjangnya.
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
+      <div class="space-y-8">
+        {projects.map((pr) => (
+          <article class="rounded-xl border border-border-subtle bg-white overflow-hidden grid grid-cols-1 lg:grid-cols-12 hover:border-brand-primary/60 transition">
+            <a href={`/rekam-jejak/${pr.id}`} class="lg:col-span-4 aspect-[16/10] lg:aspect-auto bg-surface-muted overflow-hidden block">
+              <img
+                src={pr.data.cover_image}
+                alt={pr.data.title}
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </a>
+            <div class="lg:col-span-8 p-6 md:p-8 flex flex-col justify-between">
+              <div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                  <div class="flex flex-wrap gap-1.5">
+                    {pr.data.role_scope.map((role) => (
+                      <span class="px-2.5 py-0.5 rounded bg-brand-tint text-brand-primary text-xs font-semibold">
+                        {role}
+                      </span>
+                    ))}
+                  </div>
+                  <span class="text-xs font-mono text-ink-muted">{pr.data.year_range}</span>
+                </div>
+
+                <h2 class="text-xl md:text-2xl font-bold text-ink-primary mb-1">
+                  <a href={`/rekam-jejak/${pr.id}`} class="hover:text-brand-primary transition">{pr.data.title}</a>
+                </h2>
+                <p class="text-xs text-ink-muted mb-5">
+                  Mitra: <strong class="font-medium text-ink-primary">{pr.data.partner}</strong>
+                  {pr.data.location ? ` · ${pr.data.location}` : ''}
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs leading-relaxed">
+                  <div class="p-3.5 rounded-lg bg-bg-subtle border border-border-subtle">
+                    <div class="font-bold text-ink-primary mb-1">1. Konteks &amp; Tantangan</div>
+                    <p class="text-ink-muted line-clamp-4">{pr.data.context_challenge}</p>
+                  </div>
+                  <div class="p-3.5 rounded-lg bg-bg-subtle border border-border-subtle">
+                    <div class="font-bold text-ink-primary mb-1">2. Pendekatan Tata Kelola</div>
+                    <p class="text-ink-muted line-clamp-4">{pr.data.governance_approach}</p>
+                  </div>
+                  <div class="p-3.5 rounded-lg bg-bg-subtle border border-border-subtle">
+                    <div class="font-bold text-ink-primary mb-1">3. Dampak &amp; Pembelajaran</div>
+                    <p class="text-ink-muted line-clamp-4">{pr.data.impact_learnings}</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-5 pt-4 border-t border-border-subtle flex items-center justify-between">
+                <span class="text-xs text-ink-muted">
+                  {pr.data.key_outcomes[0] ?? ''}
+                </span>
+                <a href={`/rekam-jejak/${pr.id}`} class="text-xs font-semibold text-brand-primary hover:underline shrink-0 ml-4">
+                  Baca Catatan Lengkap →
+                </a>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

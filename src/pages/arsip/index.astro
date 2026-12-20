@@ -1,0 +1,164 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const arsipAll = (await getCollection('arsip', ({ data }) => data.status === 'published'))
+  .sort((a, b) => b.data.year - a.data.year);
+
+const categories = Array.from(new Set(arsipAll.map((d) => d.data.category))).sort();
+---
+
+<BaseLayout
+  title="Arsip — Spektakel"
+  description="Perpustakaan rujukan terbuka berisi dokumen kebijakan dan riset seni budaya Indonesia maupun internasional berstatus public domain."
+  currentPath="/arsip"
+>
+  <section class="border-b border-border-subtle bg-bg-subtle">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-14">
+      <p class="text-xs font-semibold uppercase tracking-wider text-brand-primary mb-2">
+        Perpustakaan Rujukan Terbuka
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink-primary mb-3">
+        Arsip
+      </h1>
+      <p class="text-sm md:text-base text-ink-muted max-w-2xl leading-relaxed">
+        Kumpulan dokumen rujukan kebijakan, tata kelola, dan penelitian seni budaya dari Indonesia maupun internasional (bukan terbitan Spektakel) yang berstatus <em>public domain</em> atau lisensi terbuka.
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-12">
+      <!-- Bar Pencarian & Filter Kategori / Wilayah -->
+      <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 mb-7">
+        <div class="sm:col-span-6">
+          <label for="arsip-search" class="sr-only">Cari dokumen arsip</label>
+          <input
+            id="arsip-search"
+            type="search"
+            placeholder="Cari judul dokumen, penerbit, atau topik..."
+            class="w-full px-3.5 py-2.5 rounded-md border border-border-subtle bg-white text-xs sm:text-sm focus:outline-none focus:border-brand-primary"
+          />
+        </div>
+        <div class="sm:col-span-3">
+          <label for="arsip-category" class="sr-only">Filter kategori</label>
+          <select
+            id="arsip-category"
+            class="w-full px-3.5 py-2.5 rounded-md border border-border-subtle bg-surface-muted text-xs sm:text-sm focus:outline-none focus:border-brand-primary"
+          >
+            <option value="semua">Semua Kategori</option>
+            {categories.map((cat) => (
+              <option value={cat}>{cat}</option>
+            ))}
+          </select>
+        </div>
+        <div class="sm:col-span-3">
+          <label for="arsip-region" class="sr-only">Filter wilayah</label>
+          <select
+            id="arsip-region"
+            class="w-full px-3.5 py-2.5 rounded-md border border-border-subtle bg-surface-muted text-xs sm:text-sm focus:outline-none focus:border-brand-primary"
+          >
+            <option value="semua">Semua Wilayah</option>
+            <option value="Indonesia">Indonesia</option>
+            <option value="Internasional">Internasional</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Tabel Format Warta (Desain 2025) -->
+      <div class="overflow-x-auto border border-border-subtle rounded-lg">
+        <table class="w-full text-left text-xs sm:text-sm border-collapse">
+          <thead class="bg-bg-subtle text-brand-primary border-b border-border-subtle text-xs">
+            <tr>
+              <th class="py-3.5 px-4 font-semibold">Judul Dokumen</th>
+              <th class="py-3.5 px-4 font-semibold">Penerbit / Sumber</th>
+              <th class="py-3.5 px-4 font-semibold">Tahun</th>
+              <th class="py-3.5 px-4 font-semibold">Kategori / Tags</th>
+              <th class="py-3.5 px-4 font-semibold text-right">Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="arsip-tbody" class="divide-y divide-border-subtle bg-white">
+            {arsipAll.map((doc) => (
+              <tr
+                class="arsip-row hover:bg-bg-subtle/80 transition align-top"
+                data-search={`${doc.data.title} ${doc.data.publisher} ${doc.data.tags.join(' ')} ${doc.data.summary}`.toLowerCase()}
+                data-category={doc.data.category}
+                data-region={doc.data.region}
+              >
+                <td class="py-4 px-4">
+                  <div class="font-semibold text-ink-primary mb-1">{doc.data.title}</div>
+                  <p class="text-xs text-ink-muted leading-relaxed max-w-xl">{doc.data.summary}</p>
+                </td>
+                <td class="py-4 px-4 text-ink-muted whitespace-nowrap">
+                  <div>{doc.data.publisher}</div>
+                  <div class="text-[11px] text-ink-muted/80 mt-0.5">{doc.data.region} · {doc.data.license_type}</div>
+                </td>
+                <td class="py-4 px-4 font-mono text-ink-muted whitespace-nowrap">{doc.data.year}</td>
+                <td class="py-4 px-4">
+                  <span class="inline-block px-2.5 py-0.5 rounded bg-surface-muted text-xs font-medium text-ink-primary mb-1.5">
+                    {doc.data.category}
+                  </span>
+                  <div class="flex flex-wrap gap-1">
+                    {doc.data.tags.map((tag) => (
+                      <span class="text-[11px] text-ink-muted">#{tag}</span>
+                    ))}
+                  </div>
+                </td>
+                <td class="py-4 px-4 text-right whitespace-nowrap">
+                  <a
+                    href={doc.data.file_or_url}
+                    download={doc.data.action_type === 'download_pdf' ? '' : undefined}
+                    target={doc.data.action_type === 'download_pdf' ? undefined : '_blank'}
+                    rel={doc.data.action_type === 'download_pdf' ? undefined : 'noopener noreferrer'}
+                    class="inline-flex items-center gap-1 px-3 py-1.5 rounded-md border border-border-subtle hover:border-brand-primary text-xs font-semibold text-brand-primary transition"
+                  >
+                    <span>{doc.data.action_type === 'download_pdf' ? 'Unduh PDF' : 'Buka Sumber'}</span>
+                    <span aria-hidden="true">{doc.data.action_type === 'download_pdf' ? '↓' : '↗'}</span>
+                  </a>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p id="arsip-empty" class="hidden py-10 text-center text-sm text-ink-muted">
+        Tidak ada dokumen arsip yang cocok dengan kata kunci atau filter tersebut.
+      </p>
+    </div>
+  </section>
+
+  <script>
+    const searchInput = document.getElementById('arsip-search') as HTMLInputElement | null;
+    const catSelect = document.getElementById('arsip-category') as HTMLSelectElement | null;
+    const regSelect = document.getElementById('arsip-region') as HTMLSelectElement | null;
+    const rows = document.querySelectorAll('.arsip-row');
+    const emptyMsg = document.getElementById('arsip-empty');
+
+    const initialQ = new URLSearchParams(window.location.search).get('q');
+    if (initialQ && searchInput) searchInput.value = initialQ;
+
+    function filterArsip() {
+      const q = (searchInput?.value || '').trim().toLowerCase();
+      const cat = catSelect?.value || 'semua';
+      const reg = regSelect?.value || 'semua';
+      let count = 0;
+
+      rows.forEach((row) => {
+        const txt = row.getAttribute('data-search') || '';
+        const rCat = row.getAttribute('data-category') || '';
+        const rReg = row.getAttribute('data-region') || '';
+        const ok = (!q || txt.includes(q)) && (cat === 'semua' || rCat === cat) && (reg === 'semua' || rReg === reg);
+        row.classList.toggle('hidden', !ok);
+        if (ok) count += 1;
+      });
+
+      emptyMsg?.classList.toggle('hidden', count > 0);
+    }
+
+    searchInput?.addEventListener('input', filterArsip);
+    catSelect?.addEventListener('change', filterArsip);
+    regSelect?.addEventListener('change', filterArsip);
+    filterArsip();
+  </script>
+</BaseLayout>

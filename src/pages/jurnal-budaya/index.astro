@@ -1,0 +1,176 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { formatTanggalID, RUBRIK_LABELS } from '../../utils/format';
+
+const allJurnal = (await getCollection('jurnal', ({ data }) => data.status === 'published'))
+  .sort((a, b) => b.data.published_at.getTime() - a.data.published_at.getTime());
+
+const rubriks = [
+  { key: 'semua', label: 'Semua', desc: 'Seluruh tulisan observasional dan humaniora dari berbagai penjuru Indonesia.' },
+  { key: 'sorotan', label: 'Sorotan', desc: 'Profil kurator dan tokoh, jejak situs seni yang memudar, hingga kuliner autentik—informatif dan semi-kritis.' },
+  { key: 'ini-indonesia', label: 'Ini Indonesia!', desc: 'Human-interest dan potret warga serta komunitas akar rumput dengan profesi atau laku hidup unik.' },
+  { key: 'eksplorasi', label: 'Eksplorasi', desc: 'Travelogue naratif panjang sudut pandang orang pertama yang puitis, reflektif, dan tidak terburu-buru.' },
+];
+
+const allTags = Array.from(new Set(allJurnal.flatMap((a) => a.data.tags))).sort();
+---
+
+<BaseLayout
+  title="Jurnal Budaya — Spektakel"
+  description="Artikel seni dan budaya Indonesia dari kontributor dengan sentuhan personal dan observasional."
+  currentPath="/jurnal-budaya"
+>
+  <section class="border-b border-border-subtle bg-bg-subtle">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-14">
+      <p class="text-xs font-semibold uppercase tracking-wider text-brand-primary mb-2">
+        Tulisan Lapangan &amp; Humaniora
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink-primary mb-3">
+        Jurnal Budaya
+      </h1>
+      <p id="rubrik-description" class="text-sm md:text-base text-ink-muted max-w-2xl leading-relaxed">
+        {rubriks[0].desc}
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-8 md:py-12">
+      <!-- Filter Rubrikasi (Tab) & Tag -->
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 pb-6 mb-8 border-b border-border-subtle">
+        <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filter Rubrik Jurnal Budaya">
+          {rubriks.map((r, idx) => (
+            <button
+              type="button"
+              role="tab"
+              data-rubrik-tab={r.key}
+              data-rubrik-desc={r.desc}
+              aria-selected={idx === 0 ? 'true' : 'false'}
+              class:list={[
+                'rubrik-tab px-4 py-2 rounded-md text-xs font-semibold transition cursor-pointer',
+                idx === 0
+                  ? 'bg-brand-primary text-white'
+                  : 'bg-surface-muted text-ink-primary border border-border-subtle hover:border-brand-primary',
+              ]}
+            >
+              {r.label}
+            </button>
+          ))}
+        </div>
+
+        <div class="flex items-center gap-2">
+          <label for="jurnal-tag-filter" class="text-xs text-ink-muted shrink-0">Topik:</label>
+          <select
+            id="jurnal-tag-filter"
+            class="px-3 py-2 rounded-md border border-border-subtle bg-surface-muted text-xs text-ink-primary focus:outline-none focus:border-brand-primary"
+          >
+            <option value="semua">Semua Topik</option>
+            {allTags.map((tag) => (
+              <option value={tag}>{tag}</option>
+            ))}
+          </select>
+        </div>
+      </div>
+
+      <!-- Grid Artikel 3 Kolom -->
+      <div id="jurnal-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+        {allJurnal.map((art) => (
+          <article
+            class="jurnal-card group flex flex-col"
+            data-rubrik={art.data.rubrik}
+            data-tags={art.data.tags.join('|')}
+          >
+            <a href={`/jurnal-budaya/${art.id}`} class="block aspect-[16/10] rounded-lg overflow-hidden border border-border-subtle mb-3.5 bg-surface-muted">
+              <img
+                src={art.data.cover_image}
+                alt={art.data.title}
+                class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                loading="lazy"
+              />
+            </a>
+            <div class="flex items-center justify-between gap-2 text-xs mb-2">
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-0.5 rounded bg-brand-tint text-brand-primary font-semibold">
+                  {RUBRIK_LABELS[art.data.rubrik]}
+                </span>
+                {art.data.tags.slice(0, 2).map((t) => (
+                  <span class="px-2 py-0.5 rounded bg-surface-muted text-ink-muted">{t}</span>
+                ))}
+              </div>
+              <span class="font-mono text-ink-muted shrink-0">{art.data.reading_time} mnt</span>
+            </div>
+            <h2 class="text-base font-bold leading-snug text-ink-primary group-hover:text-brand-primary transition mb-1.5">
+              <a href={`/jurnal-budaya/${art.id}`}>{art.data.title}</a>
+            </h2>
+            <p class="text-xs text-ink-muted leading-relaxed line-clamp-3 mb-3 flex-1">
+              {art.data.lead}
+            </p>
+            <div class="text-xs text-ink-muted flex items-center justify-between pt-2.5 border-t border-border-subtle">
+              <span>Oleh <strong class="font-medium text-ink-primary">{art.data.authors[0]}</strong></span>
+              <time datetime={art.data.published_at.toISOString()}>{formatTanggalID(art.data.published_at)}</time>
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <p id="jurnal-empty" class="hidden py-12 text-center text-sm text-ink-muted">
+        Belum ada artikel yang cocok dengan filter rubrik dan topik tersebut.
+      </p>
+    </div>
+  </section>
+
+  <script>
+    const tabs = document.querySelectorAll('.rubrik-tab');
+    const tagSelect = document.getElementById('jurnal-tag-filter') as HTMLSelectElement | null;
+    const cards = document.querySelectorAll('.jurnal-card');
+    const descEl = document.getElementById('rubrik-description');
+    const emptyEl = document.getElementById('jurnal-empty');
+
+    let activeRubrik = new URLSearchParams(window.location.search).get('rubrik') || 'semua';
+
+    function applyFilter() {
+      const activeTag = tagSelect?.value || 'semua';
+      let visibleCount = 0;
+
+      cards.forEach((card) => {
+        const cardRubrik = card.getAttribute('data-rubrik') || '';
+        const cardTags = (card.getAttribute('data-tags') || '').split('|');
+        const matchRubrik = activeRubrik === 'semua' || cardRubrik === activeRubrik;
+        const matchTag = activeTag === 'semua' || cardTags.includes(activeTag);
+
+        if (matchRubrik && matchTag) {
+          card.classList.remove('hidden');
+          visibleCount += 1;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      emptyEl?.classList.toggle('hidden', visibleCount > 0);
+
+      tabs.forEach((tab) => {
+        const key = tab.getAttribute('data-rubrik-tab');
+        const isActive = key === activeRubrik;
+        tab.setAttribute('aria-selected', String(isActive));
+        if (isActive) {
+          tab.className = 'rubrik-tab px-4 py-2 rounded-md text-xs font-semibold transition cursor-pointer bg-brand-primary text-white';
+          const desc = tab.getAttribute('data-rubrik-desc');
+          if (desc && descEl) descEl.textContent = desc;
+        } else {
+          tab.className = 'rubrik-tab px-4 py-2 rounded-md text-xs font-semibold transition cursor-pointer bg-surface-muted text-ink-primary border border-border-subtle hover:border-brand-primary';
+        }
+      });
+    }
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        activeRubrik = tab.getAttribute('data-rubrik-tab') || 'semua';
+        applyFilter();
+      });
+    });
+
+    tagSelect?.addEventListener('change', applyFilter);
+    applyFilter();
+  </script>
+</BaseLayout>

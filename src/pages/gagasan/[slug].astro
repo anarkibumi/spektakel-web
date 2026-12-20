@@ -1,0 +1,104 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { formatTanggalID } from '../../utils/format';
+
+export async function getStaticPaths() {
+  const items = (await getCollection('gagasan', ({ data }) => data.status === 'published'))
+    .sort((a, b) => b.data.published_at.getTime() - a.data.published_at.getTime());
+
+  return items.map((entry) => ({
+    params: { slug: entry.id },
+    props: {
+      entry,
+      related: items.filter((i) => i.id !== entry.id).slice(0, 2),
+    },
+  }));
+}
+
+const { entry, related } = Astro.props;
+const { Content } = await render(entry);
+---
+
+<BaseLayout
+  title={`${entry.data.title} — Gagasan Spektakel`}
+  description={entry.data.lead}
+  currentPath={`/gagasan/${entry.id}`}
+>
+  <article class="bg-bg-page">
+    <!-- Reading-focused narrow column -->
+    <div class="max-w-[740px] mx-auto px-5 md:px-6 py-10 md:py-16">
+      <nav class="flex items-center gap-2 text-xs text-ink-muted mb-6" aria-label="Breadcrumb">
+        <a href="/gagasan" class="text-brand-primary font-semibold hover:underline">← Semua Gagasan</a>
+      </nav>
+
+      <header class="mb-8">
+        <div class="flex flex-wrap items-center gap-2 text-xs mb-4">
+          {entry.data.tags.map((tag) => (
+            <span class="px-2.5 py-1 rounded bg-brand-tint text-brand-primary font-semibold">{tag}</span>
+          ))}
+          <span class="font-mono text-ink-muted ml-auto">{entry.data.reading_time} menit baca</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink-primary leading-[1.15] mb-4">
+          {entry.data.title}
+        </h1>
+
+        <p class="text-base sm:text-lg text-ink-muted leading-relaxed mb-6 font-serif italic">
+          {entry.data.lead}
+        </p>
+
+        <div class="flex items-center justify-between text-xs text-ink-muted py-3 border-y border-border-subtle">
+          <span>Penulis: <strong class="text-ink-primary">{entry.data.authors.join(', ')}</strong></span>
+          <time datetime={entry.data.published_at.toISOString()}>{formatTanggalID(entry.data.published_at)}</time>
+        </div>
+      </header>
+
+      <figure class="mb-10">
+        <div class="aspect-[16/9] rounded-xl overflow-hidden border border-border-subtle bg-surface-muted">
+          <img src={entry.data.cover_image} alt={entry.data.title} class="w-full h-full object-cover" />
+        </div>
+      </figure>
+
+      <div class="prose-spektakel mb-10">
+        <Content />
+      </div>
+
+      {entry.data.references.length > 0 && (
+        <aside class="p-5 rounded-xl bg-bg-subtle border border-border-subtle mb-12">
+          <h2 class="text-xs font-bold uppercase tracking-wider text-brand-primary mb-2.5">
+            Referensi &amp; Rujukan Kebijakan
+          </h2>
+          <ul class="space-y-1.5 text-xs text-ink-muted">
+            {entry.data.references.map((ref) => (
+              <li>
+                {ref.url ? (
+                  <a href={ref.url} target="_blank" rel="noopener noreferrer" class="underline hover:text-brand-primary">
+                    {ref.label} ↗
+                  </a>
+                ) : (
+                  <span>• {ref.label}</span>
+                )}
+              </li>
+            ))}
+          </ul>
+        </aside>
+      )}
+
+      {related.length > 0 && (
+        <section class="pt-8 border-t border-border-subtle">
+          <h2 class="text-base font-bold text-ink-primary mb-4">Esai Terkait Lainnya</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {related.map((rel) => (
+              <a href={`/gagasan/${rel.id}`} class="group p-4 rounded-xl border border-border-subtle hover:border-brand-primary transition bg-bg-subtle">
+                <span class="text-[11px] font-mono text-ink-muted block mb-1">{rel.data.reading_time} menit baca</span>
+                <h3 class="text-sm font-bold text-ink-primary group-hover:text-brand-primary transition mb-1">{rel.data.title}</h3>
+                <p class="text-xs text-ink-muted line-clamp-2">{rel.data.lead}</p>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+    </div>
+  </article>
+</BaseLayout>

@@ -1,0 +1,68 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer class="bg-bg-subtle border-t border-border-subtle text-ink-primary">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-10">
+      <!-- Identitas Studio -->
+      <div class="md:col-span-5">
+        <a href="/" class="inline-flex items-center gap-2 font-extrabold text-xl text-brand-primary mb-3">
+          <svg class="w-5 h-5" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect width="28" height="28" rx="4" fill="#EB4F27" />
+            <path d="M7.5 7H20.5V21H7.5L12.5 14L7.5 7Z" fill="#FFFFFF" />
+          </svg>
+          <span>spektakel</span>
+        </a>
+        <p class="text-sm text-ink-muted leading-relaxed max-w-sm">
+          Studio riset dan tata kelola yang mendampingi komunitas, inisiatif budaya, dan lembaga di Indonesia sejak 2017.
+        </p>
+        <div class="mt-4 space-y-1 text-xs text-ink-muted">
+          <p class="font-medium text-ink-primary">
+            <a href="mailto:kontak@spektakel.id" class="hover:text-brand-primary transition">kontak@spektakel.id</a>
+          </p>
+          <p>Jakarta, Indonesia</p>
+        </div>
+      </div>
+
+      <!-- Menu Footer Seragam Desktop & Mobile -->
+      <div class="md:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-8 text-sm">
+        <div>
+          <h3 class="font-semibold text-xs uppercase tracking-wider text-ink-primary mb-3">Pengetahuan</h3>
+          <ul class="space-y-2.5 text-xs text-ink-muted">
+            <li><a href="/jurnal-budaya" class="hover:text-brand-primary transition">Jurnal Budaya</a></li>
+            <li><a href="/gagasan" class="hover:text-brand-primary transition">Gagasan</a></li>
+            <li><a href="/publikasi" class="hover:text-brand-primary transition">Publikasi</a></li>
+            <li><a href="/arsip" class="hover:text-brand-primary transition">Arsip</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-semibold text-xs uppercase tracking-wider text-ink-primary mb-3">Direktori</h3>
+          <ul class="space-y-2.5 text-xs text-ink-muted">
+            <li><a href="/direktori-kegiatan" class="hover:text-brand-primary transition">Direktori Kegiatan Budaya</a></li>
+            <li><a href="/direktori-dukungan" class="hover:text-brand-primary transition">Direktori Dukungan</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-semibold text-xs uppercase tracking-wider text-ink-primary mb-3">Studio</h3>
+          <ul class="space-y-2.5 text-xs text-ink-muted">
+            <li><a href="/tentang-kami" class="hover:text-brand-primary transition">Tentang Kami</a></li>
+            <li><a href="/rekam-jejak" class="hover:text-brand-primary transition">Rekam Jejak</a></li>
+            <li><a href="mailto:kontak@spektakel.id" class="hover:text-brand-primary transition">Hubungi Kami</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-10 pt-6 border-t border-border-subtle flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-xs text-ink-muted">
+      <p>© {year} Spektakel. Hak cipta dilindungi.</p>
+      <div class="flex items-center gap-5">
+        <a href="https://www.instagram.com/spektakel.id" target="_blank" rel="noopener noreferrer" class="hover:text-brand-primary transition">Instagram</a>
+        <a href="https://www.youtube.com/spektakelid" target="_blank" rel="noopener noreferrer" class="hover:text-brand-primary transition">YouTube</a>
+        <a href="https://www.facebook.com/spektakel.id" target="_blank" rel="noopener noreferrer" class="hover:text-brand-primary transition">Facebook</a>
+      </div>
+    </div>
+  </div>
+</footer>

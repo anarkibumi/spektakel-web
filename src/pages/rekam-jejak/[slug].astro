@@ -1,0 +1,104 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+export async function getStaticPaths() {
+  const items = await getCollection('rekam-jejak', ({ data }) => data.status === 'published');
+  return items.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+
+<BaseLayout
+  title={`${entry.data.title} — Rekam Jejak Spektakel`}
+  description={entry.data.context_challenge}
+  currentPath={`/rekam-jejak/${entry.id}`}
+>
+  <article class="bg-bg-page">
+    <div class="max-w-[960px] mx-auto px-5 md:px-10 py-10 md:py-14">
+      <div class="flex items-center gap-2 text-xs text-ink-muted mb-5">
+        <a href="/tentang-kami" class="hover:text-brand-primary">Tentang Kami</a>
+        <span>/</span>
+        <a href="/rekam-jejak" class="hover:text-brand-primary">Rekam Jejak</a>
+        <span>/</span>
+        <span class="text-ink-primary truncate">{entry.data.title}</span>
+      </div>
+
+      <div class="flex flex-wrap gap-2 mb-3">
+        {entry.data.role_scope.map((role) => (
+          <span class="px-2.5 py-1 rounded bg-brand-tint text-brand-primary text-xs font-semibold">{role}</span>
+        ))}
+        <span class="px-2.5 py-1 rounded bg-surface-muted text-ink-muted font-mono text-xs">{entry.data.year_range}</span>
+      </div>
+
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink-primary mb-2">
+        {entry.data.title}
+      </h1>
+      <p class="text-sm text-ink-muted mb-8">
+        Mitra: <strong class="text-ink-primary font-semibold">{entry.data.partner}</strong>
+        {entry.data.location ? ` · ${entry.data.location}` : ''}
+      </p>
+
+      <figure class="mb-10">
+        <div class="aspect-[16/9] rounded-xl overflow-hidden border border-border-subtle bg-surface-muted">
+          <img src={entry.data.cover_image} alt={entry.data.title} class="w-full h-full object-cover" />
+        </div>
+        {entry.data.cover_caption && (
+          <figcaption class="mt-2 text-xs text-ink-muted italic">{entry.data.cover_caption}</figcaption>
+        )}
+      </figure>
+
+      <!-- Tiga Pilar Narasi Wajib -->
+      <div class="space-y-6 mb-10">
+        <section class="p-6 rounded-xl border border-border-subtle bg-bg-subtle">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-brand-primary mb-2">
+            1. Konteks &amp; Tantangan
+          </h2>
+          <p class="text-sm md:text-base leading-relaxed text-ink-primary">{entry.data.context_challenge}</p>
+        </section>
+
+        <section class="p-6 rounded-xl border border-border-subtle bg-bg-subtle">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-brand-primary mb-2">
+            2. Pendekatan Tata Kelola &amp; Riset
+          </h2>
+          <p class="text-sm md:text-base leading-relaxed text-ink-primary">{entry.data.governance_approach}</p>
+        </section>
+
+        <section class="p-6 rounded-xl border border-border-subtle bg-brand-tint/45">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-brand-primary mb-2">
+            3. Dampak &amp; Pembelajaran
+          </h2>
+          <p class="text-sm md:text-base leading-relaxed text-ink-primary mb-4">{entry.data.impact_learnings}</p>
+          {entry.data.key_outcomes.length > 0 && (
+            <ul class="space-y-1.5 text-sm text-ink-primary border-t border-brand-primary/15 pt-3">
+              {entry.data.key_outcomes.map((out) => (
+                <li class="flex gap-2">
+                  <span class="text-brand-primary font-bold">✓</span>
+                  <span>{out}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+      </div>
+
+      <div class="prose-spektakel mb-12">
+        <Content />
+      </div>
+
+      <div class="pt-6 border-t border-border-subtle flex items-center justify-between">
+        <a href="/rekam-jejak" class="text-xs font-semibold text-ink-primary hover:text-brand-primary">
+          ← Kembali ke Semua Rekam Jejak
+        </a>
+        <a href="mailto:kontak@spektakel.id" class="text-xs font-semibold text-brand-primary hover:underline">
+          Diskusikan Pendampingan Serupa →
+        </a>
+      </div>
+    </div>
+  </article>
+</BaseLayout>
