@@ -1,0 +1,385 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+import yaml from 'js-yaml';
+
+const execFileAsync = promisify(execFile);
+
+const COLLECTIONS = {
+  jurnal: { ext: 'md', label: 'Jurnal Budaya' },
+  gagasan: { ext: 'md', label: 'Gagasan' },
+  publikasi: { ext: 'json', label: 'Publikasi' },
+  arsip: { ext: 'json', label: 'Arsip' },
+  kegiatan: { ext: 'json', label: 'Direktori Kegiatan' },
+  dukungan: { ext: 'json', label: 'Direktori Dukungan' },
+  'rekam-jejak': { ext: 'md', label: 'Rekam Jejak' },
+};
+
+function slugify(text) {
+  return String(text || '')
+    .toLowerCase()
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 85) || 'item';
+}
+
+function parseMarkdownFile(raw) {
+  const m = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
+  if (!m) {
+    return { data: {}, body: raw };
+  }
+  const data = yaml.load(m[1]) || {};
+  if (data.published_at instanceof Date) {
+    data.published_at = data.published_at.toISOString().slice(0, 10);
+  }
+  return { data, body: m[2].trimStart() };
+}
+
+function serializeMarkdownFile(data, body) {
+  const cleanData = { ...data };
+  const dumped = yaml.dump(cleanData, { lineWidth: -1, noRefs: true });
+  return `---\n${dumped}---\n\n${(body || '').trim()}\n`;
+}
+
+function readJsonBody(req) {
+  return new Promise((resolve, reject) => {
+    const chunks = [];
+    let size = 0;
+    req.on('data', (c) => {
+      size += c.length;
+      if (size > 40 * 1024 * 1024) {
+        reject(new Error('Payload terlalu besar (maks 40MB)'));
+        return;
+      }
+      chunks.push(c);
+    });
+    req.on('end', () => {
+      try {
+        const str = Buffer.concat(chunks).toString('utf-8');
+        resolve(str ? JSON.parse(str) : {});
+      } catch (e) {
+        reject(e);
+      }
+    });
+    req.on('error', reject);
+  });
+}
+
+function sendJson(res, status, payload) {
+  res.statusCode = status;
+  res.setHeader('Content-Type', 'application/json; charset=utf-8');
+  res.end(JSON.stringify(payload));
+}
+
+function validateItem(col, data) {
+  if (!data.title || !String(data.title).trim()) {
+    return 'Judul wajib diisi.';
+  }
+  if (col === 'kegiatan') {
+    if (!data.start_date || !data.end_date) return 'Tanggal mulai dan selesai wajib diisi.';
+    if (data.end_date < data.start_date) {
+      return `Tanggal selesai (${data.end_date}) tidak boleh lebih awal dari tanggal mulai (${data.start_date}).`;
+    }
+    if (!data.source_url || !/^https?:\/\//.test(data.source_url)) {
+      return 'Tautan sumber asli (https://...) wajib diisi.';
+    }
+  }
+  if (col === 'dukungan') {
+    if (!data.is_rolling && !data.deadline_date) {
+      return 'Tanggal tenggat wajib diisi kecuali program berstatus Sepanjang Tahun (Rolling).';
+    }
+    if (!data.source_url || !/^https?:\/\//.test(data.source_url)) {
+      return 'Tautan pengumuman resmi (https://...) wajib diisi.';
+    }
+  }
+  return null;
+}
+
+function listCollection(root, col) {
+  const cfg = COLLECTIONS[col];
+  if (!cfg) return [];
+  const dir = path.join(root, 'src', 'content', col);
+  if (!fs.existsSync(dir)) return [];
+
+  const files = fs.readdirSync(dir).filter((f) => f.endsWith('.' + cfg.ext));
+  return files.map((file) => {
+    const slug = file.replace(new RegExp(`\\.${cfg.ext}$`), '');
+    const raw = fs.readFileSync(path.join(dir, file), 'utf-8');
+    if (cfg.ext === 'json') {
+      const data = JSON.parse(raw);
+      return { slug, collection: col, ...data };
+    }
+    const { data, body } = parseMarkdownFile(raw);
+    return { slug, collection: col, ...data, body_preview: body.slice(0, 140) };
+  });
+}
+
+export default function spektakelStudioPlugin() {
+  return {
+    name: 'spektakel-studio-local-api',
+    configureServer(server) {
+      const root = server.config.root;
+      const nodeBin = path.dirname(process.execPath);
+      const envWithNode = { ...process.env, PATH: `${nodeBin}:${process.env.PATH || ''}` };
+
+      server.middlewares.use('/api/studio', async (req, res, next) => {
+        try {
+          const reqUrl = new URL(req.url || '/', 'http://localhost');
+          const pathname = reqUrl.pathname;
+
+          // 1. Summary Dashboard + Smart Reminders + Git Status
+          if (req.method === 'GET' && pathname === '/summary') {
+            const counts = {};
+            const drafts = [];
+            for (const col of Object.keys(COLLECTIONS)) {
+              const items = listCollection(root, col);
+              counts[col] = {
+                total: items.length,
+                published: items.filter((i) => i.status === 'published').length,
+                draft: items.filter((i) => i.status === 'draft').length,
+              };
+              items
+                .filter((i) => i.status === 'draft')
+                .forEach((d) => drafts.push({ collection: col, label: COLLECTIONS[col].label, slug: d.slug, title: d.title }));
+            }
+
+            // Dukungan reminders (< 21 days or closed)
+            const today = new Date().toISOString().slice(0, 10);
+            const dukunganItems = listCollection(root, 'dukungan').filter((i) => i.status === 'published');
+            const reminders = dukunganItems.map((d) => {
+              if (d.is_rolling) return { slug: d.slug, title: d.title, state: 'rolling', daysLeft: null, deadline: null };
+              if (!d.deadline_date) return { slug: d.slug, title: d.title, state: 'unknown', daysLeft: null, deadline: null };
+              const diff = Math.ceil((new Date(d.deadline_date).getTime() - new Date(today).getTime()) / 86400000);
+              return {
+                slug: d.slug,
+                title: d.title,
+                deadline: d.deadline_date,
+                daysLeft: diff,
+                state: diff < 0 ? 'closed' : diff <= 21 ? 'urgent' : 'active',
+              };
+            });
+
+            // Inbox files check
+            const inboxBase = path.resolve(root, '../../..', 'KOTAK MASUK KONTEN');
+            const inboxCounts = {};
+            if (fs.existsSync(inboxBase)) {
+              for (const sub of fs.readdirSync(inboxBase)) {
+                const sp = path.join(inboxBase, sub);
+                if (fs.statSync(sp).isDirectory()) {
+                  inboxCounts[sub] = fs.readdirSync(sp).filter((f) => !f.startsWith('.')).length;
+                }
+              }
+            }
+
+            // Git dirty status
+            let gitDirtyCount = 0;
+            let gitAhead = 0;
+            try {
+              const { stdout: st } = await execFileAsync('git', ['-C', root, 'status', '--short']);
+              gitDirtyCount = st.trim() ? st.trim().split('\n').length : 0;
+              const { stdout: ah } = await execFileAsync('git', ['-C', root, 'rev-list', '--count', 'origin/main..HEAD']);
+              gitAhead = Number(ah.trim()) || 0;
+            } catch {
+              // ignore if git not ready
+            }
+
+            return sendJson(res, 200, { counts, drafts, reminders, inboxCounts, git: { dirty: gitDirtyCount, ahead: gitAhead } });
+          }
+
+          // 2. List Collection Items
+          const listMatch = pathname.match(/^\/items\/([a-z-]+)$/);
+          if (req.method === 'GET' && listMatch) {
+            const col = listMatch[1];
+            if (!COLLECTIONS[col]) return sendJson(res, 404, { error: 'Koleksi tidak dikenal' });
+            const items = listCollection(root, col);
+            return sendJson(res, 200, { items });
+          }
+
+          // 3. Get Single Item
+          const itemMatch = pathname.match(/^\/item\/([a-z-]+)\/([^/]+)$/);
+          if (req.method === 'GET' && itemMatch) {
+            const [, col, slug] = itemMatch;
+            const cfg = COLLECTIONS[col];
+            if (!cfg) return sendJson(res, 404, { error: 'Koleksi tidak dikenal' });
+            const safeSlug = path.basename(slug);
+            const fpath = path.join(root, 'src', 'content', col, `${safeSlug}.${cfg.ext}`);
+            if (!fs.existsSync(fpath)) return sendJson(res, 404, { error: 'Item tidak ditemukan' });
+            const raw = fs.readFileSync(fpath, 'utf-8');
+            if (cfg.ext === 'json') {
+              return sendJson(res, 200, { slug: safeSlug, collection: col, data: JSON.parse(raw) });
+            }
+            const parsed = parseMarkdownFile(raw);
+            return sendJson(res, 200, { slug: safeSlug, collection: col, data: parsed.data, body: parsed.body });
+          }
+
+          // 4. Create or Update Item
+          const saveMatch = pathname.match(/^\/item\/([a-z-]+)$/);
+          if (req.method === 'POST' && saveMatch) {
+            const col = saveMatch[1];
+            const cfg = COLLECTIONS[col];
+            if (!cfg) return sendJson(res, 404, { error: 'Koleksi tidak dikenal' });
+            const payload = await readJsonBody(req);
+            const data = payload.data || {};
+            const err = validateItem(col, data);
+            if (err) return sendJson(res, 400, { error: err });
+
+            const slug = path.basename(payload.slug ? slugify(payload.slug) : slugify(data.title));
+            const dir = path.join(root, 'src', 'content', col);
+            fs.mkdirSync(dir, { recursive: true });
+            const targetPath = path.join(dir, `${slug}.${cfg.ext}`);
+
+            if (payload.originalSlug && payload.originalSlug !== slug) {
+              const oldPath = path.join(dir, `${path.basename(payload.originalSlug)}.${cfg.ext}`);
+              if (fs.existsSync(oldPath)) fs.unlinkSync(oldPath);
+            }
+
+            if (cfg.ext === 'json') {
+              fs.writeFileSync(targetPath, JSON.stringify(data, null, 2) + '\n', 'utf-8');
+            } else {
+              const words = (payload.body || '').trim().split(/\s+/).filter(Boolean).length;
+              if (!data.reading_time && (col === 'jurnal' || col === 'gagasan')) {
+                data.reading_time = Math.max(1, Math.round(words / 200));
+              }
+              fs.writeFileSync(targetPath, serializeMarkdownFile(data, payload.body || ''), 'utf-8');
+            }
+            return sendJson(res, 200, { ok: true, slug });
+          }
+
+          // 5. Quick Approve Draft -> Published
+          if (req.method === 'POST' && pathname === '/approve') {
+            const { collection: col, slug } = await readJsonBody(req);
+            const cfg = COLLECTIONS[col];
+            if (!cfg) return sendJson(res, 404, { error: 'Koleksi tidak dikenal' });
+            const fpath = path.join(root, 'src', 'content', col, `${path.basename(slug)}.${cfg.ext}`);
+            if (!fs.existsSync(fpath)) return sendJson(res, 404, { error: 'Item tidak ditemukan' });
+            const raw = fs.readFileSync(fpath, 'utf-8');
+            if (cfg.ext === 'json') {
+              const d = JSON.parse(raw);
+              const err = validateItem(col, d);
+              if (err) return sendJson(res, 400, { error: err });
+              d.status = 'published';
+              if ('last_verified_at' in d) d.last_verified_at = new Date().toISOString().slice(0, 10);
+              fs.writeFileSync(fpath, JSON.stringify(d, null, 2) + '\n', 'utf-8');
+            } else {
+              const parsed = parseMarkdownFile(raw);
+              parsed.data.status = 'published';
+              fs.writeFileSync(fpath, serializeMarkdownFile(parsed.data, parsed.body), 'utf-8');
+            }
+            return sendJson(res, 200, { ok: true });
+          }
+
+          // 6. Delete Item
+          if (req.method === 'DELETE' && itemMatch) {
+            const [, col, slug] = itemMatch;
+            const cfg = COLLECTIONS[col];
+            if (!cfg) return sendJson(res, 404, { error: 'Koleksi tidak dikenal' });
+            const fpath = path.join(root, 'src', 'content', col, `${path.basename(slug)}.${cfg.ext}`);
+            if (fs.existsSync(fpath)) fs.unlinkSync(fpath);
+            return sendJson(res, 200, { ok: true });
+          }
+
+          // 7. Upload Image (auto-optimized via macOS sips)
+          if (req.method === 'POST' && pathname === '/upload-image') {
+            const { filename, base64 } = await readJsonBody(req);
+            const ext = (path.extname(filename || '.jpg') || '.jpg').toLowerCase();
+            const safeExt = ['.jpg', '.jpeg', '.png', '.webp'].includes(ext) ? ext : '.jpg';
+            const cleanName = `${slugify(path.basename(filename || 'foto', ext))}-${Date.now().toString().slice(-4)}${safeExt}`;
+            const upDir = path.join(root, 'public', 'images', 'uploads');
+            fs.mkdirSync(upDir, { recursive: true });
+            const outPath = path.join(upDir, cleanName);
+            fs.writeFileSync(outPath, Buffer.from(base64, 'base64'));
+            try {
+              await execFileAsync('sips', ['-Z', '1400', outPath]);
+            } catch {
+              // keep original if sips fails
+            }
+            return sendJson(res, 200, { ok: true, path: `/images/uploads/${cleanName}` });
+          }
+
+          // 8. Smart PDF Analyzer (extracts pages, size, first-page cover image, clean filename)
+          if (req.method === 'POST' && pathname === '/analyze-pdf') {
+            const { filename, base64, kind } = await readJsonBody(req);
+            const targetKind = kind === 'publikasi' ? 'publikasi' : 'arsip';
+            const cleanSlug = slugify(path.basename(filename || 'dokumen', '.pdf'));
+            const pdfDir = path.join(root, 'public', 'files', targetKind);
+            fs.mkdirSync(pdfDir, { recursive: true });
+            const pdfName = `${cleanSlug}.pdf`;
+            const pdfPath = path.join(pdfDir, pdfName);
+            const buf = Buffer.from(base64, 'base64');
+            fs.writeFileSync(pdfPath, buf);
+
+            const sizeMb = Number((buf.length / (1024 * 1024)).toFixed(2));
+            let coverPath = '';
+            if (targetKind === 'publikasi') {
+              const covDir = path.join(root, 'public', 'images', 'publikasi');
+              fs.mkdirSync(covDir, { recursive: true });
+              const covOut = path.join(covDir, `${cleanSlug}.jpg`);
+              try {
+                await execFileAsync('sips', ['-s', 'format', 'jpeg', '-Z', '900', pdfPath, '--out', covOut]);
+                coverPath = `/images/publikasi/${cleanSlug}.jpg`;
+              } catch {
+                coverPath = '/images/design-2025/photo-6.jpg';
+              }
+            }
+
+            let pages = null;
+            let title = path.basename(filename || 'Dokumen', '.pdf').replace(/[_-]+/g, ' ').trim();
+            let year = new Date().getFullYear();
+            try {
+              const { stdout } = await execFileAsync('python3', [
+                '-c',
+                `import json, sys; from pypdf import PdfReader; r=PdfReader(sys.argv[1], strict=False); m=dict(r.metadata or {}); print(json.dumps({"pages": len(r.pages), "title": str(m.get("/Title") or "")}))`,
+                pdfPath,
+              ]);
+              const parsed = JSON.parse(stdout);
+              pages = parsed.pages || null;
+              if (parsed.title && parsed.title.length > 4 && !parsed.title.toLowerCase().includes('untitled')) {
+                title = parsed.title.trim();
+              }
+            } catch {
+              // ignore pypdf optional error
+            }
+
+            return sendJson(res, 200, {
+              ok: true,
+              slug: cleanSlug,
+              title,
+              year,
+              sizeMb,
+              fileSizeLabel: `${sizeMb.toFixed(2)} MB`,
+              pages,
+              pdfUrl: `/files/${targetKind}/${pdfName}`,
+              coverImage: coverPath,
+            });
+          }
+
+          // 9. Verify Build + Commit + Push to GitHub ("Tayangkan Perubahan")
+          if (req.method === 'POST' && pathname === '/publish') {
+            const { message } = await readJsonBody(req);
+            const commitMsg = (message || 'Pembaruan konten melalui Spektakel Studio').trim();
+
+            await execFileAsync('npm', ['run', 'build'], { cwd: root, env: envWithNode });
+            const { stdout: st } = await execFileAsync('git', ['-C', root, 'status', '--short']);
+            if (st.trim()) {
+              await execFileAsync('git', ['-C', root, 'add', '-A']);
+              await execFileAsync('git', ['-C', root, 'commit', '-m', commitMsg]);
+            }
+            const { stdout: pushOut, stderr: pushErr } = await execFileAsync('git', ['-C', root, 'push', 'origin', 'main']);
+            return sendJson(res, 200, {
+              ok: true,
+              message: 'Build lulus (0 error) dan perubahan berhasil dikirim ke GitHub!',
+              detail: (pushOut + '\n' + pushErr).trim(),
+            });
+          }
+
+          return next();
+        } catch (err) {
+          return sendJson(res, 500, { error: err?.message || String(err) });
+        }
+      });
+    },
+  };
+}

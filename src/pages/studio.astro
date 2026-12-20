@@ -1,0 +1,880 @@
+---
+import '../styles/global.css';
+---
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Spektakel Studio — Dashboard Redaksi &amp; Tata Kelola</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body class="bg-[#FAFAF9] text-[#171614] antialiased m-0 min-h-screen">
+    <div id="studio-app" class="min-h-screen flex flex-col lg:flex-row">
+      <!-- Sidebar Navigasi -->
+      <aside class="w-full lg:w-64 bg-white border-b lg:border-b-0 lg:border-r border-[#E5E4E2] shrink-0 flex flex-col justify-between">
+        <div>
+          <!-- Brand Header -->
+          <div class="px-5 py-4 border-b border-[#E5E4E2] flex items-center justify-between">
+            <a href="/studio" class="flex items-center gap-2.5 font-extrabold text-lg tracking-tight text-[#EB4F27]">
+              <svg class="w-6 h-6 shrink-0" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <rect width="28" height="28" rx="4" fill="#EB4F27" />
+                <path d="M7.5 7H20.5V21H7.5L12.5 14L7.5 7Z" fill="#FFFFFF" />
+              </svg>
+              <span>spektakel <span class="text-xs font-semibold text-[#657790] ml-0.5">Studio</span></span>
+            </a>
+            <button id="mobile-nav-toggle" type="button" class="lg:hidden px-2.5 py-1 rounded border border-[#E5E4E2] text-xs font-semibold">
+              Menu
+            </button>
+          </div>
+
+          <!-- Menu Utama -->
+          <nav id="studio-nav" class="hidden lg:block p-3 space-y-1 text-xs font-medium" aria-label="Menu Studio">
+            <button data-view="dashboard" class="nav-btn w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-left transition cursor-pointer bg-[#FBE6DC] text-[#EB4F27] font-bold">
+              <span>Ringkasan Studio</span>
+            </button>
+
+            <div class="pt-3 pb-1 px-3 text-[10px] font-bold uppercase tracking-wider text-[#657790]">
+              Editorial &amp; Pengetahuan
+            </div>
+            <button data-view="jurnal" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
+              <span>Jurnal Budaya</span>
+              <span data-badge="jurnal" class="font-mono text-[11px] text-[#657790]">-</span>
+            </button>
+            <button data-view="gagasan" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
+              <span>Gagasan</span>
+              <span data-badge="gagasan" class="font-mono text-[11px] text-[#657790]">-</span>
+            </button>
+            <button data-view="publikasi" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
+              <span>Publikasi (PDF)</span>
+              <span data-badge="publikasi" class="font-mono text-[11px] text-[#657790]">-</span>
+            </button>
+            <button data-view="arsip" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
+              <span>Arsip Rujukan</span>
+              <span data-badge="arsip" class="font-mono text-[11px] text-[#657790]">-</span>
+            </button>
+
+            <div class="pt-3 pb-1 px-3 text-[10px] font-bold uppercase tracking-wider text-[#657790]">
+              Direktori &amp; Studio
+            </div>
+            <button data-view="kegiatan" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
+              <span>Direktori Kegiatan</span>
+              <span data-badge="kegiatan" class="font-mono text-[11px] text-[#657790]">-</span>
+            </button>
+            <button data-view="dukungan" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
+              <span>Direktori Dukungan</span>
+              <span data-badge="dukungan" class="font-mono text-[11px] text-[#657790]">-</span>
+            </button>
+            <button data-view="rekam-jejak" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
+              <span>Rekam Jejak</span>
+              <span data-badge="rekam-jejak" class="font-mono text-[11px] text-[#657790]">-</span>
+            </button>
+          </nav>
+        </div>
+
+        <!-- Bottom Shortcut -->
+        <div class="hidden lg:block p-4 border-t border-[#E5E4E2] space-y-2 text-xs">
+          <a href="/" target="_blank" class="flex items-center justify-between px-3 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] font-semibold transition">
+            <span>Buka Website Publik</span>
+            <span>↗</span>
+          </a>
+          <p class="text-[11px] text-[#657790] px-1">
+            Mode Studio Lokal · Aman di laptop Anda
+          </p>
+        </div>
+      </aside>
+
+      <!-- Main Workspace -->
+      <div class="flex-1 flex flex-col min-w-0">
+        <!-- Top Action Bar -->
+        <header class="bg-white border-b border-[#E5E4E2] px-5 md:px-8 py-3.5 flex flex-wrap items-center justify-between gap-3 sticky top-0 z-30">
+          <div>
+            <h1 id="topbar-title" class="text-base md:text-lg font-extrabold tracking-tight text-[#171614]">
+              Ringkasan Studio
+            </h1>
+            <p id="topbar-subtitle" class="text-xs text-[#657790]">
+              Pusat penulisan, kurasi direktori, dan arsip pengetahuan Spektakel.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2.5">
+            <span id="git-status-pill" class="px-3 py-1.5 rounded-full text-xs font-medium bg-[#F2F2F1] text-[#657790]">
+              Memeriksa sinkronisasi...
+            </span>
+            <button
+              id="btn-new-item"
+              type="button"
+              class="hidden px-3.5 py-2 rounded-lg border border-[#E5E4E2] bg-white hover:border-[#EB4F27] text-xs font-semibold transition cursor-pointer"
+            >
+              + Tambah Baru
+            </button>
+            <button
+              id="btn-publish-git"
+              type="button"
+              class="px-4 py-2 rounded-lg bg-[#EB4F27] hover:bg-[#C84520] text-white text-xs font-bold transition cursor-pointer inline-flex items-center gap-1.5"
+            >
+              <span>Simpan &amp; Tayangkan</span>
+              <span>↑</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Toast Notification Banner -->
+        <div id="studio-toast" class="hidden mx-5 md:mx-8 mt-4 px-4 py-3 rounded-lg text-xs font-medium border"></div>
+
+        <!-- Local-only notice if opened on static production build -->
+        <div id="static-warning" class="hidden mx-5 md:mx-8 mt-6 p-6 rounded-xl bg-[#FBE6DC] border border-[#EB4F27]/30 text-sm">
+          <strong class="block text-[#EB4F27] mb-1">Spektakel Studio berjalan di mode lokal laptop</strong>
+          <p class="text-xs text-[#171614] leading-relaxed">
+            Untuk menjaga keamanan tanpa server database, dashboard penuh ini hanya aktif saat dijalankan di komputer Anda (<code>http://localhost:4321/studio</code>). Jika sedang membuka dari internet, silakan gunakan <a href="/admin/" class="underline font-semibold text-[#EB4F27]">Panel CMS Online (/admin)</a> dengan login GitHub Anda.
+          </p>
+        </div>
+
+        <!-- Dynamic View Body -->
+        <main id="studio-body" class="p-5 md:p-8 flex-1"></main>
+      </div>
+    </div>
+
+    <!-- Modal Editor (Create / Edit any collection item) -->
+    <div id="editor-modal" class="hidden fixed inset-0 z-50 bg-[#171614]/60 backdrop-blur-xs flex items-start justify-center p-3 sm:p-6 overflow-y-auto">
+      <div class="w-full max-w-3xl bg-white rounded-2xl border border-[#E5E4E2] shadow-2xl overflow-hidden my-4">
+        <div class="px-6 py-4 border-b border-[#E5E4E2] flex items-center justify-between bg-[#FAFAF9]">
+          <div>
+            <h2 id="editor-title" class="text-base font-extrabold text-[#171614]">Edit Konten</h2>
+            <p id="editor-subtitle" class="text-xs text-[#657790]">Isi formulir dengan bahasa yang lugas, lalu simpan.</p>
+          </div>
+          <button id="editor-close" type="button" class="px-3 py-1.5 rounded-lg border border-[#E5E4E2] bg-white text-xs font-semibold hover:border-[#EB4F27] cursor-pointer">
+            Tutup ✕
+          </button>
+        </div>
+
+        <form id="editor-form" class="p-6 space-y-4 max-h-[75vh] overflow-y-auto text-xs sm:text-sm"></form>
+
+        <div class="px-6 py-4 border-t border-[#E5E4E2] bg-[#FAFAF9] flex flex-wrap items-center justify-between gap-3">
+          <button id="editor-delete" type="button" class="hidden px-3.5 py-2 rounded-lg border border-red-200 text-red-700 hover:bg-red-50 text-xs font-semibold cursor-pointer">
+            Hapus Item
+          </button>
+          <div class="flex items-center gap-2 ml-auto">
+            <button id="editor-cancel" type="button" class="px-4 py-2 rounded-lg border border-[#E5E4E2] bg-white text-xs font-semibold cursor-pointer">
+              Batal
+            </button>
+            <button type="submit" form="editor-form" class="px-5 py-2 rounded-lg bg-[#EB4F27] hover:bg-[#C84520] text-white text-xs font-bold cursor-pointer">
+              Simpan Perubahan
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const COLLECTION_META = {
+        jurnal: {
+          title: 'Jurnal Budaya',
+          subtitle: 'Artikel naratif dari rubrik Sorotan, Ini Indonesia!, dan Eksplorasi.',
+          fields: [
+            { name: 'title', label: 'Judul Artikel', type: 'text', required: true },
+            { name: 'rubrik', label: 'Rubrik', type: 'select', options: ['sorotan', 'ini-indonesia', 'eksplorasi'] },
+            { name: 'status', label: 'Status', type: 'select', options: ['published', 'draft'] },
+            { name: 'published_at', label: 'Tanggal Terbit', type: 'date' },
+            { name: 'authors', label: 'Penulis (pisahkan dengan koma)', type: 'list' },
+            { name: 'photographers', label: 'Fotografer (pisahkan dengan koma)', type: 'list' },
+            { name: 'tags', label: 'Topik / Tags (pisahkan dengan koma)', type: 'list' },
+            { name: 'reading_time', label: 'Estimasi Waktu Baca (menit)', type: 'number' },
+            { name: 'featured', label: 'Jadikan Pilihan Utama', type: 'checkbox' },
+            { name: 'cover_image', label: 'Foto Utama', type: 'image' },
+            { name: 'cover_credit', label: 'Kredit Foto (opsional)', type: 'text' },
+            { name: 'lead', label: 'Ringkasan / Lead', type: 'textarea', required: true },
+          ],
+          hasBody: true,
+        },
+        gagasan: {
+          title: 'Gagasan',
+          subtitle: 'Esai kritis dan telaah politik kebudayaan.',
+          fields: [
+            { name: 'title', label: 'Judul Esai', type: 'text', required: true },
+            { name: 'status', label: 'Status', type: 'select', options: ['published', 'draft'] },
+            { name: 'published_at', label: 'Tanggal Terbit', type: 'date' },
+            { name: 'authors', label: 'Penulis (pisahkan dengan koma)', type: 'list' },
+            { name: 'tags', label: 'Topik / Tags (pisahkan dengan koma)', type: 'list' },
+            { name: 'reading_time', label: 'Estimasi Waktu Baca (menit)', type: 'number' },
+            { name: 'featured', label: 'Jadikan Esai Pilihan', type: 'checkbox' },
+            { name: 'cover_image', label: 'Foto / Ilustrasi Utama', type: 'image' },
+            { name: 'lead', label: 'Tesis Singkat / Lead', type: 'textarea', required: true },
+          ],
+          hasBody: true,
+        },
+        publikasi: {
+          title: 'Publikasi (PDF)',
+          subtitle: 'Terbitan orisinal Spektakel. Jatuhkan PDF untuk mengisi halaman, ukuran, dan sampul otomatis.',
+          pdfKind: 'publikasi',
+          fields: [
+            { name: 'title', label: 'Judul Publikasi', type: 'text', required: true },
+            { name: 'category', label: 'Kategori', type: 'select', options: ['E-Zine', 'Riset Tematik', 'Studi Tata Kelola', 'Kerangka Kerja'] },
+            { name: 'status', label: 'Status', type: 'select', options: ['published', 'draft'] },
+            { name: 'published_year', label: 'Tahun Terbit', type: 'number' },
+            { name: 'published_at', label: 'Tanggal Rilis', type: 'date' },
+            { name: 'authors', label: 'Penyusun (pisahkan dengan koma)', type: 'list' },
+            { name: 'pdf_url', label: 'Link PDF / Google Drive', type: 'text', required: true },
+            { name: 'file_size', label: 'Ukuran File (mis. 5.22 MB)', type: 'text' },
+            { name: 'page_count', label: 'Jumlah Halaman', type: 'number' },
+            { name: 'cover_image', label: 'Sampul PDF', type: 'image' },
+            { name: 'featured', label: 'Tampilkan di Beranda', type: 'checkbox' },
+            { name: 'synopsis', label: 'Sinopsis Singkat', type: 'textarea', required: true },
+          ],
+        },
+        arsip: {
+          title: 'Arsip Rujukan',
+          subtitle: 'Dokumen rujukan public domain & terbuka.',
+          pdfKind: 'arsip',
+          fields: [
+            { name: 'title', label: 'Judul Dokumen', type: 'text', required: true },
+            { name: 'publisher', label: 'Penerbit / Sumber', type: 'text', required: true },
+            { name: 'year', label: 'Tahun', type: 'number', required: true },
+            { name: 'region', label: 'Wilayah', type: 'select', options: ['Indonesia', 'Internasional'] },
+            { name: 'language', label: 'Bahasa', type: 'select', options: ['ID', 'EN'] },
+            { name: 'category', label: 'Kategori', type: 'select', options: ['Kebijakan & Regulasi', 'PPKD Daerah', 'Tata Kelola', 'Riset Ekosistem', 'Sejarah & Tradisi', 'Teknologi & Budaya'] },
+            { name: 'license_type', label: 'Lisensi', type: 'select', options: ['Public Domain', 'Open License', 'External Reference'] },
+            { name: 'action_type', label: 'Aksi Tombol', type: 'select', options: ['download_pdf', 'external_link'] },
+            { name: 'status', label: 'Status', type: 'select', options: ['published', 'draft'] },
+            { name: 'file_or_url', label: 'Link PDF / Google Drive / Sumber', type: 'text', required: true },
+            { name: 'file_size_mb', label: 'Ukuran (MB)', type: 'number' },
+            { name: 'page_count', label: 'Jumlah Halaman', type: 'number' },
+            { name: 'tags', label: 'Tags (pisahkan dengan koma)', type: 'list' },
+            { name: 'summary', label: 'Ringkasan Dokumen', type: 'textarea', required: true },
+          ],
+        },
+        kegiatan: {
+          title: 'Direktori Kegiatan Budaya',
+          subtitle: 'Kalender kegiatan budaya dengan validasi tanggal otomatis.',
+          fields: [
+            { name: 'title', label: 'Nama Kegiatan', type: 'text', required: true },
+            { name: 'status', label: 'Status Kurasi', type: 'select', options: ['published', 'draft', 'archived'] },
+            { name: 'category', label: 'Jenis Kegiatan', type: 'select', options: ['Festival', 'Pameran', 'Pertunjukan', 'Lokakarya', 'Ritual & Tradisi', 'Diskusi & Forum'] },
+            { name: 'start_date', label: 'Tanggal Mulai', type: 'date', required: true },
+            { name: 'end_date', label: 'Tanggal Selesai', type: 'date', required: true },
+            { name: 'time_display', label: 'Jam (mis. 10:00 – 21:00 WIB)', type: 'text' },
+            { name: 'city', label: 'Kota / Kabupaten', type: 'text', required: true },
+            { name: 'province', label: 'Provinsi', type: 'text', required: true },
+            { name: 'venue', label: 'Lokasi / Venue', type: 'text' },
+            { name: 'organizer', label: 'Penyelenggara', type: 'text', required: true },
+            { name: 'ticket_type', label: 'Tiket', type: 'select', options: ['Gratis', 'Berbayar', 'Pendaftaran'] },
+            { name: 'source_url', label: 'Tautan Sumber Asli (Wajib)', type: 'text', required: true },
+            { name: 'last_verified_at', label: 'Terakhir Diverifikasi', type: 'date', required: true },
+            { name: 'cover_image', label: 'Poster / Foto Kegiatan', type: 'image' },
+            { name: 'description', label: 'Deskripsi Kegiatan', type: 'textarea', required: true },
+          ],
+        },
+        dukungan: {
+          title: 'Direktori Dukungan',
+          subtitle: 'Hibah, residensi, kompetisi & lokakarya dengan status Aktif/Ditutup otomatis.',
+          fields: [
+            { name: 'title', label: 'Nama Program Dukungan', type: 'text', required: true },
+            { name: 'status', label: 'Status Kurasi', type: 'select', options: ['published', 'draft', 'archived'] },
+            { name: 'support_type', label: 'Jenis Dukungan', type: 'select', options: ['Hibah', 'Residensi', 'Kompetisi', 'Lokakarya', 'Beasiswa'] },
+            { name: 'scope', label: 'Wilayah / Cakupan', type: 'select', options: ['Nasional', 'Regional', 'Internasional'] },
+            { name: 'provider', label: 'Lembaga Penyelenggara', type: 'text', required: true },
+            { name: 'is_rolling', label: 'Terbuka Sepanjang Tahun (Rolling)', type: 'checkbox' },
+            { name: 'deadline_date', label: 'Tanggal Tenggat (kosongkan jika Rolling)', type: 'date' },
+            { name: 'source_url', label: 'Tautan Pengumuman Resmi (Wajib)', type: 'text', required: true },
+            { name: 'last_verified_at', label: 'Terakhir Diverifikasi', type: 'date', required: true },
+            { name: 'summary', label: 'Ringkasan Program', type: 'textarea', required: true },
+            { name: 'eligibility_notes', label: 'Catatan Kelayakan (opsional)', type: 'textarea' },
+          ],
+        },
+        'rekam-jejak': {
+          title: 'Rekam Jejak & Studi Kasus',
+          subtitle: 'Dokumentasi pendampingan studio dengan struktur Konteks → Pendekatan → Dampak.',
+          fields: [
+            { name: 'title', label: 'Judul Proyek', type: 'text', required: true },
+            { name: 'status', label: 'Status', type: 'select', options: ['published', 'draft'] },
+            { name: 'year_range', label: 'Rentang Tahun (mis. 2018 – Sekarang)', type: 'text', required: true },
+            { name: 'sort_year', label: 'Tahun Urutan (Angka)', type: 'number', required: true },
+            { name: 'partner', label: 'Mitra', type: 'text', required: true },
+            { name: 'location', label: 'Lokasi', type: 'text' },
+            { name: 'role_scope', label: 'Lingkup Peran (pisahkan koma: Riset Konteks, Arsitektur Program, Tata Kelola, Pendampingan)', type: 'list' },
+            { name: 'featured', label: 'Tampilkan di Tentang Kami', type: 'checkbox' },
+            { name: 'cover_image', label: 'Foto Proyek', type: 'image' },
+            { name: 'cover_caption', label: 'Keterangan Foto', type: 'text' },
+            { name: 'context_challenge', label: '1. Konteks & Tantangan', type: 'textarea', required: true },
+            { name: 'governance_approach', label: '2. Pendekatan Tata Kelola & Riset', type: 'textarea', required: true },
+            { name: 'impact_learnings', label: '3. Dampak & Pembelajaran', type: 'textarea', required: true },
+            { name: 'key_outcomes', label: 'Poin Hasil Utama (pisahkan dengan koma)', type: 'list' },
+          ],
+          hasBody: true,
+        },
+      };
+
+      let currentView = 'dashboard';
+      let summaryData = null;
+      let currentItems = [];
+      let editingState = null;
+
+      function esc(s) {
+        return String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+      }
+
+      function showToast(msg, tone = 'success') {
+        const el = document.getElementById('studio-toast');
+        if (!el) return;
+        el.textContent = msg;
+        el.className =
+          tone === 'error'
+            ? 'mx-5 md:mx-8 mt-4 px-4 py-3 rounded-lg text-xs font-semibold border bg-red-50 border-red-200 text-red-800'
+            : 'mx-5 md:mx-8 mt-4 px-4 py-3 rounded-lg text-xs font-semibold border bg-emerald-50 border-emerald-200 text-emerald-800';
+        setTimeout(() => el.classList.add('hidden'), 6000);
+      }
+
+      async function api(path, opts = {}) {
+        const res = await fetch('/api/studio' + path, {
+          headers: { 'Content-Type': 'application/json' },
+          ...opts,
+        });
+        const ct = res.headers.get('content-type') || '';
+        if (!ct.includes('application/json')) {
+          throw new Error('STATIC_MODE');
+        }
+        const json = await res.json();
+        if (!res.ok) throw new Error(json.error || 'Terjadi kesalahan sistem');
+        return json;
+      }
+
+      async function loadSummary() {
+        try {
+          summaryData = await api('/summary');
+          for (const [col, st] of Object.entries(summaryData.counts)) {
+            const b = document.querySelector(`[data-badge="${col}"]`);
+            if (b) b.textContent = st.total;
+          }
+          const pill = document.getElementById('git-status-pill');
+          if (pill) {
+            const { dirty, ahead } = summaryData.git;
+            if (dirty > 0 || ahead > 0) {
+              pill.textContent = `${dirty} perubahan belum ditayangkan`;
+              pill.className = 'px-3 py-1.5 rounded-full text-xs font-semibold bg-[#FBE6DC] text-[#EB4F27]';
+            } else {
+              pill.textContent = '✓ Sinkron dengan GitHub';
+              pill.className = 'px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700';
+            }
+          }
+        } catch (err) {
+          if (err.message === 'STATIC_MODE') {
+            document.getElementById('static-warning')?.classList.remove('hidden');
+            document.getElementById('git-status-pill').textContent = 'Mode Online (Read-only)';
+          }
+        }
+      }
+
+      function renderDashboard() {
+        if (!summaryData) return;
+        const c = summaryData.counts;
+        const cards = [
+          { key: 'jurnal', label: 'Jurnal Budaya', sub: `${c.jurnal.published} tayang`, color: 'border-l-[#EB4F27]' },
+          { key: 'gagasan', label: 'Gagasan', sub: `${c.gagasan.published} esai kritis`, color: 'border-l-[#EB4F27]' },
+          { key: 'publikasi', label: 'Publikasi PDF', sub: `${c.publikasi.published} terbitan`, color: 'border-l-[#171614]' },
+          { key: 'arsip', label: 'Arsip Rujukan', sub: `${c.arsip.published} dokumen`, color: 'border-l-[#657790]' },
+          { key: 'kegiatan', label: 'Direktori Kegiatan', sub: `${c.kegiatan.published} agenda`, color: 'border-l-[#EB4F27]' },
+          { key: 'dukungan', label: 'Direktori Dukungan', sub: `${c.dukungan.published} program`, color: 'border-l-emerald-600' },
+          { key: 'rekam-jejak', label: 'Rekam Jejak', sub: `${c['rekam-jejak'].published} studi kasus`, color: 'border-l-[#171614]' },
+        ];
+
+        const inboxTotal = Object.values(summaryData.inboxCounts || {}).reduce((a, b) => a + b, 0);
+
+        document.getElementById('studio-body').innerHTML = `
+          <!-- Kartu Statistik -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 mb-8">
+            ${cards
+              .map(
+                (k) => `
+              <button onclick="switchView('${k.key}')" class="text-left bg-white p-5 rounded-xl border border-[#E5E4E2] border-l-4 ${k.color} hover:border-[#EB4F27] transition cursor-pointer">
+                <div class="text-xs font-semibold text-[#657790] mb-1">${k.label}</div>
+                <div class="text-2xl font-extrabold font-mono text-[#171614]">${c[k.key].total}</div>
+                <div class="text-[11px] text-[#657790] mt-1">${k.sub} ${c[k.key].draft ? `· <span class="text-[#EB4F27] font-semibold">${c[k.key].draft} draft</span>` : ''}</div>
+              </button>`
+              )
+              .join('')}
+
+            <div class="bg-[#FBE6DC]/60 p-5 rounded-xl border border-[#EB4F27]/20">
+              <div class="text-xs font-semibold text-[#EB4F27] mb-1">Kotak Masuk Konten</div>
+              <div class="text-2xl font-extrabold font-mono text-[#171614]">${inboxTotal}</div>
+              <div class="text-[11px] text-[#657790] mt-1">File menunggu di <code>KOTAK MASUK KONTEN</code></div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <!-- Antrean Draft -->
+            <section class="lg:col-span-6 bg-white rounded-xl border border-[#E5E4E2] p-6">
+              <div class="flex items-center justify-between mb-4">
+                <div>
+                  <h2 class="text-sm font-extrabold text-[#171614]">Antrean Kurasi (Draft)</h2>
+                  <p class="text-xs text-[#657790]">Konten berstatus draft yang menunggu persetujuan tayang.</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-full text-xs font-mono font-bold bg-[#F2F2F1]">${summaryData.drafts.length}</span>
+              </div>
+
+              ${
+                summaryData.drafts.length === 0
+                  ? `<div class="py-8 text-center text-xs text-[#657790] bg-[#FAFAF9] rounded-lg border border-dashed border-[#E5E4E2]">
+                      Semua konten sudah terkurasi. Tidak ada draft yang tertunda.
+                    </div>`
+                  : `<div class="divide-y divide-[#E5E4E2]">
+                      ${summaryData.drafts
+                        .map(
+                          (d) => `
+                        <div class="py-3 flex items-center justify-between gap-3">
+                          <div class="min-w-0">
+                            <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-[#FBE6DC] text-[#EB4F27]">${esc(d.label)}</span>
+                            <div class="text-xs font-bold text-[#171614] truncate mt-1">${esc(d.title)}</div>
+                          </div>
+                          <div class="flex items-center gap-2 shrink-0">
+                            <button onclick="openEditor('${d.collection}', '${d.slug}')" class="px-2.5 py-1.5 rounded border border-[#E5E4E2] text-xs font-semibold hover:border-[#EB4F27] cursor-pointer">Edit</button>
+                            <button onclick="approveDraft('${d.collection}', '${d.slug}')" class="px-3 py-1.5 rounded bg-[#EB4F27] text-white text-xs font-semibold hover:bg-[#C84520] cursor-pointer">Terbitkan</button>
+                          </div>
+                        </div>`
+                        )
+                        .join('')}
+                    </div>`
+              }
+            </section>
+
+            <!-- Pengingat Cerdas Direktori Dukungan -->
+            <section class="lg:col-span-6 bg-white rounded-xl border border-[#E5E4E2] p-6">
+              <div class="flex items-center justify-between mb-4">
+                <div>
+                  <h2 class="text-sm font-extrabold text-[#171614]">Pantauan Tenggat Direktori Dukungan</h2>
+                  <p class="text-xs text-[#657790]">Pengingat otomatis program hibah &amp; residensi yang mendekati tenggat.</p>
+                </div>
+                <button onclick="switchView('dukungan')" class="text-xs font-semibold text-[#EB4F27] hover:underline cursor-pointer">Kelola →</button>
+              </div>
+
+              <div class="space-y-2.5">
+                ${summaryData.reminders
+                  .map((r) => {
+                    let badgeCls = 'bg-emerald-50 text-emerald-700';
+                    let badgeText = 'Aktif';
+                    if (r.state === 'rolling') {
+                      badgeText = 'Sepanjang Tahun';
+                    } else if (r.state === 'urgent') {
+                      badgeCls = 'bg-amber-50 text-amber-800';
+                      badgeText = `Tenggat ${r.daysLeft} hari lagi`;
+                    } else if (r.state === 'closed') {
+                      badgeCls = 'bg-stone-100 text-stone-600';
+                      badgeText = 'Sudah Tutup';
+                    }
+                    return `
+                      <div class="p-3 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] flex items-center justify-between gap-3">
+                        <div class="min-w-0">
+                          <div class="text-xs font-bold text-[#171614] truncate">${esc(r.title)}</div>
+                          <div class="text-[11px] font-mono text-[#657790]">${r.deadline ? 'Tenggat: ' + r.deadline : 'Siklus terbuka'}</div>
+                        </div>
+                        <span class="px-2.5 py-1 rounded text-[11px] font-semibold shrink-0 ${badgeCls}">${badgeText}</span>
+                      </div>`;
+                  })
+                  .join('')}
+              </div>
+            </section>
+          </div>
+
+          <!-- Aksi Cepat -->
+          <section class="mt-6 bg-white rounded-xl border border-[#E5E4E2] p-6">
+            <h2 class="text-sm font-extrabold text-[#171614] mb-3">Aksi Cepat Penulisan &amp; Kurasi</h2>
+            <div class="flex flex-wrap gap-2.5">
+              <button onclick="openNew('jurnal')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">+ Tulis Jurnal Budaya</button>
+              <button onclick="openNew('gagasan')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">+ Tulis Gagasan</button>
+              <button onclick="openNew('publikasi')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">+ Tambah Publikasi PDF</button>
+              <button onclick="openNew('kegiatan')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">+ Tambah Agenda Kegiatan</button>
+              <button onclick="openNew('dukungan')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">+ Tambah Info Dukungan</button>
+            </div>
+          </section>
+        `;
+      }
+
+      async function renderCollectionList(col) {
+        const meta = COLLECTION_META[col];
+        const { items } = await api('/items/' + col);
+        currentItems = items.sort((a, b) => {
+          const da = a.published_at || a.start_date || a.deadline_date || String(a.year || a.published_year || a.sort_year || '');
+          const db = b.published_at || b.start_date || b.deadline_date || String(b.year || b.published_year || b.sort_year || '');
+          return String(db).localeCompare(String(da));
+        });
+
+        document.getElementById('studio-body').innerHTML = `
+          <div class="bg-white rounded-xl border border-[#E5E4E2] overflow-hidden">
+            <div class="p-4 border-b border-[#E5E4E2] flex flex-wrap items-center justify-between gap-3 bg-[#FAFAF9]">
+              <input
+                id="list-search"
+                type="search"
+                placeholder="Cari judul, penulis, atau kota di ${esc(meta.title)}..."
+                class="w-full sm:w-80 px-3.5 py-2 rounded-lg border border-[#E5E4E2] bg-white text-xs focus:outline-none focus:border-[#EB4F27]"
+              />
+              <div class="text-xs text-[#657790] font-mono">Total: <span id="list-visible-count">${currentItems.length}</span> entri</div>
+            </div>
+
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-xs border-collapse">
+                <thead class="bg-[#FAFAF9] text-[#657790] border-b border-[#E5E4E2]">
+                  <tr>
+                    <th class="py-3 px-4 font-semibold">Judul</th>
+                    <th class="py-3 px-4 font-semibold">Kategori / Info</th>
+                    <th class="py-3 px-4 font-semibold">Tanggal / Tahun</th>
+                    <th class="py-3 px-4 font-semibold">Status</th>
+                    <th class="py-3 px-4 font-semibold text-right">Aksi</th>
+                  </tr>
+                </thead>
+                <tbody id="collection-tbody" class="divide-y divide-[#E5E4E2]"></tbody>
+              </table>
+            </div>
+          </div>
+        `;
+
+        const tbody = document.getElementById('collection-tbody');
+        const searchEl = document.getElementById('list-search');
+        const cntEl = document.getElementById('list-visible-count');
+
+        function drawRows(q = '') {
+          const term = q.trim().toLowerCase();
+          const filtered = currentItems
+            .filter((it) => !term || JSON.stringify(it).toLowerCase().includes(term))
+            .slice(0, 80);
+
+          if (cntEl) cntEl.textContent = filtered.length + (filtered.length === 80 ? '+' : '');
+          tbody.innerHTML = filtered
+            .map((it) => {
+              const info = it.rubrik || it.category || it.support_type || it.partner || (it.tags && it.tags[0]) || '-';
+              const dateVal = it.published_at || it.start_date || it.deadline_date || it.year || it.published_year || it.year_range || '-';
+              const isPub = it.status === 'published';
+              return `
+                <tr class="hover:bg-[#FAFAF9]">
+                  <td class="py-3 px-4 font-bold text-[#171614] max-w-md">${esc(it.title)}</td>
+                  <td class="py-3 px-4 text-[#657790]">
+                    <span class="px-2 py-0.5 rounded bg-[#F2F2F1] text-[#171614] font-medium">${esc(info)}</span>
+                  </td>
+                  <td class="py-3 px-4 font-mono text-[#657790] whitespace-nowrap">${esc(dateVal)}</td>
+                  <td class="py-3 px-4 whitespace-nowrap">
+                    <span class="px-2 py-0.5 rounded font-semibold ${isPub ? 'bg-emerald-50 text-emerald-700' : 'bg-[#FBE6DC] text-[#EB4F27]'}">
+                      ${esc(it.status || 'published')}
+                    </span>
+                  </td>
+                  <td class="py-3 px-4 text-right whitespace-nowrap space-x-2">
+                    ${!isPub ? `<button onclick="approveDraft('${col}', '${esc(it.slug)}')" class="px-2.5 py-1 rounded bg-[#EB4F27] text-white font-semibold cursor-pointer">Terbitkan</button>` : ''}
+                    <button onclick="openEditor('${col}', '${esc(it.slug)}')" class="px-3 py-1 rounded border border-[#E5E4E2] hover:border-[#EB4F27] font-semibold cursor-pointer">Edit</button>
+                  </td>
+                </tr>`;
+            })
+            .join('');
+        }
+
+        drawRows();
+        searchEl?.addEventListener('input', () => drawRows(searchEl.value));
+      }
+
+      async function switchView(view) {
+        currentView = view;
+        document.querySelectorAll('.nav-btn').forEach((b) => {
+          const active = b.getAttribute('data-view') === view;
+          b.className = active
+            ? 'nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left transition cursor-pointer bg-[#FBE6DC] text-[#EB4F27] font-bold'
+            : 'nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer';
+        });
+
+        const newBtn = document.getElementById('btn-new-item');
+        if (view === 'dashboard') {
+          document.getElementById('topbar-title').textContent = 'Ringkasan Studio';
+          document.getElementById('topbar-subtitle').textContent = 'Pusat penulisan, kurasi direktori, dan arsip pengetahuan Spektakel.';
+          newBtn?.classList.add('hidden');
+          await loadSummary();
+          renderDashboard();
+        } else {
+          const meta = COLLECTION_META[view];
+          document.getElementById('topbar-title').textContent = meta.title;
+          document.getElementById('topbar-subtitle').textContent = meta.subtitle;
+          newBtn?.classList.remove('hidden');
+          await renderCollectionList(view);
+        }
+      }
+
+      function buildEditorForm(col, existingData = {}, bodyText = '') {
+        const meta = COLLECTION_META[col];
+        const form = document.getElementById('editor-form');
+        const today = new Date().toISOString().slice(0, 10);
+
+        let html = '';
+
+        // Smart PDF dropzone for publikasi / arsip
+        if (meta.pdfKind) {
+          html += `
+            <div class="p-4 rounded-xl border border-dashed border-[#EB4F27]/50 bg-[#FBE6DC]/40">
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <div class="text-xs font-bold text-[#EB4F27]">Isi Otomatis dari File PDF</div>
+                  <div class="text-[11px] text-[#657790]">Pilih file PDF untuk membaca ukuran, halaman${meta.pdfKind === 'publikasi' ? ', &amp; mengekstrak sampul otomatis' : ''}.</div>
+                </div>
+                <input id="smart-pdf-input" type="file" accept="application/pdf" class="text-xs file:mr-2 file:py-1.5 file:px-3 file:rounded-md file:border-0 file:bg-[#EB4F27] file:text-white file:font-semibold cursor-pointer" />
+              </div>
+            </div>
+          `;
+        }
+
+        html += '<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">';
+        for (const f of meta.fields) {
+          let val = existingData[f.name];
+          if (val === undefined && f.type === 'date' && (f.name === 'published_at' || f.name === 'last_verified_at')) {
+            val = today;
+          }
+          if (val === undefined && f.name === 'status') val = 'published';
+
+          const fullSpan = f.type === 'textarea' || f.type === 'image' || f.name === 'title' ? 'sm:col-span-2' : '';
+
+          if (f.type === 'select') {
+            html += `
+              <div class="${fullSpan}">
+                <label class="block text-xs font-semibold text-[#171614] mb-1">${esc(f.label)}</label>
+                <select name="${f.name}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] text-xs">
+                  ${f.options.map((opt) => `<option value="${esc(opt)}" ${val === opt ? 'selected' : ''}>${esc(opt)}</option>`).join('')}
+                </select>
+              </div>`;
+          } else if (f.type === 'checkbox') {
+            html += `
+              <div class="flex items-center gap-2 pt-5">
+                <input id="fld-${f.name}" type="checkbox" name="${f.name}" ${val ? 'checked' : ''} class="w-4 h-4 accent-[#EB4F27]" />
+                <label for="fld-${f.name}" class="text-xs font-semibold text-[#171614]">${esc(f.label)}</label>
+              </div>`;
+          } else if (f.type === 'textarea') {
+            html += `
+              <div class="${fullSpan}">
+                <label class="block text-xs font-semibold text-[#171614] mb-1">${esc(f.label)}</label>
+                <textarea name="${f.name}" rows="3" ${f.required ? 'required' : ''} class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] text-xs">${esc(val ?? '')}</textarea>
+              </div>`;
+          } else if (f.type === 'image') {
+            const imgVal = val || '/images/design-2025/photo-6.jpg';
+            html += `
+              <div class="${fullSpan}">
+                <label class="block text-xs font-semibold text-[#171614] mb-1">${esc(f.label)}</label>
+                <div class="flex flex-wrap items-center gap-3">
+                  <input id="fld-img-${f.name}" type="text" name="${f.name}" value="${esc(imgVal)}" class="flex-1 min-w-[200px] px-3 py-2 rounded-lg border border-[#E5E4E2] text-xs font-mono" />
+                  <label class="px-3 py-2 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">
+                    Unggah Foto
+                    <input type="file" accept="image/*" class="hidden img-uploader" data-target="fld-img-${f.name}" />
+                  </label>
+                </div>
+              </div>`;
+          } else {
+            const displayVal = Array.isArray(val) ? val.join(', ') : (val ?? '');
+            html += `
+              <div class="${fullSpan}">
+                <label class="block text-xs font-semibold text-[#171614] mb-1">${esc(f.label)}</label>
+                <input type="${f.type === 'list' ? 'text' : f.type}" name="${f.name}" value="${esc(displayVal)}" ${f.required ? 'required' : ''} class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] text-xs" />
+              </div>`;
+          }
+        }
+        html += '</div>';
+
+        if (meta.hasBody) {
+          html += `
+            <div>
+              <div class="flex items-center justify-between mb-1">
+                <label class="block text-xs font-semibold text-[#171614]">Isi Tulisan Lengkap (Markdown)</label>
+                <span class="text-[11px] text-[#657790]">Gunakan ## untuk subjudul, &gt; untuk kutipan</span>
+              </div>
+              <textarea name="__body" rows="10" class="w-full px-3.5 py-3 rounded-lg border border-[#E5E4E2] text-xs sm:text-sm leading-relaxed font-sans">${esc(bodyText || '')}</textarea>
+            </div>`;
+        }
+
+        form.innerHTML = html;
+
+        // Attach smart PDF handler
+        const pdfInp = document.getElementById('smart-pdf-input');
+        pdfInp?.addEventListener('change', async () => {
+          const file = pdfInp.files?.[0];
+          if (!file) return;
+          showToast('Sedang menganalisis PDF & mengekstrak metadata...');
+          const b64 = await fileToBase64(file);
+          try {
+            const info = await api('/analyze-pdf', {
+              method: 'POST',
+              body: JSON.stringify({ filename: file.name, base64: b64, kind: meta.pdfKind }),
+            });
+            const setVal = (n, v) => {
+              const el = form.querySelector(`[name="${n}"]`);
+              if (el && v !== undefined && v !== null && v !== '') el.value = v;
+            };
+            setVal('title', info.title);
+            if (meta.pdfKind === 'publikasi') {
+              setVal('pdf_url', info.pdfUrl);
+              setVal('file_size', info.fileSizeLabel);
+              setVal('page_count', info.pages);
+              setVal('published_year', info.year);
+              if (info.coverImage) setVal('cover_image', info.coverImage);
+            } else {
+              setVal('file_or_url', info.pdfUrl);
+              setVal('file_size_mb', info.sizeMb);
+              setVal('page_count', info.pages);
+              setVal('year', info.year);
+            }
+            showToast('PDF berhasil dianalisis & sampul/ukuran terisi otomatis!');
+          } catch (err) {
+            showToast('Gagal memproses PDF: ' + err.message, 'error');
+          }
+        });
+
+        // Attach image uploaders
+        form.querySelectorAll('.img-uploader').forEach((inp) => {
+          inp.addEventListener('change', async () => {
+            const file = inp.files?.[0];
+            if (!file) return;
+            const b64 = await fileToBase64(file);
+            try {
+              const res = await api('/upload-image', {
+                method: 'POST',
+                body: JSON.stringify({ filename: file.name, base64: b64 }),
+              });
+              const target = document.getElementById(inp.getAttribute('data-target'));
+              if (target) target.value = res.path;
+              showToast('Foto diunggah dan ukurannya otomatis dioptimalkan!');
+            } catch (err) {
+              showToast('Gagal mengunggah foto: ' + err.message, 'error');
+            }
+          });
+        });
+      }
+
+      function fileToBase64(file) {
+        return new Promise((resolve, reject) => {
+          const reader = new FileReader();
+          reader.onload = () => resolve(String(reader.result).split(',')[1]);
+          reader.onerror = reject;
+          reader.readAsDataURL(file);
+        });
+      }
+
+      async function openEditor(col, slug) {
+        const res = await api(`/item/${col}/${slug}`);
+        editingState = { col, slug, isNew: false };
+        document.getElementById('editor-title').textContent = `Edit ${COLLECTION_META[col].title}`;
+        document.getElementById('editor-subtitle').textContent = `Slug: ${slug}`;
+        document.getElementById('editor-delete').classList.remove('hidden');
+        buildEditorForm(col, res.data, res.body || '');
+        document.getElementById('editor-modal').classList.remove('hidden');
+      }
+
+      function openNew(col) {
+        editingState = { col, slug: null, isNew: true };
+        document.getElementById('editor-title').textContent = `Tambah ${COLLECTION_META[col].title}`;
+        document.getElementById('editor-subtitle').textContent = 'Buat entri baru';
+        document.getElementById('editor-delete').classList.add('hidden');
+        buildEditorForm(col, {}, '');
+        document.getElementById('editor-modal').classList.remove('hidden');
+      }
+
+      function closeEditor() {
+        document.getElementById('editor-modal').classList.add('hidden');
+        editingState = null;
+      }
+
+      async function approveDraft(col, slug) {
+        try {
+          await api('/approve', { method: 'POST', body: JSON.stringify({ collection: col, slug }) });
+          showToast('Berhasil disetujui dan diterbitkan!');
+          await switchView(currentView);
+        } catch (err) {
+          showToast(err.message, 'error');
+        }
+      }
+
+      document.getElementById('editor-form')?.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        if (!editingState) return;
+        const { col, slug } = editingState;
+        const meta = COLLECTION_META[col];
+        const form = e.target;
+        const data = {};
+
+        for (const f of meta.fields) {
+          const el = form.querySelector(`[name="${f.name}"]`);
+          if (!el) continue;
+          if (f.type === 'checkbox') {
+            data[f.name] = el.checked;
+          } else if (f.type === 'number') {
+            data[f.name] = el.value === '' ? null : Number(el.value);
+          } else if (f.type === 'list') {
+            data[f.name] = el.value
+              .split(',')
+              .map((s) => s.trim())
+              .filter(Boolean);
+          } else {
+            data[f.name] = el.value.trim() || (f.name === 'deadline_date' ? null : '');
+          }
+        }
+        const bodyEl = form.querySelector('[name="__body"]');
+        const body = bodyEl ? bodyEl.value : '';
+
+        try {
+          await api(`/item/${col}`, {
+            method: 'POST',
+            body: JSON.stringify({ slug: slug || undefined, originalSlug: slug || undefined, data, body }),
+          });
+          closeEditor();
+          showToast('Perubahan berhasil disimpan!');
+          await switchView(currentView);
+        } catch (err) {
+          showToast(err.message, 'error');
+        }
+      });
+
+      document.getElementById('editor-delete')?.addEventListener('click', async () => {
+        if (!editingState || !editingState.slug) return;
+        if (!confirm(`Yakin ingin menghapus "${editingState.slug}"?`)) return;
+        try {
+          await api(`/item/${editingState.col}/${editingState.slug}`, { method: 'DELETE' });
+          closeEditor();
+          showToast('Item telah dihapus.');
+          await switchView(currentView);
+        } catch (err) {
+          showToast(err.message, 'error');
+        }
+      });
+
+      document.getElementById('btn-publish-git')?.addEventListener('click', async () => {
+        const btn = document.getElementById('btn-publish-git');
+        btn.disabled = true;
+        btn.textContent = 'Memeriksa & Mengirim...';
+        try {
+          const res = await api('/publish', {
+            method: 'POST',
+            body: JSON.stringify({ message: 'Pembaruan melalui Spektakel Studio' }),
+          });
+          showToast(res.message);
+          await loadSummary();
+        } catch (err) {
+          showToast('Gagal menayangkan: ' + err.message, 'error');
+        } finally {
+          btn.disabled = false;
+          btn.innerHTML = '<span>Simpan &amp; Tayangkan</span><span>↑</span>';
+        }
+      });
+
+      document.querySelectorAll('.nav-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          switchView(btn.getAttribute('data-view'));
+          if (window.innerWidth < 1024) {
+            document.getElementById('studio-nav')?.classList.add('hidden');
+          }
+        });
+      });
+
+      document.getElementById('mobile-nav-toggle')?.addEventListener('click', () => {
+        document.getElementById('studio-nav')?.classList.toggle('hidden');
+      });
+      document.getElementById('btn-new-item')?.addEventListener('click', () => openNew(currentView));
+      document.getElementById('editor-close')?.addEventListener('click', closeEditor);
+      document.getElementById('editor-cancel')?.addEventListener('click', closeEditor);
+
+      // Expose helpers for inline handlers
+      Object.assign(window, { switchView, openEditor, openNew, approveDraft });
+
+      // Boot
+      switchView('dashboard');
+    </script>
+  </body>
+</html>
