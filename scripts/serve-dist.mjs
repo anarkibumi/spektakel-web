@@ -2,10 +2,17 @@ import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';
+import crypto from 'node:crypto';
 
 const DIST_DIR = path.resolve(process.cwd(), 'dist');
 const PORT = Number(process.env.PORT || 4321);
 const HOST = process.env.HOST || '0.0.0.0';
+
+const STAGING_PASSWORD = (process.env.STAGING_PASSWORD || '').trim();
+const STAGING_USER = (process.env.STAGING_USER || 'spektakel').trim();
+const IS_STAGING =
+  Boolean(STAGING_PASSWORD) ||
+  ['1', 'true', 'yes'].includes(String(process.env.STAGING_MODE || '').trim().toLowerCase());
 
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
@@ -43,6 +50,29 @@ const COMPRESSIBLE = new Set([
   '.yaml',
 ]);
 
+function safeEqual(a, b) {
+  const ha = crypto.createHash('sha256').update(String(a)).digest();
+  const hb = crypto.createHash('sha256').update(String(b)).digest();
+  return crypto.timingSafeEqual(ha, hb);
+}
+
+function checkBasicAuth(req) {
+  if (!STAGING_PASSWORD) return true;
+  const auth = String(req.headers['authorization'] || '');
+  if (!auth.startsWith('Basic ')) return false;
+  let decoded = '';
+  try {
+    decoded = Buffer.from(auth.slice(6), 'base64').toString('utf-8');
+  } catch {
+    return false;
+  }
+  const colonIdx = decoded.indexOf(':');
+  if (colonIdx < 0) return false;
+  const user = decoded.slice(0, colonIdx);
+  const pass = decoded.slice(colonIdx + 1);
+  return safeEqual(user, STAGING_USER) && safeEqual(pass, STAGING_PASSWORD);
+}
+
 function resolveFile(urlPathname) {
   let decoded;
   try {
@@ -79,6 +109,9 @@ function resolveFile(urlPathname) {
 }
 
 function cacheControlFor(urlPath, ext) {
+  if (IS_STAGING) {
+    return 'private, no-store';
+  }
   if (urlPath.startsWith('/_astro/')) {
     return 'public, max-age=31536000, immutable';
   }
@@ -100,6 +133,9 @@ function sendFile(req, res, filePath, statusCode = 200) {
   res.setHeader('Cache-Control', statusCode === 404 ? 'no-store' : cacheControlFor(urlPath, ext));
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+  if (IS_STAGING) {
+    res.setHeader('X-Robots-Tag', 'noindex, nofollow, noarchive');
+  }
 
   if (req.method === 'HEAD') {
     res.statusCode = statusCode;
@@ -142,10 +178,31 @@ const server = http.createServer((req, res) => {
   const reqUrl = new URL(req.url || '/', 'http://localhost');
   const pathname = reqUrl.pathname;
 
+  // Always allow Railway health checks without Basic Auth
   if (pathname === '/healthz') {
     res.statusCode = 200;
     res.setHeader('Content-Type', 'application/json; charset=utf-8');
-    res.end(JSON.stringify({ ok: true, service: 'spektakel-web' }));
+    if (IS_STAGING) res.setHeader('X-Robots-Tag', 'noindex, nofollow, noarchive');
+    res.end(JSON.stringify({ ok: true, service: 'spektakel-web', mode: IS_STAGING ? 'staging-private' : 'production' }));
+    return;
+  }
+
+  // Block search engine crawlers strictly while in Staging mode
+  if (IS_STAGING && pathname === '/robots.txt') {
+    res.statusCode = 200;
+    res.setHeader('Content-Type', 'text/plain; charset=utf-8');
+    res.setHeader('X-Robots-Tag', 'noindex, nofollow, noarchive');
+    res.end('User-agent: *\nDisallow: /\n');
+    return;
+  }
+
+  // Enforce Basic Auth when STAGING_PASSWORD is set
+  if (!checkBasicAuth(req)) {
+    res.statusCode = 401;
+    res.setHeader('WWW-Authenticate', 'Basic realm="Spektakel Staging (Privat)", charset="UTF-8"');
+    res.setHeader('Content-Type', 'text/plain; charset=utf-8');
+    res.setHeader('X-Robots-Tag', 'noindex, nofollow, noarchive');
+    res.end('Akses dibatasi — Situs pratinjau privat Spektakel.');
     return;
   }
 
@@ -161,9 +218,10 @@ const server = http.createServer((req, res) => {
 
   res.statusCode = 404;
   res.setHeader('Content-Type', 'text/plain; charset=utf-8');
+  if (IS_STAGING) res.setHeader('X-Robots-Tag', 'noindex, nofollow, noarchive');
   res.end('404 — Halaman tidak ditemukan');
 });
 
 server.listen(PORT, HOST, () => {
-  console.log(`[spektakel-web] Serving dist/ on http://${HOST}:${PORT}`);
+  console.log(`[spektakel-web] Serving dist/ on http://${HOST}:${PORT} (mode: ${IS_STAGING ? 'STAGING-PRIVATE' : 'PRODUCTION'})`);
 });
