@@ -139,6 +139,12 @@ function extractReadableWebText(html, baseUrl) {
 }
 
 let activeGeminiModel = null;
+let lastGeminiCallAt = 0;
+const MIN_GEMINI_GAP_MS = 4300; // <= 14 RPM, stays safely inside Gemini Free Tier 15 RPM limit
+
+function sleep(ms) {
+  return new Promise((r) => setTimeout(r, ms));
+}
 
 async function callGeminiJson(promptText, inlineImages = []) {
   if (!GEMINI_API_KEY) {
@@ -155,50 +161,68 @@ async function callGeminiJson(promptText, inlineImages = []) {
     });
   }
 
-  const candidates = activeGeminiModel ? [activeGeminiModel] : PREFERRED_MODELS;
+  // Always try preferred models starting with the last healthy model, falling back to others on 429/503
+  const candidates = activeGeminiModel
+    ? [activeGeminiModel, ...PREFERRED_MODELS.filter((m) => m !== activeGeminiModel)]
+    : [...PREFERRED_MODELS];
+
   let lastErr = null;
 
-  for (const model of candidates) {
-    try {
-      const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
-      const res = await fetchWithTimeout(
-        endpoint,
-        {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            contents: [{ role: 'user', parts }],
-            generationConfig: {
-              temperature: 0.1,
-              responseMimeType: 'application/json',
-            },
-          }),
-        },
-        30000
-      );
+  for (let round = 0; round < 2; round++) {
+    for (const model of candidates) {
+      const waitMs = MIN_GEMINI_GAP_MS - (Date.now() - lastGeminiCallAt);
+      if (waitMs > 0) await sleep(waitMs);
+      lastGeminiCallAt = Date.now();
 
-      if (res.status === 404) {
-        lastErr = new Error(`Model ${model} tidak tersedia (404).`);
-        continue;
-      }
+      try {
+        const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
+        const res = await fetchWithTimeout(
+          endpoint,
+          {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              contents: [{ role: 'user', parts }],
+              generationConfig: {
+                temperature: 0.1,
+                responseMimeType: 'application/json',
+              },
+            }),
+          },
+          40000
+        );
 
-      const json = await res.json().catch(() => ({}));
-      if (!res.ok) {
-        lastErr = new Error(`Gemini API (${model}) HTTP ${res.status}: ${json?.error?.message || 'Unknown error'}`);
-        if (res.status === 429 || res.status >= 500) continue;
-        throw lastErr;
-      }
+        if (res.status === 404) {
+          lastErr = new Error(`Model ${model} tidak tersedia (404).`);
+          continue;
+        }
 
-      activeGeminiModel = model;
-      const rawText = json?.candidates?.[0]?.content?.parts?.map((p) => p.text || '').join('') || '';
-      const cleaned = rawText.replace(/^```json\s*/i, '').replace(/```\s*$/, '').trim();
-      return JSON.parse(cleaned);
-    } catch (err) {
-      lastErr = err;
-      if (err?.name === 'AbortError' || /timeout|fetch failed|503|429/i.test(String(err?.message || ''))) {
-        continue;
+        const json = await res.json().catch(() => ({}));
+        if (!res.ok) {
+          const msg = json?.error?.message || 'Unknown error';
+          lastErr = new Error(`Gemini API (${model}) HTTP ${res.status}: ${msg}`);
+          if (res.status === 429 || res.status >= 500) {
+            continue;
+          }
+          throw lastErr;
+        }
+
+        activeGeminiModel = model;
+        const rawText = json?.candidates?.[0]?.content?.parts?.map((p) => p.text || '').join('') || '';
+        const cleaned = rawText.replace(/^```json\s*/i, '').replace(/```\s*$/, '').trim();
+        return JSON.parse(cleaned);
+      } catch (err) {
+        lastErr = err;
+        if (err?.name === 'AbortError' || /timeout|fetch failed|503|429/i.test(String(err?.message || ''))) {
+          continue;
+        }
+        throw err;
       }
-      throw err;
+    }
+    // If every model was busy/rate-limited, wait 16s and retry once cleanly
+    if (round === 0) {
+      console.log('  - [Jeda 16 dtk] Menunggu reset batas menit Gemini Free Tier...');
+      await sleep(16000);
     }
   }
 
@@ -411,231 +435,306 @@ async function fetchApifyInstagramPosts(usernames, maxPostsPerAccount, lookbackD
   return Array.isArray(items) ? items : [];
 }
 
-async function processIgKegiatanPost(post, hintMeta, existingKegiatan, report) {
-  const postUrl = String(post.url || (post.shortCode ? `https://www.instagram.com/p/${post.shortCode}/` : '')).trim();
-  if (!postUrl || existingKegiatan.urls.has(normUrl(postUrl))) {
-    report.skippedDuplicates++;
-    return;
+// Batch-analyze up to 15 Instagram Kegiatan posts in 1 SINGLE Gemini call (stays 100% inside Free Tier 15 RPM!)
+async function processIgKegiatanBatch(posts, metaByUser, existingKegiatan, report) {
+  const candidates = [];
+  for (const post of posts) {
+    const postUrl = String(post.url || (post.shortCode ? `https://www.instagram.com/p/${post.shortCode}/` : '')).trim();
+    if (!postUrl || existingKegiatan.urls.has(normUrl(postUrl))) {
+      report.skippedDuplicates++;
+      continue;
+    }
+    const owner = String(post.ownerUsername || '').toLowerCase();
+    const hintMeta = metaByUser.get(owner);
+    candidates.push({
+      idx: candidates.length,
+      post,
+      postUrl,
+      owner,
+      hintMeta,
+      postDate: String(post.timestamp || TODAY).slice(0, 10),
+      caption: String(post.caption || '').trim().slice(0, 1100),
+      displayImg: post.displayUrl || (Array.isArray(post.images) && post.images[0]) || '',
+      slide2Img:
+        (Array.isArray(post.childPosts) && post.childPosts[1]?.displayUrl) ||
+        (Array.isArray(post.images) && post.images[1]) ||
+        '',
+    });
   }
 
-  const caption = String(post.caption || '').trim();
-  const postDate = String(post.timestamp || TODAY).slice(0, 10);
-  const owner = String(post.ownerUsername || hintMeta?.username || '').toLowerCase();
-  const displayImg = post.displayUrl || (Array.isArray(post.images) && post.images[0]) || '';
-  const slide2Img =
-    (Array.isArray(post.childPosts) && post.childPosts[1]?.displayUrl) ||
-    (Array.isArray(post.images) && post.images[1]) ||
-    '';
+  if (candidates.length === 0) return;
 
-  const basePrompt = `Anda adalah Redaktur Direktori Kegiatan Budaya untuk Spektakel (Indonesia).
+  const BATCH_SIZE = 15;
+  for (let start = 0; start < candidates.length; start += BATCH_SIZE) {
+    const batch = candidates.slice(start, start + BATCH_SIZE);
+    const serialized = batch
+      .map(
+        (c) =>
+          `[POST #${c.idx}] Akun: @${c.owner} (${c.hintMeta?.label || '-'}, kota acuan: ${c.hintMeta?.city_hint || '-'})\nTanggal Upload IG: ${c.postDate}\nCaption: ${c.caption || '(Caption kosong — mungkin info di poster)'}`
+      )
+      .join('\n\n---\n\n');
+
+    const batchPrompt = `Anda adalah Redaktur Direktori Kegiatan Budaya untuk Spektakel (Indonesia).
 Hari ini: ${TODAY}.
-Tanggal postingan Instagram diunggah: ${postDate} (gunakan sebagai patokan jika caption menyebut "besok", "Sabtu ini", "akhir pekan ini").
-Akun sumber: @${owner} (${hintMeta?.label || ''}, kota acuan: ${hintMeta?.city_hint || 'tidak diketahui'}).
 
 TUGAS:
-1. Tentukan apakah postingan ini adalah PENGUMUMAN ACARA SENI/BUDAYA YANG AKAN / SEDANG BERLANGSUNG (end_date >= ${TODAY}).
-2. TOLAK (is_event: false) jika ini: postingan RECAP/dokumentasi acara yang sudah lewat ("Terima kasih sudah hadir kemarin", "Keseruan minggu lalu"), ucapan hari raya, promo produk/merchandise, lowongan kerja, atau kutipan biasa.
-3. Jika caption singkat (misal "jadwal lengkap geser slide", "detail di poster") atau tanggal/kota acara TIDAK tertulis di caption, setel "needs_poster_ocr": true.
-4. categories WAJIB 1 hingga 3 label dari daftar ini SAJA: ${KEGIATAN_CATEGORIES.join(', ')}.
-5. start_date & end_date WAJIB merujuk tanggal pelaksanaan acara ("YYYY-MM-DD"), dengan end_date >= start_date.
-6. city (Kota/Kabupaten baku) & province (Provinsi baku Indonesia).
-7. description ditulis ringkas, informatif, Bahasa Indonesia baku (2-3 kalimat).
+Analisis ${batch.length} postingan Instagram di bawah ini sekaligus.
+1. Hanya sertakan postingan yang merupakan PENGUMUMAN ACARA SENI/BUDAYA YANG AKAN atau SEDANG BERLANGSUNG (end_date >= ${TODAY}).
+2. TOLAK (is_event: false) jika: postingan RECAP/dokumentasi acara yang sudah lewat ("Terima kasih sudah hadir kemarin", "Keseruan minggu lalu"), ucapan hari raya, promo produk, lowongan kerja, atau kutipan biasa.
+3. Gunakan "Tanggal Upload IG" sebagai patokan jika caption menyebut "besok", "Sabtu ini", "akhir pekan ini".
+4. Jika postingan tampak seperti pengumuman acara tapi tanggal pelaksanaan atau kota TIDAK ada di caption (misal "jadwal lengkap geser slide", "detail di poster"), setel "needs_poster_ocr": true.
+5. categories WAJIB 1–3 label dari daftar ini SAJA: ${KEGIATAN_CATEGORIES.join(', ')}.
+6. start_date & end_date WAJIB format "YYYY-MM-DD" (tanggal acara, bukan tanggal post IG), dengan end_date >= start_date.
+7. city (Kota/Kabupaten baku) & province (Provinsi baku Indonesia).
+8. description ditulis ringkas & informatif dalam Bahasa Indonesia baku (2-3 kalimat).
 
-KEMBALIKAN JSON:
+KEMBALIKAN JSON (kembalikan HANYA post yang is_event=true atau needs_poster_ocr=true):
 {
-  "is_event": true,
-  "reject_reason": "",
-  "needs_poster_ocr": false,
-  "title": "...",
-  "categories": ["Festival", "Musik"],
-  "start_date": "2027-01-18",
-  "end_date": "2027-01-19",
-  "time_display": "10:00 – 21:00 WIB",
-  "city": "Kota Yogyakarta",
-  "province": "DI Yogyakarta",
-  "venue": "...",
-  "organizer": "...",
-  "ticket_type": "Gratis",
-  "description": "..."
+  "results": [
+    {
+      "idx": 0,
+      "is_event": true,
+      "needs_poster_ocr": false,
+      "title": "...",
+      "categories": ["Festival", "Musik"],
+      "start_date": "2027-01-18",
+      "end_date": "2027-01-19",
+      "time_display": "10:00 – 21:00 WIB",
+      "city": "Kota Yogyakarta",
+      "province": "DI Yogyakarta",
+      "venue": "...",
+      "organizer": "...",
+      "ticket_type": "Gratis",
+      "description": "..."
+    }
+  ]
 }
 
-CAPTION INSTAGRAM:
-${caption || '(Caption kosong — periksa gambar poster)'}`;
+DAFTAR POSTINGAN:
+${serialized}`;
 
-  let extracted = await callGeminiJson(basePrompt);
-
-  // Stage 2: Poster OCR ONLY when needed (cost-controlled!)
-  if (
-    (extracted?.needs_poster_ocr || (!extracted?.is_event && caption.length < 140)) &&
-    displayImg
-  ) {
-    const imgs = [];
-    const im1 = await fetchImageAsInline(displayImg);
-    if (im1) imgs.push(im1);
-    if (slide2Img) {
-      const im2 = await fetchImageAsInline(slide2Img);
-      if (im2) imgs.push(im2);
+    let batchRes;
+    try {
+      batchRes = await callGeminiJson(batchPrompt);
+    } catch (err) {
+      report.errors.push(`Batch IG Kegiatan (${start + 1}-${start + batch.length}): ${err.message}`);
+      continue;
     }
-    if (imgs.length > 0) {
-      report.posterVisionCalls++;
-      extracted = await callGeminiJson(
-        `${basePrompt}\n\nBACA TEKS PADA GAMBAR POSTER TERLAMPIR untuk melengkapi tanggal pelaksanaan, jam, venue, kota, dan judul acara secara akurat.`,
-        imgs
-      );
+
+    const returned = Array.isArray(batchRes?.results) ? batchRes.results : [];
+    const byIdx = new Map(returned.map((r) => [Number(r.idx), r]));
+
+    for (const c of batch) {
+      let extracted = byIdx.get(c.idx);
+      if (!extracted) {
+        report.skippedRecaps++;
+        continue;
+      }
+
+      // Stage 2: Poster Vision OCR ONLY for the few posts flagged needs_poster_ocr (capped at 6 per run for speed & quota)
+      if (extracted.needs_poster_ocr && c.displayImg && report.posterVisionCalls < 6) {
+        const imgs = [];
+        const im1 = await fetchImageAsInline(c.displayImg);
+        if (im1) imgs.push(im1);
+        if (c.slide2Img) {
+          const im2 = await fetchImageAsInline(c.slide2Img);
+          if (im2) imgs.push(im2);
+        }
+        if (imgs.length > 0) {
+          try {
+            report.posterVisionCalls++;
+            extracted = await callGeminiJson(
+              `Hari ini ${TODAY}. Tanggal upload IG: ${c.postDate}. Akun: @${c.owner} (kota acuan: ${c.hintMeta?.city_hint || '-'}).
+Baca gambar poster terlampir + caption berikut untuk melengkapi data acara seni budaya Indonesia (tolak jika sudah lewat sebelum ${TODAY} atau bukan acara).
+categories WAJIB 1-3 dari: ${KEGIATAN_CATEGORIES.join(', ')}.
+Kembalikan JSON: {"is_event":true,"title":"...","categories":["Pameran"],"start_date":"YYYY-MM-DD","end_date":"YYYY-MM-DD","time_display":"","city":"...","province":"...","venue":"...","organizer":"...","ticket_type":"Gratis","description":"..."}
+Caption: ${c.caption}`,
+              imgs
+            );
+          } catch (err) {
+            report.errors.push(`Poster Vision @${c.owner}: ${err.message}`);
+            continue;
+          }
+        }
+      }
+
+      if (!extracted?.is_event) {
+        report.skippedRecaps++;
+        continue;
+      }
+
+      const title = String(extracted.title || '').trim();
+      const startDate = extracted.start_date;
+      const endDate = isValidIsoDate(extracted.end_date) ? extracted.end_date : startDate;
+      if (!title || !isValidIsoDate(startDate) || endDate < startDate || endDate < TODAY) {
+        report.skippedExpired++;
+        continue;
+      }
+
+      const slug = slugify(`${title}-${startDate.slice(0, 7)}`);
+      const titleKey = `${slugify(title)}::${startDate}`;
+      if (existingKegiatan.slugs.has(slug) || existingKegiatan.titleKeys.has(titleKey)) {
+        report.skippedDuplicates++;
+        continue;
+      }
+
+      const localCover = await downloadImagePermanent(c.displayImg, slug);
+      const ticketType = ['Gratis', 'Berbayar', 'Pendaftaran'].includes(extracted.ticket_type)
+        ? extracted.ticket_type
+        : 'Gratis';
+
+      const normalized = normalizeKegiatanPayload({
+        title,
+        status: 'draft',
+        categories: extracted.categories,
+        start_date: startDate,
+        end_date: endDate,
+        time_display: String(extracted.time_display || '').trim() || undefined,
+        city: extracted.city || c.hintMeta?.city_hint || 'Kota Jakarta Pusat',
+        province: extracted.province || '',
+        venue: String(extracted.venue || '').trim() || undefined,
+        organizer: String(extracted.organizer || c.hintMeta?.label || `@${c.owner}`).trim(),
+        ticket_type: ticketType,
+        description: String(extracted.description || '').trim() || title,
+        cover_image: localCover,
+        source_url: c.postUrl,
+        last_verified_at: TODAY,
+      });
+
+      if (!normalized.province) normalized.province = 'DKI Jakarta';
+
+      if (!DRY_RUN) {
+        fs.mkdirSync(KEGIATAN_DIR, { recursive: true });
+        fs.writeFileSync(path.join(KEGIATAN_DIR, `${slug}.json`), JSON.stringify(normalized, null, 2) + '\n', 'utf-8');
+      }
+
+      existingKegiatan.urls.add(normUrl(c.postUrl));
+      existingKegiatan.slugs.add(slug);
+      existingKegiatan.titleKeys.add(titleKey);
+      report.kegiatanDrafts.push({ slug, ...normalized, origin: `IG: @${c.owner}` });
     }
+    console.log(`  - Batch ${start + 1}–${start + batch.length} selesai diproses (total draft kegiatan sejauh ini: ${report.kegiatanDrafts.length}).`);
   }
-
-  if (!extracted?.is_event) {
-    report.skippedRecaps++;
-    return;
-  }
-
-  const title = String(extracted.title || '').trim();
-  const startDate = extracted.start_date;
-  const endDate = isValidIsoDate(extracted.end_date) ? extracted.end_date : startDate;
-
-  if (!title || !isValidIsoDate(startDate) || endDate < startDate || endDate < TODAY) {
-    report.skippedExpired++;
-    return;
-  }
-
-  const slug = slugify(`${title}-${startDate.slice(0, 7)}`);
-  const titleKey = `${slugify(title)}::${startDate}`;
-  if (existingKegiatan.slugs.has(slug) || existingKegiatan.titleKeys.has(titleKey)) {
-    report.skippedDuplicates++;
-    return;
-  }
-
-  const localCover = await downloadImagePermanent(displayImg, slug);
-  const ticketType = ['Gratis', 'Berbayar', 'Pendaftaran'].includes(extracted.ticket_type)
-    ? extracted.ticket_type
-    : 'Gratis';
-
-  const normalized = normalizeKegiatanPayload({
-    title,
-    status: 'draft',
-    categories: extracted.categories,
-    start_date: startDate,
-    end_date: endDate,
-    time_display: String(extracted.time_display || '').trim() || undefined,
-    city: extracted.city || hintMeta?.city_hint || 'Kota Jakarta Pusat',
-    province: extracted.province || '',
-    venue: String(extracted.venue || '').trim() || undefined,
-    organizer: String(extracted.organizer || hintMeta?.label || `@${owner}`).trim(),
-    ticket_type: ticketType,
-    description: String(extracted.description || '').trim() || title,
-    cover_image: localCover,
-    source_url: postUrl,
-    last_verified_at: TODAY,
-  });
-
-  if (!normalized.province) normalized.province = 'DKI Jakarta';
-
-  if (!DRY_RUN) {
-    fs.mkdirSync(KEGIATAN_DIR, { recursive: true });
-    fs.writeFileSync(path.join(KEGIATAN_DIR, `${slug}.json`), JSON.stringify(normalized, null, 2) + '\n', 'utf-8');
-  }
-
-  existingKegiatan.urls.add(normUrl(postUrl));
-  existingKegiatan.slugs.add(slug);
-  existingKegiatan.titleKeys.add(titleKey);
-  report.kegiatanDrafts.push({ slug, ...normalized, origin: `IG: @${owner}` });
 }
 
-async function processIgDukunganPost(post, hintMeta, existingDukungan, report) {
-  const postUrl = String(post.url || (post.shortCode ? `https://www.instagram.com/p/${post.shortCode}/` : '')).trim();
-  if (!postUrl || existingDukungan.urls.has(normUrl(postUrl))) {
-    report.skippedDuplicates++;
-    return;
+// Batch-analyze up to 15 Instagram Dukungan posts in 1 SINGLE Gemini call
+async function processIgDukunganBatch(posts, metaByUser, existingDukungan, report) {
+  const candidates = [];
+  for (const post of posts) {
+    const postUrl = String(post.url || (post.shortCode ? `https://www.instagram.com/p/${post.shortCode}/` : '')).trim();
+    if (!postUrl || existingDukungan.urls.has(normUrl(postUrl))) {
+      report.skippedDuplicates++;
+      continue;
+    }
+    const owner = String(post.ownerUsername || '').toLowerCase();
+    const hintMeta = metaByUser.get(owner);
+    candidates.push({
+      idx: candidates.length,
+      postUrl,
+      owner,
+      hintMeta,
+      postDate: String(post.timestamp || TODAY).slice(0, 10),
+      caption: String(post.caption || '').trim().slice(0, 1100),
+      displayImg: post.displayUrl || (Array.isArray(post.images) && post.images[0]) || '',
+    });
   }
+  if (candidates.length === 0) return;
 
-  const caption = String(post.caption || '').trim();
-  const postDate = String(post.timestamp || TODAY).slice(0, 10);
-  const owner = String(post.ownerUsername || hintMeta?.username || '').toLowerCase();
-  const displayImg = post.displayUrl || (Array.isArray(post.images) && post.images[0]) || '';
+  const BATCH_SIZE = 15;
+  for (let start = 0; start < candidates.length; start += BATCH_SIZE) {
+    const batch = candidates.slice(start, start + BATCH_SIZE);
+    const serialized = batch
+      .map(
+        (c) =>
+          `[POST #${c.idx}] Akun: @${c.owner} (${c.hintMeta?.label || '-'})\nTanggal Upload IG: ${c.postDate}\nCaption: ${c.caption || '(Caption kosong)'}`
+      )
+      .join('\n\n---\n\n');
 
-  const prompt = `Anda adalah Redaktur Direktori Dukungan Spektakel (Indonesia).
-Hari ini: ${TODAY}. Tanggal postingan IG: ${postDate}. Akun: @${owner} (${hintMeta?.label || ''}).
-
-Tentukan apakah postingan ini mengumumkan OPEN CALL / HIBAH / RESIDENSI / KOMPETISI / LOKAKARYA / BEASISWA seni budaya yang masih BUKA (deadline >= ${TODAY} atau rolling).
-TOLAK (is_opportunity: false) jika ini recap, ucapan, berita umum, atau pengumuman pemenang.
-Jika tenggat/detail tidak ada di caption dan merujuk poster, setel needs_poster_ocr: true.
-
+    const prompt = `Anda adalah Redaktur Direktori Dukungan Spektakel (Indonesia). Hari ini: ${TODAY}.
+Analisis ${batch.length} postingan Instagram berikut sekaligus.
+Ekstrak HANYA pengumuman OPEN CALL / HIBAH / RESIDENSI / KOMPETISI / LOKAKARYA / BEASISWA seni budaya yang masih BUKA (deadline >= ${TODAY} atau rolling) dan terbuka bagi pelaku budaya Indonesia.
+TOLAK recap, ucapan, berita umum, atau pengumuman pemenang.
 support_type WAJIB salah satu dari: ${DUKUNGAN_TYPES.join(', ')}.
 scope WAJIB salah satu dari: Nasional, Regional, Internasional.
 
-KEMBALIKAN JSON:
+KEMBALIKAN JSON (hanya post yang is_opportunity=true):
 {
-  "is_opportunity": true,
-  "needs_poster_ocr": false,
-  "title": "...",
-  "support_type": "Hibah",
-  "scope": "Nasional",
-  "provider": "...",
-  "is_rolling": false,
-  "deadline_date": "2027-02-28",
-  "summary": "...",
-  "eligibility_notes": "..."
+  "results": [
+    {
+      "idx": 0,
+      "is_opportunity": true,
+      "title": "...",
+      "support_type": "Hibah",
+      "scope": "Nasional",
+      "provider": "...",
+      "is_rolling": false,
+      "deadline_date": "2027-02-28",
+      "summary": "...",
+      "eligibility_notes": "..."
+    }
+  ]
 }
 
-CAPTION:
-${caption || '(Caption kosong)'}`;
+DAFTAR POSTINGAN:
+${serialized}`;
 
-  let extracted = await callGeminiJson(prompt);
-  if ((extracted?.needs_poster_ocr || (!extracted?.is_opportunity && caption.length < 140)) && displayImg) {
-    const im1 = await fetchImageAsInline(displayImg);
-    if (im1) {
-      report.posterVisionCalls++;
-      extracted = await callGeminiJson(`${prompt}\n\nBACA POSTER TERLAMPIR untuk memastikan nama program dan tenggat pendaftaran.`, [im1]);
+    let batchRes;
+    try {
+      batchRes = await callGeminiJson(prompt);
+    } catch (err) {
+      report.errors.push(`Batch IG Dukungan (${start + 1}-${start + batch.length}): ${err.message}`);
+      continue;
+    }
+
+    const returned = Array.isArray(batchRes?.results) ? batchRes.results : [];
+    const byIdx = new Map(returned.map((r) => [Number(r.idx), r]));
+
+    for (const c of batch) {
+      const extracted = byIdx.get(c.idx);
+      if (!extracted?.is_opportunity) {
+        report.skippedRecaps++;
+        continue;
+      }
+      const title = String(extracted.title || '').trim();
+      const isRolling = Boolean(extracted.is_rolling) || !isValidIsoDate(extracted.deadline_date);
+      const deadline = isRolling ? null : extracted.deadline_date;
+      if (!title || (!isRolling && deadline < TODAY)) {
+        report.skippedExpired++;
+        continue;
+      }
+      const slug = slugify(title);
+      if (existingDukungan.slugs.has(slug)) {
+        report.skippedDuplicates++;
+        continue;
+      }
+      const localBanner = await downloadImagePermanent(c.displayImg, `duk-${slug}`);
+      const record = {
+        title,
+        status: 'draft',
+        support_type: DUKUNGAN_TYPES.includes(extracted.support_type) ? extracted.support_type : 'Hibah',
+        scope: DUKUNGAN_SCOPES.includes(extracted.scope) ? extracted.scope : 'Nasional',
+        provider: String(extracted.provider || c.hintMeta?.label || `@${c.owner}`).trim(),
+        deadline_date: deadline,
+        is_rolling: isRolling,
+        summary: String(extracted.summary || '').trim() || title,
+        eligibility_notes: String(extracted.eligibility_notes || '').trim() || undefined,
+        banner_image: localBanner,
+        source_url: c.postUrl,
+        last_verified_at: TODAY,
+      };
+      if (!DRY_RUN) {
+        fs.mkdirSync(DUKUNGAN_DIR, { recursive: true });
+        fs.writeFileSync(path.join(DUKUNGAN_DIR, `${slug}.json`), JSON.stringify(record, null, 2) + '\n', 'utf-8');
+      }
+      existingDukungan.urls.add(normUrl(c.postUrl));
+      existingDukungan.slugs.add(slug);
+      report.dukunganDrafts.push({ slug, ...record, origin: `IG: @${c.owner}` });
     }
   }
-
-  if (!extracted?.is_opportunity) {
-    report.skippedRecaps++;
-    return;
-  }
-
-  const title = String(extracted.title || '').trim();
-  const isRolling = Boolean(extracted.is_rolling) || !isValidIsoDate(extracted.deadline_date);
-  const deadline = isRolling ? null : extracted.deadline_date;
-  if (!title || (!isRolling && deadline < TODAY)) {
-    report.skippedExpired++;
-    return;
-  }
-
-  const slug = slugify(title);
-  if (existingDukungan.slugs.has(slug)) {
-    report.skippedDuplicates++;
-    return;
-  }
-
-  const localBanner = await downloadImagePermanent(displayImg, `duk-${slug}`);
-  const record = {
-    title,
-    status: 'draft',
-    support_type: DUKUNGAN_TYPES.includes(extracted.support_type) ? extracted.support_type : 'Hibah',
-    scope: DUKUNGAN_SCOPES.includes(extracted.scope) ? extracted.scope : 'Nasional',
-    provider: String(extracted.provider || hintMeta?.label || `@${owner}`).trim(),
-    deadline_date: deadline,
-    is_rolling: isRolling,
-    summary: String(extracted.summary || '').trim() || title,
-    eligibility_notes: String(extracted.eligibility_notes || '').trim() || undefined,
-    banner_image: localBanner,
-    source_url: postUrl,
-    last_verified_at: TODAY,
-  };
-
-  if (!DRY_RUN) {
-    fs.mkdirSync(DUKUNGAN_DIR, { recursive: true });
-    fs.writeFileSync(path.join(DUKUNGAN_DIR, `${slug}.json`), JSON.stringify(record, null, 2) + '\n', 'utf-8');
-  }
-  existingDukungan.urls.add(normUrl(postUrl));
-  existingDukungan.slugs.add(slug);
-  report.dukunganDrafts.push({ slug, ...record, origin: `IG: @${owner}` });
 }
 
 async function runInstagramApifyPipeline(watchlist, existingKegiatan, existingDukungan, report) {
-  const maxPosts = Math.min(15, Math.max(1, Number(watchlist.settings?.max_posts_per_account) || 6));
+  const maxPosts = Math.min(15, Math.max(1, Number(watchlist.settings?.max_posts_per_account) || 5));
   const lookbackDays = Math.min(30, Math.max(1, Number(watchlist.settings?.lookback_days) || 7));
 
   const igKegiatan = (watchlist.kegiatan || []).filter((a) => a.active !== false && a.username);
@@ -659,19 +758,8 @@ async function runInstagramApifyPipeline(watchlist, existingKegiatan, existingDu
         maxPosts,
         lookbackDays
       );
-      console.log(`  - Diterima ${posts.length} postingan mentah dari Apify.`);
-      const CONCURRENCY = 4;
-      for (let i = 0; i < posts.length; i += CONCURRENCY) {
-        const batch = posts.slice(i, i + CONCURRENCY);
-        await Promise.all(
-          batch.map((post) => {
-            const owner = String(post.ownerUsername || '').toLowerCase();
-            return processIgKegiatanPost(post, metaByUser.get(owner), existingKegiatan, report).catch((err) => {
-              report.errors.push(`IG @${owner}: ${err.message}`);
-            });
-          })
-        );
-      }
+      console.log(`  - Diterima ${posts.length} postingan mentah dari Apify. Mengolah dalam batch 15 post (hemat kuota Gemini)...`);
+      await processIgKegiatanBatch(posts, metaByUser, existingKegiatan, report);
     } catch (err) {
       console.log(`  - [Error Apify Kegiatan]: ${err.message}`);
       report.errors.push(`Apify Kegiatan: ${err.message}`);
@@ -687,19 +775,8 @@ async function runInstagramApifyPipeline(watchlist, existingKegiatan, existingDu
         maxPosts,
         lookbackDays
       );
-      console.log(`  - Diterima ${posts.length} postingan mentah dari Apify.`);
-      const CONCURRENCY = 4;
-      for (let i = 0; i < posts.length; i += CONCURRENCY) {
-        const batch = posts.slice(i, i + CONCURRENCY);
-        await Promise.all(
-          batch.map((post) => {
-            const owner = String(post.ownerUsername || '').toLowerCase();
-            return processIgDukunganPost(post, metaByUser.get(owner), existingDukungan, report).catch((err) => {
-              report.errors.push(`IG Dukungan @${owner}: ${err.message}`);
-            });
-          })
-        );
-      }
+      console.log(`  - Diterima ${posts.length} postingan mentah dari Apify. Mengolah dalam batch 15 post...`);
+      await processIgDukunganBatch(posts, metaByUser, existingDukungan, report);
     } catch (err) {
       console.log(`  - [Error Apify Dukungan]: ${err.message}`);
       report.errors.push(`Apify Dukungan: ${err.message}`);
