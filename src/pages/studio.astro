@@ -3528,13 +3528,13 @@ import '../styles/global.css';
                   <strong class="text-[#171614]">Penarikan Manual Sekali Klik:</strong> Hasil masuk ke <em>Antrean Kurasi (Draft)</em> tanpa langsung tayang.
                 </div>
                 <div class="flex flex-wrap items-center gap-2">
-                  <button type="button" data-run-ingest="web" class="wl-ingest-btn px-3.5 py-2 rounded-lg border border-[#EB4F27]/40 bg-[#FBE6DC]/60 hover:bg-[#EB4F27] hover:text-white text-[#EB4F27] text-xs font-bold transition cursor-pointer">
+                  <button type="button" data-run-ingest="web" class="wl-ingest-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-[#E5E4E2] bg-white hover:border-[#EB4F27] hover:text-[#EB4F27] text-[#171614] text-xs font-bold transition cursor-pointer">
                     ⚡ Tarik Web Dukungan (Gratis)
                   </button>
-                  <button type="button" data-run-ingest="ig" class="wl-ingest-btn px-3.5 py-2 rounded-lg border border-[#E5E4E2] bg-white hover:border-[#EB4F27] text-xs font-bold transition cursor-pointer">
+                  <button type="button" data-run-ingest="ig" class="wl-ingest-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-[#E5E4E2] bg-white hover:border-[#EB4F27] hover:text-[#EB4F27] text-[#171614] text-xs font-bold transition cursor-pointer">
                     ⚡ Tarik IG Watchlist
                   </button>
-                  <button type="button" data-run-ingest="all" class="wl-ingest-btn px-4 py-2 rounded-lg bg-[#EB4F27] hover:bg-[#C84520] text-white text-xs font-bold transition cursor-pointer">
+                  <button type="button" data-run-ingest="all" class="wl-ingest-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-lg border border-[#EB4F27] bg-[#EB4F27] hover:bg-[#C84520] text-white text-xs font-bold transition cursor-pointer">
                     ⚡ Tarik Semua (Web + IG)
                   </button>
                 </div>
@@ -3757,9 +3757,41 @@ import '../styles/global.css';
           });
         });
 
+        const INGEST_LABELS = {
+          web: { idle: '⚡ Tarik Web Dukungan (Gratis)', running: 'Menarik Web Dukungan...' },
+          ig: { idle: '⚡ Tarik IG Watchlist', running: 'Menarik IG Watchlist...' },
+          all: { idle: '⚡ Tarik Semua (Web + IG)', running: 'Menarik Semua (Web + IG)...' },
+        };
+        const SPINNER_SVG =
+          '<svg class="animate-spin h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none"><circle class="opacity-30" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3"/><path class="opacity-95" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/></svg>';
+
+        function updateIngestButtons(activeMode = null) {
+          container.querySelectorAll('.wl-ingest-btn').forEach((b) => {
+            const m = b.getAttribute('data-run-ingest') || 'web';
+            const cfg = INGEST_LABELS[m] || INGEST_LABELS.web;
+            if (!activeMode) {
+              b.disabled = false;
+              b.innerHTML = cfg.idle;
+              b.className =
+                m === 'all'
+                  ? 'wl-ingest-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-lg border border-[#EB4F27] bg-[#EB4F27] hover:bg-[#C84520] text-white text-xs font-bold transition cursor-pointer'
+                  : 'wl-ingest-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-[#E5E4E2] bg-white hover:border-[#EB4F27] hover:text-[#EB4F27] text-[#171614] text-xs font-bold transition cursor-pointer';
+            } else if (m === activeMode) {
+              b.disabled = true;
+              b.innerHTML = `${SPINNER_SVG}<span>${cfg.running}</span>`;
+              b.className =
+                'wl-ingest-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-lg border border-[#171614] bg-[#171614] text-white ring-2 ring-[#EB4F27]/70 text-xs font-bold transition cursor-wait';
+            } else {
+              b.disabled = true;
+              b.innerHTML = cfg.idle;
+              b.className =
+                'wl-ingest-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-[#E5E4E2] bg-[#F2F2F1] text-[#657790] opacity-45 text-xs font-bold transition cursor-not-allowed';
+            }
+          });
+        }
+
         let ingestPollTimer = null;
         const pollIngestStatus = async () => {
-          const allBtns = container.querySelectorAll('.wl-ingest-btn');
           const logWrap = document.getElementById('wl-ingest-log-wrap');
           const logEl = document.getElementById('wl-ingest-log');
           const statusEl = document.getElementById('wl-ingest-status');
@@ -3773,11 +3805,12 @@ import '../styles/global.css';
               }
             }
             if (st.running) {
-              allBtns.forEach((b) => (b.disabled = true));
-              if (statusEl) statusEl.textContent = `⏳ Sedang memindai sumber (${st.mode}) & mengolah dengan AI Redaktur...`;
+              updateIngestButtons(st.mode || 'all');
+              const modeName = INGEST_LABELS[st.mode]?.running || 'Memindai sumber...';
+              if (statusEl) statusEl.textContent = `⏳ ${modeName} (AI Redaktur sedang menyaring data)`;
               ingestPollTimer = setTimeout(pollIngestStatus, 2500);
             } else if (st.finishedAt) {
-              allBtns.forEach((b) => (b.disabled = false));
+              updateIngestButtons(null);
               if (st.ok) {
                 if (statusEl) statusEl.textContent = '✓ Penarikan selesai! Silakan tinjau hasilnya di Antrean Kurasi (Draft).';
                 saveToast('Penarikan selesai! Cek Antrean Kurasi (Draft) di Ringkasan Studio.');
@@ -3786,23 +3819,24 @@ import '../styles/global.css';
                 if (statusEl) statusEl.textContent = '✕ Kendala saat penarikan: ' + (st.error || 'lihat log di bawah');
                 showToast('Penarikan selesai dengan kendala: ' + (st.error || ''), 'error');
               }
+            } else {
+              updateIngestButtons(null);
             }
           } catch {
-            allBtns.forEach((b) => (b.disabled = false));
+            updateIngestButtons(null);
           }
         };
 
         container.querySelectorAll('[data-run-ingest]').forEach((btn) => {
           btn.addEventListener('click', async () => {
             const mode = btn.getAttribute('data-run-ingest') || 'web';
-            const allBtns = container.querySelectorAll('.wl-ingest-btn');
             const logWrap = document.getElementById('wl-ingest-log-wrap');
             const logEl = document.getElementById('wl-ingest-log');
             const statusEl = document.getElementById('wl-ingest-status');
             if (ingestPollTimer) clearTimeout(ingestPollTimer);
-            allBtns.forEach((b) => (b.disabled = true));
+            updateIngestButtons(mode);
             logWrap?.classList.remove('hidden');
-            if (statusEl) statusEl.textContent = `⏳ Memulai penarikan (${mode})...`;
+            if (statusEl) statusEl.textContent = `⏳ ${INGEST_LABELS[mode]?.running || 'Memulai penarikan...'}`;
             if (logEl) logEl.textContent = 'Menghubungkan ke sumber...';
             try {
               const res = await api('/ingest', {
@@ -3815,7 +3849,7 @@ import '../styles/global.css';
               if (statusEl) statusEl.textContent = '✕ Gagal memulai penarikan: ' + err.message;
               if (logEl) logEl.textContent = err.message;
               showToast('Gagal memulai penarikan: ' + err.message, 'error');
-              allBtns.forEach((b) => (b.disabled = false));
+              updateIngestButtons(null);
             }
           });
         });
