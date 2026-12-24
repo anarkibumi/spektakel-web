@@ -19,7 +19,7 @@ lead: Kesenian tak pernah lahir di ruang hampa. Ia adalah rahim tempat keluh-kes
 related_slugs: []
 ---
 
-Nmun, seiring berjalannya waktu, panggung-panggung komunal ini tergusur, baik oleh aspal peradaban kota maupun algoritma digital. Esai ini coba menelusuri bagaimana hilangnya ruang-ruang fisik teater tradisi tidak hanya menandai matinya sebuah genre seni, tetapi juga mengindikasikan krisis yang lebih besar: matinya ruang solidaritas kultural di perkotaan dan lahirnya ilusi diskursus di era digital.
+Namun, seiring berjalannya waktu, panggung-panggung komunal ini tergusur, baik oleh aspal peradaban kota maupun algoritma digital. Esai ini coba menelusuri bagaimana hilangnya ruang-ruang fisik teater tradisi tidak hanya menandai matinya sebuah genre seni, tetapi juga mengindikasikan krisis yang lebih besar: matinya ruang solidaritas kultural di perkotaan dan lahirnya ilusi diskursus di era digital.
 
 **Layar Kaca Sebagai Benteng Terakhir: Si Doel dan Pepesan Kosong**
 
