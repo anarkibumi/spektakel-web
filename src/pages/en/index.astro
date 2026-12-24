@@ -20,8 +20,16 @@ const jurnalList = (await getCollection('jurnal-en', ({ data }) => data.status =
 const featuredJurnal = jurnalList[0];
 const secondaryJurnal = jurnalList.slice(1, 4);
 
+const todayIso = new Date().toISOString().slice(0, 10);
 const kegiatanList = (await getCollection('kegiatan', ({ data }) => data.status === 'published'))
-  .sort((a, b) => a.data.start_date.localeCompare(b.data.start_date))
+  .sort((a, b) => {
+    const aUp = a.data.end_date >= todayIso ? 0 : 1;
+    const bUp = b.data.end_date >= todayIso ? 0 : 1;
+    if (aUp !== bUp) return aUp - bUp;
+    return aUp === 0
+      ? a.data.start_date.localeCompare(b.data.start_date)
+      : b.data.start_date.localeCompare(a.data.start_date);
+  })
   .slice(0, 3);
 
 const dukunganRaw = await getCollection('dukungan', ({ data }) => data.status === 'published');

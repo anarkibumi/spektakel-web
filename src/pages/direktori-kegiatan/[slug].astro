@@ -14,6 +14,8 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const evCats = getEventCategories(entry.data);
+const hasExtSource =
+  Boolean(entry.data.source_url) && !String(entry.data.source_url).includes('spektakel.id/direktori-kegiatan/');
 ---
 
 <BaseLayout
@@ -70,22 +72,30 @@ const evCats = getEventCategories(entry.data);
       </dl>
 
       <div class="p-3.5 rounded-lg bg-surface-muted text-xs text-ink-muted mb-6">
-        Informasi jadwal dan lokasi mengacu pada pengumuman resmi penyelenggara. Selalu periksa tautan sumber asli sebelum berkunjung.
+        {hasExtSource
+          ? 'Informasi jadwal dan lokasi mengacu pada pengumuman resmi penyelenggara. Selalu periksa tautan sumber asli sebelum berkunjung.'
+          : 'Entri ini merupakan bagian dari arsip Direktori Kegiatan Budaya Spektakel terdahulu yang dipertahankan sebagai rujukan sejarah kalender seni budaya Indonesia.'}
       </div>
 
       <p class="text-sm sm:text-base leading-relaxed text-ink-primary mb-8">
         {entry.data.description}
       </p>
 
-      <a
-        href={entry.data.source_url}
-        target="_blank"
-        rel="noopener noreferrer"
-        class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-brand-primary hover:bg-brand-hover text-white text-xs font-semibold transition"
-      >
-        <span>Buka Tautan Sumber Asli</span>
-        <span aria-hidden="true">↗</span>
-      </a>
+      {hasExtSource ? (
+        <a
+          href={entry.data.source_url}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-brand-primary hover:bg-brand-hover text-white text-xs font-semibold transition"
+        >
+          <span>Buka Tautan Sumber Asli</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      ) : (
+        <span class="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-border-subtle bg-bg-subtle text-ink-muted text-xs font-semibold">
+          Arsip Direktori Spektakel
+        </span>
+      )}
     </div>
   </article>
 </BaseLayout>

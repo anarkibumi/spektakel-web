@@ -4,8 +4,21 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { formatRentangTanggalID } from '../../utils/format';
 import { KEGIATAN_CATEGORIES, getEventCategories } from '../../utils/direktori';
 
-const events = (await getCollection('kegiatan', ({ data }) => data.status === 'published'))
-  .sort((a, b) => a.data.start_date.localeCompare(b.data.start_date));
+const todayBuild = new Date().toISOString().slice(0, 10);
+const rawEvents = await getCollection('kegiatan', ({ data }) => data.status === 'published');
+
+// Pre-sort at build time: ongoing/upcoming nearest first, then recent archive newest first
+const events = [...rawEvents].sort((a, b) => {
+  const aUp = a.data.end_date >= todayBuild ? 0 : 1;
+  const bUp = b.data.end_date >= todayBuild ? 0 : 1;
+  if (aUp !== bUp) return aUp - bUp;
+  return aUp === 0
+    ? a.data.start_date.localeCompare(b.data.start_date)
+    : b.data.start_date.localeCompare(a.data.start_date);
+});
+
+const isExternalSource = (url?: string) =>
+  Boolean(url) && !String(url).includes('spektakel.id/direktori-kegiatan/');
 
 const years = Array.from(new Set(events.map((e) => e.data.start_date.slice(0, 4)))).sort().reverse();
 const usedCats = new Set(events.flatMap((e) => getEventCategories(e.data)));
@@ -48,7 +61,7 @@ const months = [
             Direktori Kegiatan
           </h1>
           <p class="text-sm md:text-base text-ink-muted max-w-2xl leading-relaxed">
-            Daftar kegiatan seni dan budaya sepanjang tahun di Indonesia—dikelola melalui kurasi semi-otomatis dengan verifikasi tanggal pelaksanaan, lokasi baku, dan tautan sumber asli penyelenggara.
+            Daftar kegiatan seni dan budaya sepanjang tahun di Indonesia—kegiatan yang sedang berlangsung dan akan datang otomatis ditampilkan di urutan teratas, diikuti arsip kegiatan terdahulu.
           </p>
         </div>
         <a
@@ -65,7 +78,7 @@ const months = [
   <section class="bg-bg-page">
     <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-12">
       <!-- Filter: Tahun, Bulan, Jenis Kegiatan (Multi-label), Provinsi, Kota/Kabupaten -->
-      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3 pb-6 mb-8 border-b border-border-subtle">
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3 pb-6 mb-6 border-b border-border-subtle">
         <div>
           <label for="filter-year" class="block text-[11px] font-semibold uppercase tracking-wider text-ink-muted mb-1">Tahun</label>
           <select id="filter-year" class="w-full px-3 py-2 rounded-md border border-border-subtle bg-surface-muted text-xs focus:outline-none focus:border-brand-primary">
@@ -109,26 +122,40 @@ const months = [
         </div>
       </div>
 
-      <div id="kegiatan-list-top" class="flex items-center justify-between text-xs text-ink-muted mb-5">
+      <div id="kegiatan-list-top" class="flex flex-wrap items-center justify-between gap-3 text-xs text-ink-muted mb-5">
         <span id="kegiatan-count-info">Menampilkan kegiatan...</span>
+        <button
+          id="kegiatan-only-upcoming"
+          type="button"
+          aria-pressed="false"
+          class="px-3.5 py-1.5 rounded-md border border-border-subtle bg-white text-xs font-semibold text-ink-primary hover:border-brand-primary transition cursor-pointer"
+        >
+          Semua (Mendatang &amp; Arsip)
+        </button>
       </div>
 
       <!-- Grid Kartu Kegiatan 3 Kolom -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+      <div id="kegiatan-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
         {events.map((ev) => {
           const evCats = getEventCategories(ev.data);
+          const hasExtSource = isExternalSource(ev.data.source_url);
           return (
             <article
               class="kegiatan-card rounded-xl border border-border-subtle bg-white p-4 flex flex-col justify-between hover:border-brand-primary transition"
               data-year={ev.data.start_date.slice(0, 4)}
               data-month={ev.data.start_date.slice(5, 7)}
+              data-start={ev.data.start_date}
+              data-end={ev.data.end_date}
               data-categories={evCats.join('|')}
               data-province={ev.data.province}
               data-city={ev.data.city}
             >
               <div>
-                <a href={`/direktori-kegiatan/${ev.id}`} class="block aspect-[4/3] rounded-lg overflow-hidden border border-border-subtle mb-3.5 bg-surface-muted">
+                <a href={`/direktori-kegiatan/${ev.id}`} class="block aspect-[4/3] rounded-lg overflow-hidden border border-border-subtle mb-3.5 bg-surface-muted relative">
                   <img src={ev.data.cover_image} alt={ev.data.title} class="w-full h-full object-cover" loading="lazy" />
+                  <span class="kegiatan-time-badge absolute top-2.5 left-2.5 px-2 py-0.5 rounded text-[11px] font-semibold bg-white/95 text-ink-primary shadow-xs">
+                    {ev.data.end_date >= todayBuild ? 'Mendatang' : 'Arsip'}
+                  </span>
                 </a>
 
                 <div class="flex items-start justify-between gap-2 text-xs mb-2">
@@ -162,14 +189,18 @@ const months = [
                 <a href={`/direktori-kegiatan/${ev.id}`} class="font-semibold text-ink-primary hover:text-brand-primary">
                   Detail Kegiatan →
                 </a>
-                <a
-                  href={ev.data.source_url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="font-semibold text-brand-primary hover:underline"
-                >
-                  Sumber Asli ↗
-                </a>
+                {hasExtSource ? (
+                  <a
+                    href={ev.data.source_url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="font-semibold text-brand-primary hover:underline"
+                  >
+                    Sumber Asli ↗
+                  </a>
+                ) : (
+                  <span class="text-ink-muted font-medium">Arsip Spektakel</span>
+                )}
               </div>
             </article>
           );
@@ -187,11 +218,15 @@ const months = [
   <script>
     import { renderPagination, getInitialPageFromUrl, resetPageParamInUrl } from '../../utils/pagination';
 
+    const today = new Date().toISOString().slice(0, 10);
+    const grid = document.getElementById('kegiatan-grid');
     const fy = document.getElementById('filter-year') as HTMLSelectElement | null;
     const fm = document.getElementById('filter-month') as HTMLSelectElement | null;
     const fc = document.getElementById('filter-category') as HTMLSelectElement | null;
     const fl = document.getElementById('filter-location') as HTMLSelectElement | null;
     const fcity = document.getElementById('filter-city') as HTMLSelectElement | null;
+    const onlyUpcomingBtn = document.getElementById('kegiatan-only-upcoming');
+
     const allCityOpts = fcity
       ? Array.from(fcity.querySelectorAll('option[data-province]')).map((o) => ({
           value: o.getAttribute('value') || '',
@@ -200,12 +235,55 @@ const months = [
       : [];
 
     const cards = Array.from(document.querySelectorAll('.kegiatan-card')) as HTMLElement[];
+
+    // Dinamis per hari: tandai Sedang Berlangsung / Mendatang vs Telah Berlangsung & urutkan mendatang di atas
+    cards.forEach((card) => {
+      const start = card.getAttribute('data-start') || '';
+      const end = card.getAttribute('data-end') || start;
+      const badge = card.querySelector('.kegiatan-time-badge');
+      const isUpcoming = end >= today;
+      const isOngoing = start <= today && end >= today;
+
+      card.setAttribute('data-upcoming', String(isUpcoming));
+      card.setAttribute('data-sort-group', isUpcoming ? '0' : '1');
+
+      if (badge) {
+        if (isOngoing) {
+          badge.textContent = 'Sedang Berlangsung';
+          badge.className =
+            'kegiatan-time-badge absolute top-2.5 left-2.5 px-2 py-0.5 rounded text-[11px] font-semibold bg-emerald-600 text-white shadow-xs';
+        } else if (isUpcoming) {
+          badge.textContent = 'Mendatang';
+          badge.className =
+            'kegiatan-time-badge absolute top-2.5 left-2.5 px-2 py-0.5 rounded text-[11px] font-semibold bg-brand-primary text-white shadow-xs';
+        } else {
+          badge.textContent = 'Telah Berlangsung';
+          badge.className =
+            'kegiatan-time-badge absolute top-2.5 left-2.5 px-2 py-0.5 rounded text-[11px] font-medium bg-ink-primary/80 text-white/95 shadow-xs';
+        }
+      }
+    });
+
+    if (grid) {
+      cards
+        .sort((a, b) => {
+          const ga = Number(a.getAttribute('data-sort-group'));
+          const gb = Number(b.getAttribute('data-sort-group'));
+          if (ga !== gb) return ga - gb;
+          const sa = a.getAttribute('data-start') || '';
+          const sb = b.getAttribute('data-start') || '';
+          return ga === 0 ? sa.localeCompare(sb) : sb.localeCompare(sa);
+        })
+        .forEach((c) => grid.appendChild(c));
+    }
+
     const empty = document.getElementById('kegiatan-empty');
     const countInfo = document.getElementById('kegiatan-count-info');
     const paginationEl = document.getElementById('kegiatan-pagination');
     const listTop = document.getElementById('kegiatan-list-top');
 
     let currentPage = getInitialPageFromUrl();
+    let onlyUpcoming = false;
 
     function syncCityOptions() {
       if (!fcity) return;
@@ -237,6 +315,7 @@ const months = [
       cards.forEach((card) => {
         const cardCats = (card.getAttribute('data-categories') || '').split('|');
         const ok =
+          (!onlyUpcoming || card.getAttribute('data-upcoming') === 'true') &&
           (y === 'semua' || card.getAttribute('data-year') === y) &&
           (m === 'semua' || card.getAttribute('data-month') === m) &&
           (c === 'semua' || cardCats.includes(c)) &&
@@ -262,6 +341,21 @@ const months = [
       });
       empty?.classList.toggle('hidden', matched.length > 0);
     }
+
+    onlyUpcomingBtn?.addEventListener('click', () => {
+      onlyUpcoming = !onlyUpcoming;
+      onlyUpcomingBtn.setAttribute('aria-pressed', String(onlyUpcoming));
+      if (onlyUpcoming) {
+        onlyUpcomingBtn.textContent = '✓ Hanya Sedang Berlangsung & Mendatang';
+        onlyUpcomingBtn.className =
+          'px-3.5 py-1.5 rounded-md border border-brand-primary bg-brand-primary text-xs font-semibold text-white transition cursor-pointer';
+      } else {
+        onlyUpcomingBtn.textContent = 'Semua (Mendatang & Arsip)';
+        onlyUpcomingBtn.className =
+          'px-3.5 py-1.5 rounded-md border border-border-subtle bg-white text-xs font-semibold text-ink-primary hover:border-brand-primary transition cursor-pointer';
+      }
+      applyFilters(true);
+    });
 
     fl?.addEventListener('change', () => {
       syncCityOptions();
