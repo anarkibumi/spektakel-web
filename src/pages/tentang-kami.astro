@@ -12,6 +12,7 @@ interface TimAhliMember {
   role: string;
   expertise?: string;
   bio: string;
+  bio_en?: string;
   photo?: string;
 }
 
@@ -143,30 +144,25 @@ const featuredProjects = (await getCollection('rekam-jejak', ({ data }) => data.
         </div>
 
         {timAhli.length > 0 ? (
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
             {timAhli.map((member) => (
-              <div class="bg-white rounded-xl border border-border-subtle p-6 flex flex-col gap-3">
-                <div class="flex items-center gap-4">
-                  {member.photo ? (
-                    <img
-                      src={member.photo}
-                      alt={member.name}
-                      class="w-14 h-14 rounded-full object-cover border border-border-subtle shrink-0"
-                    />
-                  ) : (
-                    <div class="w-14 h-14 rounded-full bg-brand-tint text-brand-primary font-bold text-base flex items-center justify-center shrink-0">
-                      {member.name.slice(0, 2).toUpperCase()}
-                    </div>
-                  )}
-                  <div class="min-w-0">
-                    <h3 class="text-sm font-bold text-ink-primary">{member.name}</h3>
-                    <p class="text-xs font-semibold text-brand-primary">{member.role}</p>
+              <div class="bg-white rounded-xl border border-border-subtle p-6 flex flex-col sm:flex-row gap-5 items-start">
+                {member.photo ? (
+                  <img
+                    src={member.photo}
+                    alt={member.name}
+                    class="w-20 h-20 rounded-full object-cover border-2 border-brand-primary shrink-0"
+                  />
+                ) : (
+                  <div class="w-20 h-20 rounded-full bg-brand-tint text-brand-primary font-bold text-lg flex items-center justify-center shrink-0">
+                    {member.name.slice(0, 2).toUpperCase()}
                   </div>
-                </div>
-                {member.expertise && (
-                  <p class="text-[11px] font-medium text-ink-muted uppercase tracking-wide">{member.expertise}</p>
                 )}
-                <p class="text-xs text-ink-muted leading-relaxed">{member.bio}</p>
+                <div class="min-w-0">
+                  <h3 class="text-base font-bold text-ink-primary">{member.name}</h3>
+                  <p class="text-xs font-semibold text-brand-primary mb-2">{member.role}</p>
+                  <p class="text-xs text-ink-muted leading-relaxed">{member.bio}</p>
+                </div>
               </div>
             ))}
           </div>

@@ -2337,8 +2337,12 @@ import '../styles/global.css';
                   <input type="text" name="expertise" value="${esc(editing?.expertise || '')}" placeholder="Contoh: Tata Kelola Festival · Riset Komunitas" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
                 </div>
                 <div class="sm:col-span-2">
-                  <label class="block font-semibold mb-1">Biografi Singkat</label>
+                  <label class="block font-semibold mb-1">Biografi Singkat (Bahasa Indonesia)</label>
                   <textarea name="bio" rows="3" placeholder="Tuliskan latar belakang praktik, riset, dan kontribusi singkat..." class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc(editing?.bio || '')}</textarea>
+                </div>
+                <div class="sm:col-span-2">
+                  <label class="block font-semibold mb-1">Short Biography (English — opsional untuk halaman /en/about)</label>
+                  <textarea name="bio_en" rows="3" placeholder="English bio shown on /en/about..." class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc(editing?.bio_en || '')}</textarea>
                 </div>
                 <div class="sm:col-span-2">
                   <label class="block font-semibold mb-1">Foto Profil (opsional — jika kosong akan tampil inisial nama)</label>
@@ -2462,6 +2466,7 @@ import '../styles/global.css';
             role: String(fd.get('role') || '').trim(),
             expertise: String(fd.get('expertise') || '').trim(),
             bio: String(fd.get('bio') || '').trim(),
+            bio_en: String(fd.get('bio_en') || '').trim(),
             photo: String(fd.get('photo') || '').trim(),
           };
           const nextList = [...timAhliMembers];

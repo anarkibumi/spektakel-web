@@ -1,2 +1,18 @@
 [
+  {
+    "name": "Raymond Copa",
+    "role": "Creative Marketing Expert",
+    "expertise": "Brand Strategy · Integrated Marketing · Digital Transformation",
+    "bio": "Memiliki lebih dari 20 tahun pengalaman memadukan pembangunan merek, pemasaran terpadu, kepemimpinan kreatif, dan transformasi digital di sektor perbankan, agensi global, serta kewirausahaan. Kekuatannya terletak pada kemampuannya menghubungkan pemikiran strategis dengan eksekusi kreatif dan tujuan bisnis. Berbekal pengalaman di sisi agensi maupun klien, ia membawa perspektif yang lebih luas dalam membangun merek yang kuat, menciptakan kedekatan bermakna dengan audiens, serta menerjemahkan strategi pemasaran menjadi capaian bisnis yang terukur. Ia memadukan visi strategis, pola pikir kreatif, dan kepemimpinan langsung untuk mendorong transformasi pemasaran dan pertumbuhan bisnis.",
+    "bio_en": "He brings over 20 years of experience combining brand building, integrated marketing, creative leadership, and digital transformation across banking, global agencies, and entrepreneurship. His strength lies in connecting strategic thinking with creative execution and business objectives. Having worked on both the agency and client sides, he offers a broader perspective on how to build strong brands, create meaningful customer connections, and translate marketing strategies into measurable business outcomes. He combines strategic vision, creative thinking, and hands-on leadership to drive marketing transformation and business growth.",
+    "photo": "/images/tim-ahli/raymond-copa.jpg"
+  },
+  {
+    "name": "Heru Hikayat",
+    "role": "Art & Culture Expert",
+    "expertise": "Curatorial Direction · Critical Discourse · Cultural Governance",
+    "bio": "Kurator seni rupa, penulis, dan praktisi kebudayaan dengan pengalaman panjang dalam kerja kuratorial, wacana kritis, dan pengembangan ekosistem seni di Indonesia. Kiprahnya mencakup peran kuratorial di Selasar Sunaryo Art Space serta keterlibatan strategis dalam pengembangan Platform Indonesiana, yang menjembatani praktik seni kontemporer dengan tata kelola kebudayaan publik di berbagai daerah. Berpijak pada dialog erat bersama seniman, komunitas, dan institusi budaya, ia memperkuat arah kuratorial, ketajaman pembacaan konteks riset, serta kerangka pendampingan tata kelola program seni budaya di Spektakel.",
+    "bio_en": "An Indonesian art curator, writer, and cultural practitioner with extensive experience in exhibition-making, critical discourse, and cultural ecosystem development. His work spans curatorial leadership at Selasar Sunaryo Art Space and strategic involvement in developing Platform Indonesiana, bridging contemporary artistic practice with broader public cultural governance across regions. Grounded in sustained dialogue with artists, communities, and cultural institutions, he brings deep contextual insight to Spektakel—strengthening its curatorial direction, research perspective, and long-term advisory framework for arts and cultural initiatives.",
+    "photo": "/images/tim-ahli/heru-hikayat.jpg"
+  }
 ]

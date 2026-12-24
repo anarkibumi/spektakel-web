@@ -257,6 +257,7 @@ export default function spektakelStudioPlugin() {
                   role,
                   expertise: String(m?.expertise || '').trim(),
                   bio: String(m?.bio || '').trim(),
+                  bio_en: String(m?.bio_en || '').trim(),
                   photo: String(m?.photo || '').trim(),
                 });
               }
