@@ -1,7 +1,7 @@
 {
   "title": "Festival Mbok Sri",
   "status": "published",
-  "category": "Ritual & Tradisi",
+  "category": "Tradisi",
   "start_date": "2026-09-25",
   "end_date": "2026-09-26",
   "time_display": "08:00 – 21:00 WIB",
@@ -13,5 +13,9 @@
   "description": "Perayaan budaya agraris yang memadukan ritual panen, seni pertunjukan, diskusi pangan, dan penguatan ekonomi petani muda.",
   "cover_image": "/images/design-2025/photo-14.jpg",
   "source_url": "https://www.spektakel.id/direktori-kegiatan/festival-mbok-sri",
-  "last_verified_at": "2026-08-30"
+  "last_verified_at": "2026-08-30",
+  "categories": [
+    "Tradisi",
+    "Diskusi"
+  ]
 }

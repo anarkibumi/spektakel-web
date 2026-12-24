@@ -1,7 +1,7 @@
 {
   "title": "Tradisi Dandangan 2025",
   "status": "published",
-  "category": "Ritual & Tradisi",
+  "category": "Tradisi",
   "start_date": "2025-02-19",
   "end_date": "2025-02-28",
   "time_display": "10:00 – 22:00 WIB",
@@ -13,5 +13,8 @@
   "description": "Tradisi Dandangan merupakan warisan budaya dari Sunan Kudus yang dikenal dengan pemukulan bedug di Masjid Menara Kudus sebagai tanda awal Ramadan. Nama \"Dandangan\" berasal dari bunyi \"dang-dang\" tabuhan bedug. Tradisi ini kini berkembang menjadi pasar rakyat tahunan yang meriah. Jelang Ramadan, kawasan sekitar Masjid Menara Kudus dipenuhi pedagang dan pengunjung yang berburu aneka kebutuhan seperti pakaian, kuliner khas, hingga pernak-pernik Ramadan. Selain itu, Dandangan juga diwarnai dengan pertunjukan seni tradisional seperti barongan dan hadrah, yang menambah semarak suasana. Bagi masyarakat Kudus, Dandangan bukan hanya kegiatan belanja, tetapi juga momen kebersamaan dan pelestarian budaya. Tradisi ini mengingatkan kembali pada sejarah dakwah Sunan Kudus sekaligus menjadi warisan budaya yang tetap hidup di tengah modernitas.",
   "cover_image": "/images/migrated/events/20250214183055.jpeg",
   "source_url": "https://www.spektakel.id/direktori-kegiatan/tradisi-dandangan-2025",
-  "last_verified_at": "2026-12-19"
+  "last_verified_at": "2026-12-19",
+  "categories": [
+    "Tradisi"
+  ]
 }

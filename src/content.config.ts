@@ -95,20 +95,27 @@ const arsip = defineCollection({
   }),
 });
 
+const kegiatanCategoryEnum = z.enum([
+  'Festival',
+  'Pameran',
+  'Musik',
+  'Film',
+  'Tradisi',
+  'Tari',
+  'Seni Rupa',
+  'Teater',
+  'Diskusi',
+  'Workshop',
+]);
+
 const kegiatan = defineCollection({
   loader: glob({ pattern: '**/*.json', base: './src/content/kegiatan' }),
   schema: z
     .object({
       title: z.string(),
       status: z.enum(['draft', 'published', 'archived']).default('draft'),
-      category: z.enum([
-        'Festival',
-        'Pameran',
-        'Pertunjukan',
-        'Lokakarya',
-        'Ritual & Tradisi',
-        'Diskusi & Forum',
-      ]),
+      category: kegiatanCategoryEnum,
+      categories: z.array(kegiatanCategoryEnum).min(1).max(3).optional(),
       start_date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
       end_date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
       time_display: z.string().optional(),

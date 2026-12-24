@@ -13,5 +13,9 @@
   "description": "Ngayogjazz merupakan gelaran musik jazz tahunan yang setiap tahun berpindah dari dusun ke dusun di pinggiran Provinsi Daerah Istimewa Yogyakarta. Mengusung semangat ‘pesta rakyat’, selain pertunjukan musik jazz, dapat ditemui pula berbagai tenant kuliner dari warga sekitar, juga eksebisi dari kolektif dan komunitas sekitar Yogyakarta. Ngayogjazz menawarkan suasana yang berbeda dalam menikmati jaz. Alih-alih di gedung pertunjukan berkelas internasional, festival musik jaz ini membawa musik jaz masuk ke desa-desa di Yogyakarta untuk dinikmati publik yang lebih luas. Dalam perkembangannya, Ngayogjazz juga menjadi sarana penghubung berbagai komunitas kreatif di wilayah desa yang menjadi lokasi festival. Atmosfer yang terkadang dapat ditemui di Ngayogjazz menyerupai sebuah gelaran jathilan atau kesenian tradisional lain di malam hari yang digelar di panggung-panggung yang tersebar di seluruh penjuru dusun.",
   "cover_image": "/images/migrated/events/20241008120937.jpg",
   "source_url": "https://www.spektakel.id/direktori-kegiatan/ngayogjazz",
-  "last_verified_at": "2026-12-19"
+  "last_verified_at": "2026-12-19",
+  "categories": [
+    "Festival",
+    "Musik"
+  ]
 }

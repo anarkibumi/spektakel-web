@@ -1,0 +1,10 @@
+{
+  "settings": {
+    "schedule_note": "Setiap Senin 06:00 WIB (1× seminggu untuk menjaga kuota gratis Apify)",
+    "max_posts_per_account": 6,
+    "lookback_days": 7,
+    "require_human_approval": true
+  },
+  "kegiatan": [],
+  "dukungan": []
+}

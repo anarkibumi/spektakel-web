@@ -13,5 +13,9 @@
   "description": "PiLiPe Solo Jazz Activity menghadirkan atmosfer jazz yang hangat dan inklusif di Solo. Diprakarsai oleh musisi Sukat Puspaningrat pada 2017, komunitas ini menjadi ruang kreatif bagi musisi dan penikmat jazz dari berbagai latar belakang. Nama PiLiPe, singkatan dari “Pinggir Kali Pepe,” terinspirasi dari lokasi awal mereka sebelum akhirnya berpindah ke pendapa Taman Keprabon. Jam session digelar rutin setiap Selasa minggu pertama tiap bulan. Dengan semangat keterbukaan, PiLiPe membuktikan bahwa jazz adalah milik semua orang—tempat belajar, bermain, dan menikmati musik tanpa sekat sosial.",
   "cover_image": "/images/migrated/events/20250214185359.webp",
   "source_url": "https://www.spektakel.id/direktori-kegiatan/pilipe-jam-session-februari-2025",
-  "last_verified_at": "2026-12-19"
+  "last_verified_at": "2026-12-19",
+  "categories": [
+    "Festival",
+    "Musik"
+  ]
 }

@@ -13,5 +13,10 @@
   "description": "Tarian menggunakan topeng merupakan salah satu ‘bahasa’ yang dapat ditemui dalam bermacam kebudayaan di seluruh dunia. International Mask Festival (IMF) mengumpulkan tari-tarian topeng dari seluruh dunia dan menggunakannya sebagai sebagai media diplomasi antar negara. Berjalan sejak 2014, IMF telah konsisten menggelar tari topeng, pameran topeng, workshop melukis topeng, dan Konferensi Nasional Indonesia Mask Organization (IMO) dalam setiap gelarannya.",
   "cover_image": "/images/migrated/events/20241008123817.jpg",
   "source_url": "https://www.spektakel.id/direktori-kegiatan/international-mask-festival",
-  "last_verified_at": "2026-12-19"
+  "last_verified_at": "2026-12-19",
+  "categories": [
+    "Festival",
+    "Tari",
+    "Workshop"
+  ]
 }

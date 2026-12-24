@@ -13,5 +13,10 @@
   "description": "Festival film ini merupakan bagian dari jaringan NETPAC (Network for the Promotion of Asia Pacific Cinema), sebuah jaringan ekosistem film se-Asia. Rangkaian acaranya terdiri dari pemutaran film utama yang menayangkan film-film dari berbagai negara, bersama dengan beberapa acara pendukung seperti Forkom (Forum Komunitas) yang memutarkan film-film dari komunitas-komunitas film di Indonesia. Untuk acara pemutaran intinya, JAFF menyewa seluruh ruang teater di gedung bioskop Empire XXI Jl. Urip Sumoharjo, Yogyakarta selama seminggu penuh.",
   "cover_image": "/images/migrated/events/20241008133004.jpg",
   "source_url": "https://www.spektakel.id/direktori-kegiatan/jogja-netpac-asian-film-festival-2024",
-  "last_verified_at": "2026-12-19"
+  "last_verified_at": "2026-12-19",
+  "categories": [
+    "Festival",
+    "Film",
+    "Teater"
+  ]
 }

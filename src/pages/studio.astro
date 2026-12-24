@@ -273,6 +273,10 @@ import '../styles/global.css';
               <span>Direktori Dukungan</span>
               <span data-badge="dukungan" class="font-mono text-[11px] text-[#657790]">-</span>
             </button>
+            <button data-view="watchlist" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
+              <span>Watchlist Akun IG</span>
+              <span data-badge="watchlist" class="font-mono text-[11px] text-[#657790]">-</span>
+            </button>
             <button data-view="rekam-jejak" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
               <span>Rekam Jejak</span>
               <span data-badge="rekam-jejak" class="font-mono text-[11px] text-[#657790]">-</span>
@@ -551,20 +555,26 @@ import '../styles/global.css';
         },
         kegiatan: {
           title: 'Direktori Kegiatan',
-          subtitle: 'Kalender kegiatan budaya dengan validasi tanggal otomatis.',
+          subtitle: 'Kalender kegiatan budaya dengan validasi tanggal, multi-label (maks 3), dan normalisasi kota/provinsi otomatis.',
           fields: [
             { name: 'title', label: 'Nama Kegiatan', type: 'text', required: true },
             { name: 'status', label: 'Status Kurasi', type: 'select', options: ['published', 'draft', 'archived'] },
-            { name: 'category', label: 'Jenis Kegiatan', type: 'select', options: ['Festival', 'Pameran', 'Pertunjukan', 'Lokakarya', 'Ritual & Tradisi', 'Diskusi & Forum'] },
-            { name: 'start_date', label: 'Tanggal Mulai', type: 'date', required: true },
-            { name: 'end_date', label: 'Tanggal Selesai', type: 'date', required: true },
+            {
+              name: 'categories',
+              label: 'Jenis Kegiatan (Multi-label — pilih 1 hingga 3 kategori)',
+              type: 'multiselect',
+              max: 3,
+              options: ['Festival', 'Pameran', 'Musik', 'Film', 'Tradisi', 'Tari', 'Seni Rupa', 'Teater', 'Diskusi', 'Workshop'],
+            },
+            { name: 'start_date', label: 'Tanggal Mulai Acara (bukan tgl post IG)', type: 'date', required: true },
+            { name: 'end_date', label: 'Tanggal Selesai Acara', type: 'date', required: true },
             { name: 'time_display', label: 'Jam (mis. 10:00 – 21:00 WIB)', type: 'text' },
-            { name: 'city', label: 'Kota / Kabupaten', type: 'text', required: true },
-            { name: 'province', label: 'Provinsi', type: 'text', required: true },
+            { name: 'city', label: 'Kota / Kabupaten (otomatis dibakukan, mis. Jogja → Kota Yogyakarta)', type: 'text', required: true },
+            { name: 'province', label: 'Provinsi (otomatis dibakukan, mis. DIY → DI Yogyakarta)', type: 'text', required: true },
             { name: 'venue', label: 'Lokasi / Venue', type: 'text' },
             { name: 'organizer', label: 'Penyelenggara', type: 'text', required: true },
             { name: 'ticket_type', label: 'Tiket', type: 'select', options: ['Gratis', 'Berbayar', 'Pendaftaran'] },
-            { name: 'source_url', label: 'Tautan Sumber Asli (Wajib)', type: 'text', required: true },
+            { name: 'source_url', label: 'Tautan Sumber Asli / Postingan IG (Wajib)', type: 'text', required: true },
             { name: 'last_verified_at', label: 'Terakhir Diverifikasi', type: 'date', required: true },
             { name: 'cover_image', label: 'Poster / Foto Kegiatan', type: 'image' },
             { name: 'description', label: 'Deskripsi Kegiatan', type: 'textarea', required: true },
@@ -724,6 +734,10 @@ import '../styles/global.css';
           if (kontribBadge && typeof summaryData.kontributorCount === 'number') {
             kontribBadge.textContent = String(summaryData.kontributorCount);
           }
+          const wlBadge = document.querySelector('[data-badge="watchlist"]');
+          if (wlBadge && typeof summaryData.watchlistCount === 'number') {
+            wlBadge.textContent = String(summaryData.watchlistCount);
+          }
           const pill = document.getElementById('git-status-pill');
           if (pill) {
             const { dirty, ahead } = summaryData.git;
@@ -867,6 +881,7 @@ import '../styles/global.css';
               <button onclick="switchView('tim-ahli')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">★ Kelola Profil Tim Ahli</button>
               <button onclick="switchView('kontributor')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">✎ Profil Kontributor</button>
               <button onclick="switchView('rekam-jejak-en')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">EN Terjemahan Rekam Jejak</button>
+              <button onclick="switchView('watchlist')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">@ Kelola Watchlist IG</button>
             </div>
           </section>
         `;
@@ -882,7 +897,13 @@ import '../styles/global.css';
         });
 
         const getCategoryVal = (it) =>
-          it.rubrik || it.category || it.support_type || it.partner || (it.tags && it.tags[0]) || '';
+          (Array.isArray(it.categories) && it.categories.length ? it.categories[0] : '') ||
+          it.rubrik ||
+          it.category ||
+          it.support_type ||
+          it.partner ||
+          (it.tags && it.tags[0]) ||
+          '';
 
         const catOptions = Array.from(new Set(currentItems.map(getCategoryVal).filter(Boolean))).sort();
         const statusOptions = Array.from(new Set(currentItems.map((it) => it.status || 'published'))).sort();
@@ -1085,6 +1106,11 @@ import '../styles/global.css';
           document.getElementById('topbar-subtitle').textContent = 'Kelola terjemahan bahasa Inggris studi kasus Rekam Jejak untuk halaman /en/track-record.';
           newBtn?.classList.add('hidden');
           await renderRekamJejakEnManager();
+        } else if (view === 'watchlist') {
+          document.getElementById('topbar-title').textContent = 'Watchlist Akun Instagram';
+          document.getElementById('topbar-subtitle').textContent = 'Daftar akun sumber terpercaya untuk penarikan mingguan Apify + AI Redaktur (Direktori Kegiatan & Dukungan).';
+          newBtn?.classList.add('hidden');
+          await renderWatchlistManager();
         } else {
           const meta = COLLECTION_META[view];
           document.getElementById('topbar-title').textContent = meta.title;
@@ -1124,9 +1150,37 @@ import '../styles/global.css';
           }
           if (val === undefined && f.name === 'status') val = 'published';
 
-          const fullSpan = f.type === 'textarea' || f.type === 'image' || f.type === 'related_articles' || f.name === 'title' ? 'sm:col-span-2' : '';
+          const fullSpan =
+            f.type === 'textarea' ||
+            f.type === 'image' ||
+            f.type === 'related_articles' ||
+            f.type === 'multiselect' ||
+            f.name === 'title'
+              ? 'sm:col-span-2'
+              : '';
 
-          if (f.type === 'select') {
+          if (f.type === 'multiselect') {
+            const selected = Array.isArray(val)
+              ? val
+              : existingData.category
+              ? [existingData.category]
+              : [f.options[0]];
+            html += `
+              <div class="${fullSpan}">
+                <label class="block text-xs font-semibold text-[#171614] mb-1.5">${esc(f.label)}</label>
+                <div class="flex flex-wrap gap-2" data-multiselect-group="${f.name}" data-max="${f.max || 3}">
+                  ${f.options
+                    .map(
+                      (opt) => `
+                    <label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] hover:border-[#EB4F27] text-xs font-medium cursor-pointer select-none">
+                      <input type="checkbox" name="${f.name}" value="${esc(opt)}" ${selected.includes(opt) ? 'checked' : ''} class="w-3.5 h-3.5 accent-[#EB4F27] multi-cb" />
+                      <span>${esc(opt)}</span>
+                    </label>`
+                    )
+                    .join('')}
+                </div>
+              </div>`;
+          } else if (f.type === 'select') {
             html += `
               <div class="${fullSpan}">
                 <label class="block text-xs font-semibold text-[#171614] mb-1">${esc(f.label)}</label>
@@ -2142,6 +2196,20 @@ import '../styles/global.css';
         const data = {};
 
         for (const f of meta.fields) {
+          if (f.type === 'multiselect') {
+            const checked = Array.from(form.querySelectorAll(`input[name="${f.name}"]:checked`)).map((c) => c.value);
+            if (checked.length === 0) {
+              showToast(`Pilih minimal 1 opsi untuk "${f.label}".`, 'error');
+              return;
+            }
+            if (f.max && checked.length > f.max) {
+              showToast(`Maksimal ${f.max} pilihan untuk "${f.label}".`, 'error');
+              return;
+            }
+            data[f.name] = checked;
+            if (f.name === 'categories') data.category = checked[0];
+            continue;
+          }
           const el = form.querySelector(`[name="${f.name}"]`);
           if (!el) continue;
           if (f.type === 'checkbox') {
@@ -3382,6 +3450,273 @@ import '../styles/global.css';
             rekamEnActiveSlug = btn.getAttribute('data-rjen-edit');
             drawRekamJejakEnUI();
             container.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          });
+        });
+      }
+
+      // ================================================================
+      // VIEW: WATCHLIST AKUN INSTAGRAM (src/data/ig-watchlist.json)
+      // ================================================================
+      let watchlistData = null;
+      let activeWatchlistTab = 'kegiatan';
+
+      async function renderWatchlistManager() {
+        const container = document.getElementById('studio-body');
+        try {
+          const res = await api('/watchlist');
+          watchlistData = res.data || {
+            settings: { schedule_note: 'Setiap Senin 06:00 WIB', max_posts_per_account: 6, lookback_days: 7, require_human_approval: true },
+            kegiatan: [],
+            dukungan: [],
+          };
+          drawWatchlistUI();
+        } catch (err) {
+          container.innerHTML = `<div class="p-6 rounded-xl bg-red-50 border border-red-200 text-xs text-red-800">Gagal memuat Watchlist IG: ${esc(err.message)}</div>`;
+        }
+      }
+
+      function drawWatchlistUI() {
+        const container = document.getElementById('studio-body');
+        const wl = watchlistData;
+        const s = wl.settings || {};
+        const kList = Array.isArray(wl.kegiatan) ? wl.kegiatan : [];
+        const dList = Array.isArray(wl.dukungan) ? wl.dukungan : [];
+        const activeList = activeWatchlistTab === 'dukungan' ? dList : kList;
+        const totalActive = kList.filter((a) => a.active !== false).length + dList.filter((a) => a.active !== false).length;
+        const estMonthlyPosts = totalActive * (Number(s.max_posts_per_account) || 6) * 4;
+
+        container.innerHTML = `
+          <div class="max-w-5xl space-y-6">
+            <!-- Ringkasan & Kontrol Kuota Apify -->
+            <div class="bg-white rounded-xl border border-[#E5E4E2] p-5 space-y-4">
+              <div class="flex flex-wrap items-start justify-between gap-3">
+                <div>
+                  <h2 class="text-sm font-extrabold text-[#171614]">Pagar Pengaman &amp; Kontrol Kuota Apify</h2>
+                  <p class="text-xs text-[#657790] mt-0.5">
+                    Sistem hanya menarik postingan dari akun sumber di bawah ini (bukan hashtag), lalu menyimpannya sebagai <strong>Draft</strong> untuk kurasi 10 menit Anda.
+                  </p>
+                </div>
+                <span class="px-3 py-1 rounded-full text-xs font-mono font-semibold ${estMonthlyPosts <= 1500 ? 'bg-emerald-50 text-emerald-700' : 'bg-amber-50 text-amber-800'}">
+                  Estimasi: ~${estMonthlyPosts} post/bulan (${totalActive} akun aktif)
+                </span>
+              </div>
+
+              <form id="wl-settings-form" class="grid grid-cols-1 sm:grid-cols-12 gap-3 pt-3 border-t border-[#E5E4E2] text-xs items-end">
+                <div class="sm:col-span-3">
+                  <label class="block font-semibold mb-1">Maks. Post / Akun</label>
+                  <input type="number" min="1" max="15" name="max_posts_per_account" value="${esc(s.max_posts_per_account || 6)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] font-mono" />
+                </div>
+                <div class="sm:col-span-3">
+                  <label class="block font-semibold mb-1">Rentang Hari (Lookback)</label>
+                  <input type="number" min="1" max="30" name="lookback_days" value="${esc(s.lookback_days || 7)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] font-mono" />
+                </div>
+                <div class="sm:col-span-4">
+                  <label class="block font-semibold mb-1">Catatan Jadwal Penarikan</label>
+                  <input type="text" name="schedule_note" value="${esc(s.schedule_note || 'Setiap Senin 06:00 WIB')}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                </div>
+                <div class="sm:col-span-2">
+                  <button type="submit" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] hover:border-[#EB4F27] font-bold cursor-pointer">
+                    Simpan Kuota
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <!-- Tab Pilih Daftar: Kegiatan vs Dukungan -->
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" data-wltab="kegiatan" class="px-4 py-2 rounded-lg text-xs font-bold cursor-pointer ${
+                activeWatchlistTab === 'kegiatan'
+                  ? 'bg-[#EB4F27] text-white'
+                  : 'bg-white border border-[#E5E4E2] text-[#171614] hover:border-[#EB4F27]'
+              }">
+                Sumber Direktori Kegiatan (${kList.length})
+              </button>
+              <button type="button" data-wltab="dukungan" class="px-4 py-2 rounded-lg text-xs font-bold cursor-pointer ${
+                activeWatchlistTab === 'dukungan'
+                  ? 'bg-[#EB4F27] text-white'
+                  : 'bg-white border border-[#E5E4E2] text-[#171614] hover:border-[#EB4F27]'
+              }">
+                Sumber Direktori Dukungan (${dList.length})
+              </button>
+            </div>
+
+            <!-- Form Tambah 1 atau Banyak Akun Sekaligus -->
+            <form id="wl-add-form" class="bg-white rounded-xl border border-[#E5E4E2] p-5 space-y-3 text-xs">
+              <div class="flex items-center justify-between">
+                <h3 class="font-extrabold text-[#171614]">
+                  Tambah Akun Instagram — ${activeWatchlistTab === 'dukungan' ? 'Direktori Dukungan (target 15–25 akun)' : 'Direktori Kegiatan (target 25–40 akun)'}
+                </h3>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+                <div class="sm:col-span-5">
+                  <label class="block font-semibold mb-1">Username IG atau Tempel Banyak Akun *</label>
+                  <textarea
+                    name="usernames"
+                    rows="2"
+                    required
+                    placeholder="@salihara, @cemeti.institute (bisa tempel banyak dipisah koma atau baris baru)"
+                    class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] font-mono"
+                  ></textarea>
+                </div>
+                <div class="sm:col-span-4">
+                  <label class="block font-semibold mb-1">Nama Lembaga / Catatan (opsional)</label>
+                  <input type="text" name="label" placeholder="Contoh: Komunitas Salihara" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                </div>
+                <div class="sm:col-span-3">
+                  <label class="block font-semibold mb-1">Kota Acuan (opsional)</label>
+                  <input type="text" name="city_hint" placeholder="Contoh: Jakarta Selatan" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                </div>
+              </div>
+              <div class="flex justify-end">
+                <button type="submit" class="px-4 py-2 rounded-lg bg-[#EB4F27] hover:bg-[#C84520] text-white font-bold cursor-pointer">
+                  + Tambah ke Watchlist
+                </button>
+              </div>
+            </form>
+
+            <!-- Tabel Daftar Akun Watchlist -->
+            <div class="bg-white rounded-xl border border-[#E5E4E2] overflow-hidden">
+              ${
+                activeList.length === 0
+                  ? `<div class="p-10 text-center text-xs text-[#657790] space-y-1.5">
+                      <div class="text-sm font-bold text-[#171614]">Belum ada akun sumber di daftar ini</div>
+                      <p>Masukkan satu atau beberapa <code>@username</code> Instagram terpercaya di atas, lalu klik <strong>Simpan &amp; Tayangkan ↑</strong>.</p>
+                    </div>`
+                  : `<table class="w-full text-left text-xs border-collapse">
+                      <thead class="bg-[#FAFAF9] text-[#657790] border-b border-[#E5E4E2]">
+                        <tr>
+                          <th class="py-2.5 px-4 font-semibold">Akun Instagram</th>
+                          <th class="py-2.5 px-4 font-semibold">Nama / Catatan</th>
+                          <th class="py-2.5 px-4 font-semibold">Kota Acuan</th>
+                          <th class="py-2.5 px-4 font-semibold">Status</th>
+                          <th class="py-2.5 px-4 font-semibold text-right">Aksi</th>
+                        </tr>
+                      </thead>
+                      <tbody class="divide-y divide-[#E5E4E2]">
+                        ${activeList
+                          .map(
+                            (acc, idx) => `
+                          <tr class="hover:bg-[#FAFAF9]">
+                            <td class="py-2.5 px-4 font-mono font-bold text-[#171614]">
+                              <a href="https://instagram.com/${esc(acc.username)}" target="_blank" rel="noopener noreferrer" class="hover:text-[#EB4F27]">
+                                @${esc(acc.username)} ↗
+                              </a>
+                            </td>
+                            <td class="py-2.5 px-4 text-[#171614]">${esc(acc.label || '-')}</td>
+                            <td class="py-2.5 px-4 text-[#657790]">${esc(acc.city_hint || '-')}</td>
+                            <td class="py-2.5 px-4">
+                              <button type="button" data-wl-toggle="${idx}" class="px-2.5 py-0.5 rounded font-semibold cursor-pointer ${
+                                acc.active !== false ? 'bg-emerald-50 text-emerald-700' : 'bg-stone-100 text-stone-600'
+                              }">
+                                ${acc.active !== false ? 'Aktif' : 'Nonaktif'}
+                              </button>
+                            </td>
+                            <td class="py-2.5 px-4 text-right">
+                              <button type="button" data-wl-del="${idx}" class="px-2.5 py-1 rounded border border-red-200 text-red-700 hover:bg-red-50 font-semibold cursor-pointer">
+                                Hapus
+                              </button>
+                            </td>
+                          </tr>`
+                          )
+                          .join('')}
+                      </tbody>
+                    </table>`
+              }
+            </div>
+          </div>
+        `;
+
+        const persistWl = async (nextWl, msg) => {
+          try {
+            const res = await api('/watchlist', {
+              method: 'POST',
+              body: JSON.stringify({ data: nextWl }),
+            });
+            watchlistData = res.data || nextWl;
+            saveToast(msg);
+            await loadSummary();
+            drawWatchlistUI();
+          } catch (err) {
+            showToast('Gagal menyimpan Watchlist: ' + err.message, 'error');
+          }
+        };
+
+        container.querySelectorAll('[data-wltab]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeWatchlistTab = btn.getAttribute('data-wltab');
+            drawWatchlistUI();
+          });
+        });
+
+        document.getElementById('wl-settings-form')?.addEventListener('submit', async (ev) => {
+          ev.preventDefault();
+          const fd = new FormData(ev.target);
+          const next = {
+            ...watchlistData,
+            settings: {
+              ...watchlistData.settings,
+              max_posts_per_account: Number(fd.get('max_posts_per_account')) || 6,
+              lookback_days: Number(fd.get('lookback_days')) || 7,
+              schedule_note: String(fd.get('schedule_note') || '').trim(),
+              require_human_approval: true,
+            },
+          };
+          await persistWl(next, 'Pengaturan kuota Apify berhasil disimpan!');
+        });
+
+        document.getElementById('wl-add-form')?.addEventListener('submit', async (ev) => {
+          ev.preventDefault();
+          const fd = new FormData(ev.target);
+          const rawHandles = String(fd.get('usernames') || '')
+            .split(/[\n,\s]+/)
+            .map((h) =>
+              h
+                .trim()
+                .replace(/^https?:\/\/(www\.)?instagram\.com\//i, '')
+                .replace(/^@+/, '')
+                .split(/[/?#]/)[0]
+                .toLowerCase()
+            )
+            .filter(Boolean);
+          if (!rawHandles.length) {
+            showToast('Masukkan minimal satu username Instagram.', 'error');
+            return;
+          }
+          const label = String(fd.get('label') || '').trim();
+          const city_hint = String(fd.get('city_hint') || '').trim();
+          const nextList = [...(watchlistData[activeWatchlistTab] || [])];
+          for (const username of rawHandles) {
+            if (!nextList.some((x) => x.username === username)) {
+              nextList.push({
+                username,
+                label: rawHandles.length === 1 ? label : '',
+                city_hint: rawHandles.length === 1 ? city_hint : '',
+                active: true,
+              });
+            }
+          }
+          const next = { ...watchlistData, [activeWatchlistTab]: nextList };
+          await persistWl(next, `${rawHandles.length} akun ditambahkan ke Watchlist!`);
+        });
+
+        container.querySelectorAll('[data-wl-toggle]').forEach((btn) => {
+          btn.addEventListener('click', async () => {
+            const idx = Number(btn.getAttribute('data-wl-toggle'));
+            const nextList = [...(watchlistData[activeWatchlistTab] || [])];
+            if (!nextList[idx]) return;
+            nextList[idx] = { ...nextList[idx], active: nextList[idx].active === false };
+            await persistWl({ ...watchlistData, [activeWatchlistTab]: nextList }, 'Status akun Watchlist diperbarui.');
+          });
+        });
+
+        container.querySelectorAll('[data-wl-del]').forEach((btn) => {
+          btn.addEventListener('click', async () => {
+            const idx = Number(btn.getAttribute('data-wl-del'));
+            const nextList = [...(watchlistData[activeWatchlistTab] || [])];
+            const target = nextList[idx];
+            if (!target || !confirm(`Hapus @${target.username} dari Watchlist?`)) return;
+            nextList.splice(idx, 1);
+            await persistWl({ ...watchlistData, [activeWatchlistTab]: nextList }, `@${target.username} dihapus dari Watchlist.`);
           });
         });
       }

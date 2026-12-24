@@ -2,13 +2,18 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { formatRentangTanggalID } from '../../utils/format';
+import { KEGIATAN_CATEGORIES, getEventCategories } from '../../utils/direktori';
 
 const events = (await getCollection('kegiatan', ({ data }) => data.status === 'published'))
   .sort((a, b) => a.data.start_date.localeCompare(b.data.start_date));
 
 const years = Array.from(new Set(events.map((e) => e.data.start_date.slice(0, 4)))).sort().reverse();
-const categories = Array.from(new Set(events.map((e) => e.data.category))).sort();
+const usedCats = new Set(events.flatMap((e) => getEventCategories(e.data)));
+const categories = KEGIATAN_CATEGORIES.filter((c) => usedCats.has(c));
 const provinces = Array.from(new Set(events.map((e) => e.data.province))).sort();
+const cityPairs = Array.from(
+  new Map(events.map((e) => [`${e.data.city}||${e.data.province}`, { city: e.data.city, province: e.data.province }])).values()
+).sort((a, b) => a.city.localeCompare(b.city));
 
 const months = [
   { val: '01', label: 'Januari' },
@@ -28,7 +33,7 @@ const months = [
 
 <BaseLayout
   title="Direktori Kegiatan — Spektakel"
-  description="Kalender kegiatan seni dan budaya sepanjang tahun di Indonesia, dilengkapi filter tahun, bulan, jenis kegiatan, dan lokasi."
+  description="Kalender kegiatan seni dan budaya sepanjang tahun di Indonesia, dilengkapi filter tahun, bulan, jenis kegiatan multi-label, provinsi, dan kota/kabupaten."
   currentPath="/direktori-kegiatan"
   image={events[0]?.data.cover_image}
 >
@@ -43,7 +48,7 @@ const months = [
             Direktori Kegiatan
           </h1>
           <p class="text-sm md:text-base text-ink-muted max-w-2xl leading-relaxed">
-            Daftar kegiatan seni dan budaya sepanjang tahun di Indonesia—dikelola melalui kurasi semi-otomatis dengan verifikasi tanggal dan tautan sumber asli penyelenggara.
+            Daftar kegiatan seni dan budaya sepanjang tahun di Indonesia—dikelola melalui kurasi semi-otomatis dengan verifikasi tanggal pelaksanaan, lokasi baku, dan tautan sumber asli penyelenggara.
           </p>
         </div>
         <a
@@ -59,8 +64,8 @@ const months = [
 
   <section class="bg-bg-page">
     <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-12">
-      <!-- 4 Filter Wajib: Tahun, Bulan, Jenis Kegiatan, Lokasi -->
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 pb-6 mb-8 border-b border-border-subtle">
+      <!-- Filter: Tahun, Bulan, Jenis Kegiatan (Multi-label), Provinsi, Kota/Kabupaten -->
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3 pb-6 mb-8 border-b border-border-subtle">
         <div>
           <label for="filter-year" class="block text-[11px] font-semibold uppercase tracking-wider text-ink-muted mb-1">Tahun</label>
           <select id="filter-year" class="w-full px-3 py-2 rounded-md border border-border-subtle bg-surface-muted text-xs focus:outline-none focus:border-brand-primary">
@@ -86,10 +91,20 @@ const months = [
         </div>
 
         <div>
-          <label for="filter-location" class="block text-[11px] font-semibold uppercase tracking-wider text-ink-muted mb-1">Lokasi (Provinsi)</label>
+          <label for="filter-location" class="block text-[11px] font-semibold uppercase tracking-wider text-ink-muted mb-1">Provinsi</label>
           <select id="filter-location" class="w-full px-3 py-2 rounded-md border border-border-subtle bg-surface-muted text-xs focus:outline-none focus:border-brand-primary">
-            <option value="semua">Semua Lokasi</option>
+            <option value="semua">Semua Provinsi</option>
             {provinces.map((p) => <option value={p}>{p}</option>)}
+          </select>
+        </div>
+
+        <div class="col-span-2 md:col-span-1">
+          <label for="filter-city" class="block text-[11px] font-semibold uppercase tracking-wider text-ink-muted mb-1">Kota / Kabupaten</label>
+          <select id="filter-city" class="w-full px-3 py-2 rounded-md border border-border-subtle bg-surface-muted text-xs focus:outline-none focus:border-brand-primary">
+            <option value="semua">Semua Kota / Kab.</option>
+            {cityPairs.map((cp) => (
+              <option value={cp.city} data-province={cp.province}>{cp.city}</option>
+            ))}
           </select>
         </div>
       </div>
@@ -100,57 +115,65 @@ const months = [
 
       <!-- Grid Kartu Kegiatan 3 Kolom -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
-        {events.map((ev) => (
-          <article
-            class="kegiatan-card rounded-xl border border-border-subtle bg-white p-4 flex flex-col justify-between hover:border-brand-primary transition"
-            data-year={ev.data.start_date.slice(0, 4)}
-            data-month={ev.data.start_date.slice(5, 7)}
-            data-category={ev.data.category}
-            data-province={ev.data.province}
-          >
-            <div>
-              <a href={`/direktori-kegiatan/${ev.id}`} class="block aspect-[4/3] rounded-lg overflow-hidden border border-border-subtle mb-3.5 bg-surface-muted">
-                <img src={ev.data.cover_image} alt={ev.data.title} class="w-full h-full object-cover" loading="lazy" />
-              </a>
+        {events.map((ev) => {
+          const evCats = getEventCategories(ev.data);
+          return (
+            <article
+              class="kegiatan-card rounded-xl border border-border-subtle bg-white p-4 flex flex-col justify-between hover:border-brand-primary transition"
+              data-year={ev.data.start_date.slice(0, 4)}
+              data-month={ev.data.start_date.slice(5, 7)}
+              data-categories={evCats.join('|')}
+              data-province={ev.data.province}
+              data-city={ev.data.city}
+            >
+              <div>
+                <a href={`/direktori-kegiatan/${ev.id}`} class="block aspect-[4/3] rounded-lg overflow-hidden border border-border-subtle mb-3.5 bg-surface-muted">
+                  <img src={ev.data.cover_image} alt={ev.data.title} class="w-full h-full object-cover" loading="lazy" />
+                </a>
 
-              <div class="flex items-center justify-between gap-2 text-xs mb-2">
-                <span class="px-2.5 py-0.5 rounded bg-brand-tint text-brand-primary font-semibold">
-                  {ev.data.category}
-                </span>
-                <span class="px-2 py-0.5 rounded bg-surface-muted text-ink-muted">
-                  {ev.data.ticket_type}
-                </span>
+                <div class="flex items-start justify-between gap-2 text-xs mb-2">
+                  <div class="flex flex-wrap gap-1">
+                    {evCats.map((cat) => (
+                      <span class="px-2 py-0.5 rounded bg-brand-tint text-brand-primary font-semibold">
+                        {cat}
+                      </span>
+                    ))}
+                  </div>
+                  <span class="px-2 py-0.5 rounded bg-surface-muted text-ink-muted shrink-0">
+                    {ev.data.ticket_type}
+                  </span>
+                </div>
+
+                <h2 class="text-base font-bold text-ink-primary leading-snug mb-1.5">
+                  <a href={`/direktori-kegiatan/${ev.id}`} class="hover:text-brand-primary transition">{ev.data.title}</a>
+                </h2>
+
+                <div class="space-y-1 text-xs text-ink-muted mb-3">
+                  <p class="font-mono text-ink-primary">
+                    {formatRentangTanggalID(ev.data.start_date, ev.data.end_date)}
+                    {ev.data.time_display ? ` · ${ev.data.time_display}` : ''}
+                  </p>
+                  <p>{ev.data.city}, {ev.data.province}</p>
+                  <p>Penyelenggara: <strong class="font-medium text-ink-primary">{ev.data.organizer}</strong></p>
+                </div>
               </div>
 
-              <h2 class="text-base font-bold text-ink-primary leading-snug mb-1.5">
-                <a href={`/direktori-kegiatan/${ev.id}`} class="hover:text-brand-primary transition">{ev.data.title}</a>
-              </h2>
-
-              <div class="space-y-1 text-xs text-ink-muted mb-3">
-                <p class="font-mono text-ink-primary">
-                  {formatRentangTanggalID(ev.data.start_date, ev.data.end_date)}
-                  {ev.data.time_display ? ` · ${ev.data.time_display}` : ''}
-                </p>
-                <p>{ev.data.city}, {ev.data.province}</p>
-                <p>Penyelenggara: <strong class="font-medium text-ink-primary">{ev.data.organizer}</strong></p>
+              <div class="pt-3 border-t border-border-subtle flex items-center justify-between text-xs">
+                <a href={`/direktori-kegiatan/${ev.id}`} class="font-semibold text-ink-primary hover:text-brand-primary">
+                  Detail Kegiatan →
+                </a>
+                <a
+                  href={ev.data.source_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="font-semibold text-brand-primary hover:underline"
+                >
+                  Sumber Asli ↗
+                </a>
               </div>
-            </div>
-
-            <div class="pt-3 border-t border-border-subtle flex items-center justify-between text-xs">
-              <a href={`/direktori-kegiatan/${ev.id}`} class="font-semibold text-ink-primary hover:text-brand-primary">
-                Detail Kegiatan →
-              </a>
-              <a
-                href={ev.data.source_url}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="font-semibold text-brand-primary hover:underline"
-              >
-                Sumber Asli ↗
-              </a>
-            </div>
-          </article>
-        ))}
+            </article>
+          );
+        })}
       </div>
 
       <p id="kegiatan-empty" class="hidden py-12 text-center text-sm text-ink-muted">
@@ -168,6 +191,14 @@ const months = [
     const fm = document.getElementById('filter-month') as HTMLSelectElement | null;
     const fc = document.getElementById('filter-category') as HTMLSelectElement | null;
     const fl = document.getElementById('filter-location') as HTMLSelectElement | null;
+    const fcity = document.getElementById('filter-city') as HTMLSelectElement | null;
+    const allCityOpts = fcity
+      ? Array.from(fcity.querySelectorAll('option[data-province]')).map((o) => ({
+          value: o.getAttribute('value') || '',
+          province: o.getAttribute('data-province') || '',
+        }))
+      : [];
+
     const cards = Array.from(document.querySelectorAll('.kegiatan-card')) as HTMLElement[];
     const empty = document.getElementById('kegiatan-empty');
     const countInfo = document.getElementById('kegiatan-count-info');
@@ -175,6 +206,21 @@ const months = [
     const listTop = document.getElementById('kegiatan-list-top');
 
     let currentPage = getInitialPageFromUrl();
+
+    function syncCityOptions() {
+      if (!fcity) return;
+      const prov = fl?.value || 'semua';
+      const prevCity = fcity.value;
+      const matching = prov === 'semua' ? allCityOpts : allCityOpts.filter((o) => o.province === prov);
+      fcity.innerHTML =
+        '<option value="semua">Semua Kota / Kab.</option>' +
+        matching.map((o) => `<option value="${o.value.replace(/"/g, '&quot;')}">${o.value}</option>`).join('');
+      if (matching.some((o) => o.value === prevCity)) {
+        fcity.value = prevCity;
+      } else {
+        fcity.value = 'semua';
+      }
+    }
 
     function applyFilters(resetPage = false) {
       if (resetPage) {
@@ -185,14 +231,17 @@ const months = [
       const m = fm?.value || 'semua';
       const c = fc?.value || 'semua';
       const l = fl?.value || 'semua';
+      const ct = fcity?.value || 'semua';
       const matched: HTMLElement[] = [];
 
       cards.forEach((card) => {
+        const cardCats = (card.getAttribute('data-categories') || '').split('|');
         const ok =
           (y === 'semua' || card.getAttribute('data-year') === y) &&
           (m === 'semua' || card.getAttribute('data-month') === m) &&
-          (c === 'semua' || card.getAttribute('data-category') === c) &&
-          (l === 'semua' || card.getAttribute('data-province') === l);
+          (c === 'semua' || cardCats.includes(c)) &&
+          (l === 'semua' || card.getAttribute('data-province') === l) &&
+          (ct === 'semua' || card.getAttribute('data-city') === ct);
         if (ok) matched.push(card);
         else card.classList.add('hidden');
       });
@@ -214,7 +263,11 @@ const months = [
       empty?.classList.toggle('hidden', matched.length > 0);
     }
 
-    [fy, fm, fc, fl].forEach((el) => el?.addEventListener('change', () => applyFilters(true)));
+    fl?.addEventListener('change', () => {
+      syncCityOptions();
+      applyFilters(true);
+    });
+    [fy, fm, fc, fcity].forEach((el) => el?.addEventListener('change', () => applyFilters(true)));
     applyFilters(false);
   </script>
 </BaseLayout>

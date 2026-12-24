@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { formatTanggalID } from '../../utils/format';
+import { DUKUNGAN_TYPES, DUKUNGAN_SCOPES, DUKUNGAN_QUARTERS, getQuarterFromDate } from '../../utils/direktori';
 
 const dukunganAll = await getCollection('dukungan', ({ data }) => data.status === 'published');
 
@@ -15,8 +16,6 @@ const sortedDukungan = [...dukunganAll].sort((a, b) => {
 const years = Array.from(
   new Set(sortedDukungan.map((d) => (d.data.deadline_date ? d.data.deadline_date.slice(0, 4) : 'rolling')))
 ).sort();
-const types = Array.from(new Set(sortedDukungan.map((d) => d.data.support_type))).sort();
-const scopes = Array.from(new Set(sortedDukungan.map((d) => d.data.scope))).sort();
 
 const months = [
   { val: '01', label: 'Januari' },
@@ -36,7 +35,7 @@ const months = [
 
 <BaseLayout
   title="Direktori Dukungan — Spektakel"
-  description="Daftar hibah, pendanaan, residensi, kompetisi, dan lokakarya seni budaya dengan indikator status aktif otomatis."
+  description="Daftar hibah, pendanaan, residensi, kompetisi, lokakarya, dan beasiswa seni budaya dengan filter periode (bulan & kuartal) serta status aktif otomatis."
   currentPath="/direktori-dukungan"
   image={sortedDukungan.find((d) => d.data.banner_image)?.data.banner_image}
 >
@@ -45,7 +44,7 @@ const months = [
       <div class="flex flex-wrap items-center justify-between gap-4">
         <div>
           <p class="text-xs font-semibold uppercase tracking-wider text-brand-primary mb-2">
-            Hibah · Residensi · Kompetisi · Lokakarya
+            Hibah · Residensi · Kompetisi · Lokakarya · Beasiswa
           </p>
           <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink-primary mb-3">
             Direktori Dukungan
@@ -67,8 +66,8 @@ const months = [
 
   <section class="bg-bg-page">
     <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-12">
-      <!-- 4 Filter Wajib + Toggle Hanya Aktif -->
-      <div class="grid grid-cols-2 lg:grid-cols-5 gap-3 pb-6 mb-8 border-b border-border-subtle items-end">
+      <!-- Filter: Tahun, Kuartal (Q1-Q4), Bulan, Jenis Dukungan, Wilayah + Toggle Hanya Aktif -->
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 pb-6 mb-8 border-b border-border-subtle items-end">
         <div>
           <label for="duk-year" class="block text-[11px] font-semibold uppercase tracking-wider text-ink-muted mb-1">Tahun Tenggat</label>
           <select id="duk-year" class="w-full px-3 py-2 rounded-md border border-border-subtle bg-surface-muted text-xs focus:outline-none focus:border-brand-primary">
@@ -76,6 +75,15 @@ const months = [
             {years.map((y) => (
               <option value={y}>{y === 'rolling' ? 'Sepanjang Tahun' : y}</option>
             ))}
+          </select>
+        </div>
+
+        <div>
+          <label for="duk-quarter" class="block text-[11px] font-semibold uppercase tracking-wider text-ink-muted mb-1">Kuartal</label>
+          <select id="duk-quarter" class="w-full px-3 py-2 rounded-md border border-border-subtle bg-surface-muted text-xs focus:outline-none focus:border-brand-primary">
+            <option value="semua">Semua Kuartal</option>
+            {DUKUNGAN_QUARTERS.map((q) => <option value={q.val}>{q.label}</option>)}
+            <option value="rolling">Sepanjang Tahun</option>
           </select>
         </div>
 
@@ -91,7 +99,7 @@ const months = [
           <label for="duk-type" class="block text-[11px] font-semibold uppercase tracking-wider text-ink-muted mb-1">Jenis Dukungan</label>
           <select id="duk-type" class="w-full px-3 py-2 rounded-md border border-border-subtle bg-surface-muted text-xs focus:outline-none focus:border-brand-primary">
             <option value="semua">Semua Jenis</option>
-            {types.map((t) => <option value={t}>{t}</option>)}
+            {DUKUNGAN_TYPES.map((t) => <option value={t}>{t}</option>)}
           </select>
         </div>
 
@@ -99,73 +107,80 @@ const months = [
           <label for="duk-scope" class="block text-[11px] font-semibold uppercase tracking-wider text-ink-muted mb-1">Wilayah / Cakupan</label>
           <select id="duk-scope" class="w-full px-3 py-2 rounded-md border border-border-subtle bg-surface-muted text-xs focus:outline-none focus:border-brand-primary">
             <option value="semua">Semua Wilayah</option>
-            {scopes.map((s) => <option value={s}>{s}</option>)}
+            {DUKUNGAN_SCOPES.map((s) => <option value={s.value}>{s.label}</option>)}
           </select>
         </div>
 
-        <div class="col-span-2 lg:col-span-1">
+        <div>
           <button
             id="duk-only-active"
             type="button"
             aria-pressed="false"
             class="w-full px-3 py-2 rounded-md border border-border-subtle bg-white text-xs font-semibold text-ink-primary hover:border-brand-primary transition cursor-pointer"
           >
-            Semua Status (Aktif &amp; Ditutup)
+            Semua Status
           </button>
         </div>
       </div>
 
       <!-- Grid Program Dukungan -->
       <div id="duk-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {sortedDukungan.map((item) => (
-          <article
-            class="duk-card rounded-xl border border-border-subtle bg-white p-5 flex flex-col justify-between hover:border-brand-primary transition"
-            data-year={item.data.deadline_date ? item.data.deadline_date.slice(0, 4) : 'rolling'}
-            data-month={item.data.deadline_date ? item.data.deadline_date.slice(5, 7) : 'rolling'}
-            data-type={item.data.support_type}
-            data-scope={item.data.scope}
-            data-deadline={item.data.deadline_date ?? ''}
-            data-rolling={String(item.data.is_rolling)}
-          >
-            <div>
-              <div class="flex items-center justify-between gap-2 text-xs mb-3">
-                <div class="flex flex-wrap gap-1.5">
-                  <span class="px-2 py-0.5 rounded bg-surface-muted font-medium text-ink-primary">{item.data.support_type}</span>
-                  <span class="px-2 py-0.5 rounded bg-surface-muted text-ink-muted">{item.data.scope}</span>
+        {sortedDukungan.map((item) => {
+          const quarter = item.data.is_rolling ? 'rolling' : getQuarterFromDate(item.data.deadline_date);
+          return (
+            <article
+              class="duk-card rounded-xl border border-border-subtle bg-white p-5 flex flex-col justify-between hover:border-brand-primary transition"
+              data-year={item.data.deadline_date ? item.data.deadline_date.slice(0, 4) : 'rolling'}
+              data-quarter={quarter}
+              data-month={item.data.deadline_date ? item.data.deadline_date.slice(5, 7) : 'rolling'}
+              data-type={item.data.support_type}
+              data-scope={item.data.scope}
+              data-deadline={item.data.deadline_date ?? ''}
+              data-rolling={String(item.data.is_rolling)}
+            >
+              <div>
+                <div class="flex items-center justify-between gap-2 text-xs mb-3">
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded bg-surface-muted font-medium text-ink-primary">{item.data.support_type}</span>
+                    <span class="px-2 py-0.5 rounded bg-surface-muted text-ink-muted">{item.data.scope}</span>
+                    {quarter !== 'rolling' && (
+                      <span class="px-2 py-0.5 rounded bg-brand-tint/70 text-brand-primary font-mono font-semibold">{quarter}</span>
+                    )}
+                  </div>
+                  <span class="duk-status px-2.5 py-0.5 rounded font-semibold bg-emerald-50 text-emerald-700 shrink-0">
+                    {item.data.is_rolling ? 'Aktif · Terbuka' : 'Aktif'}
+                  </span>
                 </div>
-                <span class="duk-status px-2.5 py-0.5 rounded font-semibold bg-emerald-50 text-emerald-700">
-                  {item.data.is_rolling ? 'Aktif · Terbuka' : 'Aktif'}
-                </span>
+
+                <h2 class="text-base font-bold text-ink-primary leading-snug mb-1.5">
+                  <a href={`/direktori-dukungan/${item.id}`} class="hover:text-brand-primary transition">{item.data.title}</a>
+                </h2>
+                <p class="text-xs font-medium text-ink-muted mb-3">Penyelenggara: {item.data.provider}</p>
+                <p class="text-xs text-ink-muted leading-relaxed line-clamp-3 mb-4">
+                  {item.data.summary}
+                </p>
               </div>
 
-              <h2 class="text-base font-bold text-ink-primary leading-snug mb-1.5">
-                <a href={`/direktori-dukungan/${item.id}`} class="hover:text-brand-primary transition">{item.data.title}</a>
-              </h2>
-              <p class="text-xs font-medium text-ink-muted mb-3">Penyelenggara: {item.data.provider}</p>
-              <p class="text-xs text-ink-muted leading-relaxed line-clamp-3 mb-4">
-                {item.data.summary}
-              </p>
-            </div>
-
-            <div class="pt-3 border-t border-border-subtle flex items-center justify-between text-xs">
-              <span class="font-mono text-ink-primary">
-                {item.data.is_rolling
-                  ? 'Sepanjang Tahun'
-                  : item.data.deadline_date
-                  ? `Tenggat: ${formatTanggalID(item.data.deadline_date)}`
-                  : '-'}
-              </span>
-              <a
-                href={item.data.source_url}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="font-semibold text-brand-primary hover:underline"
-              >
-                Sumber Resmi ↗
-              </a>
-            </div>
-          </article>
-        ))}
+              <div class="pt-3 border-t border-border-subtle flex items-center justify-between text-xs">
+                <span class="font-mono text-ink-primary">
+                  {item.data.is_rolling
+                    ? 'Sepanjang Tahun'
+                    : item.data.deadline_date
+                    ? `Tenggat: ${formatTanggalID(item.data.deadline_date)}`
+                    : '-'}
+                </span>
+                <a
+                  href={item.data.source_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="font-semibold text-brand-primary hover:underline"
+                >
+                  Sumber Resmi ↗
+                </a>
+              </div>
+            </article>
+          );
+        })}
       </div>
 
       <p id="duk-empty" class="hidden py-12 text-center text-sm text-ink-muted">
@@ -193,7 +208,7 @@ const months = [
         sortGroup = 1;
         if (badge) {
           badge.textContent = 'Aktif · Terbuka';
-          badge.className = 'duk-status px-2.5 py-0.5 rounded font-semibold bg-emerald-50 text-emerald-700';
+          badge.className = 'duk-status px-2.5 py-0.5 rounded font-semibold bg-emerald-50 text-emerald-700 shrink-0';
         }
       } else if (deadline && today <= deadline) {
         isActive = true;
@@ -201,7 +216,7 @@ const months = [
         const diff = Math.ceil((new Date(deadline).getTime() - new Date(today).getTime()) / 86400000);
         if (badge) {
           badge.textContent = diff <= 30 ? `Aktif · ${diff} hari lagi` : 'Aktif';
-          badge.className = 'duk-status px-2.5 py-0.5 rounded font-semibold bg-emerald-50 text-emerald-700';
+          badge.className = 'duk-status px-2.5 py-0.5 rounded font-semibold bg-emerald-50 text-emerald-700 shrink-0';
         }
       } else {
         isActive = false;
@@ -209,7 +224,7 @@ const months = [
         card.classList.add('opacity-75');
         if (badge) {
           badge.textContent = 'Ditutup';
-          badge.className = 'duk-status px-2.5 py-0.5 rounded font-semibold bg-stone-100 text-stone-600';
+          badge.className = 'duk-status px-2.5 py-0.5 rounded font-semibold bg-stone-100 text-stone-600 shrink-0';
         }
       }
 
@@ -231,8 +246,9 @@ const months = [
         .forEach((c) => grid.appendChild(c));
     }
 
-    // 2. Filter interaktif
+    // 2. Filter interaktif (Tahun, Kuartal, Bulan, Jenis, Wilayah, Hanya Aktif)
     const fy = document.getElementById('duk-year') as HTMLSelectElement | null;
+    const fq = document.getElementById('duk-quarter') as HTMLSelectElement | null;
     const fm = document.getElementById('duk-month') as HTMLSelectElement | null;
     const ft = document.getElementById('duk-type') as HTMLSelectElement | null;
     const fs = document.getElementById('duk-scope') as HTMLSelectElement | null;
@@ -242,6 +258,7 @@ const months = [
 
     function applyDukFilter() {
       const y = fy?.value || 'semua';
+      const q = fq?.value || 'semua';
       const m = fm?.value || 'semua';
       const t = ft?.value || 'semua';
       const s = fs?.value || 'semua';
@@ -251,6 +268,7 @@ const months = [
         const ok =
           (!onlyActive || c.getAttribute('data-active') === 'true') &&
           (y === 'semua' || c.getAttribute('data-year') === y) &&
+          (q === 'semua' || c.getAttribute('data-quarter') === q) &&
           (m === 'semua' || c.getAttribute('data-month') === m) &&
           (t === 'semua' || c.getAttribute('data-type') === t) &&
           (s === 'semua' || c.getAttribute('data-scope') === s);
@@ -264,15 +282,15 @@ const months = [
       onlyActive = !onlyActive;
       onlyBtn.setAttribute('aria-pressed', String(onlyActive));
       if (onlyActive) {
-        onlyBtn.textContent = '✓ Hanya Program Aktif';
+        onlyBtn.textContent = '✓ Hanya Aktif';
         onlyBtn.className = 'w-full px-3 py-2 rounded-md border border-brand-primary bg-brand-primary text-xs font-semibold text-white transition cursor-pointer';
       } else {
-        onlyBtn.textContent = 'Semua Status (Aktif & Ditutup)';
+        onlyBtn.textContent = 'Semua Status';
         onlyBtn.className = 'w-full px-3 py-2 rounded-md border border-border-subtle bg-white text-xs font-semibold text-ink-primary hover:border-brand-primary transition cursor-pointer';
       }
       applyDukFilter();
     });
 
-    [fy, fm, ft, fs].forEach((el) => el?.addEventListener('change', applyDukFilter));
+    [fy, fq, fm, ft, fs].forEach((el) => el?.addEventListener('change', applyDukFilter));
   </script>
 </BaseLayout>

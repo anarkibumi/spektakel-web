@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
+import { normalizeKegiatanPayload } from './direktori-normalizer.mjs';
 
 const execFileAsync = promisify(execFile);
 let _yaml = null;
@@ -232,7 +233,20 @@ export default function spektakelStudioPlugin() {
               }
             }
 
-            return sendJson(res, 200, { counts, drafts, reminders, inboxCounts, timAhliCount, kontributorCount, git: { dirty: gitDirtyCount, ahead: gitAhead } });
+            let watchlistCount = 0;
+            const wlPath = path.join(root, 'src', 'data', 'ig-watchlist.json');
+            if (fs.existsSync(wlPath)) {
+              try {
+                const wl = JSON.parse(fs.readFileSync(wlPath, 'utf-8'));
+                const kCount = Array.isArray(wl.kegiatan) ? wl.kegiatan.filter((a) => a.active !== false).length : 0;
+                const dCount = Array.isArray(wl.dukungan) ? wl.dukungan.filter((a) => a.active !== false).length : 0;
+                watchlistCount = kCount + dCount;
+              } catch {
+                // ignore
+              }
+            }
+
+            return sendJson(res, 200, { counts, drafts, reminders, inboxCounts, timAhliCount, kontributorCount, watchlistCount, git: { dirty: gitDirtyCount, ahead: gitAhead } });
           }
 
           // 1b. Get / Save Site Copy (Static Pages Text — ID or EN)
@@ -397,6 +411,64 @@ export default function spektakelStudioPlugin() {
             }
           }
 
+          // 1f. Get / Save Instagram Watchlist (src/data/ig-watchlist.json)
+          if (pathname === '/watchlist') {
+            const wlPath = path.join(root, 'src', 'data', 'ig-watchlist.json');
+            const defaultWl = {
+              settings: {
+                schedule_note: 'Setiap Senin 06:00 WIB (1× seminggu untuk menjaga kuota gratis Apify)',
+                max_posts_per_account: 6,
+                lookback_days: 7,
+                require_human_approval: true,
+              },
+              kegiatan: [],
+              dukungan: [],
+            };
+            if (req.method === 'GET') {
+              const data = fs.existsSync(wlPath) ? JSON.parse(fs.readFileSync(wlPath, 'utf-8')) : defaultWl;
+              return sendJson(res, 200, { data });
+            }
+            if (req.method === 'POST') {
+              const payload = await readJsonBody(req);
+              const raw = payload?.data || {};
+              const cleanList = (arr) => {
+                const seen = new Set();
+                const out = [];
+                for (const item of Array.isArray(arr) ? arr : []) {
+                  const handle = String(item?.username || '')
+                    .trim()
+                    .replace(/^https?:\/\/(www\.)?instagram\.com\//i, '')
+                    .replace(/^@+/, '')
+                    .split(/[/?#]/)[0]
+                    .toLowerCase();
+                  if (!handle || seen.has(handle)) continue;
+                  seen.add(handle);
+                  out.push({
+                    username: handle,
+                    label: String(item?.label || '').trim(),
+                    city_hint: String(item?.city_hint || '').trim(),
+                    active: item?.active !== false,
+                  });
+                }
+                return out;
+              };
+              const s = raw.settings || {};
+              const cleaned = {
+                settings: {
+                  schedule_note: String(s.schedule_note || defaultWl.settings.schedule_note).trim(),
+                  max_posts_per_account: Math.min(15, Math.max(1, Number(s.max_posts_per_account) || 6)),
+                  lookback_days: Math.min(30, Math.max(1, Number(s.lookback_days) || 7)),
+                  require_human_approval: true,
+                },
+                kegiatan: cleanList(raw.kegiatan),
+                dukungan: cleanList(raw.dukungan),
+              };
+              fs.mkdirSync(path.dirname(wlPath), { recursive: true });
+              fs.writeFileSync(wlPath, JSON.stringify(cleaned, null, 2) + '\n', 'utf-8');
+              return sendJson(res, 200, { ok: true, data: cleaned });
+            }
+          }
+
           // 2. List Collection Items
           const listMatch = pathname.match(/^\/items\/([a-z-]+)$/);
           if (req.method === 'GET' && listMatch) {
@@ -430,7 +502,7 @@ export default function spektakelStudioPlugin() {
             const cfg = COLLECTIONS[col];
             if (!cfg) return sendJson(res, 404, { error: 'Koleksi tidak dikenal' });
             const payload = await readJsonBody(req);
-            const data = payload.data || {};
+            const data = col === 'kegiatan' ? normalizeKegiatanPayload(payload.data || {}) : payload.data || {};
             const err = validateItem(col, data);
             if (err) return sendJson(res, 400, { error: err });
 

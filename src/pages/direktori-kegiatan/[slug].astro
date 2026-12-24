@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { formatRentangTanggalID, formatTanggalID } from '../../utils/format';
+import { getEventCategories } from '../../utils/direktori';
 
 export async function getStaticPaths() {
   const items = await getCollection('kegiatan', ({ data }) => data.status === 'published');
@@ -12,6 +13,7 @@ export async function getStaticPaths() {
 }
 
 const { entry } = Astro.props;
+const evCats = getEventCategories(entry.data);
 ---
 
 <BaseLayout
@@ -33,7 +35,9 @@ const { entry } = Astro.props;
       </div>
 
       <div class="flex flex-wrap items-center gap-2 text-xs mb-3">
-        <span class="px-2.5 py-1 rounded bg-brand-tint text-brand-primary font-semibold">{entry.data.category}</span>
+        {evCats.map((cat) => (
+          <span class="px-2.5 py-1 rounded bg-brand-tint text-brand-primary font-semibold">{cat}</span>
+        ))}
         <span class="px-2.5 py-1 rounded bg-surface-muted text-ink-primary">{entry.data.ticket_type}</span>
       </div>
 

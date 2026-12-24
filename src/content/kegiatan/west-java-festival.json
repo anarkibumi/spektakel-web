@@ -13,5 +13,10 @@
   "description": "Perayaan tahunan seni pertunjukan, kriya, dan forum ekosistem budaya daerah Jawa Barat.",
   "cover_image": "/images/design-2025/photo-6.jpg",
   "source_url": "https://www.spektakel.id/direktori-kegiatan/west-java-festival",
-  "last_verified_at": "2026-08-30"
+  "last_verified_at": "2026-08-30",
+  "categories": [
+    "Festival",
+    "Seni Rupa",
+    "Diskusi"
+  ]
 }

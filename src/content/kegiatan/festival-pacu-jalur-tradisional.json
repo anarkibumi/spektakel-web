@@ -1,7 +1,7 @@
 {
   "title": "Festival Pacu Jalur Tradisional",
   "status": "published",
-  "category": "Ritual & Tradisi",
+  "category": "Tradisi",
   "start_date": "2026-08-19",
   "end_date": "2026-08-23",
   "time_display": "10:00 – 17:00 WIB",
@@ -13,5 +13,9 @@
   "description": "Festival Pacu Jalur Tradisional adalah tradisi balap perahu yang telah dikenal sejak abad ke-17 dan kini menjadi magnet pariwisata dunia. Festival ini menampilkan adu cepat perahu tradisional panjang sebagai ekspresi budaya dan penghargaan terhadap nilai-nilai lokal. Kabupaten Kuantan Singingi (Kuansing) di Riau dilewati oleh aliran Sungai Kuantan yang dahulunya berfungsi sebagai jalur transportasi andalan warga. Proses pembuatan perahu panjang (jalur) ini sangat sakral, melibatkan gotong royong seluruh warga desa, mulai dari pencarian kayu di hutan, upacara pemotongan, hingga peresmian perahu ke air. Daya tarik utama festival ini adalah keberadaan para tukang tari yang menari dengan penuh energi di atas perahu yang sedang melaju kencang. Memadukan semangat kompetisi olahraga dan kebudayaan lokal, Festival Pacu Jalur sukses menjadi kebanggaan daerah yang dinanti oleh wisatawan domestik maupun mancanegara.",
   "cover_image": "/images/migrated/events/20260409051415.jpeg",
   "source_url": "https://www.spektakel.id/direktori-kegiatan/festival-pacu-jalur-tradisional",
-  "last_verified_at": "2026-12-19"
+  "last_verified_at": "2026-12-19",
+  "categories": [
+    "Tradisi",
+    "Tari"
+  ]
 }
