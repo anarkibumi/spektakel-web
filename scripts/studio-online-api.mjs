@@ -407,7 +407,7 @@ async function commitPendingToGitHub(cfg, commitMessage) {
     ok: true,
     changedCount,
     commitSha: newCommit.sha.slice(0, 7),
-    message: `${changedCount} berkas berhasil dikirim ke GitHub (${newCommit.sha.slice(0, 7)})! Website akan otomatis diperbarui oleh Railway dalam ±1 menit.`,
+    message: `${changedCount} berkas berhasil dikirim ke GitHub (${newCommit.sha.slice(0, 7)})! Railway sedang membangun ulang website (±1,5–2 menit).`,
   };
 }
 
@@ -533,12 +533,26 @@ export async function handleOnlineStudioApi(req, res, { root, distDir }) {
         }
       }
 
+      let kontributorCount = 0;
+      const kontribPath = path.join(root, 'src', 'data', 'kontributor.json');
+      if (fs.existsSync(kontribPath)) {
+        try {
+          const arr = JSON.parse(fs.readFileSync(kontribPath, 'utf-8'));
+          if (Array.isArray(arr)) {
+            kontributorCount = arr.filter((c) => c.slug !== 'dari-berbagai-sumber').length;
+          }
+        } catch {
+          // ignore
+        }
+      }
+
       return sendJson(res, 200, {
         counts,
         drafts,
         reminders,
         inboxCounts: {},
         timAhliCount,
+        kontributorCount,
         git: {
           dirty: pendingChanges.size,
           ahead: 0,
@@ -601,6 +615,112 @@ export async function handleOnlineStudioApi(req, res, { root, distDir }) {
         }
         stageTextChange(root, relPath, JSON.stringify(cleaned, null, 2) + '\n');
         return sendJson(res, 200, { ok: true, count: cleaned.length, pendingCount: pendingChanges.size });
+      }
+    }
+
+    // 1d. Kontributor Profiles (src/data/kontributor.json)
+    if (pathname === '/kontributor') {
+      const relPath = 'src/data/kontributor.json';
+      const absPath = path.join(root, relPath);
+      const loadList = () => (fs.existsSync(absPath) ? JSON.parse(fs.readFileSync(absPath, 'utf-8')) : []);
+      if (req.method === 'GET') {
+        const raw = loadList();
+        const list = (Array.isArray(raw) ? raw : [])
+          .filter((c) => c.slug !== 'dari-berbagai-sumber')
+          .map((c) => ({
+            slug: c.slug,
+            name: c.name || '',
+            bio: c.bio || '',
+            url: c.url || '',
+            avatar: c.avatar || '',
+            roles: Array.isArray(c.roles) ? c.roles : [],
+            articleCount: Array.isArray(c.articles) ? new Set(c.articles.map((a) => a.href)).size : 0,
+          }));
+        return sendJson(res, 200, { contributors: list });
+      }
+      if (req.method === 'POST') {
+        const payload = await readJsonBody(req);
+        const name = String(payload?.name || '').trim();
+        if (!name) return sendJson(res, 400, { error: 'Nama kontributor wajib diisi.' });
+        const list = Array.isArray(loadList()) ? loadList() : [];
+        const targetSlug = payload?.slug ? String(payload.slug).trim() : slugify(name);
+        const idx = list.findIndex((c) => c.slug === targetSlug);
+        const roles = Array.isArray(payload?.roles)
+          ? payload.roles.map((r) => String(r).trim()).filter(Boolean)
+          : idx >= 0 && Array.isArray(list[idx].roles)
+          ? list[idx].roles
+          : ['Penulis'];
+        const updated = {
+          slug: targetSlug,
+          name,
+          bio: String(payload?.bio || '').trim(),
+          url: String(payload?.url || '').trim(),
+          avatar: String(payload?.avatar || '').trim(),
+          roles,
+          articles: idx >= 0 && Array.isArray(list[idx].articles) ? list[idx].articles : [],
+        };
+        if (idx >= 0) {
+          list[idx] = updated;
+        } else {
+          list.unshift(updated);
+        }
+        stageTextChange(root, relPath, JSON.stringify(list, null, 2) + '\n');
+        return sendJson(res, 200, { ok: true, slug: targetSlug, pendingCount: pendingChanges.size });
+      }
+    }
+
+    // 1e. Rekam Jejak English Translations (src/data/rekam-jejak.en.json)
+    if (pathname === '/rekam-jejak-en') {
+      const relPath = 'src/data/rekam-jejak.en.json';
+      const absPath = path.join(root, relPath);
+      const loadMap = () => (fs.existsSync(absPath) ? JSON.parse(fs.readFileSync(absPath, 'utf-8')) : {});
+      if (req.method === 'GET') {
+        const enMap = loadMap();
+        const idItems = listCollection(root, 'rekam-jejak', yaml).sort(
+          (a, b) => Number(b.sort_year || 0) - Number(a.sort_year || 0)
+        );
+        const projects = idItems.map((it) => ({
+          slug: it.slug,
+          idData: {
+            title: it.title || '',
+            year_range: it.year_range || '',
+            partner: it.partner || '',
+            location: it.location || '',
+            role_scope: it.role_scope || [],
+            cover_image: it.cover_image || '',
+            cover_caption: it.cover_caption || '',
+            context_challenge: it.context_challenge || '',
+            governance_approach: it.governance_approach || '',
+            impact_learnings: it.impact_learnings || '',
+            key_outcomes: it.key_outcomes || [],
+          },
+          enData: enMap[it.slug] || {},
+        }));
+        return sendJson(res, 200, { projects });
+      }
+      if (req.method === 'POST') {
+        const payload = await readJsonBody(req);
+        const slug = path.basename(String(payload?.slug || '').trim());
+        const d = payload?.data || {};
+        if (!slug || !String(d.title || '').trim()) {
+          return sendJson(res, 400, { error: 'Slug proyek dan judul bahasa Inggris (Title) wajib diisi.' });
+        }
+        const enMap = loadMap();
+        enMap[slug] = {
+          title: String(d.title || '').trim(),
+          year_range: String(d.year_range || '').trim(),
+          partner: String(d.partner || '').trim(),
+          location: String(d.location || '').trim(),
+          role_scope: Array.isArray(d.role_scope) ? d.role_scope.map((s) => String(s).trim()).filter(Boolean) : [],
+          cover_caption: String(d.cover_caption || '').trim(),
+          context_challenge: String(d.context_challenge || '').trim(),
+          governance_approach: String(d.governance_approach || '').trim(),
+          impact_learnings: String(d.impact_learnings || '').trim(),
+          key_outcomes: Array.isArray(d.key_outcomes) ? d.key_outcomes.map((s) => String(s).trim()).filter(Boolean) : [],
+          note: String(d.note || '').trim(),
+        };
+        stageTextChange(root, relPath, JSON.stringify(enMap, null, 2) + '\n');
+        return sendJson(res, 200, { ok: true, slug, pendingCount: pendingChanges.size });
       }
     }
 

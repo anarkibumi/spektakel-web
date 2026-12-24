@@ -1,6 +1,5 @@
 ---
-// Halaman Panel Redaksi Visual (Decap CMS)
-// Ditempatkan sebagai halaman Astro agar rute /admin maupun /admin/ selalu bekerja di mode dev dan produksi.
+// Satu Pintu Dashboard: /admin diarahkan otomatis ke Spektakel Studio (/studio)
 ---
 <!doctype html>
 <html lang="id">
@@ -8,9 +7,13 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="noindex, nofollow" />
-    <title>Spektakel Studio — Panel Redaksi &amp; Kurasi</title>
+    <meta http-equiv="refresh" content="0; url=/studio" />
+    <title>Mengarahkan ke Spektakel Studio...</title>
+    <script is:inline>
+      window.location.replace('/studio');
+    </script>
   </head>
-  <body>
-    <script is:inline src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <body style="font-family: system-ui, sans-serif; padding: 2rem; background: #FAFAF9; color: #171614;">
+    <p>Mengarahkan ke <a href="/studio" style="color: #EB4F27; font-weight: 700;">Spektakel Studio (/studio)</a>...</p>
   </body>
 </html>

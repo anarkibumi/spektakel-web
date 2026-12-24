@@ -113,6 +113,25 @@ import '../styles/global.css';
         transition: border-color 0.15s, background-color 0.15s;
       }
       .rte-btn:hover { border-color: #EB4F27; color: #EB4F27; }
+      #editor-modal.studio-modal-wide {
+        padding: 0.75rem;
+      }
+      #editor-modal.studio-modal-wide #editor-modal-dialog {
+        max-width: min(1320px, 96vw);
+        margin-top: 0;
+        margin-bottom: 0;
+        min-height: 94vh;
+        display: flex;
+        flex-direction: column;
+      }
+      #editor-modal.studio-modal-wide #editor-form {
+        max-height: none;
+        flex: 1;
+      }
+      #editor-modal.studio-modal-wide .studio-wysiwyg {
+        min-height: 460px;
+        max-height: 68vh;
+      }
     </style>
   </head>
   <body class="bg-[#FAFAF9] text-[#171614] antialiased m-0 min-h-screen">
@@ -258,6 +277,10 @@ import '../styles/global.css';
               <span>Rekam Jejak</span>
               <span data-badge="rekam-jejak" class="font-mono text-[11px] text-[#657790]">-</span>
             </button>
+            <button data-view="rekam-jejak-en" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
+              <span>Track Record (EN)</span>
+              <span data-badge="rekam-jejak-en" class="font-mono text-[11px] text-[#657790]">-</span>
+            </button>
 
             <div class="pt-3 pb-1 px-3 text-[10px] font-bold uppercase tracking-wider text-[#657790]">
               Pengaturan Halaman
@@ -269,6 +292,10 @@ import '../styles/global.css';
             <button data-view="tim-ahli" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
               <span>Tim Ahli</span>
               <span data-badge="tim-ahli" class="font-mono text-[11px] text-[#657790]">-</span>
+            </button>
+            <button data-view="kontributor" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
+              <span>Profil Kontributor</span>
+              <span data-badge="kontributor" class="font-mono text-[11px] text-[#657790]">-</span>
             </button>
           </nav>
         </div>
@@ -351,15 +378,33 @@ import '../styles/global.css';
 
     <!-- Modal Editor (Create / Edit any collection item) -->
     <div id="editor-modal" class="hidden fixed inset-0 z-50 bg-[#171614]/60 backdrop-blur-xs flex items-start justify-center p-3 sm:p-6 overflow-y-auto">
-      <div class="w-full max-w-3xl bg-white rounded-2xl border border-[#E5E4E2] shadow-2xl overflow-hidden my-4">
-        <div class="px-6 py-4 border-b border-[#E5E4E2] flex items-center justify-between bg-[#FAFAF9]">
-          <div>
+      <div id="editor-modal-dialog" class="w-full max-w-3xl bg-white rounded-2xl border border-[#E5E4E2] shadow-2xl overflow-hidden my-4 transition-all">
+        <div class="px-6 py-4 border-b border-[#E5E4E2] flex flex-wrap items-center justify-between gap-3 bg-[#FAFAF9]">
+          <div class="min-w-0">
             <h2 id="editor-title" class="text-base font-extrabold text-[#171614]">Edit Konten</h2>
-            <p id="editor-subtitle" class="text-xs text-[#657790]">Isi formulir dengan bahasa yang lugas, lalu simpan.</p>
+            <p id="editor-subtitle" class="text-xs text-[#657790] truncate">Isi formulir dengan bahasa yang lugas, lalu simpan.</p>
           </div>
-          <button id="editor-close" type="button" class="px-3 py-1.5 rounded-lg border border-[#E5E4E2] bg-white text-xs font-semibold hover:border-[#EB4F27] cursor-pointer">
-            Tutup ✕
-          </button>
+          <div class="flex items-center gap-2 shrink-0">
+            <a
+              id="editor-public-link"
+              href="#"
+              target="_blank"
+              class="hidden px-3 py-1.5 rounded-lg border border-[#E5E4E2] bg-white text-xs font-semibold text-[#171614] hover:border-[#EB4F27] hover:text-[#EB4F27] transition"
+            >
+              Lihat Halaman ↗
+            </a>
+            <button
+              id="editor-wide-toggle"
+              type="button"
+              class="px-3 py-1.5 rounded-lg border border-[#E5E4E2] bg-white text-xs font-semibold text-[#171614] hover:border-[#EB4F27] cursor-pointer"
+              title="Perbesar area penulisan"
+            >
+              ⤢ Layar Lebar
+            </button>
+            <button id="editor-close" type="button" class="px-3 py-1.5 rounded-lg border border-[#E5E4E2] bg-white text-xs font-semibold hover:border-[#EB4F27] cursor-pointer">
+              Tutup ✕
+            </button>
+          </div>
         </div>
 
         <form id="editor-form" class="p-6 space-y-4 max-h-[75vh] overflow-y-auto text-xs sm:text-sm"></form>
@@ -625,6 +670,41 @@ import '../styles/global.css';
         return json;
       }
 
+      function getPublicUrl(col, slug) {
+        const map = {
+          jurnal: `/jurnal-budaya/${slug}`,
+          gagasan: `/gagasan/${slug}`,
+          'jurnal-en': `/en/journal/${slug}`,
+          'gagasan-en': `/en/ideas/${slug}`,
+          publikasi: `/publikasi/${slug}`,
+          arsip: '/arsip',
+          kegiatan: `/direktori-kegiatan/${slug}`,
+          dukungan: `/direktori-dukungan/${slug}`,
+          'rekam-jejak': `/rekam-jejak/${slug}`,
+        };
+        return map[col] || '/';
+      }
+
+      function saveToast(msg) {
+        if (studioMode === 'online') {
+          showToast(`${msg} Klik "Simpan & Tayangkan ↑" di kanan atas agar masuk ke website.`);
+        } else {
+          showToast(msg);
+        }
+      }
+
+      function buildPageNumbers(current, total) {
+        if (total <= 7) return Array.from({ length: total }, (_, i) => i + 1);
+        const out = [1];
+        const start = Math.max(2, current - 1);
+        const end = Math.min(total - 1, current + 1);
+        if (start > 2) out.push('...');
+        for (let i = start; i <= end; i++) out.push(i);
+        if (end < total - 1) out.push('...');
+        out.push(total);
+        return out;
+      }
+
       async function loadSummary() {
         try {
           summaryData = await api('/summary');
@@ -632,9 +712,17 @@ import '../styles/global.css';
             const b = document.querySelector(`[data-badge="${col}"]`);
             if (b) b.textContent = st.total;
           }
+          const rjEnBadge = document.querySelector('[data-badge="rekam-jejak-en"]');
+          if (rjEnBadge && summaryData.counts?.['rekam-jejak']) {
+            rjEnBadge.textContent = String(summaryData.counts['rekam-jejak'].total);
+          }
           const timBadge = document.querySelector('[data-badge="tim-ahli"]');
           if (timBadge && typeof summaryData.timAhliCount === 'number') {
             timBadge.textContent = String(summaryData.timAhliCount);
+          }
+          const kontribBadge = document.querySelector('[data-badge="kontributor"]');
+          if (kontribBadge && typeof summaryData.kontributorCount === 'number') {
+            kontribBadge.textContent = String(summaryData.kontributorCount);
           }
           const pill = document.getElementById('git-status-pill');
           if (pill) {
@@ -777,6 +865,8 @@ import '../styles/global.css';
               <button onclick="openNew('dukungan')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">+ Tambah Info Dukungan</button>
               <button onclick="switchView('site-copy')" class="px-4 py-2 rounded-lg bg-[#FBE6DC]/60 border border-[#EB4F27]/30 hover:border-[#EB4F27] text-[#EB4F27] text-xs font-semibold cursor-pointer">✎ Edit Teks Beranda &amp; Tentang Kami</button>
               <button onclick="switchView('tim-ahli')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">★ Kelola Profil Tim Ahli</button>
+              <button onclick="switchView('kontributor')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">✎ Profil Kontributor</button>
+              <button onclick="switchView('rekam-jejak-en')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">EN Terjemahan Rekam Jejak</button>
             </div>
           </section>
         `;
@@ -791,16 +881,42 @@ import '../styles/global.css';
           return String(db).localeCompare(String(da));
         });
 
+        const getCategoryVal = (it) =>
+          it.rubrik || it.category || it.support_type || it.partner || (it.tags && it.tags[0]) || '';
+
+        const catOptions = Array.from(new Set(currentItems.map(getCategoryVal).filter(Boolean))).sort();
+        const statusOptions = Array.from(new Set(currentItems.map((it) => it.status || 'published'))).sort();
+
         document.getElementById('studio-body').innerHTML = `
           <div class="bg-white rounded-xl border border-[#E5E4E2] overflow-hidden">
-            <div class="p-4 border-b border-[#E5E4E2] flex flex-wrap items-center justify-between gap-3 bg-[#FAFAF9]">
+            <div class="p-4 border-b border-[#E5E4E2] flex flex-wrap items-center gap-2.5 bg-[#FAFAF9]">
               <input
                 id="list-search"
                 type="search"
                 placeholder="Cari judul, penulis, atau kota di ${esc(meta.title)}..."
-                class="w-full sm:w-80 px-3.5 py-2 rounded-lg border border-[#E5E4E2] bg-white text-xs focus:outline-none focus:border-[#EB4F27]"
+                class="flex-1 min-w-[200px] sm:max-w-xs px-3.5 py-2 rounded-lg border border-[#E5E4E2] bg-white text-xs focus:outline-none focus:border-[#EB4F27]"
               />
-              <div class="text-xs text-[#657790] font-mono">Total: <span id="list-visible-count">${currentItems.length}</span> entri</div>
+              <select
+                id="list-status-filter"
+                class="px-3 py-2 rounded-lg border border-[#E5E4E2] bg-white text-xs font-medium text-[#171614] focus:outline-none focus:border-[#EB4F27]"
+              >
+                <option value="all">Semua Status</option>
+                ${statusOptions.map((s) => `<option value="${esc(s)}">${esc(s)}</option>`).join('')}
+              </select>
+              ${
+                catOptions.length > 1
+                  ? `<select
+                      id="list-cat-filter"
+                      class="px-3 py-2 rounded-lg border border-[#E5E4E2] bg-white text-xs font-medium text-[#171614] focus:outline-none focus:border-[#EB4F27] max-w-[220px]"
+                    >
+                      <option value="all">Semua Kategori / Rubrik</option>
+                      ${catOptions.map((c) => `<option value="${esc(c)}">${esc(c)}</option>`).join('')}
+                    </select>`
+                  : ''
+              }
+              <div class="text-xs text-[#657790] font-mono ml-auto">
+                <span id="list-visible-count">${currentItems.length}</span> entri
+              </div>
             </div>
 
             <div class="overflow-x-auto">
@@ -817,48 +933,120 @@ import '../styles/global.css';
                 <tbody id="collection-tbody" class="divide-y divide-[#E5E4E2]"></tbody>
               </table>
             </div>
+
+            <div id="list-pager-bar" class="px-4 py-3 border-t border-[#E5E4E2] bg-[#FAFAF9] flex flex-wrap items-center justify-between gap-3 text-xs">
+              <span id="list-range-info" class="text-[#657790]"></span>
+              <div id="list-pager-btns" class="flex flex-wrap items-center gap-1.5"></div>
+            </div>
           </div>
         `;
 
         const tbody = document.getElementById('collection-tbody');
         const searchEl = document.getElementById('list-search');
+        const statusEl = document.getElementById('list-status-filter');
+        const catEl = document.getElementById('list-cat-filter');
         const cntEl = document.getElementById('list-visible-count');
+        const rangeEl = document.getElementById('list-range-info');
+        const pagerBtns = document.getElementById('list-pager-btns');
+        const PAGE_SIZE = 25;
+        let currentPage = 1;
 
-        function drawRows(q = '') {
-          const term = q.trim().toLowerCase();
-          const filtered = currentItems
-            .filter((it) => !term || JSON.stringify(it).toLowerCase().includes(term))
-            .slice(0, 80);
+        function drawRows(resetPage = false) {
+          if (resetPage) currentPage = 1;
+          const term = (searchEl?.value || '').trim().toLowerCase();
+          const stVal = statusEl?.value || 'all';
+          const catVal = catEl?.value || 'all';
 
-          if (cntEl) cntEl.textContent = filtered.length + (filtered.length === 80 ? '+' : '');
-          tbody.innerHTML = filtered
-            .map((it) => {
-              const info = it.rubrik || it.category || it.support_type || it.partner || (it.tags && it.tags[0]) || '-';
-              const dateVal = it.published_at || it.start_date || it.deadline_date || it.year || it.published_year || it.year_range || '-';
-              const isPub = it.status === 'published';
-              return `
-                <tr class="hover:bg-[#FAFAF9]">
-                  <td class="py-3 px-4 font-bold text-[#171614] max-w-md">${esc(it.title)}</td>
-                  <td class="py-3 px-4 text-[#657790]">
-                    <span class="px-2 py-0.5 rounded bg-[#F2F2F1] text-[#171614] font-medium">${esc(info)}</span>
-                  </td>
-                  <td class="py-3 px-4 font-mono text-[#657790] whitespace-nowrap">${esc(dateVal)}</td>
-                  <td class="py-3 px-4 whitespace-nowrap">
-                    <span class="px-2 py-0.5 rounded font-semibold ${isPub ? 'bg-emerald-50 text-emerald-700' : 'bg-[#FBE6DC] text-[#EB4F27]'}">
-                      ${esc(it.status || 'published')}
-                    </span>
-                  </td>
-                  <td class="py-3 px-4 text-right whitespace-nowrap space-x-2">
-                    ${!isPub ? `<button onclick="approveDraft('${col}', '${esc(it.slug)}')" class="px-2.5 py-1 rounded bg-[#EB4F27] text-white font-semibold cursor-pointer">Terbitkan</button>` : ''}
-                    <button onclick="openEditor('${col}', '${esc(it.slug)}')" class="px-3 py-1 rounded border border-[#E5E4E2] hover:border-[#EB4F27] font-semibold cursor-pointer">Edit</button>
-                  </td>
-                </tr>`;
-            })
-            .join('');
+          const filtered = currentItems.filter((it) => {
+            if (stVal !== 'all' && (it.status || 'published') !== stVal) return false;
+            if (catVal !== 'all' && getCategoryVal(it) !== catVal) return false;
+            if (term && !JSON.stringify(it).toLowerCase().includes(term)) return false;
+            return true;
+          });
+
+          const total = filtered.length;
+          const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+          if (currentPage > totalPages) currentPage = totalPages;
+          const startIdx = (currentPage - 1) * PAGE_SIZE;
+          const slice = filtered.slice(startIdx, startIdx + PAGE_SIZE);
+
+          if (cntEl) cntEl.textContent = String(total);
+          if (rangeEl) {
+            rangeEl.textContent =
+              total === 0
+                ? 'Tidak ada entri yang cocok.'
+                : `Menampilkan ${startIdx + 1}–${Math.min(startIdx + PAGE_SIZE, total)} dari ${total} entri (Hal. ${currentPage}/${totalPages})`;
+          }
+
+          if (slice.length === 0) {
+            tbody.innerHTML = `<tr><td colspan="5" class="py-10 px-4 text-center text-[#657790]">Tidak ada konten yang sesuai filter.</td></tr>`;
+          } else {
+            tbody.innerHTML = slice
+              .map((it) => {
+                const info = getCategoryVal(it) || '-';
+                const dateVal = it.published_at || it.start_date || it.deadline_date || it.year || it.published_year || it.year_range || '-';
+                const isPub = (it.status || 'published') === 'published';
+                const pubUrl = getPublicUrl(col, it.slug);
+                return `
+                  <tr class="hover:bg-[#FAFAF9]">
+                    <td class="py-3 px-4 font-bold text-[#171614] max-w-md">${esc(it.title)}</td>
+                    <td class="py-3 px-4 text-[#657790]">
+                      <span class="px-2 py-0.5 rounded bg-[#F2F2F1] text-[#171614] font-medium">${esc(info)}</span>
+                    </td>
+                    <td class="py-3 px-4 font-mono text-[#657790] whitespace-nowrap">${esc(dateVal)}</td>
+                    <td class="py-3 px-4 whitespace-nowrap">
+                      <span class="px-2 py-0.5 rounded font-semibold ${isPub ? 'bg-emerald-50 text-emerald-700' : 'bg-[#FBE6DC] text-[#EB4F27]'}">
+                        ${esc(it.status || 'published')}
+                      </span>
+                    </td>
+                    <td class="py-3 px-4 text-right whitespace-nowrap space-x-1.5">
+                      ${isPub ? `<a href="${esc(pubUrl)}" target="_blank" class="inline-block px-2.5 py-1 rounded border border-[#E5E4E2] text-[#657790] hover:border-[#EB4F27] hover:text-[#EB4F27] font-medium" title="Buka halaman publik">Lihat ↗</a>` : ''}
+                      ${!isPub ? `<button onclick="approveDraft('${col}', '${esc(it.slug)}')" class="px-2.5 py-1 rounded bg-[#EB4F27] text-white font-semibold cursor-pointer">Terbitkan</button>` : ''}
+                      <button onclick="openEditor('${col}', '${esc(it.slug)}')" class="px-3 py-1 rounded border border-[#E5E4E2] hover:border-[#EB4F27] font-semibold cursor-pointer">Edit</button>
+                    </td>
+                  </tr>`;
+              })
+              .join('');
+          }
+
+          if (pagerBtns) {
+            if (totalPages <= 1) {
+              pagerBtns.innerHTML = '';
+            } else {
+              const nums = buildPageNumbers(currentPage, totalPages);
+              pagerBtns.innerHTML = `
+                <button type="button" data-pg="${currentPage - 1}" ${currentPage <= 1 ? 'disabled' : ''} class="px-2.5 py-1 rounded border border-[#E5E4E2] bg-white font-semibold disabled:opacity-40 cursor-pointer hover:border-[#EB4F27]">← Sebelumnya</button>
+                ${nums
+                  .map((n) =>
+                    n === '...'
+                      ? '<span class="px-1.5 text-[#657790]">…</span>'
+                      : `<button type="button" data-pg="${n}" class="min-w-[30px] px-2 py-1 rounded font-semibold cursor-pointer ${
+                          n === currentPage
+                            ? 'bg-[#EB4F27] text-white border border-[#EB4F27]'
+                            : 'bg-white border border-[#E5E4E2] text-[#171614] hover:border-[#EB4F27]'
+                        }">${n}</button>`
+                  )
+                  .join('')}
+                <button type="button" data-pg="${currentPage + 1}" ${currentPage >= totalPages ? 'disabled' : ''} class="px-2.5 py-1 rounded border border-[#E5E4E2] bg-white font-semibold disabled:opacity-40 cursor-pointer hover:border-[#EB4F27]">Berikutnya →</button>
+              `;
+              pagerBtns.querySelectorAll('[data-pg]').forEach((btn) => {
+                btn.addEventListener('click', () => {
+                  const target = Number(btn.getAttribute('data-pg'));
+                  if (target >= 1 && target <= totalPages && target !== currentPage) {
+                    currentPage = target;
+                    drawRows(false);
+                    document.getElementById('studio-body')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                  }
+                });
+              });
+            }
+          }
         }
 
-        drawRows();
-        searchEl?.addEventListener('input', () => drawRows(searchEl.value));
+        drawRows(true);
+        searchEl?.addEventListener('input', () => drawRows(true));
+        statusEl?.addEventListener('change', () => drawRows(true));
+        catEl?.addEventListener('change', () => drawRows(true));
       }
 
       async function switchView(view) {
@@ -887,6 +1075,16 @@ import '../styles/global.css';
           document.getElementById('topbar-subtitle').textContent = 'Kelola profil praktisi, peneliti, dan kurator non-co-founders yang tampil di halaman Tentang Kami.';
           newBtn?.classList.add('hidden');
           await renderTimAhliManager();
+        } else if (view === 'kontributor') {
+          document.getElementById('topbar-title').textContent = 'Profil Kontributor';
+          document.getElementById('topbar-subtitle').textContent = 'Perbarui biografi singkat, tautan, dan foto profil penulis/fotografer di halaman Kontributor.';
+          newBtn?.classList.add('hidden');
+          await renderKontributorManager();
+        } else if (view === 'rekam-jejak-en') {
+          document.getElementById('topbar-title').textContent = 'Track Record · Rekam Jejak (EN)';
+          document.getElementById('topbar-subtitle').textContent = 'Kelola terjemahan bahasa Inggris studi kasus Rekam Jejak untuk halaman /en/track-record.';
+          newBtn?.classList.add('hidden');
+          await renderRekamJejakEnManager();
         } else {
           const meta = COLLECTION_META[view];
           document.getElementById('topbar-title').textContent = meta.title;
@@ -1861,12 +2059,42 @@ import '../styles/global.css';
         });
       }
 
+      function setEditorWide(isWide) {
+        const modal = document.getElementById('editor-modal');
+        const btn = document.getElementById('editor-wide-toggle');
+        if (modal) modal.classList.toggle('studio-modal-wide', isWide);
+        if (btn) btn.textContent = isWide ? '⤡ Mode Ringkas' : '⤢ Layar Lebar';
+        try {
+          localStorage.setItem('spektakel_studio_wide', isWide ? '1' : '0');
+        } catch {
+          // ignore
+        }
+      }
+
+      document.getElementById('editor-wide-toggle')?.addEventListener('click', () => {
+        const modal = document.getElementById('editor-modal');
+        setEditorWide(!modal?.classList.contains('studio-modal-wide'));
+      });
+
       async function openEditor(col, slug) {
         const res = await api(`/item/${col}/${slug}`);
         editingState = { col, slug, isNew: false };
         document.getElementById('editor-title').textContent = `Edit ${COLLECTION_META[col].title}`;
         document.getElementById('editor-subtitle').textContent = `Slug: ${slug}`;
         document.getElementById('editor-delete').classList.remove('hidden');
+        const pubLink = document.getElementById('editor-public-link');
+        if (pubLink) {
+          pubLink.href = getPublicUrl(col, slug);
+          pubLink.classList.remove('hidden');
+        }
+        let preferWide = COLLECTION_META[col]?.hasBody === true;
+        try {
+          const saved = localStorage.getItem('spektakel_studio_wide');
+          if (saved !== null) preferWide = saved === '1';
+        } catch {
+          // ignore
+        }
+        setEditorWide(preferWide);
         buildEditorForm(col, res.data, res.body || '');
         document.getElementById('editor-modal').classList.remove('hidden');
       }
@@ -1876,6 +2104,15 @@ import '../styles/global.css';
         document.getElementById('editor-title').textContent = `Tambah ${COLLECTION_META[col].title}`;
         document.getElementById('editor-subtitle').textContent = 'Buat entri baru';
         document.getElementById('editor-delete').classList.add('hidden');
+        document.getElementById('editor-public-link')?.classList.add('hidden');
+        let preferWide = COLLECTION_META[col]?.hasBody === true;
+        try {
+          const saved = localStorage.getItem('spektakel_studio_wide');
+          if (saved !== null) preferWide = saved === '1';
+        } catch {
+          // ignore
+        }
+        setEditorWide(preferWide);
         buildEditorForm(col, {}, '');
         document.getElementById('editor-modal').classList.remove('hidden');
       }
@@ -1888,7 +2125,8 @@ import '../styles/global.css';
       async function approveDraft(col, slug) {
         try {
           await api('/approve', { method: 'POST', body: JSON.stringify({ collection: col, slug }) });
-          showToast('Berhasil disetujui dan diterbitkan!');
+          saveToast('Berhasil disetujui dan diterbitkan!');
+          await loadSummary();
           await switchView(currentView);
         } catch (err) {
           showToast(err.message, 'error');
@@ -1929,7 +2167,8 @@ import '../styles/global.css';
             body: JSON.stringify({ slug: slug || undefined, originalSlug: slug || undefined, data, body }),
           });
           closeEditor();
-          showToast('Perubahan berhasil disimpan!');
+          saveToast('Perubahan berhasil disimpan!');
+          await loadSummary();
           await switchView(currentView);
         } catch (err) {
           showToast(err.message, 'error');
@@ -1942,7 +2181,8 @@ import '../styles/global.css';
         try {
           await api(`/item/${editingState.col}/${editingState.slug}`, { method: 'DELETE' });
           closeEditor();
-          showToast('Item telah dihapus.');
+          saveToast('Item telah dihapus.');
+          await loadSummary();
           await switchView(currentView);
         } catch (err) {
           showToast(err.message, 'error');
@@ -2673,6 +2913,475 @@ import '../styles/global.css';
             const nextList = [...timAhliMembers];
             [nextList[idx], nextList[swap]] = [nextList[swap], nextList[idx]];
             await persistTimAhli(nextList, 'Urutan Tim Ahli diperbarui.');
+          });
+        });
+      }
+
+      // ================================================================
+      // VIEW: PROFIL KONTRIBUTOR (src/data/kontributor.json)
+      // ================================================================
+      let kontributorList = [];
+      let kontributorEditSlug = null;
+      let kontributorQuery = '';
+      let kontributorPage = 1;
+
+      async function renderKontributorManager() {
+        const container = document.getElementById('studio-body');
+        try {
+          const res = await api('/kontributor');
+          kontributorList = Array.isArray(res.contributors) ? res.contributors : [];
+          drawKontributorUI();
+        } catch (err) {
+          container.innerHTML = `<div class="p-6 rounded-xl bg-red-50 border border-red-200 text-xs text-red-800">Gagal memuat daftar Kontributor: ${esc(err.message)}</div>`;
+        }
+      }
+
+      function drawKontributorUI() {
+        const container = document.getElementById('studio-body');
+        const editing =
+          kontributorEditSlug === '__new__'
+            ? { slug: '', name: '', bio: '', url: '', avatar: '', roles: ['Penulis'] }
+            : kontributorEditSlug
+            ? kontributorList.find((c) => c.slug === kontributorEditSlug) || null
+            : null;
+
+        const q = kontributorQuery.trim().toLowerCase();
+        const filtered = kontributorList.filter(
+          (c) =>
+            !q ||
+            (c.name || '').toLowerCase().includes(q) ||
+            (c.bio || '').toLowerCase().includes(q) ||
+            (c.roles || []).join(' ').toLowerCase().includes(q)
+        );
+        const PAGE_SIZE = 20;
+        const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+        if (kontributorPage > totalPages) kontributorPage = totalPages;
+        const startIdx = (kontributorPage - 1) * PAGE_SIZE;
+        const slice = filtered.slice(startIdx, startIdx + PAGE_SIZE);
+        const pageNums = buildPageNumbers(kontributorPage, totalPages);
+
+        container.innerHTML = `
+          <div class="max-w-5xl space-y-6">
+            <div class="bg-white rounded-xl border border-[#E5E4E2] p-5 flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h2 class="text-sm font-extrabold text-[#171614]">Profil Kontributor (${kontributorList.length})</h2>
+                <p class="text-xs text-[#657790]">Edit biografi, foto, atau tautan penulis &amp; fotografer. Daftar artikel kontributor tetap terjaga otomatis.</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-2">
+                <a href="/kontributor" target="_blank" class="px-3 py-2 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] hover:border-[#EB4F27] text-xs font-semibold">
+                  Lihat Halaman ↗
+                </a>
+                <button type="button" id="btn-kontrib-add" class="px-4 py-2 rounded-lg bg-[#EB4F27] hover:bg-[#C84520] text-white text-xs font-bold cursor-pointer">
+                  + Tambah Kontributor
+                </button>
+              </div>
+            </div>
+
+            ${
+              editing
+                ? `<form id="kontrib-form" class="bg-white rounded-xl border-2 border-[#EB4F27]/40 p-6 space-y-4 text-xs">
+                    <div class="flex items-center justify-between">
+                      <h3 class="text-sm font-extrabold text-[#EB4F27]">
+                        ${kontributorEditSlug === '__new__' ? 'Tambah Profil Kontributor Baru' : `Edit Profil: ${esc(editing.name)}`}
+                      </h3>
+                      <button type="button" id="btn-kontrib-cancel" class="text-[#657790] hover:text-[#171614] font-semibold cursor-pointer">Batal ✕</button>
+                    </div>
+                    <input type="hidden" name="slug" value="${esc(editing.slug || '')}" />
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <div>
+                        <label class="block font-semibold mb-1">Nama Lengkap *</label>
+                        <input type="text" name="name" value="${esc(editing.name || '')}" required class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                      </div>
+                      <div>
+                        <label class="block font-semibold mb-1">Peran (pisahkan koma: Penulis, Fotografer, Editor)</label>
+                        <input type="text" name="roles" value="${esc((editing.roles || []).join(', '))}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                      </div>
+                      <div class="sm:col-span-2">
+                        <label class="block font-semibold mb-1">Tautan Website / Instagram / Portofolio (opsional)</label>
+                        <input type="text" name="url" value="${esc(editing.url || '')}" placeholder="https://instagram.com/..." class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                      </div>
+                      <div class="sm:col-span-2">
+                        <label class="block font-semibold mb-1">Biografi Singkat</label>
+                        <textarea name="bio" rows="3" placeholder="Tuliskan latar belakang singkat kontributor..." class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc(editing.bio || '')}</textarea>
+                      </div>
+                      <div class="sm:col-span-2">
+                        <label class="block font-semibold mb-1">Foto Profil (opsional)</label>
+                        <div class="flex flex-wrap items-center gap-3">
+                          <img id="kontrib-avatar-preview" src="${esc(editing.avatar || '/images/design-2025/photo-6.jpg')}" alt="Pratinjau" class="w-12 h-12 rounded-full object-cover border border-[#E5E4E2] ${editing.avatar ? '' : 'hidden'}" />
+                          <input id="kontrib-avatar-input" type="text" name="avatar" value="${esc(editing.avatar || '')}" placeholder="/images/uploads/..." class="flex-1 min-w-[200px] px-3 py-2 rounded-lg border border-[#E5E4E2] font-mono" />
+                          <label class="px-3 py-2 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] hover:border-[#EB4F27] font-semibold cursor-pointer">
+                            Unggah Foto
+                            <input id="kontrib-avatar-file" type="file" accept="image/*" class="hidden" />
+                          </label>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="flex justify-end gap-2 pt-2">
+                      <button type="button" id="btn-kontrib-cancel-2" class="px-4 py-2 rounded-lg border border-[#E5E4E2] font-semibold cursor-pointer">Batal</button>
+                      <button type="submit" class="px-5 py-2 rounded-lg bg-[#EB4F27] hover:bg-[#C84520] text-white font-bold cursor-pointer">Simpan Profil</button>
+                    </div>
+                  </form>`
+                : ''
+            }
+
+            <div class="bg-white rounded-xl border border-[#E5E4E2] p-4 flex flex-wrap items-center justify-between gap-3">
+              <input
+                id="kontrib-search"
+                type="search"
+                value="${esc(kontributorQuery)}"
+                placeholder="Cari nama kontributor, peran, atau bio..."
+                class="w-full sm:w-80 px-3.5 py-2 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] focus:bg-white text-xs focus:outline-none focus:border-[#EB4F27]"
+              />
+              <span class="text-xs font-mono text-[#657790]">
+                ${filtered.length === 0 ? '0 hasil' : `Menampilkan ${startIdx + 1}–${Math.min(startIdx + PAGE_SIZE, filtered.length)} dari ${filtered.length} kontributor`}
+              </span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              ${
+                slice.length === 0
+                  ? `<div class="md:col-span-2 bg-white rounded-xl border border-dashed border-[#E5E4E2] p-8 text-center text-xs text-[#657790]">Tidak ada kontributor yang cocok.</div>`
+                  : slice
+                      .map(
+                        (c) => `
+                      <div class="bg-white rounded-xl border border-[#E5E4E2] p-4 flex flex-col justify-between gap-3">
+                        <div class="flex items-start gap-3">
+                          ${
+                            c.avatar
+                              ? `<img src="${esc(c.avatar)}" alt="${esc(c.name)}" class="w-11 h-11 rounded-full object-cover border border-[#E5E4E2] shrink-0" />`
+                              : `<div class="w-11 h-11 rounded-full bg-[#FBE6DC] text-[#EB4F27] font-bold text-xs flex items-center justify-center shrink-0">${esc((c.name || '?').slice(0, 2).toUpperCase())}</div>`
+                          }
+                          <div class="min-w-0 flex-1">
+                            <div class="flex items-center justify-between gap-2">
+                              <div class="text-sm font-bold text-[#171614] truncate">${esc(c.name)}</div>
+                              <span class="text-[11px] font-mono text-[#657790] shrink-0">${c.articleCount} karya</span>
+                            </div>
+                            <div class="flex flex-wrap gap-1 mt-1">
+                              ${(c.roles || []).map((r) => `<span class="text-[10px] px-1.5 py-0.5 rounded bg-[#F2F2F1] text-[#657790] font-semibold">${esc(r)}</span>`).join('')}
+                            </div>
+                            ${c.bio ? `<p class="text-xs text-[#657790] mt-2 line-clamp-2 leading-relaxed">${esc(c.bio)}</p>` : '<p class="text-xs text-[#657790]/60 italic mt-2">Belum ada biografi singkat.</p>'}
+                          </div>
+                        </div>
+                        <div class="flex items-center justify-between pt-2.5 border-t border-[#E5E4E2] text-xs">
+                          <span class="text-[11px] text-[#657790] truncate max-w-[60%]">${c.url ? esc(c.url) : ''}</span>
+                          <button type="button" data-kontrib-edit="${esc(c.slug)}" class="px-3 py-1 rounded border border-[#E5E4E2] hover:border-[#EB4F27] font-semibold cursor-pointer">
+                            Edit Profil
+                          </button>
+                        </div>
+                      </div>`
+                      )
+                      .join('')
+              }
+            </div>
+
+            ${
+              totalPages > 1
+                ? `<div class="flex flex-wrap items-center justify-center gap-1.5 pt-2 text-xs">
+                    <button type="button" data-kpg="${kontributorPage - 1}" ${kontributorPage <= 1 ? 'disabled' : ''} class="px-3 py-1.5 rounded border border-[#E5E4E2] bg-white font-semibold disabled:opacity-40 cursor-pointer hover:border-[#EB4F27]">← Sebelumnya</button>
+                    ${pageNums
+                      .map((n) =>
+                        n === '...'
+                          ? '<span class="px-1.5 text-[#657790]">…</span>'
+                          : `<button type="button" data-kpg="${n}" class="min-w-[32px] px-2.5 py-1.5 rounded font-semibold cursor-pointer ${
+                              n === kontributorPage
+                                ? 'bg-[#EB4F27] text-white border border-[#EB4F27]'
+                                : 'bg-white border border-[#E5E4E2] text-[#171614] hover:border-[#EB4F27]'
+                            }">${n}</button>`
+                      )
+                      .join('')}
+                    <button type="button" data-kpg="${kontributorPage + 1}" ${kontributorPage >= totalPages ? 'disabled' : ''} class="px-3 py-1.5 rounded border border-[#E5E4E2] bg-white font-semibold disabled:opacity-40 cursor-pointer hover:border-[#EB4F27]">Berikutnya →</button>
+                  </div>`
+                : ''
+            }
+          </div>
+        `;
+
+        document.getElementById('btn-kontrib-add')?.addEventListener('click', () => {
+          kontributorEditSlug = '__new__';
+          drawKontributorUI();
+        });
+        const closeForm = () => {
+          kontributorEditSlug = null;
+          drawKontributorUI();
+        };
+        document.getElementById('btn-kontrib-cancel')?.addEventListener('click', closeForm);
+        document.getElementById('btn-kontrib-cancel-2')?.addEventListener('click', closeForm);
+
+        const searchInput = document.getElementById('kontrib-search');
+        searchInput?.addEventListener('input', () => {
+          kontributorQuery = searchInput.value;
+          kontributorPage = 1;
+          drawKontributorUI();
+          const re = document.getElementById('kontrib-search');
+          if (re) {
+            re.focus();
+            re.setSelectionRange(re.value.length, re.value.length);
+          }
+        });
+
+        document.getElementById('kontrib-avatar-file')?.addEventListener('change', async (ev) => {
+          const file = ev.target.files?.[0];
+          if (!file) return;
+          try {
+            const b64 = await fileToBase64(file);
+            const res = await api('/upload-image', {
+              method: 'POST',
+              body: JSON.stringify({ filename: file.name, base64: b64 }),
+            });
+            const inp = document.getElementById('kontrib-avatar-input');
+            const prv = document.getElementById('kontrib-avatar-preview');
+            if (inp) inp.value = res.path;
+            if (prv) {
+              prv.src = res.path;
+              prv.classList.remove('hidden');
+            }
+            showToast('Foto profil kontributor berhasil diunggah!');
+          } catch (err) {
+            showToast('Gagal mengunggah foto: ' + err.message, 'error');
+          }
+        });
+
+        document.getElementById('kontrib-form')?.addEventListener('submit', async (ev) => {
+          ev.preventDefault();
+          const fd = new FormData(ev.target);
+          const payload = {
+            slug: String(fd.get('slug') || '').trim() || undefined,
+            name: String(fd.get('name') || '').trim(),
+            roles: String(fd.get('roles') || '')
+              .split(',')
+              .map((s) => s.trim())
+              .filter(Boolean),
+            url: String(fd.get('url') || '').trim(),
+            bio: String(fd.get('bio') || '').trim(),
+            avatar: String(fd.get('avatar') || '').trim(),
+          };
+          try {
+            await api('/kontributor', { method: 'POST', body: JSON.stringify(payload) });
+            kontributorEditSlug = null;
+            saveToast('Profil kontributor berhasil disimpan!');
+            await loadSummary();
+            await renderKontributorManager();
+          } catch (err) {
+            showToast('Gagal menyimpan profil: ' + err.message, 'error');
+          }
+        });
+
+        container.querySelectorAll('[data-kontrib-edit]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            kontributorEditSlug = btn.getAttribute('data-kontrib-edit');
+            drawKontributorUI();
+            container.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          });
+        });
+
+        container.querySelectorAll('[data-kpg]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const p = Number(btn.getAttribute('data-kpg'));
+            if (p >= 1 && p <= totalPages) {
+              kontributorPage = p;
+              drawKontributorUI();
+              container.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+          });
+        });
+      }
+
+      // ================================================================
+      // VIEW: REKAM JEJAK ENGLISH TRANSLATIONS (src/data/rekam-jejak.en.json)
+      // ================================================================
+      let rekamEnProjects = [];
+      let rekamEnActiveSlug = null;
+
+      async function renderRekamJejakEnManager() {
+        const container = document.getElementById('studio-body');
+        try {
+          const res = await api('/rekam-jejak-en');
+          rekamEnProjects = Array.isArray(res.projects) ? res.projects : [];
+          drawRekamJejakEnUI();
+        } catch (err) {
+          container.innerHTML = `<div class="p-6 rounded-xl bg-red-50 border border-red-200 text-xs text-red-800">Gagal memuat data Rekam Jejak (EN): ${esc(err.message)}</div>`;
+        }
+      }
+
+      function drawRekamJejakEnUI() {
+        const container = document.getElementById('studio-body');
+        const activeProj = rekamEnActiveSlug ? rekamEnProjects.find((p) => p.slug === rekamEnActiveSlug) : null;
+
+        if (activeProj) {
+          const id = activeProj.idData || {};
+          const en = activeProj.enData || {};
+          container.innerHTML = `
+            <div class="max-w-4xl space-y-5">
+              <div class="bg-white rounded-xl border border-[#E5E4E2] p-5 flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <button type="button" id="btn-rjen-back" class="text-xs font-semibold text-[#EB4F27] hover:underline cursor-pointer mb-1">← Kembali ke Daftar Track Record (EN)</button>
+                  <h2 class="text-base font-extrabold text-[#171614]">Edit Terjemahan EN: ${esc(id.title)}</h2>
+                </div>
+                <a href="/en/track-record/${esc(activeProj.slug)}" target="_blank" class="px-3 py-1.5 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] hover:border-[#EB4F27] text-xs font-semibold">
+                  Lihat Halaman EN ↗
+                </a>
+              </div>
+
+              <form id="rjen-form" class="bg-white rounded-xl border border-[#E5E4E2] p-6 space-y-5 text-xs">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold mb-1">Project Title (EN) *</label>
+                    <div class="text-[11px] text-[#657790] mb-1">Acuan ID: ${esc(id.title)}</div>
+                    <input type="text" name="title" value="${esc(en.title || id.title || '')}" required class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Year Range (EN)</label>
+                    <div class="text-[11px] text-[#657790] mb-1">Acuan ID: ${esc(id.year_range)}</div>
+                    <input type="text" name="year_range" value="${esc(en.year_range || id.year_range || '')}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Location (EN)</label>
+                    <div class="text-[11px] text-[#657790] mb-1">Acuan ID: ${esc(id.location)}</div>
+                    <input type="text" name="location" value="${esc(en.location || id.location || '')}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Partner (EN)</label>
+                    <div class="text-[11px] text-[#657790] mb-1">Acuan ID: ${esc(id.partner)}</div>
+                    <input type="text" name="partner" value="${esc(en.partner || id.partner || '')}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Role Scope (EN, pisahkan koma)</label>
+                    <div class="text-[11px] text-[#657790] mb-1">Acuan ID: ${esc((id.role_scope || []).join(', '))}</div>
+                    <input type="text" name="role_scope" value="${esc((en.role_scope || []).join(', '))}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold mb-1">Cover Caption (EN)</label>
+                    <div class="text-[11px] text-[#657790] mb-1">Acuan ID: ${esc(id.cover_caption || '-')}</div>
+                    <input type="text" name="cover_caption" value="${esc(en.cover_caption || '')}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                </div>
+
+                <div class="space-y-4 pt-2 border-t border-[#E5E4E2]">
+                  <div>
+                    <label class="block font-semibold mb-1">1. Context &amp; Challenge (EN)</label>
+                    <div class="p-2.5 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] text-[11px] text-[#657790] mb-1.5 leading-relaxed"><strong>ID:</strong> ${esc(id.context_challenge)}</div>
+                    <textarea name="context_challenge" rows="4" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc(en.context_challenge || '')}</textarea>
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">2. Governance &amp; Research Approach (EN)</label>
+                    <div class="p-2.5 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] text-[11px] text-[#657790] mb-1.5 leading-relaxed"><strong>ID:</strong> ${esc(id.governance_approach)}</div>
+                    <textarea name="governance_approach" rows="4" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc(en.governance_approach || '')}</textarea>
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">3. Impact &amp; Learnings (EN)</label>
+                    <div class="p-2.5 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] text-[11px] text-[#657790] mb-1.5 leading-relaxed"><strong>ID:</strong> ${esc(id.impact_learnings)}</div>
+                    <textarea name="impact_learnings" rows="4" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc(en.impact_learnings || '')}</textarea>
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Key Outcomes (EN — 1 poin per baris)</label>
+                    <div class="p-2.5 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] text-[11px] text-[#657790] mb-1.5 leading-relaxed"><strong>ID:</strong> ${esc((id.key_outcomes || []).join(' · '))}</div>
+                    <textarea name="key_outcomes" rows="4" placeholder="1 outcome per line..." class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc((en.key_outcomes || []).join('\n'))}</textarea>
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Closing Reflection / Editorial Note (EN, opsional)</label>
+                    <textarea name="note" rows="3" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc(en.note || '')}</textarea>
+                  </div>
+                </div>
+
+                <div class="flex justify-end gap-2 pt-3 border-t border-[#E5E4E2]">
+                  <button type="button" id="btn-rjen-cancel" class="px-4 py-2 rounded-lg border border-[#E5E4E2] font-semibold cursor-pointer">Batal</button>
+                  <button type="submit" class="px-5 py-2 rounded-lg bg-[#EB4F27] hover:bg-[#C84520] text-white font-bold cursor-pointer">Simpan Terjemahan EN</button>
+                </div>
+              </form>
+            </div>
+          `;
+
+          const goBack = () => {
+            rekamEnActiveSlug = null;
+            drawRekamJejakEnUI();
+          };
+          document.getElementById('btn-rjen-back')?.addEventListener('click', goBack);
+          document.getElementById('btn-rjen-cancel')?.addEventListener('click', goBack);
+          document.getElementById('rjen-form')?.addEventListener('submit', async (ev) => {
+            ev.preventDefault();
+            const fd = new FormData(ev.target);
+            const data = {
+              title: String(fd.get('title') || '').trim(),
+              year_range: String(fd.get('year_range') || '').trim(),
+              partner: String(fd.get('partner') || '').trim(),
+              location: String(fd.get('location') || '').trim(),
+              role_scope: String(fd.get('role_scope') || '')
+                .split(',')
+                .map((s) => s.trim())
+                .filter(Boolean),
+              cover_caption: String(fd.get('cover_caption') || '').trim(),
+              context_challenge: String(fd.get('context_challenge') || '').trim(),
+              governance_approach: String(fd.get('governance_approach') || '').trim(),
+              impact_learnings: String(fd.get('impact_learnings') || '').trim(),
+              key_outcomes: String(fd.get('key_outcomes') || '')
+                .split('\n')
+                .map((s) => s.trim())
+                .filter(Boolean),
+              note: String(fd.get('note') || '').trim(),
+            };
+            try {
+              await api('/rekam-jejak-en', {
+                method: 'POST',
+                body: JSON.stringify({ slug: activeProj.slug, data }),
+              });
+              rekamEnActiveSlug = null;
+              saveToast('Terjemahan Rekam Jejak (EN) berhasil disimpan!');
+              await loadSummary();
+              await renderRekamJejakEnManager();
+            } catch (err) {
+              showToast('Gagal menyimpan terjemahan: ' + err.message, 'error');
+            }
+          });
+          return;
+        }
+
+        container.innerHTML = `
+          <div class="max-w-5xl space-y-5">
+            <div class="bg-white rounded-xl border border-[#E5E4E2] p-5 flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h2 class="text-sm font-extrabold text-[#171614]">Track Record · Terjemahan Bahasa Inggris (${rekamEnProjects.length} Proyek)</h2>
+                <p class="text-xs text-[#657790]">Setiap proyek Rekam Jejak yang Anda tambahkan otomatis muncul di sini agar mudah diterjemahkan untuk halaman <code>/en/track-record</code>.</p>
+              </div>
+              <a href="/en/track-record" target="_blank" class="px-3.5 py-2 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] hover:border-[#EB4F27] text-xs font-semibold">
+                Lihat Halaman /en/track-record ↗
+              </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              ${rekamEnProjects
+                .map((p) => {
+                  const hasEn = Boolean(p.enData && p.enData.title);
+                  return `
+                    <div class="bg-white rounded-xl border border-[#E5E4E2] p-5 flex flex-col justify-between gap-4">
+                      <div>
+                        <div class="flex items-center justify-between gap-2 mb-2">
+                          <span class="text-[11px] font-mono text-[#657790]">${esc(p.enData?.year_range || p.idData?.year_range || '-')}</span>
+                          <span class="px-2 py-0.5 rounded text-[11px] font-semibold ${hasEn ? 'bg-emerald-50 text-emerald-700' : 'bg-amber-50 text-amber-800'}">
+                            ${hasEn ? 'EN Tersedia' : 'Belum Diterjemahkan'}
+                          </span>
+                        </div>
+                        <div class="text-sm font-extrabold text-[#171614]">${esc(p.enData?.title || p.idData?.title)}</div>
+                        <div class="text-xs text-[#657790] mt-0.5">ID: ${esc(p.idData?.title)}</div>
+                        <p class="text-xs text-[#657790] mt-2 line-clamp-2 leading-relaxed">${esc(p.enData?.context_challenge || p.idData?.context_challenge || '')}</p>
+                      </div>
+                      <div class="flex items-center justify-between pt-3 border-t border-[#E5E4E2] text-xs">
+                        <a href="/en/track-record/${esc(p.slug)}" target="_blank" class="text-[#657790] hover:text-[#EB4F27] font-medium">Lihat EN ↗</a>
+                        <button type="button" data-rjen-edit="${esc(p.slug)}" class="px-3.5 py-1.5 rounded-lg border border-[#E5E4E2] hover:border-[#EB4F27] font-semibold cursor-pointer">
+                          Edit Terjemahan (EN)
+                        </button>
+                      </div>
+                    </div>`;
+                })
+                .join('')}
+            </div>
+          </div>
+        `;
+
+        container.querySelectorAll('[data-rjen-edit]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            rekamEnActiveSlug = btn.getAttribute('data-rjen-edit');
+            drawRekamJejakEnUI();
+            container.scrollIntoView({ behavior: 'smooth', block: 'start' });
           });
         });
       }

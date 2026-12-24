@@ -274,6 +274,16 @@ const server = http.createServer((req, res) => {
     return;
   }
 
+  // Single dashboard door: redirect legacy /admin to /studio
+  if (pathname === '/admin' || pathname === '/admin/') {
+    res.statusCode = 302;
+    res.setHeader('Location', '/studio');
+    res.setHeader('Cache-Control', 'private, no-store');
+    res.setHeader('X-Robots-Tag', 'noindex, nofollow, noarchive');
+    res.end();
+    return;
+  }
+
   // Block search engine crawlers strictly while in Staging mode
   if (IS_STAGING && pathname === '/robots.txt') {
     res.statusCode = 200;
