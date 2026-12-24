@@ -1,11 +1,19 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import { execFile } from 'node:child_process';
-import { promisify } from 'node:util';
+import { spawn } from 'node:child_process';
 import { normalizeKegiatanPayload } from './direktori-normalizer.mjs';
 
-const execFileAsync = promisify(execFile);
+const ingestJob = {
+  running: false,
+  mode: null,
+  startedAt: null,
+  finishedAt: null,
+  ok: null,
+  error: null,
+  newFilesCount: 0,
+  output: '',
+};
 
 let _yaml = null;
 async function getYaml() {
@@ -823,19 +831,35 @@ export async function handleOnlineStudioApi(req, res, { root, distDir }) {
       }
     }
 
-    // 1g. Trigger Hybrid Directory Ingestion (Web Dukungan + IG Apify -> Drafts staged for GitHub)
+    // 1g. Live Status of Background Ingestion Job
+    if (req.method === 'GET' && pathname === '/ingest-status') {
+      return sendJson(res, 200, {
+        ...ingestJob,
+        pendingCount: pendingChanges.size,
+      });
+    }
+
+    // 1h. Trigger Hybrid Directory Ingestion (Non-blocking background job — immune to Railway proxy timeouts)
     if (req.method === 'POST' && pathname === '/ingest') {
       if (!(process.env.GEMINI_API_KEY || '').trim()) {
         return sendJson(res, 400, {
           error: 'GEMINI_API_KEY belum dipasang di Railway Variables. Tambahkan GEMINI_API_KEY di Railway terlebih dahulu.',
         });
       }
+      if (ingestJob.running) {
+        return sendJson(res, 200, {
+          ok: true,
+          alreadyRunning: true,
+          running: true,
+          mode: ingestJob.mode,
+          output: ingestJob.output,
+        });
+      }
+
       const payload = await readJsonBody(req);
       const mode = ['all', 'web', 'ig'].includes(payload?.mode) ? payload.mode : 'all';
 
-      const snapDir = (dir) =>
-        fs.existsSync(dir) ? new Set(fs.readdirSync(dir)) : new Set();
-
+      const snapDir = (dir) => (fs.existsSync(dir) ? new Set(fs.readdirSync(dir)) : new Set());
       const kegDir = path.join(root, 'src', 'content', 'kegiatan');
       const dukDir = path.join(root, 'src', 'content', 'dukungan');
       const imgDir = path.join(root, 'public', 'images', 'direktori');
@@ -844,51 +868,84 @@ export async function handleOnlineStudioApi(req, res, { root, distDir }) {
       const beforeDuk = snapDir(dukDir);
       const beforeImg = snapDir(imgDir);
 
-      const { stdout, stderr } = await execFileAsync(
+      ingestJob.running = true;
+      ingestJob.mode = mode;
+      ingestJob.startedAt = new Date().toISOString();
+      ingestJob.finishedAt = null;
+      ingestJob.ok = null;
+      ingestJob.error = null;
+      ingestJob.newFilesCount = 0;
+      ingestJob.output = `Memulai penarikan (mode: ${mode})...\n`;
+
+      const child = spawn(
         process.execPath,
         [path.join(root, 'scripts', 'ingest-direktori.mjs'), `--mode=${mode}`],
-        { cwd: root, env: process.env, timeout: 240000, maxBuffer: 4 * 1024 * 1024 }
+        { cwd: root, env: process.env, stdio: ['ignore', 'pipe', 'pipe'] }
       );
 
-      let newFilesCount = 0;
-      for (const f of snapDir(kegDir)) {
-        if (!beforeKeg.has(f) && f.endsWith('.json')) {
-          const txt = fs.readFileSync(path.join(kegDir, f), 'utf-8');
-          pendingChanges.set(`src/content/kegiatan/${f}`, { action: 'upsert', encoding: 'utf-8', content: txt });
-          newFilesCount++;
+      const appendOut = (chunk) => {
+        ingestJob.output += chunk.toString('utf-8');
+        if (ingestJob.output.length > 60000) {
+          ingestJob.output = ingestJob.output.slice(-60000);
         }
-      }
-      for (const f of snapDir(dukDir)) {
-        if (!beforeDuk.has(f) && f.endsWith('.json')) {
-          const txt = fs.readFileSync(path.join(dukDir, f), 'utf-8');
-          pendingChanges.set(`src/content/dukungan/${f}`, { action: 'upsert', encoding: 'utf-8', content: txt });
-          newFilesCount++;
-        }
-      }
-      for (const f of snapDir(imgDir)) {
-        if (!beforeImg.has(f)) {
-          const buf = fs.readFileSync(path.join(imgDir, f));
-          const distImg = path.join(distDir, 'images', 'direktori', f);
-          try {
-            fs.mkdirSync(path.dirname(distImg), { recursive: true });
-            fs.writeFileSync(distImg, buf);
-          } catch {
-            // non-fatal
+      };
+      child.stdout.on('data', appendOut);
+      child.stderr.on('data', appendOut);
+
+      child.on('error', (err) => {
+        ingestJob.running = false;
+        ingestJob.finishedAt = new Date().toISOString();
+        ingestJob.ok = false;
+        ingestJob.error = err.message;
+        appendOut(`\nERROR: ${err.message}\n`);
+      });
+
+      child.on('close', (code) => {
+        let newFilesCount = 0;
+        for (const f of snapDir(kegDir)) {
+          if (!beforeKeg.has(f) && f.endsWith('.json')) {
+            const txt = fs.readFileSync(path.join(kegDir, f), 'utf-8');
+            pendingChanges.set(`src/content/kegiatan/${f}`, { action: 'upsert', encoding: 'utf-8', content: txt });
+            newFilesCount++;
           }
-          pendingChanges.set(`public/images/direktori/${f}`, {
-            action: 'upsert',
-            encoding: 'base64',
-            content: buf.toString('base64'),
-          });
         }
-      }
+        for (const f of snapDir(dukDir)) {
+          if (!beforeDuk.has(f) && f.endsWith('.json')) {
+            const txt = fs.readFileSync(path.join(dukDir, f), 'utf-8');
+            pendingChanges.set(`src/content/dukungan/${f}`, { action: 'upsert', encoding: 'utf-8', content: txt });
+            newFilesCount++;
+          }
+        }
+        for (const f of snapDir(imgDir)) {
+          if (!beforeImg.has(f)) {
+            const buf = fs.readFileSync(path.join(imgDir, f));
+            const distImg = path.join(distDir, 'images', 'direktori', f);
+            try {
+              fs.mkdirSync(path.dirname(distImg), { recursive: true });
+              fs.writeFileSync(distImg, buf);
+            } catch {
+              // non-fatal
+            }
+            pendingChanges.set(`public/images/direktori/${f}`, {
+              action: 'upsert',
+              encoding: 'base64',
+              content: buf.toString('base64'),
+            });
+          }
+        }
+
+        ingestJob.newFilesCount = newFilesCount;
+        ingestJob.running = false;
+        ingestJob.finishedAt = new Date().toISOString();
+        ingestJob.ok = code === 0;
+        ingestJob.error = code === 0 ? null : `Proses selesai dengan kode ${code}`;
+      });
 
       return sendJson(res, 200, {
         ok: true,
+        running: true,
         mode,
-        newFilesCount,
-        pendingCount: pendingChanges.size,
-        output: (stdout + (stderr ? '\n' + stderr : '')).trim(),
+        output: ingestJob.output,
       });
     }
 

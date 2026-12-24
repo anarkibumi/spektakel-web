@@ -1,8 +1,18 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { execFile } from 'node:child_process';
+import { execFile, spawn } from 'node:child_process';
 import { promisify } from 'node:util';
 import { normalizeKegiatanPayload } from './direktori-normalizer.mjs';
+
+const localIngestJob = {
+  running: false,
+  mode: null,
+  startedAt: null,
+  finishedAt: null,
+  ok: null,
+  error: null,
+  output: '',
+};
 
 const execFileAsync = promisify(execFile);
 let _yaml = null;
@@ -491,21 +501,50 @@ export default function spektakelStudioPlugin() {
             }
           }
 
-          // 1g. Trigger Hybrid Directory Ingestion (Web Dukungan + IG Apify -> Drafts)
+          // 1g. Live Status & Non-blocking Trigger for Hybrid Directory Ingestion
+          if (req.method === 'GET' && pathname === '/ingest-status') {
+            return sendJson(res, 200, { ...localIngestJob });
+          }
+
           if (req.method === 'POST' && pathname === '/ingest') {
+            if (localIngestJob.running) {
+              return sendJson(res, 200, { ok: true, running: true, alreadyRunning: true, mode: localIngestJob.mode, output: localIngestJob.output });
+            }
             const payload = await readJsonBody(req);
             const mode = ['all', 'web', 'ig'].includes(payload?.mode) ? payload.mode : 'all';
             const envArgs = fs.existsSync(path.join(root, '.env')) ? ['--env-file=.env'] : [];
-            const { stdout, stderr } = await execFileAsync(
+            localIngestJob.running = true;
+            localIngestJob.mode = mode;
+            localIngestJob.startedAt = new Date().toISOString();
+            localIngestJob.finishedAt = null;
+            localIngestJob.ok = null;
+            localIngestJob.error = null;
+            localIngestJob.output = `Memulai penarikan lokal (mode: ${mode})...\n`;
+
+            const child = spawn(
               process.execPath,
               [...envArgs, path.join(root, 'scripts', 'ingest-direktori.mjs'), `--mode=${mode}`],
-              { cwd: root, env: envWithNode, timeout: 240000, maxBuffer: 4 * 1024 * 1024 }
+              { cwd: root, env: envWithNode, stdio: ['ignore', 'pipe', 'pipe'] }
             );
-            return sendJson(res, 200, {
-              ok: true,
-              mode,
-              output: (stdout + (stderr ? '\n' + stderr : '')).trim(),
+            const append = (c) => {
+              localIngestJob.output += c.toString('utf-8');
+              if (localIngestJob.output.length > 60000) localIngestJob.output = localIngestJob.output.slice(-60000);
+            };
+            child.stdout.on('data', append);
+            child.stderr.on('data', append);
+            child.on('error', (err) => {
+              localIngestJob.running = false;
+              localIngestJob.ok = false;
+              localIngestJob.error = err.message;
+              localIngestJob.finishedAt = new Date().toISOString();
             });
+            child.on('close', (code) => {
+              localIngestJob.running = false;
+              localIngestJob.ok = code === 0;
+              localIngestJob.error = code === 0 ? null : `Proses selesai dengan kode ${code}`;
+              localIngestJob.finishedAt = new Date().toISOString();
+            });
+            return sendJson(res, 200, { ok: true, running: true, mode, output: localIngestJob.output });
           }
 
           // 2. List Collection Items

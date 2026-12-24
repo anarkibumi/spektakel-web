@@ -660,9 +660,17 @@ async function runInstagramApifyPipeline(watchlist, existingKegiatan, existingDu
         lookbackDays
       );
       console.log(`  - Diterima ${posts.length} postingan mentah dari Apify.`);
-      for (const post of posts) {
-        const owner = String(post.ownerUsername || '').toLowerCase();
-        await processIgKegiatanPost(post, metaByUser.get(owner), existingKegiatan, report);
+      const CONCURRENCY = 4;
+      for (let i = 0; i < posts.length; i += CONCURRENCY) {
+        const batch = posts.slice(i, i + CONCURRENCY);
+        await Promise.all(
+          batch.map((post) => {
+            const owner = String(post.ownerUsername || '').toLowerCase();
+            return processIgKegiatanPost(post, metaByUser.get(owner), existingKegiatan, report).catch((err) => {
+              report.errors.push(`IG @${owner}: ${err.message}`);
+            });
+          })
+        );
       }
     } catch (err) {
       console.log(`  - [Error Apify Kegiatan]: ${err.message}`);
@@ -680,9 +688,17 @@ async function runInstagramApifyPipeline(watchlist, existingKegiatan, existingDu
         lookbackDays
       );
       console.log(`  - Diterima ${posts.length} postingan mentah dari Apify.`);
-      for (const post of posts) {
-        const owner = String(post.ownerUsername || '').toLowerCase();
-        await processIgDukunganPost(post, metaByUser.get(owner), existingDukungan, report);
+      const CONCURRENCY = 4;
+      for (let i = 0; i < posts.length; i += CONCURRENCY) {
+        const batch = posts.slice(i, i + CONCURRENCY);
+        await Promise.all(
+          batch.map((post) => {
+            const owner = String(post.ownerUsername || '').toLowerCase();
+            return processIgDukunganPost(post, metaByUser.get(owner), existingDukungan, report).catch((err) => {
+              report.errors.push(`IG Dukungan @${owner}: ${err.message}`);
+            });
+          })
+        );
       }
     } catch (err) {
       console.log(`  - [Error Apify Dukungan]: ${err.message}`);

@@ -3757,6 +3757,41 @@ import '../styles/global.css';
           });
         });
 
+        let ingestPollTimer = null;
+        const pollIngestStatus = async () => {
+          const allBtns = container.querySelectorAll('.wl-ingest-btn');
+          const logWrap = document.getElementById('wl-ingest-log-wrap');
+          const logEl = document.getElementById('wl-ingest-log');
+          const statusEl = document.getElementById('wl-ingest-status');
+          try {
+            const st = await api('/ingest-status');
+            if (st.output) {
+              logWrap?.classList.remove('hidden');
+              if (logEl) {
+                logEl.textContent = st.output;
+                logEl.scrollTop = logEl.scrollHeight;
+              }
+            }
+            if (st.running) {
+              allBtns.forEach((b) => (b.disabled = true));
+              if (statusEl) statusEl.textContent = `⏳ Sedang memindai sumber (${st.mode}) & mengolah dengan AI Redaktur...`;
+              ingestPollTimer = setTimeout(pollIngestStatus, 2500);
+            } else if (st.finishedAt) {
+              allBtns.forEach((b) => (b.disabled = false));
+              if (st.ok) {
+                if (statusEl) statusEl.textContent = '✓ Penarikan selesai! Silakan tinjau hasilnya di Antrean Kurasi (Draft).';
+                saveToast('Penarikan selesai! Cek Antrean Kurasi (Draft) di Ringkasan Studio.');
+                await loadSummary();
+              } else {
+                if (statusEl) statusEl.textContent = '✕ Kendala saat penarikan: ' + (st.error || 'lihat log di bawah');
+                showToast('Penarikan selesai dengan kendala: ' + (st.error || ''), 'error');
+              }
+            }
+          } catch {
+            allBtns.forEach((b) => (b.disabled = false));
+          }
+        };
+
         container.querySelectorAll('[data-run-ingest]').forEach((btn) => {
           btn.addEventListener('click', async () => {
             const mode = btn.getAttribute('data-run-ingest') || 'web';
@@ -3764,24 +3799,22 @@ import '../styles/global.css';
             const logWrap = document.getElementById('wl-ingest-log-wrap');
             const logEl = document.getElementById('wl-ingest-log');
             const statusEl = document.getElementById('wl-ingest-status');
+            if (ingestPollTimer) clearTimeout(ingestPollTimer);
             allBtns.forEach((b) => (b.disabled = true));
             logWrap?.classList.remove('hidden');
-            if (statusEl) statusEl.textContent = 'Sedang memindai sumber & mengolah dengan AI Redaktur (±20–60 detik)...';
-            if (logEl) logEl.textContent = 'Mohon tunggu, jangan tutup tab ini...';
+            if (statusEl) statusEl.textContent = `⏳ Memulai penarikan (${mode})...`;
+            if (logEl) logEl.textContent = 'Menghubungkan ke sumber...';
             try {
               const res = await api('/ingest', {
                 method: 'POST',
                 body: JSON.stringify({ mode }),
               });
-              if (statusEl) statusEl.textContent = '✓ Penarikan selesai! Silakan tinjau hasilnya di Antrean Kurasi (Draft).';
-              if (logEl) logEl.textContent = res.output || 'Selesai tanpa log tambahan.';
-              saveToast('Penarikan selesai! Cek Antrean Kurasi (Draft) di Ringkasan Studio.');
-              await loadSummary();
+              if (logEl && res.output) logEl.textContent = res.output;
+              ingestPollTimer = setTimeout(pollIngestStatus, 2000);
             } catch (err) {
-              if (statusEl) statusEl.textContent = '✕ Gagal menarik data: ' + err.message;
+              if (statusEl) statusEl.textContent = '✕ Gagal memulai penarikan: ' + err.message;
               if (logEl) logEl.textContent = err.message;
-              showToast('Gagal menarik data: ' + err.message, 'error');
-            } finally {
+              showToast('Gagal memulai penarikan: ' + err.message, 'error');
               allBtns.forEach((b) => (b.disabled = false));
             }
           });
