@@ -10,7 +10,8 @@
     "cms": "concurrently \"astro dev\" \"decap-server\"",
     "build": "astro build",
     "preview": "astro preview",
-    "start": "node scripts/serve-dist.mjs"
+    "start": "node scripts/serve-dist.mjs",
+    "ingest": "node scripts/ingest-direktori.mjs"
   },
   "dependencies": {
     "@fontsource/ibm-plex-mono": "^5.2.5",

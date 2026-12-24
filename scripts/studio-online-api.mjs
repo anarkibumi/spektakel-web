@@ -552,9 +552,10 @@ export async function handleOnlineStudioApi(req, res, { root, distDir }) {
       if (fs.existsSync(wlPath)) {
         try {
           const wl = JSON.parse(fs.readFileSync(wlPath, 'utf-8'));
+          const wCount = Array.isArray(wl.dukungan_web) ? wl.dukungan_web.filter((a) => a.active !== false).length : 0;
           const kCount = Array.isArray(wl.kegiatan) ? wl.kegiatan.filter((a) => a.active !== false).length : 0;
           const dCount = Array.isArray(wl.dukungan) ? wl.dukungan.filter((a) => a.active !== false).length : 0;
-          watchlistCount = kCount + dCount;
+          watchlistCount = wCount + kCount + dCount;
         } catch {
           // ignore
         }
@@ -781,6 +782,26 @@ export async function handleOnlineStudioApi(req, res, { root, distDir }) {
           }
           return out;
         };
+        const cleanWebList = (arr) => {
+          const seen = new Set();
+          const out = [];
+          for (const item of Array.isArray(arr) ? arr : []) {
+            const url = String(item?.url || '').trim();
+            if (!/^https?:\/\//i.test(url)) continue;
+            const normKey = url.toLowerCase().replace(/\/+$/, '');
+            if (seen.has(normKey)) continue;
+            seen.add(normKey);
+            out.push({
+              name: String(item?.name || url).trim(),
+              url,
+              scope_hint: ['Nasional', 'Regional', 'Internasional'].includes(item?.scope_hint)
+                ? item.scope_hint
+                : 'Internasional',
+              active: item?.active !== false,
+            });
+          }
+          return out;
+        };
         const s = raw.settings || {};
         const cleaned = {
           settings: {
@@ -789,6 +810,7 @@ export async function handleOnlineStudioApi(req, res, { root, distDir }) {
             lookback_days: Math.min(30, Math.max(1, Number(s.lookback_days) || 7)),
             require_human_approval: true,
           },
+          dukungan_web: cleanWebList(raw.dukungan_web),
           kegiatan: cleanList(raw.kegiatan),
           dukungan: cleanList(raw.dukungan),
         };

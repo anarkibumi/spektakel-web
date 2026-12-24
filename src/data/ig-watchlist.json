@@ -5,6 +5,68 @@
     "lookback_days": 7,
     "require_human_approval": true
   },
+  "dukungan_web": [
+    {
+      "name": "ASEF Culture360 — Opportunities",
+      "url": "https://culture360.asef.org/opportunities/",
+      "scope_hint": "Regional",
+      "active": true
+    },
+    {
+      "name": "On the Move — Cultural Mobility Calls",
+      "url": "https://on-the-move.org/news-and-opportunities",
+      "scope_hint": "Internasional",
+      "active": true
+    },
+    {
+      "name": "Prince Claus Fund — Open Calls",
+      "url": "https://princeclausfund.org/open-calls",
+      "scope_hint": "Internasional",
+      "active": true
+    },
+    {
+      "name": "Dana Indonesiana — Kementerian Kebudayaan",
+      "url": "https://danaindonesiana.kemenbud.go.id/",
+      "scope_hint": "Nasional",
+      "active": true
+    },
+    {
+      "name": "The Japan Foundation Jakarta",
+      "url": "https://jpf.or.id/id/kegiatan/",
+      "scope_hint": "Regional",
+      "active": true
+    },
+    {
+      "name": "Goethe-Institut Indonesien — Budaya",
+      "url": "https://www.goethe.de/ins/id/id/kul.html",
+      "scope_hint": "Internasional",
+      "active": true
+    },
+    {
+      "name": "British Council Indonesia — Arts",
+      "url": "https://www.britishcouncil.id/en/programmes/arts",
+      "scope_hint": "Internasional",
+      "active": true
+    },
+    {
+      "name": "Arts Collaboratory — Open Calls",
+      "url": "https://artscollaboratory.org/open-calls/",
+      "scope_hint": "Internasional",
+      "active": true
+    },
+    {
+      "name": "Koalisi Seni Indonesia",
+      "url": "https://koalisiseni.or.id/",
+      "scope_hint": "Nasional",
+      "active": true
+    },
+    {
+      "name": "British Library — Endangered Archives Programme",
+      "url": "https://eap.bl.uk/applying-grant",
+      "scope_hint": "Internasional",
+      "active": true
+    }
+  ],
   "kegiatan": [],
   "dukungan": []
 }

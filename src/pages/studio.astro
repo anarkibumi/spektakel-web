@@ -274,7 +274,7 @@ import '../styles/global.css';
               <span data-badge="dukungan" class="font-mono text-[11px] text-[#657790]">-</span>
             </button>
             <button data-view="watchlist" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
-              <span>Watchlist Akun IG</span>
+              <span>Sumber &amp; Watchlist</span>
               <span data-badge="watchlist" class="font-mono text-[11px] text-[#657790]">-</span>
             </button>
             <button data-view="rekam-jejak" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
@@ -3479,11 +3479,12 @@ import '../styles/global.css';
         const container = document.getElementById('studio-body');
         const wl = watchlistData;
         const s = wl.settings || {};
+        const webList = Array.isArray(wl.dukungan_web) ? wl.dukungan_web : [];
         const kList = Array.isArray(wl.kegiatan) ? wl.kegiatan : [];
         const dList = Array.isArray(wl.dukungan) ? wl.dukungan : [];
         const activeList = activeWatchlistTab === 'dukungan' ? dList : kList;
-        const totalActive = kList.filter((a) => a.active !== false).length + dList.filter((a) => a.active !== false).length;
-        const estMonthlyPosts = totalActive * (Number(s.max_posts_per_account) || 6) * 4;
+        const totalIgActive = kList.filter((a) => a.active !== false).length + dList.filter((a) => a.active !== false).length;
+        const estMonthlyPosts = totalIgActive * (Number(s.max_posts_per_account) || 6) * 4;
 
         container.innerHTML = `
           <div class="max-w-5xl space-y-6">
@@ -3491,19 +3492,19 @@ import '../styles/global.css';
             <div class="bg-white rounded-xl border border-[#E5E4E2] p-5 space-y-4">
               <div class="flex flex-wrap items-start justify-between gap-3">
                 <div>
-                  <h2 class="text-sm font-extrabold text-[#171614]">Pagar Pengaman &amp; Kontrol Kuota Apify</h2>
+                  <h2 class="text-sm font-extrabold text-[#171614]">Sistem Hibrida: Web Resmi (Gratis) + Watchlist Instagram (Apify)</h2>
                   <p class="text-xs text-[#657790] mt-0.5">
-                    Sistem hanya menarik postingan dari akun sumber di bawah ini (bukan hashtag), lalu menyimpannya sebagai <strong>Draft</strong> untuk kurasi 10 menit Anda.
+                    Situs resmi lembaga donor dipindai langsung tanpa Apify; akun Instagram komunitas ditarik lewat Apify. Seluruh hasil masuk ke <strong>Antrean Kurasi (Draft)</strong> dulu.
                   </p>
                 </div>
                 <span class="px-3 py-1 rounded-full text-xs font-mono font-semibold ${estMonthlyPosts <= 1500 ? 'bg-emerald-50 text-emerald-700' : 'bg-amber-50 text-amber-800'}">
-                  Estimasi: ~${estMonthlyPosts} post/bulan (${totalActive} akun aktif)
+                  IG Apify: ~${estMonthlyPosts} post/bln (${totalIgActive} akun IG · ${webList.filter((w) => w.active !== false).length} web)
                 </span>
               </div>
 
               <form id="wl-settings-form" class="grid grid-cols-1 sm:grid-cols-12 gap-3 pt-3 border-t border-[#E5E4E2] text-xs items-end">
                 <div class="sm:col-span-3">
-                  <label class="block font-semibold mb-1">Maks. Post / Akun</label>
+                  <label class="block font-semibold mb-1">Maks. Post IG / Akun</label>
                   <input type="number" min="1" max="15" name="max_posts_per_account" value="${esc(s.max_posts_per_account || 6)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] font-mono" />
                 </div>
                 <div class="sm:col-span-3">
@@ -3522,107 +3523,187 @@ import '../styles/global.css';
               </form>
             </div>
 
-            <!-- Tab Pilih Daftar: Kegiatan vs Dukungan -->
+            <!-- 3 Tab Sumber: Web Dukungan (Gratis), IG Kegiatan, IG Dukungan -->
             <div class="flex flex-wrap items-center gap-2">
+              <button type="button" data-wltab="dukungan_web" class="px-4 py-2 rounded-lg text-xs font-bold cursor-pointer ${
+                activeWatchlistTab === 'dukungan_web'
+                  ? 'bg-[#EB4F27] text-white'
+                  : 'bg-white border border-[#E5E4E2] text-[#171614] hover:border-[#EB4F27]'
+              }">
+                Web Sumber Dukungan · Gratis (${webList.length})
+              </button>
               <button type="button" data-wltab="kegiatan" class="px-4 py-2 rounded-lg text-xs font-bold cursor-pointer ${
                 activeWatchlistTab === 'kegiatan'
                   ? 'bg-[#EB4F27] text-white'
                   : 'bg-white border border-[#E5E4E2] text-[#171614] hover:border-[#EB4F27]'
               }">
-                Sumber Direktori Kegiatan (${kList.length})
+                IG Direktori Kegiatan (${kList.length})
               </button>
               <button type="button" data-wltab="dukungan" class="px-4 py-2 rounded-lg text-xs font-bold cursor-pointer ${
                 activeWatchlistTab === 'dukungan'
                   ? 'bg-[#EB4F27] text-white'
                   : 'bg-white border border-[#E5E4E2] text-[#171614] hover:border-[#EB4F27]'
               }">
-                Sumber Direktori Dukungan (${dList.length})
+                IG Direktori Dukungan (${dList.length})
               </button>
             </div>
 
-            <!-- Form Tambah 1 atau Banyak Akun Sekaligus -->
-            <form id="wl-add-form" class="bg-white rounded-xl border border-[#E5E4E2] p-5 space-y-3 text-xs">
-              <div class="flex items-center justify-between">
-                <h3 class="font-extrabold text-[#171614]">
-                  Tambah Akun Instagram — ${activeWatchlistTab === 'dukungan' ? 'Direktori Dukungan (target 15–25 akun)' : 'Direktori Kegiatan (target 25–40 akun)'}
-                </h3>
-              </div>
-              <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
-                <div class="sm:col-span-5">
-                  <label class="block font-semibold mb-1">Username IG atau Tempel Banyak Akun *</label>
-                  <textarea
-                    name="usernames"
-                    rows="2"
-                    required
-                    placeholder="@salihara, @cemeti.institute (bisa tempel banyak dipisah koma atau baris baru)"
-                    class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] font-mono"
-                  ></textarea>
-                </div>
-                <div class="sm:col-span-4">
-                  <label class="block font-semibold mb-1">Nama Lembaga / Catatan (opsional)</label>
-                  <input type="text" name="label" placeholder="Contoh: Komunitas Salihara" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
-                </div>
-                <div class="sm:col-span-3">
-                  <label class="block font-semibold mb-1">Kota Acuan (opsional)</label>
-                  <input type="text" name="city_hint" placeholder="Contoh: Jakarta Selatan" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
-                </div>
-              </div>
-              <div class="flex justify-end">
-                <button type="submit" class="px-4 py-2 rounded-lg bg-[#EB4F27] hover:bg-[#C84520] text-white font-bold cursor-pointer">
-                  + Tambah ke Watchlist
-                </button>
-              </div>
-            </form>
+            ${
+              activeWatchlistTab === 'dukungan_web'
+                ? `
+                  <!-- Form Tambah Website Sumber Dukungan -->
+                  <form id="wl-web-add-form" class="bg-white rounded-xl border border-[#E5E4E2] p-5 space-y-3 text-xs">
+                    <h3 class="font-extrabold text-[#171614]">Tambah Website Resmi Lembaga Donor / Open Call (Tanpa Apify)</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+                      <div class="sm:col-span-4">
+                        <label class="block font-semibold mb-1">Nama Lembaga / Halaman *</label>
+                        <input type="text" name="name" required placeholder="Contoh: Japan Foundation — Grants" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                      </div>
+                      <div class="sm:col-span-5">
+                        <label class="block font-semibold mb-1">URL Halaman Open Call (https://...) *</label>
+                        <input type="url" name="url" required placeholder="https://..." class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] font-mono" />
+                      </div>
+                      <div class="sm:col-span-3">
+                        <label class="block font-semibold mb-1">Wilayah Dominan</label>
+                        <select name="scope_hint" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9]">
+                          <option value="Nasional">Nasional (Indonesia)</option>
+                          <option value="Regional">Regional (Asia Tenggara / Pasifik)</option>
+                          <option value="Internasional" selected>Internasional (Global)</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="flex justify-end">
+                      <button type="submit" class="px-4 py-2 rounded-lg bg-[#EB4F27] hover:bg-[#C84520] text-white font-bold cursor-pointer">
+                        + Tambah Sumber Web
+                      </button>
+                    </div>
+                  </form>
 
-            <!-- Tabel Daftar Akun Watchlist -->
-            <div class="bg-white rounded-xl border border-[#E5E4E2] overflow-hidden">
-              ${
-                activeList.length === 0
-                  ? `<div class="p-10 text-center text-xs text-[#657790] space-y-1.5">
-                      <div class="text-sm font-bold text-[#171614]">Belum ada akun sumber di daftar ini</div>
-                      <p>Masukkan satu atau beberapa <code>@username</code> Instagram terpercaya di atas, lalu klik <strong>Simpan &amp; Tayangkan ↑</strong>.</p>
-                    </div>`
-                  : `<table class="w-full text-left text-xs border-collapse">
+                  <div class="bg-white rounded-xl border border-[#E5E4E2] overflow-hidden">
+                    <table class="w-full text-left text-xs border-collapse">
                       <thead class="bg-[#FAFAF9] text-[#657790] border-b border-[#E5E4E2]">
                         <tr>
-                          <th class="py-2.5 px-4 font-semibold">Akun Instagram</th>
-                          <th class="py-2.5 px-4 font-semibold">Nama / Catatan</th>
-                          <th class="py-2.5 px-4 font-semibold">Kota Acuan</th>
+                          <th class="py-2.5 px-4 font-semibold">Lembaga / Halaman</th>
+                          <th class="py-2.5 px-4 font-semibold">Wilayah</th>
                           <th class="py-2.5 px-4 font-semibold">Status</th>
                           <th class="py-2.5 px-4 font-semibold text-right">Aksi</th>
                         </tr>
                       </thead>
                       <tbody class="divide-y divide-[#E5E4E2]">
-                        ${activeList
+                        ${webList
                           .map(
-                            (acc, idx) => `
+                            (w, idx) => `
                           <tr class="hover:bg-[#FAFAF9]">
-                            <td class="py-2.5 px-4 font-mono font-bold text-[#171614]">
-                              <a href="https://instagram.com/${esc(acc.username)}" target="_blank" rel="noopener noreferrer" class="hover:text-[#EB4F27]">
-                                @${esc(acc.username)} ↗
-                              </a>
-                            </td>
-                            <td class="py-2.5 px-4 text-[#171614]">${esc(acc.label || '-')}</td>
-                            <td class="py-2.5 px-4 text-[#657790]">${esc(acc.city_hint || '-')}</td>
                             <td class="py-2.5 px-4">
-                              <button type="button" data-wl-toggle="${idx}" class="px-2.5 py-0.5 rounded font-semibold cursor-pointer ${
-                                acc.active !== false ? 'bg-emerald-50 text-emerald-700' : 'bg-stone-100 text-stone-600'
+                              <div class="font-bold text-[#171614]">${esc(w.name)}</div>
+                              <a href="${esc(w.url)}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-mono text-[#657790] hover:text-[#EB4F27] break-all">${esc(w.url)} ↗</a>
+                            </td>
+                            <td class="py-2.5 px-4">
+                              <span class="px-2 py-0.5 rounded bg-[#F2F2F1] text-[#171614] font-medium">${esc(w.scope_hint || 'Internasional')}</span>
+                            </td>
+                            <td class="py-2.5 px-4">
+                              <button type="button" data-wlweb-toggle="${idx}" class="px-2.5 py-0.5 rounded font-semibold cursor-pointer ${
+                                w.active !== false ? 'bg-emerald-50 text-emerald-700' : 'bg-stone-100 text-stone-600'
                               }">
-                                ${acc.active !== false ? 'Aktif' : 'Nonaktif'}
+                                ${w.active !== false ? 'Aktif' : 'Nonaktif'}
                               </button>
                             </td>
                             <td class="py-2.5 px-4 text-right">
-                              <button type="button" data-wl-del="${idx}" class="px-2.5 py-1 rounded border border-red-200 text-red-700 hover:bg-red-50 font-semibold cursor-pointer">
-                                Hapus
-                              </button>
+                              <button type="button" data-wlweb-del="${idx}" class="px-2.5 py-1 rounded border border-red-200 text-red-700 hover:bg-red-50 font-semibold cursor-pointer">Hapus</button>
                             </td>
                           </tr>`
                           )
                           .join('')}
                       </tbody>
-                    </table>`
-              }
-            </div>
+                    </table>
+                  </div>
+                `
+                : `
+                  <!-- Form Tambah 1 atau Banyak Akun IG Sekaligus -->
+                  <form id="wl-add-form" class="bg-white rounded-xl border border-[#E5E4E2] p-5 space-y-3 text-xs">
+                    <div class="flex items-center justify-between">
+                      <h3 class="font-extrabold text-[#171614]">
+                        Tambah Akun Instagram — ${activeWatchlistTab === 'dukungan' ? 'Direktori Dukungan (opsional, untuk akun donor yang aktif di IG)' : 'Direktori Kegiatan (target 25–40 akun ruang seni/komunitas)'}
+                      </h3>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+                      <div class="sm:col-span-5">
+                        <label class="block font-semibold mb-1">Username IG atau Tempel Banyak Akun *</label>
+                        <textarea
+                          name="usernames"
+                          rows="2"
+                          required
+                          placeholder="@salihara, @cemeti.institute (bisa tempel banyak dipisah koma atau baris baru)"
+                          class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] font-mono"
+                        ></textarea>
+                      </div>
+                      <div class="sm:col-span-4">
+                        <label class="block font-semibold mb-1">Nama Lembaga / Catatan (opsional)</label>
+                        <input type="text" name="label" placeholder="Contoh: Komunitas Salihara" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                      </div>
+                      <div class="sm:col-span-3">
+                        <label class="block font-semibold mb-1">Kota Acuan (opsional)</label>
+                        <input type="text" name="city_hint" placeholder="Contoh: Jakarta Selatan" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                      </div>
+                    </div>
+                    <div class="flex justify-end">
+                      <button type="submit" class="px-4 py-2 rounded-lg bg-[#EB4F27] hover:bg-[#C84520] text-white font-bold cursor-pointer">
+                        + Tambah ke Watchlist
+                      </button>
+                    </div>
+                  </form>
+
+                  <!-- Tabel Daftar Akun IG Watchlist -->
+                  <div class="bg-white rounded-xl border border-[#E5E4E2] overflow-hidden">
+                    ${
+                      activeList.length === 0
+                        ? `<div class="p-10 text-center text-xs text-[#657790] space-y-1.5">
+                            <div class="text-sm font-bold text-[#171614]">Belum ada akun Instagram di daftar ini</div>
+                            <p>Masukkan satu atau beberapa <code>@username</code> Instagram terpercaya di atas, lalu klik <strong>Simpan &amp; Tayangkan ↑</strong>.</p>
+                          </div>`
+                        : `<table class="w-full text-left text-xs border-collapse">
+                            <thead class="bg-[#FAFAF9] text-[#657790] border-b border-[#E5E4E2]">
+                              <tr>
+                                <th class="py-2.5 px-4 font-semibold">Akun Instagram</th>
+                                <th class="py-2.5 px-4 font-semibold">Nama / Catatan</th>
+                                <th class="py-2.5 px-4 font-semibold">Kota Acuan</th>
+                                <th class="py-2.5 px-4 font-semibold">Status</th>
+                                <th class="py-2.5 px-4 font-semibold text-right">Aksi</th>
+                              </tr>
+                            </thead>
+                            <tbody class="divide-y divide-[#E5E4E2]">
+                              ${activeList
+                                .map(
+                                  (acc, idx) => `
+                                <tr class="hover:bg-[#FAFAF9]">
+                                  <td class="py-2.5 px-4 font-mono font-bold text-[#171614]">
+                                    <a href="https://instagram.com/${esc(acc.username)}" target="_blank" rel="noopener noreferrer" class="hover:text-[#EB4F27]">
+                                      @${esc(acc.username)} ↗
+                                    </a>
+                                  </td>
+                                  <td class="py-2.5 px-4 text-[#171614]">${esc(acc.label || '-')}</td>
+                                  <td class="py-2.5 px-4 text-[#657790]">${esc(acc.city_hint || '-')}</td>
+                                  <td class="py-2.5 px-4">
+                                    <button type="button" data-wl-toggle="${idx}" class="px-2.5 py-0.5 rounded font-semibold cursor-pointer ${
+                                      acc.active !== false ? 'bg-emerald-50 text-emerald-700' : 'bg-stone-100 text-stone-600'
+                                    }">
+                                      ${acc.active !== false ? 'Aktif' : 'Nonaktif'}
+                                    </button>
+                                  </td>
+                                  <td class="py-2.5 px-4 text-right">
+                                    <button type="button" data-wl-del="${idx}" class="px-2.5 py-1 rounded border border-red-200 text-red-700 hover:bg-red-50 font-semibold cursor-pointer">
+                                      Hapus
+                                    </button>
+                                  </td>
+                                </tr>`
+                                )
+                                .join('')}
+                            </tbody>
+                          </table>`
+                    }
+                  </div>
+                `
+            }
           </div>
         `;
 
@@ -3645,6 +3726,41 @@ import '../styles/global.css';
           btn.addEventListener('click', () => {
             activeWatchlistTab = btn.getAttribute('data-wltab');
             drawWatchlistUI();
+          });
+        });
+
+        document.getElementById('wl-web-add-form')?.addEventListener('submit', async (ev) => {
+          ev.preventDefault();
+          const fd = new FormData(ev.target);
+          const name = String(fd.get('name') || '').trim();
+          const url = String(fd.get('url') || '').trim();
+          const scope_hint = String(fd.get('scope_hint') || 'Internasional').trim();
+          if (!/^https?:\/\//i.test(url)) {
+            showToast('URL harus diawali https://', 'error');
+            return;
+          }
+          const nextWeb = [...(watchlistData.dukungan_web || []), { name, url, scope_hint, active: true }];
+          await persistWl({ ...watchlistData, dukungan_web: nextWeb }, 'Sumber website Dukungan ditambahkan!');
+        });
+
+        container.querySelectorAll('[data-wlweb-toggle]').forEach((btn) => {
+          btn.addEventListener('click', async () => {
+            const idx = Number(btn.getAttribute('data-wlweb-toggle'));
+            const nextWeb = [...(watchlistData.dukungan_web || [])];
+            if (!nextWeb[idx]) return;
+            nextWeb[idx] = { ...nextWeb[idx], active: nextWeb[idx].active === false };
+            await persistWl({ ...watchlistData, dukungan_web: nextWeb }, 'Status sumber web diperbarui.');
+          });
+        });
+
+        container.querySelectorAll('[data-wlweb-del]').forEach((btn) => {
+          btn.addEventListener('click', async () => {
+            const idx = Number(btn.getAttribute('data-wlweb-del'));
+            const nextWeb = [...(watchlistData.dukungan_web || [])];
+            const target = nextWeb[idx];
+            if (!target || !confirm(`Hapus sumber "${target.name}"?`)) return;
+            nextWeb.splice(idx, 1);
+            await persistWl({ ...watchlistData, dukungan_web: nextWeb }, 'Sumber web dihapus.');
           });
         });
 

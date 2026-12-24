@@ -1,0 +1,54 @@
+name: Penarikan Mingguan Direktori (Draft ke Studio)
+
+on:
+  schedule:
+    # Setiap Senin pukul 06:00 WIB (Minggu 23:00 UTC)
+    - cron: '0 23 * * 0'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Sumber yang ditarik'
+        required: true
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - web
+          - ig
+
+permissions:
+  contents: write
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Jalankan Penarikan Hibrida (Web Dukungan + IG Apify → Draft)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: |
+          MODE="${{ github.event.inputs.mode || 'all' }}"
+          node scripts/ingest-direktori.mjs --mode="$MODE"
+
+      - name: Simpan Draft Baru ke GitHub (Masuk ke Antrean Kurasi /studio)
+        run: |
+          git config user.name "Spektakel Redaktur Bot"
+          git config user.email "kontak@spektakel.id"
+          git add src/content/kegiatan src/content/dukungan public/images/direktori
+          if git diff --cached --quiet; then
+            echo "Tidak ada draft baru minggu ini."
+          else
+            git commit -m "chore(direktori): tambah draft mingguan dari penarikan otomatis"
+            git push origin main
+          fi
