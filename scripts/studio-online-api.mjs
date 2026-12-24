@@ -1,7 +1,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
 import { normalizeKegiatanPayload } from './direktori-normalizer.mjs';
+
+const execFileAsync = promisify(execFile);
 
 let _yaml = null;
 async function getYaml() {
@@ -817,6 +821,75 @@ export async function handleOnlineStudioApi(req, res, { root, distDir }) {
         stageTextChange(root, relPath, JSON.stringify(cleaned, null, 2) + '\n');
         return sendJson(res, 200, { ok: true, data: cleaned, pendingCount: pendingChanges.size });
       }
+    }
+
+    // 1g. Trigger Hybrid Directory Ingestion (Web Dukungan + IG Apify -> Drafts staged for GitHub)
+    if (req.method === 'POST' && pathname === '/ingest') {
+      if (!(process.env.GEMINI_API_KEY || '').trim()) {
+        return sendJson(res, 400, {
+          error: 'GEMINI_API_KEY belum dipasang di Railway Variables. Tambahkan GEMINI_API_KEY di Railway terlebih dahulu.',
+        });
+      }
+      const payload = await readJsonBody(req);
+      const mode = ['all', 'web', 'ig'].includes(payload?.mode) ? payload.mode : 'all';
+
+      const snapDir = (dir) =>
+        fs.existsSync(dir) ? new Set(fs.readdirSync(dir)) : new Set();
+
+      const kegDir = path.join(root, 'src', 'content', 'kegiatan');
+      const dukDir = path.join(root, 'src', 'content', 'dukungan');
+      const imgDir = path.join(root, 'public', 'images', 'direktori');
+
+      const beforeKeg = snapDir(kegDir);
+      const beforeDuk = snapDir(dukDir);
+      const beforeImg = snapDir(imgDir);
+
+      const { stdout, stderr } = await execFileAsync(
+        process.execPath,
+        [path.join(root, 'scripts', 'ingest-direktori.mjs'), `--mode=${mode}`],
+        { cwd: root, env: process.env, timeout: 240000, maxBuffer: 4 * 1024 * 1024 }
+      );
+
+      let newFilesCount = 0;
+      for (const f of snapDir(kegDir)) {
+        if (!beforeKeg.has(f) && f.endsWith('.json')) {
+          const txt = fs.readFileSync(path.join(kegDir, f), 'utf-8');
+          pendingChanges.set(`src/content/kegiatan/${f}`, { action: 'upsert', encoding: 'utf-8', content: txt });
+          newFilesCount++;
+        }
+      }
+      for (const f of snapDir(dukDir)) {
+        if (!beforeDuk.has(f) && f.endsWith('.json')) {
+          const txt = fs.readFileSync(path.join(dukDir, f), 'utf-8');
+          pendingChanges.set(`src/content/dukungan/${f}`, { action: 'upsert', encoding: 'utf-8', content: txt });
+          newFilesCount++;
+        }
+      }
+      for (const f of snapDir(imgDir)) {
+        if (!beforeImg.has(f)) {
+          const buf = fs.readFileSync(path.join(imgDir, f));
+          const distImg = path.join(distDir, 'images', 'direktori', f);
+          try {
+            fs.mkdirSync(path.dirname(distImg), { recursive: true });
+            fs.writeFileSync(distImg, buf);
+          } catch {
+            // non-fatal
+          }
+          pendingChanges.set(`public/images/direktori/${f}`, {
+            action: 'upsert',
+            encoding: 'base64',
+            content: buf.toString('base64'),
+          });
+        }
+      }
+
+      return sendJson(res, 200, {
+        ok: true,
+        mode,
+        newFilesCount,
+        pendingCount: pendingChanges.size,
+        output: (stdout + (stderr ? '\n' + stderr : '')).trim(),
+      });
     }
 
     // 2. List Collection Items

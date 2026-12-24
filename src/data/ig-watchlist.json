@@ -13,44 +13,38 @@
       "active": true
     },
     {
-      "name": "On the Move — Cultural Mobility Calls",
-      "url": "https://on-the-move.org/news-and-opportunities",
-      "scope_hint": "Internasional",
-      "active": true
-    },
-    {
-      "name": "Prince Claus Fund — Open Calls",
-      "url": "https://princeclausfund.org/open-calls",
-      "scope_hint": "Internasional",
-      "active": true
-    },
-    {
-      "name": "Dana Indonesiana — Kementerian Kebudayaan",
-      "url": "https://danaindonesiana.kemenbud.go.id/",
-      "scope_hint": "Nasional",
-      "active": true
-    },
-    {
-      "name": "The Japan Foundation Jakarta",
-      "url": "https://jpf.or.id/id/kegiatan/",
-      "scope_hint": "Regional",
-      "active": true
-    },
-    {
-      "name": "Goethe-Institut Indonesien — Budaya",
-      "url": "https://www.goethe.de/ins/id/id/kul.html",
-      "scope_hint": "Internasional",
-      "active": true
-    },
-    {
       "name": "British Council Indonesia — Arts",
       "url": "https://www.britishcouncil.id/en/programmes/arts",
       "scope_hint": "Internasional",
       "active": true
     },
     {
-      "name": "Arts Collaboratory — Open Calls",
-      "url": "https://artscollaboratory.org/open-calls/",
+      "name": "Prince Claus Fund — Calls",
+      "url": "https://princeclausfund.nl/",
+      "scope_hint": "Internasional",
+      "active": true
+    },
+    {
+      "name": "On the Move — Cultural Mobility Calls",
+      "url": "https://on-the-move.org/",
+      "scope_hint": "Internasional",
+      "active": true
+    },
+    {
+      "name": "TransArtists — Artist-in-Residence Calls",
+      "url": "https://www.transartists.org/en/calls",
+      "scope_hint": "Internasional",
+      "active": true
+    },
+    {
+      "name": "The Japan Foundation Jakarta",
+      "url": "https://ja.jpf.go.jp/id/",
+      "scope_hint": "Regional",
+      "active": true
+    },
+    {
+      "name": "British Library — Endangered Archives Programme",
+      "url": "https://eap.bl.uk/grants",
       "scope_hint": "Internasional",
       "active": true
     },
@@ -61,9 +55,9 @@
       "active": true
     },
     {
-      "name": "British Library — Endangered Archives Programme",
-      "url": "https://eap.bl.uk/applying-grant",
-      "scope_hint": "Internasional",
+      "name": "Dana Indonesiana — Kementerian Kebudayaan",
+      "url": "https://danaindonesiana.kemenbud.go.id/",
+      "scope_hint": "Nasional",
       "active": true
     }
   ],

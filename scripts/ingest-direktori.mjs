@@ -42,9 +42,10 @@ const GEMINI_API_KEY = (process.env.GEMINI_API_KEY || '').trim();
 const APIFY_TOKEN = (process.env.APIFY_TOKEN || '').trim();
 const PREFERRED_MODELS = [
   process.env.GEMINI_MODEL,
-  'gemini-3.8-flash',
+  'gemini-3.5-flash-lite',
+  'gemini-flash-lite-latest',
+  'gemini-3.5-flash',
   'gemini-3.6-flash',
-  'gemini-2.5-flash',
 ].filter(Boolean);
 
 function slugify(text) {
@@ -158,39 +159,47 @@ async function callGeminiJson(promptText, inlineImages = []) {
   let lastErr = null;
 
   for (const model of candidates) {
-    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
-    const res = await fetchWithTimeout(
-      endpoint,
-      {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          contents: [{ role: 'user', parts }],
-          generationConfig: {
-            temperature: 0.1,
-            responseMimeType: 'application/json',
-          },
-        }),
-      },
-      45000
-    );
+    try {
+      const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
+      const res = await fetchWithTimeout(
+        endpoint,
+        {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            contents: [{ role: 'user', parts }],
+            generationConfig: {
+              temperature: 0.1,
+              responseMimeType: 'application/json',
+            },
+          }),
+        },
+        30000
+      );
 
-    if (res.status === 404) {
-      lastErr = new Error(`Model ${model} tidak tersedia (404).`);
-      continue;
+      if (res.status === 404) {
+        lastErr = new Error(`Model ${model} tidak tersedia (404).`);
+        continue;
+      }
+
+      const json = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        lastErr = new Error(`Gemini API (${model}) HTTP ${res.status}: ${json?.error?.message || 'Unknown error'}`);
+        if (res.status === 429 || res.status >= 500) continue;
+        throw lastErr;
+      }
+
+      activeGeminiModel = model;
+      const rawText = json?.candidates?.[0]?.content?.parts?.map((p) => p.text || '').join('') || '';
+      const cleaned = rawText.replace(/^```json\s*/i, '').replace(/```\s*$/, '').trim();
+      return JSON.parse(cleaned);
+    } catch (err) {
+      lastErr = err;
+      if (err?.name === 'AbortError' || /timeout|fetch failed|503|429/i.test(String(err?.message || ''))) {
+        continue;
+      }
+      throw err;
     }
-
-    const json = await res.json().catch(() => ({}));
-    if (!res.ok) {
-      lastErr = new Error(`Gemini API (${model}) HTTP ${res.status}: ${json?.error?.message || 'Unknown error'}`);
-      if (res.status === 429 || res.status >= 500) continue;
-      throw lastErr;
-    }
-
-    activeGeminiModel = model;
-    const rawText = json?.candidates?.[0]?.content?.parts?.map((p) => p.text || '').join('') || '';
-    const cleaned = rawText.replace(/^```json\s*/i, '').replace(/```\s*$/, '').trim();
-    return JSON.parse(cleaned);
   }
 
   throw lastErr || new Error('Gagal memanggil Gemini API.');
@@ -282,7 +291,7 @@ Sumber situs: ${src.name} (${src.url}), perkiraan wilayah: ${src.scope_hint || '
 
 TUGAS:
 Ekstrak HANYA peluang nyata (hibah, pendanaan, residensi, kompetisi, lokakarya, atau beasiswa seni/budaya/arsip/riset) yang:
-1. Relevan bagi pelaku/komunitas/peneliti seni budaya Indonesia.
+1. Terbuka untuk pelaku/komunitas/peneliti seni budaya dari Indonesia (Global, Asia, Asia Tenggara, atau khusus Indonesia). TOLAK peluang yang secara tegas dibatasi hanya untuk warga/domisili wilayah lain di luar Indonesia (misalnya "for artists in the Baltics", "EU citizens only", "UK/US residents only", "Africa only").
 2. Masih BUKA (deadline >= ${TODAY}) atau terbuka sepanjang tahun (is_rolling: true).
 3. BUKAN berita umum, BUKAN pengumuman pemenang, BUKAN laporan acara yang sudah lewat.
 

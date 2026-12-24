@@ -491,6 +491,23 @@ export default function spektakelStudioPlugin() {
             }
           }
 
+          // 1g. Trigger Hybrid Directory Ingestion (Web Dukungan + IG Apify -> Drafts)
+          if (req.method === 'POST' && pathname === '/ingest') {
+            const payload = await readJsonBody(req);
+            const mode = ['all', 'web', 'ig'].includes(payload?.mode) ? payload.mode : 'all';
+            const envArgs = fs.existsSync(path.join(root, '.env')) ? ['--env-file=.env'] : [];
+            const { stdout, stderr } = await execFileAsync(
+              process.execPath,
+              [...envArgs, path.join(root, 'scripts', 'ingest-direktori.mjs'), `--mode=${mode}`],
+              { cwd: root, env: envWithNode, timeout: 240000, maxBuffer: 4 * 1024 * 1024 }
+            );
+            return sendJson(res, 200, {
+              ok: true,
+              mode,
+              output: (stdout + (stderr ? '\n' + stderr : '')).trim(),
+            });
+          }
+
           // 2. List Collection Items
           const listMatch = pathname.match(/^\/items\/([a-z-]+)$/);
           if (req.method === 'GET' && listMatch) {
