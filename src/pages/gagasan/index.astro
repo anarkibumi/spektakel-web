@@ -52,6 +52,10 @@ const otherEssays = gagasanAll.slice(1);
         ))}
       </div>
 
+      <div id="gagasan-list-top" class="flex items-center justify-between text-xs text-ink-muted mb-5">
+        <span id="gagasan-count-info">Menampilkan esai...</span>
+      </div>
+
       <!-- Featured Reading Card -->
       {leadEssay && (
         <article
@@ -118,37 +122,66 @@ const otherEssays = gagasanAll.slice(1);
           </article>
         ))}
       </div>
+      <div id="gagasan-pagination" class="mt-12 pt-8 border-t border-border-subtle"></div>
     </div>
   </section>
 
   <script>
-    const tagBtns = document.querySelectorAll('.gagasan-tag-btn');
-    const items = document.querySelectorAll('.gagasan-item');
+    import { renderPagination, getInitialPageFromUrl, resetPageParamInUrl } from '../../utils/pagination';
 
-    function applyTagFilter(chosen: string) {
+    const tagBtns = document.querySelectorAll('.gagasan-tag-btn');
+    const items = Array.from(document.querySelectorAll('.gagasan-item')) as HTMLElement[];
+    const countInfo = document.getElementById('gagasan-count-info');
+    const paginationEl = document.getElementById('gagasan-pagination');
+    const listTop = document.getElementById('gagasan-list-top');
+
+    let activeTag = new URLSearchParams(window.location.search).get('tag') || 'semua';
+    let currentPage = getInitialPageFromUrl();
+
+    function applyTagFilter(chosen: string, resetPage = false) {
+      activeTag = chosen;
+      if (resetPage) {
+        currentPage = 1;
+        resetPageParamInUrl();
+      }
       tagBtns.forEach((b) => {
-        const isAct = b.getAttribute('data-gagasan-tag') === chosen;
+        const isAct = b.getAttribute('data-gagasan-tag') === activeTag;
         b.className = isAct
           ? 'gagasan-tag-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-brand-primary text-white cursor-pointer'
           : 'gagasan-tag-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-surface-muted border border-border-subtle text-ink-primary hover:border-brand-primary cursor-pointer';
       });
 
+      const matched: HTMLElement[] = [];
       items.forEach((el) => {
         const tags = (el.getAttribute('data-tags') || '').split('|');
-        el.classList.toggle('hidden', chosen !== 'semua' && !tags.includes(chosen));
+        const ok = activeTag === 'semua' || tags.includes(activeTag);
+        if (ok) matched.push(el);
+        else el.classList.add('hidden');
+      });
+
+      currentPage = renderPagination({
+        container: paginationEl,
+        infoEl: countInfo,
+        items: matched,
+        perPage: 10,
+        currentPage,
+        lang: 'id',
+        itemLabel: 'esai',
+        scrollTarget: listTop,
+        onPageChange: (p) => {
+          currentPage = p;
+          applyTagFilter(activeTag, false);
+        },
       });
     }
 
     tagBtns.forEach((btn) => {
       btn.addEventListener('click', () => {
         const chosen = btn.getAttribute('data-gagasan-tag') || 'semua';
-        applyTagFilter(chosen);
+        applyTagFilter(chosen, true);
       });
     });
 
-    const initialTag = new URLSearchParams(window.location.search).get('tag');
-    if (initialTag) {
-      applyTagFilter(initialTag);
-    }
+    applyTagFilter(activeTag, false);
   </script>
 </BaseLayout>

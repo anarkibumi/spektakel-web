@@ -93,6 +93,10 @@ const normalized = contributors.map((c) => {
         />
       </div>
 
+      <div id="contrib-list-top" class="flex items-center justify-between text-xs text-ink-muted mb-5">
+        <span id="contrib-count-info">Menampilkan kontributor...</span>
+      </div>
+
       <!-- Grid Kontributor -->
       <div id="contrib-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
         {normalized.map((c) => (
@@ -184,6 +188,8 @@ const normalized = contributors.map((c) => {
         ))}
       </div>
 
+      <div id="contrib-pagination" class="mt-10 pt-6 border-t border-border-subtle"></div>
+
       <!-- Ajakan Berbagi Tulisan & Informasi Kegiatan (Adaptasi dewasa dari halaman Kontributor lama) -->
       <div class="mt-14 rounded-xl border border-border-subtle bg-bg-subtle p-7 md:p-9">
         <p class="text-xs font-semibold uppercase tracking-wider text-brand-primary mb-2">
@@ -207,19 +213,61 @@ const normalized = contributors.map((c) => {
   </section>
 
   <script>
+    import { renderPagination, getInitialPageFromUrl, resetPageParamInUrl } from '../../utils/pagination';
+
     const buttons = document.querySelectorAll('.role-btn');
     const searchInput = document.getElementById('contrib-search') as HTMLInputElement | null;
-    const cards = document.querySelectorAll('.contrib-card');
-    let activeRole = 'semua';
+    const cards = Array.from(document.querySelectorAll('.contrib-card')) as HTMLElement[];
+    const countInfo = document.getElementById('contrib-count-info');
+    const paginationEl = document.getElementById('contrib-pagination');
+    const listTop = document.getElementById('contrib-list-top');
 
-    function applyFilter() {
+    const PER_PAGE = 16;
+    let activeRole = 'semua';
+    let currentPage = getInitialPageFromUrl();
+
+    // If arriving via /kontributor#slug, jump directly to the page containing that contributor!
+    const hashSlug = decodeURIComponent(window.location.hash.replace(/^#/, ''));
+    if (hashSlug) {
+      const idx = cards.findIndex((c) => c.id === hashSlug);
+      if (idx >= 0) {
+        currentPage = Math.floor(idx / PER_PAGE) + 1;
+      }
+    }
+
+    function applyFilter(resetPage = false) {
+      if (resetPage) {
+        currentPage = 1;
+        resetPageParamInUrl();
+      }
       const q = (searchInput?.value || '').trim().toLowerCase();
+      const matched: HTMLElement[] = [];
+
       cards.forEach((card) => {
         const roles = (card.getAttribute('data-roles') || '').split(',');
         const hay = card.getAttribute('data-search') || '';
         const roleOk = activeRole === 'semua' || roles.includes(activeRole);
         const searchOk = !q || hay.includes(q);
-        (card as HTMLElement).style.display = roleOk && searchOk ? '' : 'none';
+        if (roleOk && searchOk) {
+          matched.push(card);
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      currentPage = renderPagination({
+        container: paginationEl,
+        infoEl: countInfo,
+        items: matched,
+        perPage: PER_PAGE,
+        currentPage,
+        lang: 'id',
+        itemLabel: 'kontributor',
+        scrollTarget: listTop,
+        onPageChange: (p) => {
+          currentPage = p;
+          applyFilter(false);
+        },
       });
     }
 
@@ -232,10 +280,16 @@ const normalized = contributors.map((c) => {
             ? 'role-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-brand-primary text-white cursor-pointer'
             : 'role-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-surface-muted border border-border-subtle text-ink-primary hover:border-brand-primary cursor-pointer';
         });
-        applyFilter();
+        applyFilter(true);
       });
     });
 
-    searchInput?.addEventListener('input', applyFilter);
+    searchInput?.addEventListener('input', () => applyFilter(true));
+    applyFilter(false);
+
+    if (hashSlug) {
+      const target = document.getElementById(hashSlug);
+      if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'center' }), 80);
+    }
   </script>
 </BaseLayout>

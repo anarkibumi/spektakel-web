@@ -76,11 +76,8 @@ const categories = Array.from(new Set(arsipAll.map((d) => d.data.category))).sor
         </div>
       </div>
 
-      <div class="flex items-center justify-between text-xs text-ink-muted mb-5">
+      <div id="arsip-list-top" class="flex items-center justify-between text-xs text-ink-muted mb-5">
         <span id="arsip-count-info">Menampilkan dokumen arsip...</span>
-        <button id="arsip-show-all" type="button" class="hidden text-brand-primary font-semibold hover:underline cursor-pointer">
-          Tampilkan Semua Baris
-        </button>
       </div>
 
       <!-- Tabel Format Warta (Desain 2025) -->
@@ -142,15 +139,7 @@ const categories = Array.from(new Set(arsipAll.map((d) => d.data.category))).sor
         </table>
       </div>
 
-      <div id="arsip-pagination" class="mt-6 flex items-center justify-center gap-3">
-        <button
-          id="arsip-load-more"
-          type="button"
-          class="px-5 py-2.5 rounded-md border border-border-subtle bg-white hover:border-brand-primary text-xs font-semibold text-ink-primary transition cursor-pointer"
-        >
-          Muat 30 Dokumen Berikutnya
-        </button>
-      </div>
+      <div id="arsip-pagination" class="mt-8 pt-6 border-t border-border-subtle"></div>
 
       <p id="arsip-empty" class="hidden py-10 text-center text-sm text-ink-muted">
         Tidak ada dokumen arsip yang cocok dengan kata kunci atau filter tersebut.
@@ -159,6 +148,8 @@ const categories = Array.from(new Set(arsipAll.map((d) => d.data.category))).sor
   </section>
 
   <script>
+    import { renderPagination, getInitialPageFromUrl, resetPageParamInUrl } from '../../utils/pagination';
+
     const searchInput = document.getElementById('arsip-search') as HTMLInputElement | null;
     const catSelect = document.getElementById('arsip-category') as HTMLSelectElement | null;
     const regSelect = document.getElementById('arsip-region') as HTMLSelectElement | null;
@@ -166,14 +157,18 @@ const categories = Array.from(new Set(arsipAll.map((d) => d.data.category))).sor
     const rows = Array.from(document.querySelectorAll('.arsip-row')) as HTMLElement[];
     const emptyMsg = document.getElementById('arsip-empty');
     const countInfo = document.getElementById('arsip-count-info');
-    const loadMoreBtn = document.getElementById('arsip-load-more');
-    const showAllBtn = document.getElementById('arsip-show-all');
+    const paginationEl = document.getElementById('arsip-pagination');
+    const listTop = document.getElementById('arsip-list-top');
 
-    let pageLimit = 30;
+    let currentPage = getInitialPageFromUrl();
     const initialQ = new URLSearchParams(window.location.search).get('q');
     if (initialQ && searchInput) searchInput.value = initialQ;
 
-    function filterArsip() {
+    function filterArsip(resetPage = false) {
+      if (resetPage) {
+        currentPage = 1;
+        resetPageParamInUrl();
+      }
       const q = (searchInput?.value || '').trim().toLowerCase();
       const cat = catSelect?.value || 'semua';
       const reg = regSelect?.value || 'semua';
@@ -194,38 +189,30 @@ const categories = Array.from(new Set(arsipAll.map((d) => d.data.category))).sor
         else row.classList.add('hidden');
       });
 
-      const showLimit = q ? matched.length : pageLimit;
-      matched.forEach((row, idx) => {
-        row.classList.toggle('hidden', idx >= showLimit);
+      currentPage = renderPagination({
+        container: paginationEl,
+        infoEl: countInfo,
+        items: matched,
+        perPage: 20,
+        currentPage,
+        lang: 'id',
+        itemLabel: 'dokumen arsip',
+        scrollTarget: listTop,
+        onPageChange: (p) => {
+          currentPage = p;
+          filterArsip(false);
+        },
       });
 
-      const shown = Math.min(matched.length, showLimit);
-      if (countInfo) {
-        countInfo.textContent = `Menampilkan ${shown} dari ${matched.length} dokumen arsip`;
-      }
       emptyMsg?.classList.toggle('hidden', matched.length > 0);
-      const hasMore = shown < matched.length;
-      loadMoreBtn?.classList.toggle('hidden', !hasMore);
-      showAllBtn?.classList.toggle('hidden', !hasMore);
     }
-
-    loadMoreBtn?.addEventListener('click', () => {
-      pageLimit += 30;
-      filterArsip();
-    });
-
-    showAllBtn?.addEventListener('click', () => {
-      pageLimit = rows.length;
-      filterArsip();
-    });
 
     [searchInput, catSelect, regSelect, langSelect].forEach((el) => {
       el?.addEventListener(el === searchInput ? 'input' : 'change', () => {
-        pageLimit = 30;
-        filterArsip();
+        filterArsip(true);
       });
     });
 
-    filterArsip();
+    filterArsip(false);
   </script>
 </BaseLayout>

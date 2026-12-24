@@ -93,6 +93,10 @@ const months = [
         </div>
       </div>
 
+      <div id="kegiatan-list-top" class="flex items-center justify-between text-xs text-ink-muted mb-5">
+        <span id="kegiatan-count-info">Menampilkan kegiatan...</span>
+      </div>
+
       <!-- Grid Kartu Kegiatan 3 Kolom -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
         {events.map((ev) => (
@@ -151,23 +155,36 @@ const months = [
       <p id="kegiatan-empty" class="hidden py-12 text-center text-sm text-ink-muted">
         Tidak ada kegiatan budaya yang cocok dengan kombinasi filter tersebut.
       </p>
+
+      <div id="kegiatan-pagination" class="mt-12 pt-8 border-t border-border-subtle"></div>
     </div>
   </section>
 
   <script>
+    import { renderPagination, getInitialPageFromUrl, resetPageParamInUrl } from '../../utils/pagination';
+
     const fy = document.getElementById('filter-year') as HTMLSelectElement | null;
     const fm = document.getElementById('filter-month') as HTMLSelectElement | null;
     const fc = document.getElementById('filter-category') as HTMLSelectElement | null;
     const fl = document.getElementById('filter-location') as HTMLSelectElement | null;
-    const cards = document.querySelectorAll('.kegiatan-card');
+    const cards = Array.from(document.querySelectorAll('.kegiatan-card')) as HTMLElement[];
     const empty = document.getElementById('kegiatan-empty');
+    const countInfo = document.getElementById('kegiatan-count-info');
+    const paginationEl = document.getElementById('kegiatan-pagination');
+    const listTop = document.getElementById('kegiatan-list-top');
 
-    function applyFilters() {
+    let currentPage = getInitialPageFromUrl();
+
+    function applyFilters(resetPage = false) {
+      if (resetPage) {
+        currentPage = 1;
+        resetPageParamInUrl();
+      }
       const y = fy?.value || 'semua';
       const m = fm?.value || 'semua';
       const c = fc?.value || 'semua';
       const l = fl?.value || 'semua';
-      let vis = 0;
+      const matched: HTMLElement[] = [];
 
       cards.forEach((card) => {
         const ok =
@@ -175,12 +192,28 @@ const months = [
           (m === 'semua' || card.getAttribute('data-month') === m) &&
           (c === 'semua' || card.getAttribute('data-category') === c) &&
           (l === 'semua' || card.getAttribute('data-province') === l);
-        card.classList.toggle('hidden', !ok);
-        if (ok) vis += 1;
+        if (ok) matched.push(card);
+        else card.classList.add('hidden');
       });
-      empty?.classList.toggle('hidden', vis > 0);
+
+      currentPage = renderPagination({
+        container: paginationEl,
+        infoEl: countInfo,
+        items: matched,
+        perPage: 12,
+        currentPage,
+        lang: 'id',
+        itemLabel: 'kegiatan',
+        scrollTarget: listTop,
+        onPageChange: (p) => {
+          currentPage = p;
+          applyFilters(false);
+        },
+      });
+      empty?.classList.toggle('hidden', matched.length > 0);
     }
 
-    [fy, fm, fc, fl].forEach((el) => el?.addEventListener('change', applyFilters));
+    [fy, fm, fc, fl].forEach((el) => el?.addEventListener('change', () => applyFilters(true)));
+    applyFilters(false);
   </script>
 </BaseLayout>

@@ -73,6 +73,10 @@ const allTags = Array.from(new Set(allJurnal.flatMap((a) => a.data.tags))).sort(
         </div>
       </div>
 
+      <div class="flex items-center justify-between text-xs text-ink-muted mb-5">
+        <span id="jurnal-count-info">Menampilkan artikel...</span>
+      </div>
+
       <!-- Grid Artikel 3 Kolom -->
       <div id="jurnal-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
         {allJurnal.map((art) => (
@@ -125,27 +129,39 @@ const allTags = Array.from(new Set(allJurnal.flatMap((a) => a.data.tags))).sort(
       <p id="jurnal-empty" class="hidden py-12 text-center text-sm text-ink-muted">
         Belum ada artikel yang cocok dengan filter rubrik dan topik tersebut.
       </p>
+
+      <div id="jurnal-pagination" class="mt-12 pt-8 border-t border-border-subtle"></div>
     </div>
   </section>
 
   <script>
+    import { renderPagination, getInitialPageFromUrl, resetPageParamInUrl } from '../../utils/pagination';
+
     const tabs = document.querySelectorAll('.rubrik-tab');
     const tagSelect = document.getElementById('jurnal-tag-filter') as HTMLSelectElement | null;
-    const cards = document.querySelectorAll('.jurnal-card');
+    const cards = Array.from(document.querySelectorAll('.jurnal-card')) as HTMLElement[];
     const descEl = document.getElementById('rubrik-description');
     const emptyEl = document.getElementById('jurnal-empty');
+    const countInfo = document.getElementById('jurnal-count-info');
+    const paginationEl = document.getElementById('jurnal-pagination');
+    const gridEl = document.getElementById('jurnal-grid');
 
     const urlParams = new URLSearchParams(window.location.search);
     let activeRubrik = urlParams.get('rubrik') || 'semua';
+    let currentPage = getInitialPageFromUrl();
     const initialTag = urlParams.get('tag');
     if (initialTag && tagSelect) {
       const hasOpt = Array.from(tagSelect.options).some((o) => o.value === initialTag);
       if (hasOpt) tagSelect.value = initialTag;
     }
 
-    function applyFilter() {
+    function applyFilter(resetPage = false) {
+      if (resetPage) {
+        currentPage = 1;
+        resetPageParamInUrl();
+      }
       const activeTag = tagSelect?.value || 'semua';
-      let visibleCount = 0;
+      const matched: HTMLElement[] = [];
 
       cards.forEach((card) => {
         const cardRubrik = card.getAttribute('data-rubrik') || '';
@@ -154,14 +170,28 @@ const allTags = Array.from(new Set(allJurnal.flatMap((a) => a.data.tags))).sort(
         const matchTag = activeTag === 'semua' || cardTags.includes(activeTag);
 
         if (matchRubrik && matchTag) {
-          card.classList.remove('hidden');
-          visibleCount += 1;
+          matched.push(card);
         } else {
           card.classList.add('hidden');
         }
       });
 
-      emptyEl?.classList.toggle('hidden', visibleCount > 0);
+      currentPage = renderPagination({
+        container: paginationEl,
+        infoEl: countInfo,
+        items: matched,
+        perPage: 12,
+        currentPage,
+        lang: 'id',
+        itemLabel: 'artikel',
+        scrollTarget: gridEl,
+        onPageChange: (p) => {
+          currentPage = p;
+          applyFilter(false);
+        },
+      });
+
+      emptyEl?.classList.toggle('hidden', matched.length > 0);
 
       tabs.forEach((tab) => {
         const key = tab.getAttribute('data-rubrik-tab');
@@ -180,11 +210,11 @@ const allTags = Array.from(new Set(allJurnal.flatMap((a) => a.data.tags))).sort(
     tabs.forEach((tab) => {
       tab.addEventListener('click', () => {
         activeRubrik = tab.getAttribute('data-rubrik-tab') || 'semua';
-        applyFilter();
+        applyFilter(true);
       });
     });
 
-    tagSelect?.addEventListener('change', applyFilter);
-    applyFilter();
+    tagSelect?.addEventListener('change', () => applyFilter(true));
+    applyFilter(false);
   </script>
 </BaseLayout>
