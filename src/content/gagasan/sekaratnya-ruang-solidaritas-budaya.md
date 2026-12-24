@@ -11,7 +11,10 @@ tags:
 reading_time: 7
 featured: true
 cover_image: /images/uploads/ilustrasi-artikel-sekaratnya-ruang-solidaritas-kita-2190.jpeg
+cover_caption: ''
+cover_credit: ''
 lead: Kesenian tak pernah lahir di ruang hampa. Ia adalah rahim tempat keluh-kesah, kemarahan, dan tawa masyarakat. Bagi masyarakat Nusantara, teater tradisi bukan sekadar tontonan pengisi waktu luang, melainkan sebuah institusi sosial. Sebagaimana Arja bagi masyarakat Bali atau Ketoprak bagi masyarakat Jawa, Lenong bagi masyarakat Betawi adalah sebuah ruang temu. Di masa jayanya, panggung Lenong adalah arena solidaritas, tempat berkumpulnya warga untuk menertawakan kehidupan, sekaligus merawat kewarasan kolektif di tengah himpitan struktural.
+related_slugs: []
 ---
 
 Nmun, seiring berjalannya waktu, panggung-panggung komunal ini tergusur, baik oleh aspal peradaban kota maupun algoritma digital. Esai ini coba menelusuri bagaimana hilangnya ruang-ruang fisik teater tradisi tidak hanya menandai matinya sebuah genre seni, tetapi juga mengindikasikan krisis yang lebih besar: matinya ruang solidaritas kultural di perkotaan dan lahirnya ilusi diskursus di era digital.
@@ -21,6 +24,13 @@ Nmun, seiring berjalannya waktu, panggung-panggung komunal ini tergusur, baik ol
 Di era 90-an, televisi Indonesia menyaksikan sebuah transisi kultural yang krusial. Kesenian panggung yang mulai kehilangan tanah lapangnya mencoba bertahan hidup dengan bermigrasi ke dalam layar kaca. Munculnya serial Si Doel Anak Sekolahan dan Pepesan Kosong bukan sekadar tonggak sejarah sinetron Indonesia, melainkan perwujudan modern dan mungkin benteng pertahanan terakhir dari tradisi Lenong.
 
 Pada Si Doel Anak Sekolahan, kita melihat modernisasi esensi Lenong. Kehadiran tokoh seperti Mandra dan almarhum Benyamin S. (sebagai Babe Sabeni) adalah jembatan yang menghubungkan penonton modern dengan panggung rakyat. Gaya bicara mereka yang ceplas-ceplos, penggunaan diksi khas Betawi yang kaya warna, hingga dinamika "adu mulut" antara mertua dan menantu, adalah elemen klasik yang dipertahankan. Lebih dari sekadar komedi, Si Doel setia pada ruh Lenong yang sering mengangkat narasi "rakyat jelata versus ketidakadilan". Serial ini secara brilian memotret perjuangan, keterasingan, dan kegagapan masyarakat Betawi asli di tengah himpitan roda modernisasi Jakarta yang berputar terlalu cepat.
+
+<figure>
+  <img src="/images/uploads/foto-adegan-pepesan-kosong-6147.jpeg" alt="Di era 90-an, televisi menjadi benteng terakhir bagi Lenong. Dalam serial Pepesan Kosong, studio televisi disulap menjadi ruang kritis untuk menyentil birokrasi, korupsi, dan kesenjangan kelas lewat humor satir, seperti yang terekam dalam perdebatan di kantor formal ini. Ini adalah representasi bagaimana Lenong panggung memindahkan arena kritik sosialnya ke layar kaca, menjadi penyambung lidah rakyat di tengah himpitan modernisasi." />
+  <figcaption>Di era 90-an, televisi menjadi benteng terakhir bagi Lenong. Dalam serial Pepesan Kosong, studio televisi disulap menjadi ruang kritis untuk menyentil birokrasi, korupsi, dan kesenjangan kelas lewat humor satir, seperti yang terekam dalam perdebatan di kantor formal ini. Ini adalah representasi bagaimana Lenong panggung memindahkan arena kritik sosialnya ke layar kaca, menjadi penyambung lidah rakyat di tengah himpitan modernisasi. · Foto: (Foto: Arsip MNCTV)</figcaption>
+</figure>
+
+
 
 Di sisi lain, jika Si Doel adalah drama realis dengan bumbu Lenong, maka Pepesan Kosong adalah panggung Lenong yang secara harfiah dipindahkan ke studio televisi. Evolusi bentuk ini mempertahankan format sketsa pendek dengan improvisasi yang sangat kental, mewarisi struktur Lenong Denes maupun Lenong Preman. Penggunaan latar belakang bergaya teater panggung, dipadukan dengan kehadiran ikon seperti H. Bolot (dengan ketulian situasionalnya) dan H. Malih, merupakan representasi sempurna dari komedi slapstick verbal Lenong.
 
