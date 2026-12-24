@@ -10,6 +10,7 @@ const projects = (await getCollection('rekam-jejak', ({ data }) => data.status =
   title="Rekam Jejak — Spektakel"
   description="Daftar proyek riset, arsitektur program, dan pendampingan tata kelola yang dikerjakan Spektakel sejak 2017."
   currentPath="/rekam-jejak"
+  image={projects[0]?.data.cover_image}
 >
   <section class="border-b border-border-subtle bg-bg-subtle">
     <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-14">

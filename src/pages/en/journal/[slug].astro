@@ -72,6 +72,9 @@ const canonicalUrl = `https://www.spektakel.id/en/journal/${entry.id}`;
   description={entry.data.lead}
   currentPath={`/en/journal/${entry.id}`}
   lang="en"
+  image={entry.data.cover_image}
+  imageAlt={entry.data.cover_caption || entry.data.title}
+  ogType="article"
 >
   <article class="bg-bg-page">
     <div class="max-w-[900px] mx-auto px-5 md:px-10 py-10 md:py-14">

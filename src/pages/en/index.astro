@@ -45,7 +45,12 @@ const arsipList = arsipAll
   .slice(0, 5);
 ---
 
-<BaseLayout currentPath="/en" lang="en">
+<BaseLayout
+  currentPath="/en"
+  lang="en"
+  image={siteCopy.hero.image}
+  imageAlt={siteCopy.hero.image_alt}
+>
   <!-- 1. HERO BANNER -->
   <section class="bg-brand-primary text-white">
     <div class="max-w-[1280px] mx-auto px-5 md:px-10 pt-8 pb-12 md:pt-10 md:pb-14">

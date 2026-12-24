@@ -110,6 +110,9 @@ function resolveFile(urlPathname) {
 
 function cacheControlFor(urlPath, ext) {
   if (IS_STAGING) {
+    if (['.jpg', '.jpeg', '.png', '.webp', '.gif', '.svg', '.ico'].includes(ext)) {
+      return 'public, max-age=300';
+    }
     return 'private, no-store';
   }
   if (urlPath.startsWith('/_astro/')) {
@@ -122,6 +125,52 @@ function cacheControlFor(urlPath, ext) {
     return 'public, max-age=0, must-revalidate';
   }
   return 'public, max-age=3600';
+}
+
+function getRequestOrigin(req) {
+  const rawHost = String(req.headers['x-forwarded-host'] || req.headers['host'] || '')
+    .split(',')[0]
+    .trim();
+  if (!rawHost) return null;
+  const isLocal = rawHost.startsWith('localhost') || rawHost.startsWith('127.0.0.1');
+  const rawProto = String(req.headers['x-forwarded-proto'] || (isLocal ? 'http' : 'https'))
+    .split(',')[0]
+    .trim()
+    .toLowerCase();
+  const proto = rawProto === 'http' ? 'http' : 'https';
+  return `${proto}://${rawHost}`;
+}
+
+function sendBuffer(req, res, buf, ext, statusCode) {
+  const acceptEnc = String(req.headers['accept-encoding'] || '');
+  if (COMPRESSIBLE.has(ext) && acceptEnc.includes('br')) {
+    res.setHeader('Content-Encoding', 'br');
+    res.setHeader('Vary', 'Accept-Encoding');
+    res.statusCode = statusCode;
+    zlib.brotliCompress(buf, (err, compressed) => {
+      if (err) {
+        res.statusCode = 500;
+        res.end('Internal Server Error');
+        return;
+      }
+      res.end(compressed);
+    });
+  } else if (COMPRESSIBLE.has(ext) && acceptEnc.includes('gzip')) {
+    res.setHeader('Content-Encoding', 'gzip');
+    res.setHeader('Vary', 'Accept-Encoding');
+    res.statusCode = statusCode;
+    zlib.gzip(buf, (err, compressed) => {
+      if (err) {
+        res.statusCode = 500;
+        res.end('Internal Server Error');
+        return;
+      }
+      res.end(compressed);
+    });
+  } else {
+    res.statusCode = statusCode;
+    res.end(buf);
+  }
 }
 
 function sendFile(req, res, filePath, statusCode = 200) {
@@ -141,6 +190,27 @@ function sendFile(req, res, filePath, statusCode = 200) {
     res.statusCode = statusCode;
     res.end();
     return;
+  }
+
+  // In staging mode (e.g. preview.spektakel.id), rewrite canonical production origin
+  // in HTML meta tags (og:image, twitter:image, og:url) to the active staging origin
+  // so social link previews (WhatsApp, Telegram, LinkedIn, X) fetch live staging images.
+  if (IS_STAGING && ext === '.html') {
+    const reqOrigin = getRequestOrigin(req);
+    if (reqOrigin && reqOrigin !== 'https://www.spektakel.id') {
+      fs.readFile(filePath, 'utf-8', (err, html) => {
+        if (err) {
+          if (!res.headersSent) {
+            res.statusCode = 500;
+            res.end('Internal Server Error');
+          }
+          return;
+        }
+        const rewritten = html.replaceAll('https://www.spektakel.id', reqOrigin);
+        sendBuffer(req, res, Buffer.from(rewritten, 'utf-8'), ext, statusCode);
+      });
+      return;
+    }
   }
 
   const acceptEnc = String(req.headers['accept-encoding'] || '');

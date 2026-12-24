@@ -73,6 +73,9 @@ const hasEN = hasEnglishArticle('jurnal', entry.id);
   title={`${entry.data.title} — Jurnal Budaya Spektakel`}
   description={entry.data.lead}
   currentPath={`/jurnal-budaya/${entry.id}`}
+  image={entry.data.cover_image}
+  imageAlt={entry.data.cover_caption || entry.data.title}
+  ogType="article"
 >
   <article class="bg-bg-page">
     <div class="max-w-[900px] mx-auto px-5 md:px-10 py-10 md:py-14">

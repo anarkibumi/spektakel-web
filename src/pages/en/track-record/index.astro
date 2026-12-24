@@ -30,6 +30,7 @@ const projects = (await getCollection('rekam-jejak', ({ data }) => data.status =
   description="Selected cultural research, program architecture, and governance accompaniment projects undertaken by Spektakel since 2017."
   currentPath="/en/track-record"
   lang="en"
+  image={projects[0]?.cover_image}
 >
   <section class="border-b border-border-subtle bg-bg-subtle">
     <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-14">

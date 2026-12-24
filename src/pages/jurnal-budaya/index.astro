@@ -20,6 +20,7 @@ const allTags = Array.from(new Set(allJurnal.flatMap((a) => a.data.tags))).sort(
   title="Jurnal Budaya — Spektakel"
   description="Artikel seni dan budaya Indonesia dari kontributor dengan sentuhan personal dan observasional."
   currentPath="/jurnal-budaya"
+  image={allJurnal[0]?.data.cover_image}
 >
   <section class="border-b border-border-subtle bg-bg-subtle">
     <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-14">

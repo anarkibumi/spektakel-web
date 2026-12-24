@@ -18,6 +18,9 @@ const { entry } = Astro.props;
   title={`${entry.data.title} — Direktori Dukungan Spektakel`}
   description={entry.data.summary}
   currentPath={`/direktori-dukungan/${entry.id}`}
+  image={entry.data.banner_image}
+  imageAlt={entry.data.title}
+  ogType="article"
 >
   <article class="bg-bg-page">
     <div class="max-w-[840px] mx-auto px-5 md:px-10 py-10 md:py-14">

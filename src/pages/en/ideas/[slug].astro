@@ -68,6 +68,9 @@ const { Content } = await render(entry);
   description={entry.data.lead}
   currentPath={`/en/ideas/${entry.id}`}
   lang="en"
+  image={entry.data.cover_image}
+  imageAlt={entry.data.cover_caption || entry.data.title}
+  ogType="article"
 >
   <article class="bg-bg-page">
     <div class="max-w-[740px] mx-auto px-5 md:px-6 py-10 md:py-16">

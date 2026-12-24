@@ -21,6 +21,7 @@ const allTags = Array.from(new Set(allJurnalEn.flatMap((a) => a.data.tags))).sor
   description="Curated English editions of Spektakel's field journalism, portraits, and cultural travelogues across Indonesia."
   currentPath="/en/journal"
   lang="en"
+  image={allJurnalEn[0]?.data.cover_image}
 >
   <section class="border-b border-border-subtle bg-bg-subtle">
     <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-14">

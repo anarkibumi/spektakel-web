@@ -21,6 +21,9 @@ const openTabUrl = driveMatch ? `https://drive.google.com/file/d/${driveMatch[1]
   title={`${entry.data.title} — Publikasi Spektakel`}
   description={entry.data.synopsis}
   currentPath={`/publikasi/${entry.id}`}
+  image={entry.data.cover_image}
+  imageAlt={entry.data.title}
+  ogType="article"
 >
   <section class="bg-bg-page">
     <div class="max-w-[1120px] mx-auto px-5 md:px-10 py-10 md:py-14">

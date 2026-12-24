@@ -33,6 +33,9 @@ const note: string = tr.note || '';
   description={contextChallenge}
   currentPath={`/en/track-record/${entry.id}`}
   lang="en"
+  image={entry.data.cover_image}
+  imageAlt={coverCaption || title}
+  ogType="article"
 >
   <article class="bg-bg-page">
     <div class="max-w-[960px] mx-auto px-5 md:px-10 py-10 md:py-14">
