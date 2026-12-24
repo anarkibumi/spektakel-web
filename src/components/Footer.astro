@@ -18,12 +18,14 @@ const ft = isEN ? siteCopyEN.footer : siteCopyID.footer;
     <div class="grid grid-cols-1 md:grid-cols-12 gap-10">
       <!-- Identitas Studio -->
       <div class="md:col-span-5">
-        <a href={isEN ? '/en' : '/'} class="inline-flex items-center gap-2 font-extrabold text-xl text-brand-primary mb-3">
-          <svg class="w-5 h-5" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-            <rect width="28" height="28" rx="4" fill="#EB4F27" />
-            <path d="M7.5 7H20.5V21H7.5L12.5 14L7.5 7Z" fill="#FFFFFF" />
-          </svg>
-          <span>spektakel</span>
+        <a href={isEN ? '/en' : '/'} class="inline-flex items-center mb-3 hover:opacity-90 transition-opacity" aria-label="Spektakel">
+          <img
+            src="/images/brand/logo-spektakel-orange.png"
+            alt="Spektakel"
+            class="h-6 sm:h-7 w-auto block"
+            width="130"
+            height="28"
+          />
         </a>
         <p class="text-sm text-ink-muted leading-relaxed max-w-sm">
           {ft.tagline}

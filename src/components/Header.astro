@@ -45,13 +45,15 @@ function isActive(link: (typeof navLinks)[number]): boolean {
 
 <header class="bg-brand-primary text-white border-b border-white/15 sticky top-0 z-40">
   <div class="max-w-[1280px] mx-auto px-5 md:px-10 h-16 flex items-center justify-between gap-4">
-    <!-- Logo Spektakel -->
-    <a href={isEN ? '/en' : '/'} class="flex items-center gap-2.5 font-extrabold tracking-tight text-xl shrink-0" aria-label={isEN ? 'Spektakel Home' : 'Spektakel Beranda'}>
-      <svg class="w-6 h-6 shrink-0" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-        <rect width="28" height="28" rx="4" fill="#FFFFFF" />
-        <path d="M7.5 7H20.5V21H7.5L12.5 14L7.5 7Z" fill="#EB4F27" />
-      </svg>
-      <span>spektakel</span>
+    <!-- Logo Spektakel (Brand Identity 2027) -->
+    <a href={isEN ? '/en' : '/'} class="inline-flex items-center shrink-0 hover:opacity-95 transition-opacity" aria-label={isEN ? 'Spektakel Home' : 'Spektakel Beranda'}>
+      <img
+        src="/images/brand/logo-spektakel-white.png"
+        alt="Spektakel"
+        class="h-6 sm:h-7 w-auto block"
+        width="130"
+        height="28"
+      />
     </a>
 
     <!-- Navigasi Utama Desktop -->
