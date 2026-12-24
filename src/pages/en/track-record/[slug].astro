@@ -1,0 +1,121 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import rekamEnMap from '../../../data/rekam-jejak.en.json';
+
+export async function getStaticPaths() {
+  const items = await getCollection('rekam-jejak', ({ data }) => data.status === 'published');
+  return items.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const enDict = rekamEnMap as Record<string, any>;
+const tr = enDict[entry.id] || {};
+
+const title = tr.title || entry.data.title;
+const yearRange = tr.year_range || entry.data.year_range;
+const partner = tr.partner || entry.data.partner;
+const location = tr.location || entry.data.location;
+const roleScope: string[] = tr.role_scope || entry.data.role_scope;
+const coverCaption = tr.cover_caption || entry.data.cover_caption;
+const contextChallenge = tr.context_challenge || entry.data.context_challenge;
+const governanceApproach = tr.governance_approach || entry.data.governance_approach;
+const impactLearnings = tr.impact_learnings || entry.data.impact_learnings;
+const keyOutcomes: string[] = tr.key_outcomes || entry.data.key_outcomes;
+const note: string = tr.note || '';
+---
+
+<BaseLayout
+  title={`${title} — Spektakel Track Record`}
+  description={contextChallenge}
+  currentPath={`/en/track-record/${entry.id}`}
+  lang="en"
+>
+  <article class="bg-bg-page">
+    <div class="max-w-[960px] mx-auto px-5 md:px-10 py-10 md:py-14">
+      <div class="flex items-center gap-2 text-xs text-ink-muted mb-5">
+        <a href="/en/about" class="hover:text-brand-primary">About Us</a>
+        <span>/</span>
+        <a href="/en/track-record" class="hover:text-brand-primary">Track Record</a>
+        <span>/</span>
+        <span class="text-ink-primary truncate">{title}</span>
+      </div>
+
+      <div class="flex flex-wrap gap-2 mb-3">
+        {roleScope.map((role) => (
+          <span class="px-2.5 py-1 rounded bg-brand-tint text-brand-primary text-xs font-semibold">{role}</span>
+        ))}
+        <span class="px-2.5 py-1 rounded bg-surface-muted text-ink-muted font-mono text-xs">{yearRange}</span>
+      </div>
+
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink-primary mb-2">
+        {title}
+      </h1>
+      <p class="text-sm text-ink-muted mb-8">
+        Partner: <strong class="text-ink-primary font-semibold">{partner}</strong>
+        {location ? ` · ${location}` : ''}
+      </p>
+
+      <figure class="mb-10">
+        <div class="aspect-[16/9] rounded-xl overflow-hidden border border-border-subtle bg-surface-muted">
+          <img src={entry.data.cover_image} alt={title} class="w-full h-full object-cover" />
+        </div>
+        {coverCaption && (
+          <figcaption class="mt-2 text-xs text-ink-muted italic">{coverCaption}</figcaption>
+        )}
+      </figure>
+
+      <!-- Three Core Pillars -->
+      <div class="space-y-6 mb-10">
+        <section class="p-6 rounded-xl border border-border-subtle bg-bg-subtle">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-brand-primary mb-2">
+            1. Context &amp; Challenge
+          </h2>
+          <p class="text-sm md:text-base leading-relaxed text-ink-primary">{contextChallenge}</p>
+        </section>
+
+        <section class="p-6 rounded-xl border border-border-subtle bg-bg-subtle">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-brand-primary mb-2">
+            2. Governance &amp; Research Approach
+          </h2>
+          <p class="text-sm md:text-base leading-relaxed text-ink-primary">{governanceApproach}</p>
+        </section>
+
+        <section class="p-6 rounded-xl border border-border-subtle bg-brand-tint/45">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-brand-primary mb-2">
+            3. Impact &amp; Learnings
+          </h2>
+          <p class="text-sm md:text-base leading-relaxed text-ink-primary mb-4">{impactLearnings}</p>
+          {keyOutcomes.length > 0 && (
+            <ul class="space-y-1.5 text-sm text-ink-primary border-t border-brand-primary/15 pt-3">
+              {keyOutcomes.map((out) => (
+                <li class="flex gap-2">
+                  <span class="text-brand-primary font-bold">✓</span>
+                  <span>{out}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+      </div>
+
+      {note && (
+        <div class="prose-spektakel mb-12">
+          <p>{note}</p>
+        </div>
+      )}
+
+      <div class="pt-6 border-t border-border-subtle flex items-center justify-between">
+        <a href="/en/track-record" class="text-xs font-semibold text-ink-primary hover:text-brand-primary">
+          ← Back to All Track Record
+        </a>
+        <a href="mailto:kontak@spektakel.id" class="text-xs font-semibold text-brand-primary hover:underline">
+          Discuss a Similar Collaboration →
+        </a>
+      </div>
+    </div>
+  </article>
+</BaseLayout>

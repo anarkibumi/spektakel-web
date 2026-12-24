@@ -1,0 +1,100 @@
+{
+  "hero": {
+    "title_line_1": "Weaving",
+    "title_line_2": "Culture",
+    "intro": "Spektakel is a research and cultural governance studio working across Indonesia's arts, culture, and creative ecosystems. Since 2017, we have worked as a thinking partner—turning grounded contextual inquiry into sustainable program architectures and independent organizational systems.",
+    "cta_label": "About Us",
+    "image": "/images/design-2025/hero-bonokeling.jpg",
+    "image_alt": "Field documentation of the Unggah-unggahan Bonokeling community tradition in Banyumas — Spektakel"
+  },
+  "home_intro": {
+    "statement": "Spektakel is a research and governance studio accompanying communities, cultural initiatives, and institutions in Indonesia to design resilient program architectures and long-term organizational systems. Grounded in fieldwork since 2017, we translate cultural inquiry into durable foundations rather than short-lived spectacle.",
+    "cta_label": "Track Record"
+  },
+  "home_sections": {
+    "gagasan": {
+      "eyebrow": "Critical Essays & Cultural Policy",
+      "title": "Ideas (Gagasan)",
+      "description": "Evidence-based critical inquiries on cultural policy, public cultural infrastructure, civic solidarity spaces, and ecosystem governance. Published primarily in Indonesian."
+    },
+    "publikasi": {
+      "eyebrow": "Published by Spektakel",
+      "title": "Publications",
+      "description": "Original PDF catalogues published by Spektakel—from the Tukak Lambung e-zine and thematic field research to cultural governance frameworks."
+    },
+    "jurnal": {
+      "eyebrow": "Spotlight · This is Indonesia! · Exploration",
+      "title": "Cultural Journal",
+      "description": "Narrative fieldwork, grassroots portraits, and first-person essays written with contributors across the archipelago (in Indonesian)."
+    },
+    "kegiatan": {
+      "eyebrow": "Cultural Calendar",
+      "title": "Cultural Events Directory"
+    },
+    "dukungan": {
+      "badge": "Support Directory",
+      "title": "Grants, residencies, open calls, and workshops for arts & culture",
+      "description": "Curated periodically with verified primary sources and automatic active/closed status tracking based on application deadlines.",
+      "cta_label": "Explore Support Directory"
+    },
+    "arsip": {
+      "eyebrow": "Open Reference Library",
+      "title": "Public Archive",
+      "description": "Open-access policy documents, regional cultural reports, and international reference publications in the public domain or under open licenses."
+    }
+  },
+  "home_cta": {
+    "eyebrow": "Thinking Partner & Advisory",
+    "title": "Designing a cultural program architecture or strengthening institutional governance?",
+    "description": "Spektakel welcomes conversations on local context research, curatorial frameworks, generational transition, and long-term accompaniment for cultural initiatives.",
+    "primary_label": "Contact Us · kontak@spektakel.id",
+    "secondary_label": "About the Studio & Scope"
+  },
+  "tentang_kami": {
+    "eyebrow": "Spektakel — Research & Governance Studio",
+    "headline": "A thinking partner for Indonesia's arts, culture, and community ecosystems.",
+    "lead_paragraph": "Spektakel is a research and governance studio accompanying communities, cultural initiatives, and institutions in Indonesia to design sustainable program architectures and resilient organizational systems.",
+    "paragraph_2": "Emerging from cross-disciplinary fieldwork and grassroots networks since 2017—spanning regional cultural calendars, narrative cultural journalism, and hands-on accompaniment with village and urban-kampung communities—Spektakel works as a thinking partner: turning careful cultural reading into independent working foundations rather than one-off festivities.",
+    "paragraph_3": "In its current chapter, Spektakel operates as a lean, knowledge-based practice guided by slow publishing. This website serves as a living library, a space for critical inquiry, and an open reference point for Indonesia's cultural ecosystem.",
+    "scope_title": "Scope of Work",
+    "scope_items": [
+      "Local context research & cultural ecosystem mapping",
+      "Program architecture design & curatorial direction",
+      "Organizational governance, funding, & generational transition frameworks",
+      "Periodic advisory & mentoring for local cultural organizers"
+    ],
+    "contact_eyebrow": "Contact & Dialogue",
+    "contact_description": "To initiate a conversation around contextual research, governance advisory, international collaboration, or directory submissions, please reach out by email.",
+    "contact_email": "kontak@spektakel.id",
+    "contact_location": "Jakarta, Indonesia (nationwide fieldwork reach)",
+    "cofounders_eyebrow": "People",
+    "cofounders_title": "Co-founders",
+    "cofounders": [
+      {
+        "name": "Dimas Jayasrana",
+        "role": "Co-founder · Strategy, Research & Governance",
+        "bio": "Trained in theatre, film, and cultural management—including serving as Deputy Cultural Attaché at Institut Français d'Indonésie in Jakarta (2012)—before co-founding Spektakel in 2017 to strengthen organizational autonomy across Indonesia's arts and regional communities.",
+        "photo": "/images/design-2025/dimas-jayasrana.jpg"
+      },
+      {
+        "name": "Shuliya Ratanavara",
+        "role": "Co-founder · Editorial, Narrative & Community Networks",
+        "bio": "With a background in journalism and publishing (Kepustakaan Populer Gramedia, Dewi Magazine, LaSalle College Indonesia), she shaped Spektakel's storytelling voice, analog documentary practice, and cross-subcultural community networks from its founding.",
+        "photo": "/images/design-2025/shuliya-ratanavara.jpg"
+      }
+    ],
+    "tim_ahli_eyebrow": "People",
+    "tim_ahli_title": "Expert Team",
+    "tim_ahli_description": "Cross-disciplinary practitioners, researchers, and curators (non-co-founders) officially collaborating as Spektakel's specialist advisory team in contextual research, curation, and cultural governance.",
+    "tim_ahli_empty_title": "Expert Team Profiles in Preparation",
+    "tim_ahli_empty_description": "Profiles of the practitioners, researchers, and curators joining Spektakel's specialist advisory team will be published in this section shortly."
+  },
+  "footer": {
+    "tagline": "A research and governance studio accompanying communities, cultural initiatives, and institutions in Indonesia since 2017.",
+    "email": "kontak@spektakel.id",
+    "location": "Jakarta, Indonesia",
+    "copyright_entity": "Spektakel",
+    "instagram_url": "https://www.instagram.com/spektakel.id",
+    "instagram_label": "Instagram (@spektakel.id)"
+  }
+}

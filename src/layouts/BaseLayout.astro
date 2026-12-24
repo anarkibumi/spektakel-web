@@ -2,22 +2,37 @@
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import { getLocaleFromPath, getAlternatePaths, type Locale } from '../utils/i18n';
 
 interface Props {
   title?: string;
   description?: string;
   currentPath?: string;
+  lang?: Locale;
 }
 
 const {
-  title = 'Spektakel — Studio Riset & Tata Kelola',
-  description = 'Spektakel adalah studio riset dan tata kelola yang mendampingi komunitas, inisiatif budaya, dan lembaga di Indonesia untuk merancang arsitektur program serta sistem organisasi yang berkelanjutan.',
   currentPath = '/',
+  lang = getLocaleFromPath(currentPath),
 } = Astro.props;
+
+const defaultTitle =
+  lang === 'en'
+    ? 'Spektakel — Research & Cultural Governance Studio'
+    : 'Spektakel — Studio Riset & Tata Kelola';
+const defaultDescription =
+  lang === 'en'
+    ? 'Spektakel is a research and governance studio accompanying communities, cultural initiatives, and institutions in Indonesia to design sustainable program architectures and organizational systems.'
+    : 'Spektakel adalah studio riset dan tata kelola yang mendampingi komunitas, inisiatif budaya, dan lembaga di Indonesia untuk merancang arsitektur program serta sistem organisasi yang berkelanjutan.';
+
+const title = Astro.props.title ?? defaultTitle;
+const description = Astro.props.description ?? defaultDescription;
+const alt = getAlternatePaths(currentPath);
+const siteOrigin = 'https://www.spektakel.id';
 ---
 
 <!doctype html>
-<html lang="id">
+<html lang={lang}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -27,13 +42,15 @@ const {
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Spektakel" />
+    <link rel="alternate" hreflang="id" href={`${siteOrigin}${alt.id}`} />
+    <link rel="alternate" hreflang="en" href={`${siteOrigin}${alt.en}`} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   </head>
   <body class="min-h-screen flex flex-col bg-bg-page text-ink-primary">
-    <Header currentPath={currentPath} />
+    <Header currentPath={currentPath} lang={lang} />
     <main class="flex-1">
       <slot />
     </main>
-    <Footer />
+    <Footer lang={lang} />
   </body>
 </html>

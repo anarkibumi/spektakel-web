@@ -1,0 +1,258 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SectionHeading from '../../components/SectionHeading.astro';
+import timAhliData from '../../data/tim-ahli.json';
+import siteCopy from '../../data/site-copy.en.json';
+import rekamEnMap from '../../data/rekam-jejak.en.json';
+
+interface TimAhliMember {
+  name: string;
+  role: string;
+  expertise?: string;
+  bio: string;
+  photo?: string;
+}
+
+const tk = siteCopy.tentang_kami;
+const timAhli: TimAhliMember[] = timAhliData as TimAhliMember[];
+const enDict = rekamEnMap as Record<string, any>;
+
+const featuredProjects = (await getCollection('rekam-jejak', ({ data }) => data.status === 'published'))
+  .sort((a, b) => b.data.sort_year - a.data.sort_year)
+  .slice(0, 3)
+  .map((pr) => {
+    const tr = enDict[pr.id] || {};
+    return {
+      id: pr.id,
+      cover_image: pr.data.cover_image,
+      title: tr.title || pr.data.title,
+      year_range: tr.year_range || pr.data.year_range,
+      partner: tr.partner || pr.data.partner,
+      role_scope: tr.role_scope || pr.data.role_scope,
+      context_challenge: tr.context_challenge || pr.data.context_challenge,
+    };
+  });
+---
+
+<BaseLayout
+  title="About Us — Spektakel"
+  description="Spektakel is a research and governance studio accompanying communities, cultural initiatives, and institutions in Indonesia since 2017."
+  currentPath="/en/about"
+  lang="en"
+>
+  <!-- Page Header -->
+  <section class="border-b border-border-subtle bg-bg-subtle">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-14">
+      <p class="text-xs font-semibold uppercase tracking-wider text-brand-primary mb-2">
+        {tk.eyebrow}
+      </p>
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-ink-primary max-w-3xl leading-[1.08]">
+        {tk.headline}
+      </h1>
+    </div>
+  </section>
+
+  <!-- Identity Statement & Brief History -->
+  <section class="bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-7 space-y-5 text-sm md:text-base leading-relaxed text-ink-primary">
+          <p class="text-base md:text-lg font-medium leading-relaxed">
+            {tk.lead_paragraph}
+          </p>
+          <p class="text-ink-muted">
+            {tk.paragraph_2}
+          </p>
+          <p class="text-ink-muted">
+            {tk.paragraph_3}
+          </p>
+
+          <!-- Scope of Work -->
+          <div class="pt-4">
+            <div class="rounded-xl border border-border-subtle bg-bg-subtle p-6">
+              <h2 class="text-xs font-bold uppercase tracking-wider text-brand-primary mb-3">
+                {tk.scope_title}
+              </h2>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2.5 text-sm text-ink-primary">
+                {tk.scope_items.map((item) => (
+                  <li class="flex gap-2">
+                    <span class="text-brand-primary font-bold">·</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Documentary Visual & Contact -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="aspect-[4/3] rounded-xl overflow-hidden border border-border-subtle bg-surface-muted">
+            <img
+              src="/images/design-2025/photo-6.jpg"
+              alt="Spektakel fieldwork documentation"
+              class="w-full h-full object-cover"
+            />
+          </div>
+
+          <div class="rounded-xl border border-border-subtle bg-brand-tint/60 p-6">
+            <p class="text-xs font-semibold uppercase tracking-wider text-brand-primary mb-2">
+              {tk.contact_eyebrow}
+            </p>
+            <p class="text-sm text-ink-primary leading-relaxed mb-4">
+              {tk.contact_description}
+            </p>
+            <div class="space-y-1.5 text-sm">
+              <p>
+                <span class="text-ink-muted">Email:</span>{' '}
+                <a href={`mailto:${tk.contact_email}`} class="font-semibold text-brand-primary hover:underline">
+                  {tk.contact_email}
+                </a>
+              </p>
+              <p><span class="text-ink-muted">Base:</span> {tk.contact_location}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- People: Co-founders & Expert Team -->
+  <section class="border-t border-border-subtle bg-bg-subtle">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
+      <SectionHeading eyebrow={tk.cofounders_eyebrow} title={tk.cofounders_title} />
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        {tk.cofounders.map((cf) => (
+          <div class="bg-white rounded-xl border border-border-subtle p-6 flex flex-col sm:flex-row gap-5 items-start">
+            <img
+              src={cf.photo}
+              alt={cf.name}
+              class="w-20 h-20 rounded-full object-cover border-2 border-brand-primary shrink-0"
+            />
+            <div>
+              <h3 class="text-base font-bold text-ink-primary">{cf.name}</h3>
+              <p class="text-xs font-semibold text-brand-primary mb-2">{cf.role}</p>
+              <p class="text-xs text-ink-muted leading-relaxed">
+                {cf.bio}
+              </p>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <!-- Expert Team (Tim Ahli) -->
+      <div class="mt-12 pt-10 border-t border-border-subtle">
+        <div class="mb-6">
+          <p class="text-xs font-semibold uppercase tracking-wider text-brand-primary mb-1.5">
+            {tk.tim_ahli_eyebrow}
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-ink-primary">
+            {tk.tim_ahli_title}
+          </h2>
+          <p class="text-sm text-ink-muted mt-2 max-w-2xl leading-relaxed">
+            {tk.tim_ahli_description}
+          </p>
+        </div>
+
+        {timAhli.length > 0 ? (
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {timAhli.map((member) => (
+              <div class="bg-white rounded-xl border border-border-subtle p-6 flex flex-col gap-3">
+                <div class="flex items-center gap-4">
+                  {member.photo ? (
+                    <img
+                      src={member.photo}
+                      alt={member.name}
+                      class="w-14 h-14 rounded-full object-cover border border-border-subtle shrink-0"
+                    />
+                  ) : (
+                    <div class="w-14 h-14 rounded-full bg-brand-tint text-brand-primary font-bold text-base flex items-center justify-center shrink-0">
+                      {member.name.slice(0, 2).toUpperCase()}
+                    </div>
+                  )}
+                  <div class="min-w-0">
+                    <h3 class="text-sm font-bold text-ink-primary">{member.name}</h3>
+                    <p class="text-xs font-semibold text-brand-primary">{member.role}</p>
+                  </div>
+                </div>
+                {member.expertise && (
+                  <p class="text-[11px] font-medium text-ink-muted uppercase tracking-wide">{member.expertise}</p>
+                )}
+                <p class="text-xs text-ink-muted leading-relaxed">{member.bio}</p>
+              </div>
+            ))}
+          </div>
+        ) : (
+          <div class="rounded-xl border border-dashed border-border-subtle bg-white/80 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div>
+              <h3 class="text-sm font-bold text-ink-primary mb-1">{tk.tim_ahli_empty_title}</h3>
+              <p class="text-xs text-ink-muted leading-relaxed max-w-xl">
+                {tk.tim_ahli_empty_description}
+              </p>
+            </div>
+            <a
+              href={`mailto:${tk.contact_email}`}
+              class="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-primary hover:underline shrink-0"
+            >
+              <span>Contact Studio</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        )}
+      </div>
+    </div>
+  </section>
+
+  <!-- Selected Track Record -->
+  <section class="border-t border-border-subtle bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
+      <SectionHeading
+        eyebrow="Accompaniment & Research Case Studies"
+        title="Selected Track Record"
+        ctaLabel="View Full Track Record"
+        ctaHref="/en/track-record"
+      />
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+        {featuredProjects.map((pr) => (
+          <a
+            href={`/en/track-record/${pr.id}`}
+            class="group rounded-xl border border-border-subtle hover:border-brand-primary transition overflow-hidden bg-white flex flex-col"
+          >
+            <div class="aspect-[16/10] bg-surface-muted overflow-hidden border-b border-border-subtle">
+              <img
+                src={pr.cover_image}
+                alt={pr.title}
+                class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between text-xs mb-2">
+                  <span class="px-2 py-0.5 rounded bg-brand-tint text-brand-primary font-semibold">
+                    {pr.role_scope[0]}
+                  </span>
+                  <span class="font-mono text-ink-muted">{pr.year_range}</span>
+                </div>
+                <h3 class="text-base font-bold text-ink-primary group-hover:text-brand-primary transition mb-1.5">
+                  {pr.title}
+                </h3>
+                <p class="text-xs text-ink-muted mb-3">Partner: {pr.partner}</p>
+                <p class="text-xs text-ink-muted line-clamp-3 leading-relaxed">
+                  {pr.context_challenge}
+                </p>
+              </div>
+              <span class="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-brand-primary">
+                <span>Read Case Study</span>
+                <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

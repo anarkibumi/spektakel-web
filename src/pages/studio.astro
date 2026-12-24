@@ -1771,24 +1771,42 @@ import '../styles/global.css';
       Object.assign(window, { switchView, openEditor, openNew, approveDraft });
 
       // ================================================================
-      // VIEW: TEKS WEBSITE (site-copy.json)
+      // VIEW: TEKS WEBSITE (site-copy.json & site-copy.en.json)
       // ================================================================
-      async function renderSiteCopyEditor() {
+      let activeSiteCopyLang = 'id';
+
+      async function renderSiteCopyEditor(lang = activeSiteCopyLang) {
+        activeSiteCopyLang = lang === 'en' ? 'en' : 'id';
         const container = document.getElementById('studio-body');
         try {
-          const { data } = await api('/site-copy');
+          const { data } = await api('/site-copy?lang=' + activeSiteCopyLang);
           const d = data;
           const tk = d.tentang_kami;
           const hs = d.home_sections;
+          const isEN = activeSiteCopyLang === 'en';
 
           container.innerHTML = `
             <form id="site-copy-form" class="space-y-6 max-w-4xl">
+              <div class="bg-white border border-[#E5E4E2] rounded-xl p-4 flex flex-wrap items-center justify-between gap-3">
+                <div class="inline-flex rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] p-1 text-xs font-bold">
+                  <button type="button" id="sc-lang-id" class="px-3.5 py-1.5 rounded-md cursor-pointer transition ${!isEN ? 'bg-[#EB4F27] text-white' : 'text-[#657790] hover:text-[#171614]'}">
+                    ID · Bahasa Indonesia (/)
+                  </button>
+                  <button type="button" id="sc-lang-en" class="px-3.5 py-1.5 rounded-md cursor-pointer transition ${isEN ? 'bg-[#EB4F27] text-white' : 'text-[#657790] hover:text-[#171614]'}">
+                    EN · English (/en)
+                  </button>
+                </div>
+                <a href="${isEN ? '/en' : '/'}" target="_blank" class="text-xs font-semibold text-[#EB4F27] hover:underline">
+                  Lihat Pratinjau ${isEN ? '/en' : 'Beranda ID'} ↗
+                </a>
+              </div>
+
               <div class="bg-[#FBE6DC]/55 border border-[#EB4F27]/25 rounded-xl p-4 flex flex-wrap items-center justify-between gap-3">
                 <p class="text-xs text-[#171614] leading-relaxed max-w-2xl">
-                  Semua perubahan teks di halaman ini langsung memperbarui <strong>Beranda</strong>, <strong>Tentang Kami</strong>, dan <strong>Footer</strong> di pratinjau lokal. Setelah puas, tekan <strong>Simpan &amp; Tayangkan</strong> di kanan atas untuk mengirim ke GitHub.
+                  Anda sedang mengedit versi <strong>${isEN ? 'Bahasa Inggris (/en & /en/about)' : 'Bahasa Indonesia (Beranda & Tentang Kami)'}</strong>. Perubahan langsung tampil di pratinjau lokal, lalu tekan <strong>Simpan &amp; Tayangkan</strong> di kanan atas untuk mengirim ke GitHub.
                 </p>
                 <button type="submit" class="px-5 py-2.5 rounded-lg bg-[#EB4F27] hover:bg-[#C84520] text-white text-xs font-bold cursor-pointer shrink-0">
-                  Simpan Teks Website
+                  Simpan Teks (${isEN ? 'EN' : 'ID'})
                 </button>
               </div>
 
@@ -2095,6 +2113,10 @@ import '../styles/global.css';
             </form>
           `;
 
+          // Language tab switcher inside Site Copy view
+          document.getElementById('sc-lang-id')?.addEventListener('click', () => renderSiteCopyEditor('id'));
+          document.getElementById('sc-lang-en')?.addEventListener('click', () => renderSiteCopyEditor('en'));
+
           // Image uploaders inside Site Copy form
           container.querySelectorAll('.sc-img-upload').forEach((inp) => {
             inp.addEventListener('change', async () => {
@@ -2196,11 +2218,11 @@ import '../styles/global.css';
             nextData.footer.instagram_label = g('footer.instagram_label');
 
             try {
-              await api('/site-copy', {
+              await api('/site-copy?lang=' + activeSiteCopyLang, {
                 method: 'POST',
                 body: JSON.stringify({ data: nextData }),
               });
-              showToast('Teks Website berhasil disimpan! Perubahan sudah aktif di pratinjau lokal.');
+              showToast(`Teks Website (${activeSiteCopyLang.toUpperCase()}) berhasil disimpan! Perubahan sudah aktif di pratinjau lokal.`);
               await loadSummary();
             } catch (err) {
               showToast('Gagal menyimpan teks website: ' + err.message, 'error');

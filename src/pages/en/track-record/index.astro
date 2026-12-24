@@ -1,0 +1,114 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import rekamEnMap from '../../../data/rekam-jejak.en.json';
+
+const enDict = rekamEnMap as Record<string, any>;
+
+const projects = (await getCollection('rekam-jejak', ({ data }) => data.status === 'published'))
+  .sort((a, b) => b.data.sort_year - a.data.sort_year)
+  .map((pr) => {
+    const tr = enDict[pr.id] || {};
+    return {
+      id: pr.id,
+      cover_image: pr.data.cover_image,
+      title: tr.title || pr.data.title,
+      year_range: tr.year_range || pr.data.year_range,
+      partner: tr.partner || pr.data.partner,
+      location: tr.location || pr.data.location,
+      role_scope: tr.role_scope || pr.data.role_scope,
+      context_challenge: tr.context_challenge || pr.data.context_challenge,
+      governance_approach: tr.governance_approach || pr.data.governance_approach,
+      impact_learnings: tr.impact_learnings || pr.data.impact_learnings,
+      key_outcomes: tr.key_outcomes || pr.data.key_outcomes,
+    };
+  });
+---
+
+<BaseLayout
+  title="Track Record — Spektakel"
+  description="Selected cultural research, program architecture, and governance accompaniment projects undertaken by Spektakel since 2017."
+  currentPath="/en/track-record"
+  lang="en"
+>
+  <section class="border-b border-border-subtle bg-bg-subtle">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-14">
+      <div class="flex items-center gap-2 text-xs text-ink-muted mb-3">
+        <a href="/en/about" class="hover:text-brand-primary">About Us</a>
+        <span>/</span>
+        <span class="text-ink-primary font-medium">Track Record</span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink-primary mb-3">
+        Track Record &amp; Case Studies
+      </h1>
+      <p class="text-sm md:text-base text-ink-muted max-w-2xl leading-relaxed">
+        Documentation of Spektakel's research and accompaniment work with grassroots communities, arts organizers, public institutions, and cross-sector partners—structured around context, governance design, and long-term learnings.
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
+      <div class="space-y-8">
+        {projects.map((pr) => (
+          <article class="rounded-xl border border-border-subtle bg-white overflow-hidden grid grid-cols-1 lg:grid-cols-12 hover:border-brand-primary/60 transition">
+            <a href={`/en/track-record/${pr.id}`} class="lg:col-span-4 aspect-[16/10] lg:aspect-auto bg-surface-muted overflow-hidden block">
+              <img
+                src={pr.cover_image}
+                alt={pr.title}
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </a>
+            <div class="lg:col-span-8 p-6 md:p-8 flex flex-col justify-between">
+              <div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                  <div class="flex flex-wrap gap-1.5">
+                    {pr.role_scope.map((role: string) => (
+                      <span class="px-2.5 py-0.5 rounded bg-brand-tint text-brand-primary text-xs font-semibold">
+                        {role}
+                      </span>
+                    ))}
+                  </div>
+                  <span class="text-xs font-mono text-ink-muted">{pr.year_range}</span>
+                </div>
+
+                <h2 class="text-xl md:text-2xl font-bold text-ink-primary mb-1">
+                  <a href={`/en/track-record/${pr.id}`} class="hover:text-brand-primary transition">{pr.title}</a>
+                </h2>
+                <p class="text-xs text-ink-muted mb-5">
+                  Partner: <strong class="font-medium text-ink-primary">{pr.partner}</strong>
+                  {pr.location ? ` · ${pr.location}` : ''}
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs leading-relaxed">
+                  <div class="p-3.5 rounded-lg bg-bg-subtle border border-border-subtle">
+                    <div class="font-bold text-ink-primary mb-1">1. Context &amp; Challenge</div>
+                    <p class="text-ink-muted line-clamp-4">{pr.context_challenge}</p>
+                  </div>
+                  <div class="p-3.5 rounded-lg bg-bg-subtle border border-border-subtle">
+                    <div class="font-bold text-ink-primary mb-1">2. Governance Approach</div>
+                    <p class="text-ink-muted line-clamp-4">{pr.governance_approach}</p>
+                  </div>
+                  <div class="p-3.5 rounded-lg bg-bg-subtle border border-border-subtle">
+                    <div class="font-bold text-ink-primary mb-1">3. Impact &amp; Learnings</div>
+                    <p class="text-ink-muted line-clamp-4">{pr.impact_learnings}</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-5 pt-4 border-t border-border-subtle flex items-center justify-between">
+                <span class="text-xs text-ink-muted">
+                  {pr.key_outcomes[0] ?? ''}
+                </span>
+                <a href={`/en/track-record/${pr.id}`} class="text-xs font-semibold text-brand-primary hover:underline shrink-0 ml-4">
+                  Read Full Case Study →
+                </a>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

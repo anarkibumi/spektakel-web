@@ -21,6 +21,10 @@ export async function GET() {
     '/direktori-dukungan',
     '/tentang-kami',
     '/rekam-jejak',
+    '/kontributor',
+    '/en',
+    '/en/about',
+    '/en/track-record',
   ];
 
   const dynamicRoutes = [
@@ -30,6 +34,7 @@ export async function GET() {
     ...kegiatan.map((i) => `/direktori-kegiatan/${i.id}`),
     ...dukungan.map((i) => `/direktori-dukungan/${i.id}`),
     ...rekamJejak.map((i) => `/rekam-jejak/${i.id}`),
+    ...rekamJejak.map((i) => `/en/track-record/${i.id}`),
   ];
 
   const urls = [...staticRoutes, ...dynamicRoutes]

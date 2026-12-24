@@ -1,0 +1,497 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SectionHeading from '../../components/SectionHeading.astro';
+import { RUBRIK_LABELS } from '../../utils/format';
+import { formatDateEN, formatDateRangeEN } from '../../utils/i18n';
+import siteCopy from '../../data/site-copy.en.json';
+
+const gagasanList = (await getCollection('gagasan', ({ data }) => data.status === 'published'))
+  .sort((a, b) => b.data.published_at.getTime() - a.data.published_at.getTime())
+  .slice(0, 3);
+
+const publikasiList = (await getCollection('publikasi', ({ data }) => data.status === 'published'))
+  .sort((a, b) => b.data.published_at.getTime() - a.data.published_at.getTime())
+  .slice(0, 3);
+
+const jurnalList = (await getCollection('jurnal', ({ data }) => data.status === 'published'))
+  .sort((a, b) => b.data.published_at.getTime() - a.data.published_at.getTime())
+  .slice(0, 4);
+
+const featuredJurnal = jurnalList[0];
+const secondaryJurnal = jurnalList.slice(1, 4);
+
+const kegiatanList = (await getCollection('kegiatan', ({ data }) => data.status === 'published'))
+  .sort((a, b) => a.data.start_date.localeCompare(b.data.start_date))
+  .slice(0, 3);
+
+const dukunganRaw = await getCollection('dukungan', ({ data }) => data.status === 'published');
+const dukunganList = dukunganRaw
+  .sort((a, b) => {
+    if (a.data.is_rolling && !b.data.is_rolling) return 1;
+    if (!a.data.is_rolling && b.data.is_rolling) return -1;
+    return (a.data.deadline_date || '9999-12-31').localeCompare(b.data.deadline_date || '9999-12-31');
+  })
+  .slice(0, 2);
+
+const arsipAll = await getCollection('arsip', ({ data }) => data.status === 'published');
+const arsipList = arsipAll
+  .sort((a, b) => {
+    // Prioritize English open-access international references on /en, then newest
+    const aEn = a.data.language === 'EN' ? 1 : 0;
+    const bEn = b.data.language === 'EN' ? 1 : 0;
+    if (aEn !== bEn) return bEn - aEn;
+    return b.data.year - a.data.year;
+  })
+  .slice(0, 5);
+---
+
+<BaseLayout currentPath="/en" lang="en">
+  <!-- 1. HERO BANNER -->
+  <section class="bg-brand-primary text-white">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 pt-8 pb-12 md:pt-10 md:pb-14">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
+        <div class="lg:col-span-7">
+          <h1 class="text-5xl sm:text-6xl md:text-[4.5rem] font-extrabold tracking-tight leading-[0.94] uppercase">
+            {siteCopy.hero.title_line_1}<br />{siteCopy.hero.title_line_2}
+          </h1>
+        </div>
+        <div class="lg:col-span-5 pt-1">
+          <p class="text-sm md:text-[15px] leading-relaxed text-white/95 mb-5">
+            {siteCopy.hero.intro}
+          </p>
+          <a
+            href="/en/about"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-brand-hover hover:bg-ink-primary text-white text-xs font-semibold transition"
+          >
+            <span>{siteCopy.hero.cta_label}</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hero Documentary Image + Floating Intro Card -->
+  <section class="relative bg-bg-page">
+    <div class="w-full h-64 sm:h-80 md:h-[460px] overflow-hidden bg-ink-primary relative">
+      <img
+        src={siteCopy.hero.image}
+        alt={siteCopy.hero.image_alt}
+        class="w-full h-full object-cover object-[center_35%]"
+      />
+      <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/25 to-transparent pointer-events-none"></div>
+    </div>
+
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 -mt-12 md:-mt-16 pb-12 md:pb-14 relative z-10">
+      <div class="max-w-3xl mx-auto rounded-xl bg-brand-tint border border-brand-primary/15 px-6 py-7 md:px-10 md:py-9 text-center shadow-sm">
+        <p class="text-sm md:text-base leading-relaxed font-medium text-ink-primary">
+          {siteCopy.home_intro.statement}
+        </p>
+        <div class="mt-5 flex flex-wrap items-center justify-center gap-3">
+          <a
+            href="/en/track-record"
+            class="inline-flex items-center gap-2 px-5 py-2 rounded-md bg-white border border-border-subtle text-xs font-semibold text-ink-primary hover:border-brand-primary hover:text-brand-primary transition"
+          >
+            <span>{siteCopy.home_intro.cta_label}</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a
+            href="/en/about"
+            class="inline-flex items-center gap-2 px-5 py-2 rounded-md bg-transparent border border-brand-primary/25 text-xs font-semibold text-brand-primary hover:bg-white transition"
+          >
+            <span>Scope of Work</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. IDEAS (GAGASAN) -->
+  <section class="border-t border-border-subtle bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
+      <SectionHeading
+        eyebrow={siteCopy.home_sections.gagasan.eyebrow}
+        title={siteCopy.home_sections.gagasan.title}
+        ctaLabel="Browse All (ID)"
+        ctaHref="/gagasan"
+      />
+      <p class="text-sm text-ink-muted max-w-2xl -mt-3 mb-8">
+        {siteCopy.home_sections.gagasan.description}
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+        {gagasanList.map((item) => (
+          <article class="group flex flex-col">
+            <a href={`/gagasan/${item.id}`} class="block aspect-[16/10] rounded-lg overflow-hidden border border-border-subtle mb-3.5 bg-surface-muted">
+              <img
+                src={item.data.cover_image}
+                alt={item.data.title}
+                class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                loading="lazy"
+              />
+            </a>
+            <div class="flex items-center justify-between gap-2 text-xs mb-2">
+              <div class="flex items-center gap-1.5">
+                <span class="px-2 py-0.5 rounded bg-brand-tint text-brand-primary font-mono text-[10px] font-bold">ID</span>
+                <span class="px-2.5 py-0.5 rounded bg-surface-muted font-medium text-ink-primary">
+                  {item.data.tags[0] ?? 'Cultural Policy'}
+                </span>
+              </div>
+              <span class="font-mono text-ink-muted">{item.data.reading_time} min read</span>
+            </div>
+            <h3 class="text-base font-bold leading-snug text-ink-primary group-hover:text-brand-primary transition mb-1.5">
+              <a href={`/gagasan/${item.id}`}>{item.data.title}</a>
+            </h3>
+            <p class="text-xs text-ink-muted leading-relaxed line-clamp-2 mb-3 flex-1">
+              {item.data.lead}
+            </p>
+            <div class="text-xs text-ink-muted flex items-center justify-between pt-2 border-t border-border-subtle/70">
+              <span>{item.data.authors[0]}</span>
+              <time datetime={item.data.published_at.toISOString()}>{formatDateEN(item.data.published_at)}</time>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. PUBLICATIONS -->
+  <section class="border-t border-border-subtle bg-bg-subtle">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
+      <SectionHeading
+        eyebrow={siteCopy.home_sections.publikasi.eyebrow}
+        title={siteCopy.home_sections.publikasi.title}
+        ctaLabel="View Catalogue"
+        ctaHref="/publikasi"
+      />
+      <p class="text-sm text-ink-muted max-w-2xl -mt-3 mb-8">
+        {siteCopy.home_sections.publikasi.description}
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {publikasiList.map((pub) => (
+          <a
+            href={`/publikasi/${pub.id}`}
+            class="group bg-white rounded-xl border border-border-subtle hover:border-brand-primary transition p-4 flex gap-4 items-center"
+          >
+            <div class="w-24 aspect-[3/4] rounded-md overflow-hidden shrink-0 border border-border-subtle bg-brand-tint">
+              <img
+                src={pub.data.cover_image}
+                alt={`Cover of ${pub.data.title}`}
+                class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                loading="lazy"
+              />
+            </div>
+            <div class="min-w-0 flex-1">
+              <div class="flex items-center gap-2 text-xs mb-1.5">
+                <span class="px-2 py-0.5 rounded bg-surface-muted font-medium text-ink-primary">{pub.data.category}</span>
+                <span class="font-mono text-ink-muted">{pub.data.published_year}</span>
+              </div>
+              <h3 class="text-sm font-bold leading-snug text-ink-primary group-hover:text-brand-primary transition mb-1.5 line-clamp-2">
+                {pub.data.title}
+              </h3>
+              <p class="text-xs text-ink-muted mb-2.5">
+                {pub.data.page_count ? `${pub.data.page_count} pages · ` : ''}{pub.data.file_size}
+              </p>
+              <span class="inline-flex items-center gap-1 text-xs font-semibold text-brand-primary">
+                <span>Read / Download PDF</span>
+                <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. CULTURAL JOURNAL -->
+  <section class="border-t border-border-subtle bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
+      <SectionHeading
+        eyebrow={siteCopy.home_sections.jurnal.eyebrow}
+        title={siteCopy.home_sections.jurnal.title}
+        ctaLabel="Browse Journal (ID)"
+        ctaHref="/jurnal-budaya"
+      />
+      {siteCopy.home_sections.jurnal.description && (
+        <p class="text-sm text-ink-muted max-w-2xl -mt-3 mb-8">
+          {siteCopy.home_sections.jurnal.description}
+        </p>
+      )}
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+        {featuredJurnal && (
+          <article class="lg:col-span-6 group">
+            <a href={`/jurnal-budaya/${featuredJurnal.id}`} class="block aspect-[16/10] rounded-lg overflow-hidden border border-border-subtle mb-4 bg-surface-muted">
+              <img
+                src={featuredJurnal.data.cover_image}
+                alt={featuredJurnal.data.title}
+                class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                loading="lazy"
+              />
+            </a>
+            <div class="flex items-center gap-2 text-xs mb-2">
+              <span class="px-2 py-0.5 rounded bg-brand-tint text-brand-primary font-mono text-[10px] font-bold">ID</span>
+              <span class="px-2.5 py-0.5 rounded bg-surface-muted font-medium text-ink-primary">
+                {RUBRIK_LABELS[featuredJurnal.data.rubrik]}
+              </span>
+            </div>
+            <h3 class="text-xl font-bold leading-snug text-ink-primary group-hover:text-brand-primary transition mb-2">
+              <a href={`/jurnal-budaya/${featuredJurnal.id}`}>{featuredJurnal.data.title}</a>
+            </h3>
+            <p class="text-sm text-ink-muted leading-relaxed mb-4">
+              {featuredJurnal.data.lead}
+            </p>
+            <div class="flex items-center justify-between text-xs text-ink-muted pt-3 border-t border-border-subtle">
+              <span>By <strong class="font-medium text-ink-primary">{featuredJurnal.data.authors.join(', ')}</strong></span>
+              <time datetime={featuredJurnal.data.published_at.toISOString()}>{formatDateEN(featuredJurnal.data.published_at)}</time>
+            </div>
+          </article>
+        )}
+
+        <div class="lg:col-span-6 flex flex-col divide-y divide-border-subtle">
+          {secondaryJurnal.map((art) => (
+            <article class="group py-4 first:pt-0 last:pb-0 flex gap-4 items-start">
+              <a href={`/jurnal-budaya/${art.id}`} class="w-28 sm:w-40 aspect-[4/3] rounded-lg overflow-hidden shrink-0 border border-border-subtle bg-surface-muted">
+                <img
+                  src={art.data.cover_image}
+                  alt={art.data.title}
+                  class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                  loading="lazy"
+                />
+              </a>
+              <div class="min-w-0 flex-1">
+                <div class="flex items-center gap-1.5 mb-1.5">
+                  <span class="px-1.5 py-0.5 rounded bg-brand-tint text-brand-primary font-mono text-[10px] font-bold">ID</span>
+                  <span class="inline-block px-2 py-0.5 rounded bg-surface-muted text-[11px] font-medium text-ink-primary">
+                    {RUBRIK_LABELS[art.data.rubrik]}
+                  </span>
+                </div>
+                <h4 class="text-sm sm:text-base font-bold leading-snug text-ink-primary group-hover:text-brand-primary transition mb-1">
+                  <a href={`/jurnal-budaya/${art.id}`}>{art.data.title}</a>
+                </h4>
+                <p class="text-xs text-ink-muted line-clamp-2 mb-2">{art.data.lead}</p>
+                <div class="text-xs text-ink-muted flex flex-wrap items-center gap-x-3 gap-y-1">
+                  <span>{art.data.authors[0]}</span>
+                  <span>· {formatDateEN(art.data.published_at)}</span>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CULTURAL EVENTS & SUPPORT DIRECTORY -->
+  <section class="border-t border-border-subtle bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
+      <SectionHeading
+        eyebrow={siteCopy.home_sections.kegiatan.eyebrow}
+        title={siteCopy.home_sections.kegiatan.title}
+        ctaLabel="View Calendar"
+        ctaHref="/direktori-kegiatan"
+      />
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7 mb-12">
+        {kegiatanList.map((ev) => (
+          <article class="group">
+            <a href={`/direktori-kegiatan/${ev.id}`} class="block aspect-[4/3] rounded-lg overflow-hidden border border-border-subtle mb-3.5 bg-surface-muted">
+              <img
+                src={ev.data.cover_image}
+                alt={ev.data.title}
+                class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                loading="lazy"
+              />
+            </a>
+            <span class="inline-block px-2.5 py-0.5 rounded bg-surface-muted text-xs font-medium text-ink-primary mb-2">
+              {ev.data.category}
+            </span>
+            <h3 class="text-base font-bold leading-snug text-ink-primary group-hover:text-brand-primary transition mb-1">
+              <a href={`/direktori-kegiatan/${ev.id}`}>{ev.data.title}</a>
+            </h3>
+            <p class="text-xs text-ink-muted font-mono mb-0.5">
+              {formatDateRangeEN(ev.data.start_date, ev.data.end_date)}
+            </p>
+            <p class="text-xs text-ink-muted">{ev.data.city}, {ev.data.province}</p>
+          </article>
+        ))}
+      </div>
+
+      <!-- Support Directory Orange Panel -->
+      <div class="rounded-xl bg-brand-primary text-white p-6 sm:p-8 md:p-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-5">
+            <span class="inline-block px-3 py-1 rounded bg-white text-brand-primary text-xs font-bold mb-3">
+              {siteCopy.home_sections.dukungan.badge}
+            </span>
+            <h2 class="text-2xl md:text-3xl font-bold leading-tight mb-3">
+              {siteCopy.home_sections.dukungan.title}
+            </h2>
+            <p class="text-xs sm:text-sm text-white/90 leading-relaxed mb-5">
+              {siteCopy.home_sections.dukungan.description}
+            </p>
+            <a
+              href="/direktori-dukungan"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-brand-hover hover:bg-ink-primary text-white text-xs font-semibold transition"
+            >
+              <span>{siteCopy.home_sections.dukungan.cta_label}</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {dukunganList.map((sup) => (
+              <a
+                href={`/direktori-dukungan/${sup.id}`}
+                class="bg-white text-ink-primary rounded-lg p-5 hover:shadow-lg transition flex flex-col justify-between"
+              >
+                <div>
+                  <div class="flex items-center justify-between gap-2 text-xs mb-3">
+                    <span class="px-2 py-0.5 rounded bg-surface-muted font-medium">{sup.data.support_type}</span>
+                    <span
+                      class="dukungan-status-badge-en px-2 py-0.5 rounded font-semibold bg-emerald-50 text-emerald-700"
+                      data-deadline={sup.data.deadline_date ?? ''}
+                      data-rolling={String(sup.data.is_rolling)}
+                    >
+                      {sup.data.is_rolling ? 'Active · Rolling' : 'Active'}
+                    </span>
+                  </div>
+                  <h3 class="text-sm font-bold leading-snug mb-2">{sup.data.title}</h3>
+                  <p class="text-xs text-ink-muted mb-3">{sup.data.provider}</p>
+                </div>
+                <div class="text-xs font-mono text-ink-muted pt-3 border-t border-border-subtle flex items-center justify-between">
+                  <span>
+                    {sup.data.is_rolling
+                      ? 'Rolling Basis'
+                      : sup.data.deadline_date
+                      ? `Deadline: ${formatDateEN(sup.data.deadline_date)}`
+                      : '-'}
+                  </span>
+                  <span class="text-brand-primary font-sans font-semibold">Details →</span>
+                </div>
+              </a>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. PUBLIC ARCHIVE -->
+  <section class="border-t border-border-subtle bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
+      <SectionHeading
+        eyebrow={siteCopy.home_sections.arsip.eyebrow}
+        title={siteCopy.home_sections.arsip.title}
+        ctaLabel="Browse Full Archive"
+        ctaHref="/arsip"
+      />
+      <p class="text-sm text-ink-muted max-w-2xl -mt-3 mb-7">
+        {siteCopy.home_sections.arsip.description}
+      </p>
+
+      <div class="overflow-x-auto border border-border-subtle rounded-lg">
+        <table class="w-full text-left text-xs sm:text-sm border-collapse">
+          <thead class="bg-bg-subtle text-brand-primary border-b border-border-subtle text-xs">
+            <tr>
+              <th class="py-3.5 px-4 font-semibold">Document Title</th>
+              <th class="py-3.5 px-4 font-semibold">Publisher / Source</th>
+              <th class="py-3.5 px-4 font-semibold">Year</th>
+              <th class="py-3.5 px-4 font-semibold">Lang</th>
+              <th class="py-3.5 px-4 font-semibold text-right">Action</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border-subtle bg-white">
+            {arsipList.map((doc) => (
+              <tr class="hover:bg-bg-subtle/80 transition">
+                <td class="py-3.5 px-4 font-semibold text-ink-primary">{doc.data.title}</td>
+                <td class="py-3.5 px-4 text-ink-muted">{doc.data.publisher}</td>
+                <td class="py-3.5 px-4 font-mono text-ink-muted">{doc.data.year}</td>
+                <td class="py-3.5 px-4">
+                  <span class="inline-block px-2 py-0.5 rounded bg-surface-muted font-mono text-[11px] text-ink-primary">
+                    {doc.data.language}
+                  </span>
+                </td>
+                <td class="py-3.5 px-4 text-right whitespace-nowrap">
+                  <a
+                    href={doc.data.file_or_url}
+                    download={doc.data.action_type === 'download_pdf' ? '' : undefined}
+                    target={doc.data.action_type === 'download_pdf' ? undefined : '_blank'}
+                    rel={doc.data.action_type === 'download_pdf' ? undefined : 'noopener noreferrer'}
+                    class="text-xs font-semibold text-brand-primary hover:underline"
+                  >
+                    {doc.data.action_type === 'download_pdf' ? 'Download PDF ↓' : 'Open Source ↗'}
+                  </a>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. DIALOGUE CTA -->
+  <section class="border-t border-border-subtle bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-12">
+      <div class="rounded-xl overflow-hidden border border-border-subtle grid grid-cols-1 lg:grid-cols-12">
+        <div class="lg:col-span-5 h-56 lg:h-auto bg-ink-primary">
+          <img
+            src="/images/design-2025/photo-1.jpg"
+            alt="Spektakel field research and community dialogue"
+            class="w-full h-full object-cover"
+            loading="lazy"
+          />
+        </div>
+        <div class="lg:col-span-7 bg-brand-primary text-white p-7 sm:p-10 md:p-12 flex flex-col justify-center">
+          <p class="text-xs font-semibold uppercase tracking-wider text-white/80 mb-2">
+            {siteCopy.home_cta.eyebrow}
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-bold leading-snug mb-3">
+            {siteCopy.home_cta.title}
+          </h2>
+          <p class="text-sm text-white/90 leading-relaxed mb-6 max-w-xl">
+            {siteCopy.home_cta.description}
+          </p>
+          <div class="flex flex-wrap items-center gap-3">
+            <a
+              href={`mailto:${siteCopy.footer.email}`}
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-white text-ink-primary hover:bg-brand-tint text-xs font-bold transition"
+            >
+              <span>{siteCopy.home_cta.primary_label}</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a
+              href="/en/about"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md border border-white/40 text-white hover:bg-white/10 text-xs font-semibold transition"
+            >
+              <span>{siteCopy.home_cta.secondary_label}</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const today = new Date().toISOString().slice(0, 10);
+    document.querySelectorAll('.dukungan-status-badge-en').forEach((el) => {
+      const isRolling = el.getAttribute('data-rolling') === 'true';
+      const deadline = el.getAttribute('data-deadline');
+      if (isRolling) {
+        el.textContent = 'Active · Rolling';
+        return;
+      }
+      if (!deadline) return;
+      if (today <= deadline) {
+        const diff = Math.ceil((new Date(deadline).getTime() - new Date(today).getTime()) / 86400000);
+        el.textContent = diff <= 30 ? `Active · ${diff}d left` : 'Active';
+      } else {
+        el.textContent = 'Closed';
+        el.className = 'dukungan-status-badge-en px-2 py-0.5 rounded font-semibold bg-stone-100 text-stone-600';
+      }
+    });
+  </script>
+</BaseLayout>

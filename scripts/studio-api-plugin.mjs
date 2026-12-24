@@ -201,13 +201,15 @@ export default function spektakelStudioPlugin() {
             return sendJson(res, 200, { counts, drafts, reminders, inboxCounts, timAhliCount, git: { dirty: gitDirtyCount, ahead: gitAhead } });
           }
 
-          // 1b. Get / Save Site Copy (Static Pages Text)
+          // 1b. Get / Save Site Copy (Static Pages Text — ID or EN)
           if (pathname === '/site-copy') {
-            const copyPath = path.join(root, 'src', 'data', 'site-copy.json');
+            const langParam = reqUrl.searchParams.get('lang') === 'en' ? 'en' : 'id';
+            const copyFile = langParam === 'en' ? 'site-copy.en.json' : 'site-copy.json';
+            const copyPath = path.join(root, 'src', 'data', copyFile);
             if (req.method === 'GET') {
-              if (!fs.existsSync(copyPath)) return sendJson(res, 404, { error: 'Berkas site-copy.json tidak ditemukan.' });
+              if (!fs.existsSync(copyPath)) return sendJson(res, 404, { error: `Berkas ${copyFile} tidak ditemukan.` });
               const data = JSON.parse(fs.readFileSync(copyPath, 'utf-8'));
-              return sendJson(res, 200, { data });
+              return sendJson(res, 200, { lang: langParam, data });
             }
             if (req.method === 'POST') {
               const payload = await readJsonBody(req);
@@ -217,7 +219,7 @@ export default function spektakelStudioPlugin() {
               }
               fs.mkdirSync(path.dirname(copyPath), { recursive: true });
               fs.writeFileSync(copyPath, JSON.stringify(nextData, null, 2) + '\n', 'utf-8');
-              return sendJson(res, 200, { ok: true });
+              return sendJson(res, 200, { ok: true, lang: langParam });
             }
           }
 
