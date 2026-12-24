@@ -1,0 +1,141 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+
+interface ContributorRecord {
+  slug: string;
+  name: string;
+  bio: string;
+  url?: string;
+  avatar?: string;
+  roles: string[];
+  articles: { title: string; href: string; collection: string; published_at: string; role: string }[];
+}
+
+interface Props {
+  authors: string[];
+  photographers?: string[];
+}
+
+const { authors = [], photographers = [] } = Astro.props;
+
+function slugify(s: string): string {
+  return s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+}
+
+let allContributors: ContributorRecord[] = [];
+try {
+  const jsonPath = path.resolve(process.cwd(), 'src/data/kontributor.json');
+  if (fs.existsSync(jsonPath)) {
+    allContributors = JSON.parse(fs.readFileSync(jsonPath, 'utf-8'));
+  }
+} catch {
+  allContributors = [];
+}
+
+const byKey = new Map<string, ContributorRecord>();
+for (const c of allContributors) {
+  byKey.set(c.name.trim().toLowerCase(), c);
+  byKey.set(c.slug.trim().toLowerCase(), c);
+}
+
+const IGNORE_NAMES = new Set(['dari berbagai sumber', 'various', 'istimewa', 'dok. pribadi', 'dokumentasi']);
+
+const merged = new Map<string, { name: string; slug: string; roles: string[]; bio: string; avatar: string; url: string; totalWorks: number }>();
+
+function addPerson(rawName: string, roleLabel: string) {
+  const clean = (rawName || '').trim();
+  if (!clean || IGNORE_NAMES.has(clean.toLowerCase())) return;
+  const match = byKey.get(clean.toLowerCase()) || byKey.get(slugify(clean));
+  const key = match ? match.slug : slugify(clean);
+  if (!merged.has(key)) {
+    merged.set(key, {
+      name: match?.name || clean,
+      slug: key,
+      roles: [roleLabel],
+      bio: match?.bio || '',
+      avatar: match?.avatar || '',
+      url: match?.url || '',
+      totalWorks: match?.articles?.length || 0,
+    });
+  } else {
+    const rec = merged.get(key)!;
+    if (!rec.roles.includes(roleLabel)) rec.roles.push(roleLabel);
+  }
+}
+
+for (const a of authors) addPerson(a, 'Penulis');
+for (const p of photographers) addPerson(p, 'Fotografer');
+
+const list = Array.from(merged.values());
+---
+
+{list.length > 0 && (
+  <section class="my-10 p-6 rounded-xl border border-border-subtle bg-bg-subtle" aria-label="Informasi Kontributor">
+    <div class="flex items-center justify-between gap-3 mb-4 pb-3 border-b border-border-subtle">
+      <h2 class="text-xs font-bold uppercase tracking-wider text-brand-primary">
+        Tentang Kontributor
+      </h2>
+      <a href="/kontributor" class="text-xs font-semibold text-ink-muted hover:text-brand-primary transition">
+        Semua Kontributor →
+      </a>
+    </div>
+
+    <div class="space-y-4">
+      {list.map((person) => (
+        <div class="flex items-start gap-4">
+          {person.avatar ? (
+            <img
+              src={person.avatar}
+              alt={person.name}
+              class="w-12 h-12 rounded-full object-cover border border-border-subtle bg-white shrink-0"
+              loading="lazy"
+            />
+          ) : (
+            <div class="w-12 h-12 rounded-full bg-brand-tint text-brand-primary font-bold text-sm flex items-center justify-center border border-brand-primary/20 shrink-0">
+              {person.name.split(/\s+/).slice(0, 2).map((w) => w[0]).join('').toUpperCase()}
+            </div>
+          )}
+
+          <div class="min-w-0 flex-1">
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <a
+                href={`/kontributor#${person.slug}`}
+                class="text-sm font-bold text-ink-primary hover:text-brand-primary transition"
+              >
+                {person.name}
+              </a>
+              <span class="px-2 py-0.5 rounded bg-white border border-border-subtle text-[11px] font-medium text-ink-muted">
+                {person.roles.join(' & ')}
+              </span>
+              {person.totalWorks > 1 && (
+                <span class="text-[11px] font-mono text-ink-muted">
+                  · {person.totalWorks} karya
+                </span>
+              )}
+            </div>
+
+            {person.bio ? (
+              <p class="text-xs text-ink-muted leading-relaxed">{person.bio}</p>
+            ) : (
+              <p class="text-xs text-ink-muted leading-relaxed">
+                Kontributor {person.roles.join(' & ').toLowerCase()} untuk publikasi dan dokumentasi seni budaya di Spektakel.
+              </p>
+            )}
+
+            {person.url && (
+              <a
+                href={person.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-block mt-1.5 text-[11px] font-semibold text-brand-primary hover:underline"
+              >
+                Tautan Profil ↗
+              </a>
+            )}
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+)}

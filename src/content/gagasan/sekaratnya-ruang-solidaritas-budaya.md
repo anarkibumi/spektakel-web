@@ -15,6 +15,7 @@ cover_caption: ''
 cover_credit: ''
 lead: Kesenian tak pernah lahir di ruang hampa. Ia adalah rahim tempat keluh-kesah, kemarahan, dan tawa masyarakat. Bagi masyarakat Nusantara, teater tradisi bukan sekadar tontonan pengisi waktu luang, melainkan sebuah institusi sosial. Sebagaimana Arja bagi masyarakat Bali atau Ketoprak bagi masyarakat Jawa, Lenong bagi masyarakat Betawi adalah sebuah ruang temu. Di masa jayanya, panggung Lenong adalah arena solidaritas, tempat berkumpulnya warga untuk menertawakan kehidupan, sekaligus merawat kewarasan kolektif di tengah himpitan struktural.
 related_slugs: []
+photographers: ["Dari berbagai sumber"]
 ---
 
 Nmun, seiring berjalannya waktu, panggung-panggung komunal ini tergusur, baik oleh aspal peradaban kota maupun algoritma digital. Esai ini coba menelusuri bagaimana hilangnya ruang-ruang fisik teater tradisi tidak hanya menandai matinya sebuah genre seni, tetapi juga mengindikasikan krisis yang lebih besar: matinya ruang solidaritas kultural di perkotaan dan lahirnya ilusi diskursus di era digital.

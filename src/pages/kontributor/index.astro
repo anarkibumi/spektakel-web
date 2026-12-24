@@ -1,0 +1,241 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+interface ContributorArticle {
+  title: string;
+  href: string;
+  collection: string;
+  published_at: string;
+  role: string;
+}
+
+interface ContributorRecord {
+  slug: string;
+  name: string;
+  bio: string;
+  url?: string;
+  avatar?: string;
+  roles: string[];
+  articles: ContributorArticle[];
+}
+
+let rawList: ContributorRecord[] = [];
+try {
+  const jsonPath = path.resolve(process.cwd(), 'src/data/kontributor.json');
+  if (fs.existsSync(jsonPath)) {
+    rawList = JSON.parse(fs.readFileSync(jsonPath, 'utf-8'));
+  }
+} catch {
+  rawList = [];
+}
+
+const EXCLUDE_SLUGS = new Set(['dari-berbagai-sumber']);
+const contributors = rawList.filter((c) => !EXCLUDE_SLUGS.has(c.slug));
+
+// Deduplicate articles per contributor (if both author & photographer on same article)
+const normalized = contributors.map((c) => {
+  const seen = new Map<string, { title: string; href: string; published_at: string; roles: string[] }>();
+  for (const a of c.articles) {
+    if (!seen.has(a.href)) {
+      seen.set(a.href, { title: a.title, href: a.href, published_at: a.published_at, roles: [a.role] });
+    } else {
+      const ex = seen.get(a.href)!;
+      if (!ex.roles.includes(a.role)) ex.roles.push(a.role);
+    }
+  }
+  const uniqueArticles = Array.from(seen.values()).sort((a, b) => b.published_at.localeCompare(a.published_at));
+  return { ...c, uniqueArticles };
+});
+---
+
+<BaseLayout
+  title="Kontributor — Spektakel"
+  description="Daftar penulis, fotografer, peneliti, dan penggerak budaya yang turut berkontribusi merawat pengetahuan ekosistem seni budaya bersama Spektakel."
+  currentPath="/kontributor"
+>
+  <section class="border-b border-border-subtle bg-bg-subtle">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-14">
+      <p class="text-xs font-semibold uppercase tracking-wider text-brand-primary mb-2">
+        Kerabat Penulis &amp; Fotografer
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink-primary mb-3">
+        Kontributor Spektakel
+      </h1>
+      <p class="text-sm md:text-base text-ink-muted max-w-2xl leading-relaxed">
+        Jejaring penulis, jurnalis, fotografer, peneliti, dan pegiat komunitas dari berbagai daerah yang catatan lapangan serta dokumentasinya membentuk arsip hidup Spektakel sejak 2017.
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-12">
+      <!-- Filter & Pencarian -->
+      <div class="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-border-subtle">
+        <div class="flex flex-wrap gap-2">
+          <button type="button" data-role="semua" class="role-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-brand-primary text-white cursor-pointer">
+            Semua ({normalized.length})
+          </button>
+          <button type="button" data-role="penulis" class="role-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-surface-muted border border-border-subtle text-ink-primary hover:border-brand-primary cursor-pointer">
+            Penulis
+          </button>
+          <button type="button" data-role="fotografer" class="role-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-surface-muted border border-border-subtle text-ink-primary hover:border-brand-primary cursor-pointer">
+            Fotografer
+          </button>
+        </div>
+
+        <input
+          id="contrib-search"
+          type="search"
+          placeholder="Cari nama kontributor atau judul tulisan..."
+          class="w-full sm:w-80 px-3.5 py-2 rounded-lg border border-border-subtle bg-white text-xs focus:outline-none focus:border-brand-primary"
+        />
+      </div>
+
+      <!-- Grid Kontributor -->
+      <div id="contrib-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {normalized.map((c) => (
+          <article
+            id={c.slug}
+            data-roles={c.roles.map((r) => r.toLowerCase()).join(',')}
+            data-search={`${c.name} ${c.bio} ${c.uniqueArticles.map((a) => a.title).join(' ')}`.toLowerCase()}
+            class="contrib-card scroll-mt-24 rounded-xl border border-border-subtle bg-white p-6 flex flex-col justify-between gap-4"
+          >
+            <div>
+              <div class="flex items-start gap-4 mb-3">
+                {c.avatar ? (
+                  <img
+                    src={c.avatar}
+                    alt={c.name}
+                    class="w-14 h-14 rounded-full object-cover border border-border-subtle bg-surface-muted shrink-0"
+                    loading="lazy"
+                  />
+                ) : (
+                  <div class="w-14 h-14 rounded-full bg-brand-tint text-brand-primary font-bold text-base flex items-center justify-center border border-brand-primary/20 shrink-0">
+                    {c.name.split(/\s+/).slice(0, 2).map((w) => w[0]).join('').toUpperCase()}
+                  </div>
+                )}
+
+                <div class="min-w-0 flex-1">
+                  <h2 class="text-base font-bold text-ink-primary leading-snug">{c.name}</h2>
+                  <div class="flex flex-wrap items-center gap-1.5 mt-1">
+                    {c.roles.map((role) => (
+                      <span class="px-2 py-0.5 rounded bg-brand-tint text-brand-primary text-[11px] font-semibold">
+                        {role}
+                      </span>
+                    ))}
+                    <span class="text-[11px] font-mono text-ink-muted ml-1">
+                      {c.uniqueArticles.length} karya
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              {c.bio && (
+                <p class="text-xs text-ink-muted leading-relaxed mb-3">{c.bio}</p>
+              )}
+
+              {c.url && (
+                <a
+                  href={c.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-block text-xs font-semibold text-brand-primary hover:underline mb-3"
+                >
+                  Tautan Profil / Media Sosial ↗
+                </a>
+              )}
+            </div>
+
+            {c.uniqueArticles.length > 0 && (
+              <div class="pt-3 border-t border-border-subtle">
+                <p class="text-[11px] font-semibold uppercase tracking-wider text-ink-muted mb-2">
+                  Karya Terpublikasi
+                </p>
+                <ul class="space-y-1.5 text-xs">
+                  {c.uniqueArticles.slice(0, 4).map((art) => (
+                    <li>
+                      <a href={art.href} class="text-ink-primary hover:text-brand-primary transition line-clamp-1">
+                        · {art.title}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+                {c.uniqueArticles.length > 4 && (
+                  <details class="mt-2">
+                    <summary class="text-[11px] font-semibold text-brand-primary cursor-pointer hover:underline">
+                      Lihat {c.uniqueArticles.length - 4} karya lainnya
+                    </summary>
+                    <ul class="mt-1.5 space-y-1.5 text-xs">
+                      {c.uniqueArticles.slice(4).map((art) => (
+                        <li>
+                          <a href={art.href} class="text-ink-primary hover:text-brand-primary transition line-clamp-1">
+                            · {art.title}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </details>
+                )}
+              </div>
+            )}
+          </article>
+        ))}
+      </div>
+
+      <!-- Ajakan Berbagi Tulisan & Informasi Kegiatan (Adaptasi dewasa dari halaman Kontributor lama) -->
+      <div class="mt-14 rounded-xl border border-border-subtle bg-bg-subtle p-7 md:p-9">
+        <p class="text-xs font-semibold uppercase tracking-wider text-brand-primary mb-2">
+          Berbagi Pengetahuan
+        </p>
+        <h2 class="text-xl sm:text-2xl font-extrabold text-ink-primary mb-3">
+          Ingin Berbagi Catatan Lapangan atau Informasi Kegiatan Budaya?
+        </h2>
+        <p class="text-sm text-ink-muted leading-relaxed max-w-2xl mb-5">
+          Spektakel terbuka terhadap gagasan tulisan kritis, catatan observasi komunitas daerah, seri fotografi dokumenter, maupun informasi agenda kegiatan dan dukungan seni budaya di wilayah Anda untuk ditinjau bersama redaksi.
+        </p>
+        <a
+          href="mailto:kontak@spektakel.id?subject=Kontributor%20Spektakel"
+          class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-brand-primary hover:bg-brand-primary-dark text-white text-xs font-semibold transition"
+        >
+          <span>Kirim ke kontak@spektakel.id</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const buttons = document.querySelectorAll('.role-btn');
+    const searchInput = document.getElementById('contrib-search') as HTMLInputElement | null;
+    const cards = document.querySelectorAll('.contrib-card');
+    let activeRole = 'semua';
+
+    function applyFilter() {
+      const q = (searchInput?.value || '').trim().toLowerCase();
+      cards.forEach((card) => {
+        const roles = (card.getAttribute('data-roles') || '').split(',');
+        const hay = card.getAttribute('data-search') || '';
+        const roleOk = activeRole === 'semua' || roles.includes(activeRole);
+        const searchOk = !q || hay.includes(q);
+        (card as HTMLElement).style.display = roleOk && searchOk ? '' : 'none';
+      });
+    }
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeRole = btn.getAttribute('data-role') || 'semua';
+        buttons.forEach((b) => {
+          const isAct = b === btn;
+          b.className = isAct
+            ? 'role-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-brand-primary text-white cursor-pointer'
+            : 'role-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-surface-muted border border-border-subtle text-ink-primary hover:border-brand-primary cursor-pointer';
+        });
+        applyFilter();
+      });
+    });
+
+    searchInput?.addEventListener('input', applyFilter);
+  </script>
+</BaseLayout>

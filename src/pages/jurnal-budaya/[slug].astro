@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ContributorBox from '../../components/ContributorBox.astro';
 import { formatTanggalID, RUBRIK_LABELS } from '../../utils/format';
 import { getRelatedArticles, type ArticleCandidate } from '../../utils/related';
 
@@ -120,8 +121,14 @@ const canonicalUrl = `https://www.spektakel.id/jurnal-budaya/${entry.id}`;
         </p>
 
         <div class="flex flex-wrap items-center justify-between gap-4 text-xs text-ink-muted">
-          <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
-            <span>Oleh <strong class="text-ink-primary font-semibold">{entry.data.authors.join(', ')}</strong></span>
+          <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+            <span>Teks: <strong class="text-ink-primary font-semibold">{entry.data.authors.join(', ')}</strong></span>
+            {(entry.data.cover_credit || entry.data.photographers.length > 0) && (
+              <>
+                <span>·</span>
+                <span>Foto: <strong class="text-ink-primary font-semibold">{entry.data.cover_credit || entry.data.photographers.join(', ')}</strong></span>
+              </>
+            )}
             <span>·</span>
             <time datetime={entry.data.published_at.toISOString()}>{formatTanggalID(entry.data.published_at)}</time>
             <span>·</span>
@@ -142,9 +149,12 @@ const canonicalUrl = `https://www.spektakel.id/jurnal-budaya/${entry.id}`;
       </header>
 
       <!-- Body Artikel -->
-      <div class="prose-spektakel mb-12">
+      <div class="prose-spektakel mb-10">
         <Content />
       </div>
+
+      <!-- Informasi Kontributor -->
+      <ContributorBox authors={entry.data.authors} photographers={entry.data.photographers} />
 
       <!-- Prev / Next Article Navigation -->
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 py-6 border-y border-border-subtle mb-12">

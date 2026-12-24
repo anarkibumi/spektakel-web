@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ContributorBox from '../../components/ContributorBox.astro';
 import { formatTanggalID } from '../../utils/format';
 import { getRelatedArticles, type ArticleCandidate } from '../../utils/related';
 
@@ -90,8 +91,16 @@ const { Content } = await render(entry);
           {entry.data.lead}
         </p>
 
-        <div class="flex items-center justify-between text-xs text-ink-muted py-3 border-y border-border-subtle">
-          <span>Penulis: <strong class="text-ink-primary">{entry.data.authors.join(', ')}</strong></span>
+        <div class="flex flex-wrap items-center justify-between gap-3 text-xs text-ink-muted py-3 border-y border-border-subtle">
+          <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+            <span>Teks: <strong class="text-ink-primary">{entry.data.authors.join(', ')}</strong></span>
+            {(entry.data.cover_credit || entry.data.photographers.length > 0) && (
+              <>
+                <span>·</span>
+                <span>Foto: <strong class="text-ink-primary">{entry.data.cover_credit || entry.data.photographers.join(', ')}</strong></span>
+              </>
+            )}
+          </div>
           <time datetime={entry.data.published_at.toISOString()}>{formatTanggalID(entry.data.published_at)}</time>
         </div>
       </header>
@@ -100,11 +109,13 @@ const { Content } = await render(entry);
         <div class="aspect-[16/9] rounded-xl overflow-hidden border border-border-subtle bg-surface-muted">
           <img src={entry.data.cover_image} alt={entry.data.cover_caption || entry.data.title} class="w-full h-full object-cover" />
         </div>
-        {(entry.data.cover_caption || entry.data.cover_credit) && (
+        {(entry.data.cover_caption || entry.data.cover_credit || entry.data.photographers.length > 0) && (
           <figcaption class="mt-2.5 text-xs text-ink-muted leading-relaxed">
             {entry.data.cover_caption && <span class="text-ink-secondary">{entry.data.cover_caption}</span>}
-            {entry.data.cover_caption && entry.data.cover_credit && <span> · </span>}
-            {entry.data.cover_credit && <span>Foto: {entry.data.cover_credit}</span>}
+            {entry.data.cover_caption && (entry.data.cover_credit || entry.data.photographers.length > 0) && <span> · </span>}
+            {(entry.data.cover_credit || entry.data.photographers.length > 0) && (
+              <span>Foto: {entry.data.cover_credit || entry.data.photographers.join(', ')}</span>
+            )}
           </figcaption>
         )}
       </figure>
@@ -114,7 +125,7 @@ const { Content } = await render(entry);
       </div>
 
       {entry.data.references.length > 0 && (
-        <aside class="p-5 rounded-xl bg-bg-subtle border border-border-subtle mb-12">
+        <aside class="p-5 rounded-xl bg-bg-subtle border border-border-subtle mb-10">
           <h2 class="text-xs font-bold uppercase tracking-wider text-brand-primary mb-2.5">
             Referensi &amp; Rujukan Kebijakan
           </h2>
@@ -133,6 +144,9 @@ const { Content } = await render(entry);
           </ul>
         </aside>
       )}
+
+      <!-- Informasi Kontributor -->
+      <ContributorBox authors={entry.data.authors} photographers={entry.data.photographers} />
 
       {related.length > 0 && (
         <section class="pt-8 border-t border-border-subtle">

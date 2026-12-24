@@ -27,6 +27,7 @@ const gagasan = defineCollection({
     title: z.string(),
     published_at: z.coerce.date(),
     authors: z.array(z.string()).default(['Redaksi']),
+    photographers: z.array(z.string()).default([]),
     lead: z.string(),
     cover_image: z.string(),
     cover_caption: z.string().optional(),
