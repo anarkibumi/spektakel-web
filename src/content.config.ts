@@ -171,9 +171,58 @@ const rekamJejak = defineCollection({
   }),
 });
 
+const jurnalEn = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/jurnal-en' }),
+  schema: z.object({
+    title: z.string(),
+    rubrik: z.enum(['sorotan', 'ini-indonesia', 'eksplorasi']),
+    published_at: z.coerce.date(),
+    authors: z.array(z.string()).default(['Redaksi']),
+    photographers: z.array(z.string()).default([]),
+    lead: z.string(),
+    cover_image: z.string(),
+    cover_caption: z.string().optional(),
+    cover_credit: z.string().optional(),
+    tags: z.array(z.string()).default([]),
+    related_slugs: z.array(z.string()).default([]),
+    reading_time: z.number().int().positive().default(5),
+    featured: z.boolean().default(false),
+    status: z.enum(['draft', 'published']).default('published'),
+  }),
+});
+
+const gagasanEn = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/gagasan-en' }),
+  schema: z.object({
+    title: z.string(),
+    published_at: z.coerce.date(),
+    authors: z.array(z.string()).default(['Redaksi']),
+    photographers: z.array(z.string()).default([]),
+    lead: z.string(),
+    cover_image: z.string(),
+    cover_caption: z.string().optional(),
+    cover_credit: z.string().optional(),
+    tags: z.array(z.string()).default([]),
+    related_slugs: z.array(z.string()).default([]),
+    reading_time: z.number().int().positive().default(6),
+    featured: z.boolean().default(false),
+    references: z
+      .array(
+        z.object({
+          label: z.string(),
+          url: z.string().url().optional(),
+        })
+      )
+      .default([]),
+    status: z.enum(['draft', 'published']).default('published'),
+  }),
+});
+
 export const collections = {
   jurnal,
   gagasan,
+  'jurnal-en': jurnalEn,
+  'gagasan-en': gagasanEn,
   publikasi,
   arsip,
   kegiatan,

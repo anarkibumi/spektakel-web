@@ -1,4 +1,19 @@
+import fs from 'node:fs';
+import path from 'node:path';
+
 export type Locale = 'id' | 'en';
+
+export const RUBRIK_LABELS_EN: Record<string, string> = {
+  sorotan: 'Spotlight',
+  'ini-indonesia': 'This is Indonesia!',
+  eksplorasi: 'Exploration',
+};
+
+export function hasEnglishArticle(col: 'gagasan' | 'jurnal', slug: string): boolean {
+  const safe = path.basename(slug);
+  const target = path.resolve(process.cwd(), 'src', 'content', `${col}-en`, `${safe}.md`);
+  return fs.existsSync(target);
+}
 
 export function getLocaleFromPath(currentPath: string = '/'): Locale {
   return currentPath === '/en' || currentPath.startsWith('/en/') ? 'en' : 'id';
@@ -25,7 +40,38 @@ export function getAlternatePaths(currentPath: string = '/'): { id: string; en: 
     return { id: `/rekam-jejak/${slug}`, en: `/en/track-record/${slug}` };
   }
 
-  // Dynamic Indonesian-first pages link cleanly to the English Studio overview (/en)
+  // Gagasan <-> Ideas
+  if (clean === '/gagasan' || clean === '/en/ideas') {
+    return { id: '/gagasan', en: '/en/ideas' };
+  }
+  if (clean.startsWith('/gagasan/')) {
+    const slug = clean.slice('/gagasan/'.length);
+    return {
+      id: `/gagasan/${slug}`,
+      en: hasEnglishArticle('gagasan', slug) ? `/en/ideas/${slug}` : '/en/ideas',
+    };
+  }
+  if (clean.startsWith('/en/ideas/')) {
+    const slug = clean.slice('/en/ideas/'.length);
+    return { id: `/gagasan/${slug}`, en: `/en/ideas/${slug}` };
+  }
+
+  // Jurnal Budaya <-> Cultural Journal
+  if (clean === '/jurnal-budaya' || clean === '/en/journal') {
+    return { id: '/jurnal-budaya', en: '/en/journal' };
+  }
+  if (clean.startsWith('/jurnal-budaya/')) {
+    const slug = clean.slice('/jurnal-budaya/'.length);
+    return {
+      id: `/jurnal-budaya/${slug}`,
+      en: hasEnglishArticle('jurnal', slug) ? `/en/journal/${slug}` : '/en/journal',
+    };
+  }
+  if (clean.startsWith('/en/journal/')) {
+    const slug = clean.slice('/en/journal/'.length);
+    return { id: `/jurnal-budaya/${slug}`, en: `/en/journal/${slug}` };
+  }
+
   return { id: clean, en: '/en' };
 }
 

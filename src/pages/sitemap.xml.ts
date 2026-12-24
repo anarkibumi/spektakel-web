@@ -2,9 +2,11 @@ import { getCollection } from 'astro:content';
 
 export async function GET() {
   const site = 'https://www.spektakel.id';
-  const [jurnal, gagasan, publikasi, kegiatan, dukungan, rekamJejak] = await Promise.all([
+  const [jurnal, gagasan, jurnalEn, gagasanEn, publikasi, kegiatan, dukungan, rekamJejak] = await Promise.all([
     getCollection('jurnal', ({ data }) => data.status === 'published'),
     getCollection('gagasan', ({ data }) => data.status === 'published'),
+    getCollection('jurnal-en', ({ data }) => data.status === 'published'),
+    getCollection('gagasan-en', ({ data }) => data.status === 'published'),
     getCollection('publikasi', ({ data }) => data.status === 'published'),
     getCollection('kegiatan', ({ data }) => data.status === 'published'),
     getCollection('dukungan', ({ data }) => data.status === 'published'),
@@ -25,11 +27,15 @@ export async function GET() {
     '/en',
     '/en/about',
     '/en/track-record',
+    '/en/ideas',
+    '/en/journal',
   ];
 
   const dynamicRoutes = [
     ...jurnal.map((i) => `/jurnal-budaya/${i.id}`),
     ...gagasan.map((i) => `/gagasan/${i.id}`),
+    ...jurnalEn.map((i) => `/en/journal/${i.id}`),
+    ...gagasanEn.map((i) => `/en/ideas/${i.id}`),
     ...publikasi.map((i) => `/publikasi/${i.id}`),
     ...kegiatan.map((i) => `/direktori-kegiatan/${i.id}`),
     ...dukungan.map((i) => `/direktori-dukungan/${i.id}`),

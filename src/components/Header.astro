@@ -16,8 +16,8 @@ const alt = getAlternatePaths(currentPath);
 
 const navLinks = isEN
   ? [
-      { label: 'Journal', href: '/jurnal-budaya' },
-      { label: 'Ideas', href: '/gagasan' },
+      { label: 'Journal', href: '/en/journal' },
+      { label: 'Ideas', href: '/en/ideas' },
       { label: 'Publications', href: '/publikasi' },
       { label: 'Archive', href: '/arsip' },
       { label: 'Directory', href: '/direktori-kegiatan', matchPrefix: '/direktori' },
@@ -128,8 +128,8 @@ function isActive(link: (typeof navLinks)[number]): boolean {
   <!-- Mobile Navigation Drawer -->
   <div id="mobile-menu-drawer" class="hidden lg:hidden border-t border-white/15 bg-brand-primary px-5 py-4">
     <nav class="flex flex-col gap-3 text-sm font-medium" aria-label={isEN ? 'Mobile Navigation' : 'Navigasi Mobile'}>
-      <a href="/jurnal-budaya" class="py-1.5 hover:underline">{isEN ? 'Cultural Journal (ID)' : 'Jurnal Budaya'}</a>
-      <a href="/gagasan" class="py-1.5 hover:underline">{isEN ? 'Ideas (ID)' : 'Gagasan'}</a>
+      <a href={isEN ? '/en/journal' : '/jurnal-budaya'} class="py-1.5 hover:underline">{isEN ? 'Cultural Journal' : 'Jurnal Budaya'}</a>
+      <a href={isEN ? '/en/ideas' : '/gagasan'} class="py-1.5 hover:underline">{isEN ? 'Ideas' : 'Gagasan'}</a>
       <a href="/publikasi" class="py-1.5 hover:underline">{isEN ? 'Publications' : 'Publikasi'}</a>
       <a href="/arsip" class="py-1.5 hover:underline">{isEN ? 'Archive' : 'Arsip'}</a>
       <div class="border-t border-white/15 pt-2 flex flex-col gap-2">

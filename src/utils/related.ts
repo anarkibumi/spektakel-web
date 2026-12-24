@@ -1,4 +1,5 @@
 import { RUBRIK_LABELS } from './format';
+import { RUBRIK_LABELS_EN, type Locale } from './i18n';
 
 export interface ArticleCandidate {
   id: string;
@@ -17,7 +18,8 @@ export function getRelatedArticles(
   current: ArticleCandidate,
   pool: ArticleCandidate[],
   manualSlugs: string[] = [],
-  limit = 3
+  limit = 3,
+  lang: Locale = 'id'
 ) {
   const bySlug = new Map(pool.filter((p) => !(p.id === current.id && p.collection === current.collection)).map((p) => [p.id, p]));
   const picked: ArticleCandidate[] = [];
@@ -35,7 +37,7 @@ export function getRelatedArticles(
   }
 
   if (picked.length >= limit) {
-    return picked.map(toDisplayCard);
+    return picked.map((a) => toDisplayCard(a, lang));
   }
 
   // 2. Lengkapi otomatis berdasarkan kemiripan topik (tags), rubrik/koleksi, penulis, dan kebaruan
@@ -66,10 +68,22 @@ export function getRelatedArticles(
     if (picked.length >= limit) break;
   }
 
-  return picked.map(toDisplayCard);
+  return picked.map((a) => toDisplayCard(a, lang));
 }
 
-function toDisplayCard(a: ArticleCandidate) {
+function toDisplayCard(a: ArticleCandidate, lang: Locale = 'id') {
+  if (lang === 'en') {
+    return {
+      id: a.id,
+      href: a.collection === 'gagasan' ? `/en/ideas/${a.id}` : `/en/journal/${a.id}`,
+      badge: a.collection === 'gagasan' ? 'Ideas' : RUBRIK_LABELS_EN[a.rubrik ?? 'sorotan'] || 'Journal',
+      title: a.title,
+      lead: a.lead,
+      cover_image: a.cover_image,
+      reading_time: a.reading_time,
+      published_at: a.published_at,
+    };
+  }
   return {
     id: a.id,
     href: a.collection === 'gagasan' ? `/gagasan/${a.id}` : `/jurnal-budaya/${a.id}`,

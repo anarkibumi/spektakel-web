@@ -15,9 +15,11 @@ interface ContributorRecord {
 interface Props {
   authors: string[];
   photographers?: string[];
+  lang?: 'id' | 'en';
 }
 
-const { authors = [], photographers = [] } = Astro.props;
+const { authors = [], photographers = [], lang = 'id' } = Astro.props;
+const isEN = lang === 'en';
 
 function slugify(s: string): string {
   return s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
@@ -64,20 +66,20 @@ function addPerson(rawName: string, roleLabel: string) {
   }
 }
 
-for (const a of authors) addPerson(a, 'Penulis');
-for (const p of photographers) addPerson(p, 'Fotografer');
+for (const a of authors) addPerson(a, isEN ? 'Writer' : 'Penulis');
+for (const p of photographers) addPerson(p, isEN ? 'Photographer' : 'Fotografer');
 
 const list = Array.from(merged.values());
 ---
 
 {list.length > 0 && (
-  <section class="my-10 p-6 rounded-xl border border-border-subtle bg-bg-subtle" aria-label="Informasi Kontributor">
+  <section class="my-10 p-6 rounded-xl border border-border-subtle bg-bg-subtle" aria-label={isEN ? 'Contributors' : 'Informasi Kontributor'}>
     <div class="flex items-center justify-between gap-3 mb-4 pb-3 border-b border-border-subtle">
       <h2 class="text-xs font-bold uppercase tracking-wider text-brand-primary">
-        Tentang Kontributor
+        {isEN ? 'About the Contributors' : 'Tentang Kontributor'}
       </h2>
       <a href="/kontributor" class="text-xs font-semibold text-ink-muted hover:text-brand-primary transition">
-        Semua Kontributor →
+        {isEN ? 'All Contributors →' : 'Semua Kontributor →'}
       </a>
     </div>
 
@@ -110,7 +112,7 @@ const list = Array.from(merged.values());
               </span>
               {person.totalWorks > 1 && (
                 <span class="text-[11px] font-mono text-ink-muted">
-                  · {person.totalWorks} karya
+                  · {person.totalWorks} {isEN ? 'works' : 'karya'}
                 </span>
               )}
             </div>
@@ -119,7 +121,9 @@ const list = Array.from(merged.values());
               <p class="text-xs text-ink-muted leading-relaxed">{person.bio}</p>
             ) : (
               <p class="text-xs text-ink-muted leading-relaxed">
-                Kontributor {person.roles.join(' & ').toLowerCase()} untuk publikasi dan dokumentasi seni budaya di Spektakel.
+                {isEN
+                  ? `Contributing ${person.roles.join(' & ').toLowerCase()} for Spektakel's arts and culture publications.`
+                  : `Kontributor ${person.roles.join(' & ').toLowerCase()} untuk publikasi dan dokumentasi seni budaya di Spektakel.`}
               </p>
             )}
 
@@ -130,7 +134,7 @@ const list = Array.from(merged.values());
                 rel="noopener noreferrer"
                 class="inline-block mt-1.5 text-[11px] font-semibold text-brand-primary hover:underline"
               >
-                Tautan Profil ↗
+                {isEN ? 'Profile Link ↗' : 'Tautan Profil ↗'}
               </a>
             )}
           </div>

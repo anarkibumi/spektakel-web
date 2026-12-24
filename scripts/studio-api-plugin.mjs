@@ -9,6 +9,8 @@ const execFileAsync = promisify(execFile);
 const COLLECTIONS = {
   jurnal: { ext: 'md', label: 'Jurnal Budaya' },
   gagasan: { ext: 'md', label: 'Gagasan' },
+  'jurnal-en': { ext: 'md', label: 'Jurnal Budaya (EN)' },
+  'gagasan-en': { ext: 'md', label: 'Gagasan (EN)' },
   publikasi: { ext: 'json', label: 'Publikasi' },
   arsip: { ext: 'json', label: 'Arsip' },
   kegiatan: { ext: 'json', label: 'Direktori Kegiatan' },
@@ -307,7 +309,7 @@ export default function spektakelStudioPlugin() {
               fs.writeFileSync(targetPath, JSON.stringify(data, null, 2) + '\n', 'utf-8');
             } else {
               const words = (payload.body || '').trim().split(/\s+/).filter(Boolean).length;
-              if (!data.reading_time && (col === 'jurnal' || col === 'gagasan')) {
+              if (!data.reading_time && (col === 'jurnal' || col === 'gagasan' || col === 'jurnal-en' || col === 'gagasan-en')) {
                 data.reading_time = Math.max(1, Math.round(words / 200));
               }
               fs.writeFileSync(targetPath, serializeMarkdownFile(data, payload.body || ''), 'utf-8');

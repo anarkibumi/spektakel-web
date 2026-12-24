@@ -150,6 +150,14 @@ import '../styles/global.css';
               <span>Gagasan</span>
               <span data-badge="gagasan" class="font-mono text-[11px] text-[#657790]">-</span>
             </button>
+            <button data-view="gagasan-en" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
+              <span>Ideas · Gagasan (EN)</span>
+              <span data-badge="gagasan-en" class="font-mono text-[11px] text-[#657790]">-</span>
+            </button>
+            <button data-view="jurnal-en" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
+              <span>Journal · Jurnal (EN)</span>
+              <span data-badge="jurnal-en" class="font-mono text-[11px] text-[#657790]">-</span>
+            </button>
             <button data-view="publikasi" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
               <span>Publikasi (PDF)</span>
               <span data-badge="publikasi" class="font-mono text-[11px] text-[#657790]">-</span>
@@ -323,6 +331,47 @@ import '../styles/global.css';
             { name: 'cover_credit', label: 'Kredit Foto Utama (opsional)', type: 'text' },
             { name: 'lead', label: 'Tesis Singkat / Lead', type: 'textarea', required: true },
             { name: 'related_slugs', label: 'Artikel Terkait (Opsional — kosongkan untuk otomatis)', type: 'related_articles' },
+          ],
+          hasBody: true,
+        },
+        'gagasan-en': {
+          title: 'Ideas · Gagasan (EN)',
+          subtitle: 'English editions of Spektakel critical essays (/en/ideas).',
+          fields: [
+            { name: 'title', label: 'Essay Title (EN)', type: 'text', required: true },
+            { name: 'status', label: 'Status', type: 'select', options: ['published', 'draft'] },
+            { name: 'published_at', label: 'Published Date', type: 'date' },
+            { name: 'authors', label: 'Authors (comma-separated)', type: 'list' },
+            { name: 'photographers', label: 'Photographers (comma-separated)', type: 'list' },
+            { name: 'tags', label: 'Tags (comma-separated)', type: 'list' },
+            { name: 'reading_time', label: 'Reading Time (minutes)', type: 'number' },
+            { name: 'featured', label: 'Featured Essay', type: 'checkbox' },
+            { name: 'cover_image', label: 'Cover Photo', type: 'image' },
+            { name: 'cover_caption', label: 'Cover Caption (EN, optional)', type: 'text' },
+            { name: 'cover_credit', label: 'Photo Credit (optional)', type: 'text' },
+            { name: 'lead', label: 'Lead / Summary (EN)', type: 'textarea', required: true },
+            { name: 'related_slugs', label: 'Related Articles (optional)', type: 'related_articles' },
+          ],
+          hasBody: true,
+        },
+        'jurnal-en': {
+          title: 'Journal · Jurnal Budaya (EN)',
+          subtitle: 'English editions of curated Cultural Journal articles (/en/journal).',
+          fields: [
+            { name: 'title', label: 'Article Title (EN)', type: 'text', required: true },
+            { name: 'rubrik', label: 'Rubric', type: 'select', options: ['sorotan', 'ini-indonesia', 'eksplorasi'] },
+            { name: 'status', label: 'Status', type: 'select', options: ['published', 'draft'] },
+            { name: 'published_at', label: 'Published Date', type: 'date' },
+            { name: 'authors', label: 'Authors (comma-separated)', type: 'list' },
+            { name: 'photographers', label: 'Photographers (comma-separated)', type: 'list' },
+            { name: 'tags', label: 'Tags (comma-separated)', type: 'list' },
+            { name: 'reading_time', label: 'Reading Time (minutes)', type: 'number' },
+            { name: 'featured', label: 'Featured Article', type: 'checkbox' },
+            { name: 'cover_image', label: 'Cover Photo', type: 'image' },
+            { name: 'cover_caption', label: 'Cover Caption (EN, optional)', type: 'text' },
+            { name: 'cover_credit', label: 'Photo Credit (optional)', type: 'text' },
+            { name: 'lead', label: 'Lead / Summary (EN)', type: 'textarea', required: true },
+            { name: 'related_slugs', label: 'Related Articles (optional)', type: 'related_articles' },
           ],
           hasBody: true,
         },
@@ -824,7 +873,7 @@ import '../styles/global.css';
         html += '</div>';
 
         if (meta.hasBody) {
-          const allowBacaJuga = col === 'jurnal' || col === 'gagasan';
+          const allowBacaJuga = col === 'jurnal' || col === 'gagasan' || col === 'jurnal-en' || col === 'gagasan-en';
           html += `
             <div class="space-y-2.5">
               <div class="flex flex-wrap items-center justify-between gap-2">
@@ -1414,7 +1463,7 @@ import '../styles/global.css';
         const relatedSearch = document.getElementById('related-search-related_slugs');
         const relatedResults = document.getElementById('related-results-related_slugs');
 
-        if ((col === 'jurnal' || col === 'gagasan') && hiddenRelated && chipsBox && relatedSearch && relatedResults) {
+        if ((col === 'jurnal' || col === 'gagasan' || col === 'jurnal-en' || col === 'gagasan-en') && hiddenRelated && chipsBox && relatedSearch && relatedResults) {
           let selectedSlugs = hiddenRelated.value
             .split(',')
             .map((s) => s.trim())

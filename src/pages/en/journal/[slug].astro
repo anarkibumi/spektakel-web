@@ -1,0 +1,223 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ContributorBox from '../../../components/ContributorBox.astro';
+import { formatDateEN, RUBRIK_LABELS_EN } from '../../../utils/i18n';
+import { getRelatedArticles, type ArticleCandidate } from '../../../utils/related';
+
+export async function getStaticPaths() {
+  const items = (await getCollection('jurnal-en', ({ data }) => data.status === 'published'))
+    .sort((a, b) => b.data.published_at.getTime() - a.data.published_at.getTime());
+  const gagasanItems = await getCollection('gagasan-en', ({ data }) => data.status === 'published');
+
+  const pool: ArticleCandidate[] = [
+    ...items.map((j) => ({
+      id: j.id,
+      collection: 'jurnal' as const,
+      title: j.data.title,
+      lead: j.data.lead,
+      cover_image: j.data.cover_image,
+      published_at: j.data.published_at,
+      reading_time: j.data.reading_time,
+      tags: j.data.tags,
+      authors: j.data.authors,
+      rubrik: j.data.rubrik,
+    })),
+    ...gagasanItems.map((g) => ({
+      id: g.id,
+      collection: 'gagasan' as const,
+      title: g.data.title,
+      lead: g.data.lead,
+      cover_image: g.data.cover_image,
+      published_at: g.data.published_at,
+      reading_time: g.data.reading_time,
+      tags: g.data.tags,
+      authors: g.data.authors,
+    })),
+  ];
+
+  return items.map((entry, idx) => {
+    const current: ArticleCandidate = {
+      id: entry.id,
+      collection: 'jurnal',
+      title: entry.data.title,
+      lead: entry.data.lead,
+      cover_image: entry.data.cover_image,
+      published_at: entry.data.published_at,
+      reading_time: entry.data.reading_time,
+      tags: entry.data.tags,
+      authors: entry.data.authors,
+      rubrik: entry.data.rubrik,
+    };
+
+    return {
+      params: { slug: entry.id },
+      props: {
+        entry,
+        prevEntry: idx < items.length - 1 ? items[idx + 1] : null,
+        nextEntry: idx > 0 ? items[idx - 1] : null,
+        related: getRelatedArticles(current, pool, entry.data.related_slugs, 3, 'en'),
+      },
+    };
+  });
+}
+
+const { entry, prevEntry, nextEntry, related } = Astro.props;
+const { Content } = await render(entry);
+const canonicalUrl = `https://www.spektakel.id/en/journal/${entry.id}`;
+---
+
+<BaseLayout
+  title={`${entry.data.title} — Cultural Journal · Spektakel`}
+  description={entry.data.lead}
+  currentPath={`/en/journal/${entry.id}`}
+  lang="en"
+>
+  <article class="bg-bg-page">
+    <div class="max-w-[900px] mx-auto px-5 md:px-10 py-10 md:py-14">
+      <!-- Breadcrumb -->
+      <nav class="flex flex-wrap items-center justify-between gap-2 text-xs text-ink-muted mb-6" aria-label="Breadcrumb">
+        <div class="flex items-center gap-2">
+          <a href="/en" class="hover:text-brand-primary">Home</a>
+          <span>/</span>
+          <a href="/en/journal" class="hover:text-brand-primary">Cultural Journal</a>
+          <span>/</span>
+          <a href={`/en/journal?rubrik=${entry.data.rubrik}`} class="text-brand-primary font-medium hover:underline">
+            {RUBRIK_LABELS_EN[entry.data.rubrik]}
+          </a>
+        </div>
+        <a
+          href={`/jurnal-budaya/${entry.id}`}
+          class="px-2.5 py-1 rounded-md border border-border-subtle bg-bg-subtle hover:border-brand-primary hover:text-brand-primary transition font-medium"
+        >
+          Read Indonesian Original (ID) ↗
+        </a>
+      </nav>
+
+      <!-- Hero Image -->
+      <figure class="mb-8">
+        <div class="aspect-[16/9] rounded-xl overflow-hidden border border-border-subtle bg-surface-muted">
+          <img src={entry.data.cover_image} alt={entry.data.cover_caption || entry.data.title} class="w-full h-full object-cover" />
+        </div>
+        {(entry.data.cover_caption || entry.data.cover_credit || entry.data.photographers.length > 0) && (
+          <figcaption class="mt-2.5 text-xs text-ink-muted leading-relaxed">
+            {entry.data.cover_caption && <span class="text-ink-secondary">{entry.data.cover_caption}</span>}
+            {entry.data.cover_caption && (entry.data.cover_credit || entry.data.photographers.length > 0) && <span> · </span>}
+            {(entry.data.cover_credit || entry.data.photographers.length > 0) && (
+              <span>Photo: {entry.data.cover_credit ?? entry.data.photographers.join(', ')}</span>
+            )}
+          </figcaption>
+        )}
+      </figure>
+
+      <!-- Article Header -->
+      <header class="mb-8 pb-6 border-b border-border-subtle">
+        <div class="flex flex-wrap items-center gap-2 text-xs mb-3">
+          <span class="px-2.5 py-1 rounded bg-brand-tint text-brand-primary font-semibold">
+            {RUBRIK_LABELS_EN[entry.data.rubrik]}
+          </span>
+          {entry.data.tags.map((tag) => (
+            <span class="px-2.5 py-1 rounded bg-surface-muted text-ink-muted">{tag}</span>
+          ))}
+        </div>
+
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-ink-primary leading-tight mb-4">
+          {entry.data.title}
+        </h1>
+
+        <p class="text-base sm:text-lg text-ink-muted leading-relaxed mb-5">
+          {entry.data.lead}
+        </p>
+
+        <div class="flex flex-wrap items-center justify-between gap-4 text-xs text-ink-muted">
+          <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+            <span>Text: <strong class="text-ink-primary font-semibold">{entry.data.authors.join(', ')}</strong></span>
+            {(entry.data.cover_credit || entry.data.photographers.length > 0) && (
+              <>
+                <span>·</span>
+                <span>Photo: <strong class="text-ink-primary font-semibold">{entry.data.cover_credit || entry.data.photographers.join(', ')}</strong></span>
+              </>
+            )}
+            <span>·</span>
+            <time datetime={entry.data.published_at.toISOString()}>{formatDateEN(entry.data.published_at)}</time>
+            <span>·</span>
+            <span class="font-mono">{entry.data.reading_time} min read</span>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <a
+              href={`https://wa.me/?text=${encodeURIComponent(entry.data.title + ' ' + canonicalUrl)}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="px-2.5 py-1 rounded border border-border-subtle hover:border-brand-primary hover:text-brand-primary transition"
+            >
+              Share via WhatsApp
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <!-- Article Body -->
+      <div class="prose-spektakel mb-10">
+        <Content />
+      </div>
+
+      <p class="text-xs text-ink-muted italic border-l-2 border-border-subtle pl-3 mb-8">
+        English edition adapted from the <a href={`/jurnal-budaya/${entry.id}`} class="text-brand-primary underline">original Indonesian article</a> published on Spektakel.
+      </p>
+
+      <ContributorBox authors={entry.data.authors} photographers={entry.data.photographers} lang="en" />
+
+      <!-- Prev / Next Navigation -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 py-6 border-y border-border-subtle mb-12">
+        <div>
+          {prevEntry && (
+            <a href={`/en/journal/${prevEntry.id}`} class="group block p-4 rounded-lg bg-bg-subtle border border-border-subtle hover:border-brand-primary transition">
+              <span class="text-xs text-ink-muted block mb-1">← Previous Article</span>
+              <span class="text-sm font-bold text-ink-primary group-hover:text-brand-primary line-clamp-2">{prevEntry.data.title}</span>
+            </a>
+          )}
+        </div>
+        <div>
+          {nextEntry && (
+            <a href={`/en/journal/${nextEntry.id}`} class="group block p-4 rounded-lg bg-bg-subtle border border-border-subtle hover:border-brand-primary transition text-right">
+              <span class="text-xs text-ink-muted block mb-1">Next Article →</span>
+              <span class="text-sm font-bold text-ink-primary group-hover:text-brand-primary line-clamp-2">{nextEntry.data.title}</span>
+            </a>
+          )}
+        </div>
+      </div>
+
+      <!-- Related Articles -->
+      {related.length > 0 && (
+        <section>
+          <div class="flex items-center justify-between mb-5">
+            <h2 class="text-lg font-bold text-ink-primary">Related Reading</h2>
+            <a href="/en/journal" class="text-xs font-semibold text-brand-primary hover:underline">View All →</a>
+          </div>
+          <div class="space-y-4">
+            {related.map((rel) => (
+              <a href={rel.href} class="group flex gap-4 items-center p-3 rounded-xl border border-border-subtle hover:border-brand-primary transition bg-white">
+                <div class="w-24 sm:w-32 aspect-[4/3] rounded-lg overflow-hidden shrink-0 bg-surface-muted">
+                  <img src={rel.cover_image} alt={rel.title} class="w-full h-full object-cover" loading="lazy" />
+                </div>
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2 mb-1">
+                    <span class="inline-block px-2 py-0.5 rounded bg-surface-muted text-[11px] font-medium">
+                      {rel.badge}
+                    </span>
+                    <span class="text-[11px] font-mono text-ink-muted">{rel.reading_time} min</span>
+                  </div>
+                  <h3 class="text-sm font-bold text-ink-primary group-hover:text-brand-primary transition line-clamp-1">
+                    {rel.title}
+                  </h3>
+                  <p class="text-xs text-ink-muted line-clamp-1 mt-0.5">{rel.lead}</p>
+                </div>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+    </div>
+  </article>
+</BaseLayout>

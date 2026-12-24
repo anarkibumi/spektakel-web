@@ -1,0 +1,146 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { formatDateEN } from '../../../utils/i18n';
+
+const ideasAll = (await getCollection('gagasan-en', ({ data }) => data.status === 'published'))
+  .sort((a, b) => b.data.published_at.getTime() - a.data.published_at.getTime());
+
+const tags = Array.from(new Set(ideasAll.flatMap((g) => g.data.tags))).sort();
+const leadEssay = ideasAll[0];
+const otherEssays = ideasAll.slice(1);
+---
+
+<BaseLayout
+  title="Ideas (Gagasan) — Spektakel"
+  description="Critical essays on cultural policy, civic solidarity spaces, public cultural infrastructure, and arts ecosystem governance in Indonesia."
+  currentPath="/en/ideas"
+  lang="en"
+>
+  <section class="border-b border-border-subtle bg-bg-subtle">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-14">
+      <p class="text-xs font-semibold uppercase tracking-wider text-brand-primary mb-2">
+        Critical Essays &amp; Cultural Policy
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink-primary mb-3">
+        Ideas (Gagasan)
+      </h1>
+      <p class="text-sm md:text-base text-ink-muted max-w-2xl leading-relaxed">
+        Evidence-based critical inquiries examining Indonesia's Cultural Advancement Law, civic cultural infrastructure, food sovereignty, and long-term ecosystem governance.
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-bg-page">
+    <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-12">
+      <!-- Topic Filter -->
+      <div class="flex flex-wrap items-center gap-2 pb-6 mb-8 border-b border-border-subtle">
+        <button
+          type="button"
+          data-gagasan-tag="all"
+          class="gagasan-tag-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-brand-primary text-white cursor-pointer"
+        >
+          All Topics ({ideasAll.length})
+        </button>
+        {tags.slice(0, 14).map((t) => (
+          <button
+            type="button"
+            data-gagasan-tag={t}
+            class="gagasan-tag-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-surface-muted border border-border-subtle text-ink-primary hover:border-brand-primary cursor-pointer"
+          >
+            {t}
+          </button>
+        ))}
+      </div>
+
+      <!-- Featured Reading Card -->
+      {leadEssay && (
+        <article
+          class="gagasan-item mb-10 rounded-xl border border-border-subtle bg-bg-subtle overflow-hidden grid grid-cols-1 lg:grid-cols-12 hover:border-brand-primary transition"
+          data-tags={leadEssay.data.tags.join('|')}
+        >
+          <a href={`/en/ideas/${leadEssay.id}`} class="lg:col-span-5 aspect-[16/10] lg:aspect-auto bg-surface-muted overflow-hidden block">
+            <img src={leadEssay.data.cover_image} alt={leadEssay.data.title} class="w-full h-full object-cover" />
+          </a>
+          <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center gap-2 text-xs mb-3">
+                <span class="px-2.5 py-0.5 rounded bg-brand-primary text-white font-semibold">Lead Essay</span>
+                {leadEssay.data.tags.slice(0, 2).map((tag) => (
+                  <span class="px-2.5 py-0.5 rounded bg-white border border-border-subtle text-ink-muted">{tag}</span>
+                ))}
+                <span class="font-mono text-ink-muted ml-auto">{leadEssay.data.reading_time} min read</span>
+              </div>
+              <h2 class="text-2xl font-bold text-ink-primary leading-snug mb-3">
+                <a href={`/en/ideas/${leadEssay.id}`} class="hover:text-brand-primary transition">{leadEssay.data.title}</a>
+              </h2>
+              <p class="text-sm text-ink-muted leading-relaxed mb-5">
+                {leadEssay.data.lead}
+              </p>
+            </div>
+            <div class="flex items-center justify-between text-xs text-ink-muted pt-4 border-t border-border-subtle">
+              <span>{leadEssay.data.authors.join(', ')} · {formatDateEN(leadEssay.data.published_at)}</span>
+              <a href={`/en/ideas/${leadEssay.id}`} class="font-semibold text-brand-primary hover:underline">
+                Read Full Essay →
+              </a>
+            </div>
+          </div>
+        </article>
+      )}
+
+      <!-- Grid of Essays -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+        {otherEssays.map((essay) => (
+          <article
+            class="gagasan-item group flex flex-col rounded-xl border border-border-subtle bg-white p-5 hover:border-brand-primary transition"
+            data-tags={essay.data.tags.join('|')}
+          >
+            <a href={`/en/ideas/${essay.id}`} class="block aspect-[16/10] rounded-lg overflow-hidden border border-border-subtle mb-4 bg-surface-muted">
+              <img src={essay.data.cover_image} alt={essay.data.title} class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" loading="lazy" />
+            </a>
+            <div class="flex items-center justify-between gap-2 text-xs mb-2">
+              <div class="flex flex-wrap gap-1.5">
+                {essay.data.tags.slice(0, 2).map((tag) => (
+                  <span class="px-2 py-0.5 rounded bg-surface-muted text-ink-primary font-medium">{tag}</span>
+                ))}
+              </div>
+              <span class="font-mono text-ink-muted shrink-0">{essay.data.reading_time} min</span>
+            </div>
+            <h3 class="text-base font-bold text-ink-primary group-hover:text-brand-primary transition leading-snug mb-2">
+              <a href={`/en/ideas/${essay.id}`}>{essay.data.title}</a>
+            </h3>
+            <p class="text-xs text-ink-muted leading-relaxed line-clamp-3 mb-4 flex-1">
+              {essay.data.lead}
+            </p>
+            <div class="text-xs text-ink-muted flex items-center justify-between pt-3 border-t border-border-subtle">
+              <span>{essay.data.authors[0]}</span>
+              <time datetime={essay.data.published_at.toISOString()}>{formatDateEN(essay.data.published_at)}</time>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const tagBtns = document.querySelectorAll('.gagasan-tag-btn');
+    const items = document.querySelectorAll('.gagasan-item');
+
+    tagBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const chosen = btn.getAttribute('data-gagasan-tag') || 'all';
+        tagBtns.forEach((b) => {
+          const isAct = b.getAttribute('data-gagasan-tag') === chosen;
+          b.className = isAct
+            ? 'gagasan-tag-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-brand-primary text-white cursor-pointer'
+            : 'gagasan-tag-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-surface-muted border border-border-subtle text-ink-primary hover:border-brand-primary cursor-pointer';
+        });
+
+        items.forEach((el) => {
+          const tags = (el.getAttribute('data-tags') || '').split('|');
+          el.classList.toggle('hidden', chosen !== 'all' && !tags.includes(chosen));
+        });
+      });
+    });
+  </script>
+</BaseLayout>

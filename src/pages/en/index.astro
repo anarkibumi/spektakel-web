@@ -2,11 +2,10 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import SectionHeading from '../../components/SectionHeading.astro';
-import { RUBRIK_LABELS } from '../../utils/format';
-import { formatDateEN, formatDateRangeEN } from '../../utils/i18n';
+import { formatDateEN, formatDateRangeEN, RUBRIK_LABELS_EN } from '../../utils/i18n';
 import siteCopy from '../../data/site-copy.en.json';
 
-const gagasanList = (await getCollection('gagasan', ({ data }) => data.status === 'published'))
+const gagasanList = (await getCollection('gagasan-en', ({ data }) => data.status === 'published'))
   .sort((a, b) => b.data.published_at.getTime() - a.data.published_at.getTime())
   .slice(0, 3);
 
@@ -14,7 +13,7 @@ const publikasiList = (await getCollection('publikasi', ({ data }) => data.statu
   .sort((a, b) => b.data.published_at.getTime() - a.data.published_at.getTime())
   .slice(0, 3);
 
-const jurnalList = (await getCollection('jurnal', ({ data }) => data.status === 'published'))
+const jurnalList = (await getCollection('jurnal-en', ({ data }) => data.status === 'published'))
   .sort((a, b) => b.data.published_at.getTime() - a.data.published_at.getTime())
   .slice(0, 4);
 
@@ -113,8 +112,8 @@ const arsipList = arsipAll
       <SectionHeading
         eyebrow={siteCopy.home_sections.gagasan.eyebrow}
         title={siteCopy.home_sections.gagasan.title}
-        ctaLabel="Browse All (ID)"
-        ctaHref="/gagasan"
+        ctaLabel="Browse All Ideas"
+        ctaHref="/en/ideas"
       />
       <p class="text-sm text-ink-muted max-w-2xl -mt-3 mb-8">
         {siteCopy.home_sections.gagasan.description}
@@ -123,7 +122,7 @@ const arsipList = arsipAll
       <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
         {gagasanList.map((item) => (
           <article class="group flex flex-col">
-            <a href={`/gagasan/${item.id}`} class="block aspect-[16/10] rounded-lg overflow-hidden border border-border-subtle mb-3.5 bg-surface-muted">
+            <a href={`/en/ideas/${item.id}`} class="block aspect-[16/10] rounded-lg overflow-hidden border border-border-subtle mb-3.5 bg-surface-muted">
               <img
                 src={item.data.cover_image}
                 alt={item.data.title}
@@ -132,16 +131,13 @@ const arsipList = arsipAll
               />
             </a>
             <div class="flex items-center justify-between gap-2 text-xs mb-2">
-              <div class="flex items-center gap-1.5">
-                <span class="px-2 py-0.5 rounded bg-brand-tint text-brand-primary font-mono text-[10px] font-bold">ID</span>
-                <span class="px-2.5 py-0.5 rounded bg-surface-muted font-medium text-ink-primary">
-                  {item.data.tags[0] ?? 'Cultural Policy'}
-                </span>
-              </div>
+              <span class="px-2.5 py-0.5 rounded bg-surface-muted font-medium text-ink-primary">
+                {item.data.tags[0] ?? 'Cultural Policy'}
+              </span>
               <span class="font-mono text-ink-muted">{item.data.reading_time} min read</span>
             </div>
             <h3 class="text-base font-bold leading-snug text-ink-primary group-hover:text-brand-primary transition mb-1.5">
-              <a href={`/gagasan/${item.id}`}>{item.data.title}</a>
+              <a href={`/en/ideas/${item.id}`}>{item.data.title}</a>
             </h3>
             <p class="text-xs text-ink-muted leading-relaxed line-clamp-2 mb-3 flex-1">
               {item.data.lead}
@@ -211,8 +207,8 @@ const arsipList = arsipAll
       <SectionHeading
         eyebrow={siteCopy.home_sections.jurnal.eyebrow}
         title={siteCopy.home_sections.jurnal.title}
-        ctaLabel="Browse Journal (ID)"
-        ctaHref="/jurnal-budaya"
+        ctaLabel="Browse English Journal"
+        ctaHref="/en/journal"
       />
       {siteCopy.home_sections.jurnal.description && (
         <p class="text-sm text-ink-muted max-w-2xl -mt-3 mb-8">
@@ -223,7 +219,7 @@ const arsipList = arsipAll
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
         {featuredJurnal && (
           <article class="lg:col-span-6 group">
-            <a href={`/jurnal-budaya/${featuredJurnal.id}`} class="block aspect-[16/10] rounded-lg overflow-hidden border border-border-subtle mb-4 bg-surface-muted">
+            <a href={`/en/journal/${featuredJurnal.id}`} class="block aspect-[16/10] rounded-lg overflow-hidden border border-border-subtle mb-4 bg-surface-muted">
               <img
                 src={featuredJurnal.data.cover_image}
                 alt={featuredJurnal.data.title}
@@ -232,13 +228,12 @@ const arsipList = arsipAll
               />
             </a>
             <div class="flex items-center gap-2 text-xs mb-2">
-              <span class="px-2 py-0.5 rounded bg-brand-tint text-brand-primary font-mono text-[10px] font-bold">ID</span>
               <span class="px-2.5 py-0.5 rounded bg-surface-muted font-medium text-ink-primary">
-                {RUBRIK_LABELS[featuredJurnal.data.rubrik]}
+                {RUBRIK_LABELS_EN[featuredJurnal.data.rubrik]}
               </span>
             </div>
             <h3 class="text-xl font-bold leading-snug text-ink-primary group-hover:text-brand-primary transition mb-2">
-              <a href={`/jurnal-budaya/${featuredJurnal.id}`}>{featuredJurnal.data.title}</a>
+              <a href={`/en/journal/${featuredJurnal.id}`}>{featuredJurnal.data.title}</a>
             </h3>
             <p class="text-sm text-ink-muted leading-relaxed mb-4">
               {featuredJurnal.data.lead}
@@ -253,7 +248,7 @@ const arsipList = arsipAll
         <div class="lg:col-span-6 flex flex-col divide-y divide-border-subtle">
           {secondaryJurnal.map((art) => (
             <article class="group py-4 first:pt-0 last:pb-0 flex gap-4 items-start">
-              <a href={`/jurnal-budaya/${art.id}`} class="w-28 sm:w-40 aspect-[4/3] rounded-lg overflow-hidden shrink-0 border border-border-subtle bg-surface-muted">
+              <a href={`/en/journal/${art.id}`} class="w-28 sm:w-40 aspect-[4/3] rounded-lg overflow-hidden shrink-0 border border-border-subtle bg-surface-muted">
                 <img
                   src={art.data.cover_image}
                   alt={art.data.title}
@@ -263,13 +258,12 @@ const arsipList = arsipAll
               </a>
               <div class="min-w-0 flex-1">
                 <div class="flex items-center gap-1.5 mb-1.5">
-                  <span class="px-1.5 py-0.5 rounded bg-brand-tint text-brand-primary font-mono text-[10px] font-bold">ID</span>
                   <span class="inline-block px-2 py-0.5 rounded bg-surface-muted text-[11px] font-medium text-ink-primary">
-                    {RUBRIK_LABELS[art.data.rubrik]}
+                    {RUBRIK_LABELS_EN[art.data.rubrik]}
                   </span>
                 </div>
                 <h4 class="text-sm sm:text-base font-bold leading-snug text-ink-primary group-hover:text-brand-primary transition mb-1">
-                  <a href={`/jurnal-budaya/${art.id}`}>{art.data.title}</a>
+                  <a href={`/en/journal/${art.id}`}>{art.data.title}</a>
                 </h4>
                 <p class="text-xs text-ink-muted line-clamp-2 mb-2">{art.data.lead}</p>
                 <div class="text-xs text-ink-muted flex flex-wrap items-center gap-x-3 gap-y-1">

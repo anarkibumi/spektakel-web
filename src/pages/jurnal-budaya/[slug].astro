@@ -3,6 +3,7 @@ import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ContributorBox from '../../components/ContributorBox.astro';
 import { formatTanggalID, RUBRIK_LABELS } from '../../utils/format';
+import { hasEnglishArticle } from '../../utils/i18n';
 import { getRelatedArticles, type ArticleCandidate } from '../../utils/related';
 
 export async function getStaticPaths() {
@@ -65,6 +66,7 @@ export async function getStaticPaths() {
 const { entry, prevEntry, nextEntry, related } = Astro.props;
 const { Content } = await render(entry);
 const canonicalUrl = `https://www.spektakel.id/jurnal-budaya/${entry.id}`;
+const hasEN = hasEnglishArticle('jurnal', entry.id);
 ---
 
 <BaseLayout
@@ -75,14 +77,24 @@ const canonicalUrl = `https://www.spektakel.id/jurnal-budaya/${entry.id}`;
   <article class="bg-bg-page">
     <div class="max-w-[900px] mx-auto px-5 md:px-10 py-10 md:py-14">
       <!-- Breadcrumb -->
-      <nav class="flex items-center gap-2 text-xs text-ink-muted mb-6" aria-label="Breadcrumb">
-        <a href="/" class="hover:text-brand-primary">Beranda</a>
-        <span>/</span>
-        <a href="/jurnal-budaya" class="hover:text-brand-primary">Jurnal Budaya</a>
-        <span>/</span>
-        <a href={`/jurnal-budaya?rubrik=${entry.data.rubrik}`} class="text-brand-primary font-medium hover:underline">
-          {RUBRIK_LABELS[entry.data.rubrik]}
-        </a>
+      <nav class="flex flex-wrap items-center justify-between gap-2 text-xs text-ink-muted mb-6" aria-label="Breadcrumb">
+        <div class="flex items-center gap-2">
+          <a href="/" class="hover:text-brand-primary">Beranda</a>
+          <span>/</span>
+          <a href="/jurnal-budaya" class="hover:text-brand-primary">Jurnal Budaya</a>
+          <span>/</span>
+          <a href={`/jurnal-budaya?rubrik=${entry.data.rubrik}`} class="text-brand-primary font-medium hover:underline">
+            {RUBRIK_LABELS[entry.data.rubrik]}
+          </a>
+        </div>
+        {hasEN && (
+          <a
+            href={`/en/journal/${entry.id}`}
+            class="px-2.5 py-1 rounded-md border border-border-subtle bg-bg-subtle hover:border-brand-primary hover:text-brand-primary transition font-medium"
+          >
+            Read in English (EN) ↗
+          </a>
+        )}
       </nav>
 
       <!-- Hero Image (mengikuti pola Detail Article 2025) -->
