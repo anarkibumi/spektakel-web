@@ -14,19 +14,18 @@ rubrik: "ini-indonesia"
 
 Wilayah Banyumas Raya identik dengan beberapa hal, ciu salah satunya. Minuman alkohol lokal yang satu ini memang begitu mengakar dalam budaya Banyumas dan kerap hadir di hiburan lokal. Entah itu pentas dangdut, ronggeng, atau panggung-panggung musik independen. Sebegitu identiknya, hingga tercatat dalam salah satu mahakarya sastra *Ronggeng Dukuh Paruk*karya Ahmad Tohari. Kebetulan kediaman salah satu putra daerah kebanggaan Banyumas itu terletak hanya sekira 30 menit dari Desa Cikakak, salah satu sentra penghasil ciu kelas wahid seantero Banyumas Raya.
 
-Di sinilah tinggal Pak Jasmadi dan Bu Rempi, pasangan suami istri yang telah dua dekade menjadi pengrajin ciu penuh waktu. Mereka memang bukan satu-satunya pengrajin ciu di desa tersebut, tetapi ciu mereka dianggap istimewa. Bagaimana tidak, para aparat setempat pun kerap merekomendasikan kediaman sekaligus *workshop* pasutri tersebut setiap kali ada orang berkunjung untuk melakukan riset atau sekadar bertamu. 
+Di sinilah tinggal Pak Jasmadi dan Bu Rempi, pasangan suami istri yang telah dua dekade menjadi pengrajin ciu penuh waktu. Mereka memang bukan satu-satunya pengrajin ciu di desa tersebut, tetapi ciu mereka dianggap istimewa. Bagaimana tidak, para aparat setempat pun kerap merekomendasikan kediaman sekaligus *workshop* pasutri tersebut setiap kali ada orang berkunjung untuk melakukan riset atau sekadar bertamu.
 
 Setibanya di kediaman mereka, kami disambut Bu Rempi, perempuan setengah baya dengan raut wajah keras. Toh tidak menutupi jejak kecantikannya di masa muda. Awal perkenalan kami terasa suasana tegang dan kikuk karena mereka pikir kami adalah tamu utusan pemerintah desa. Konflik yang akan kami ceritakan di bagian lain tulisan ini.
 
 <figure>
   <img src="/images/migrated/inline/ciu-cikakak-12-5eb7d7.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Bu Rempi, yang belakangan kami sapa Mak Rempi, istri Pak Jasmadi. Dari anak, kini menjadi istri juragan ciu setelah usaha ciu ayahnya diteruskan oleh sang suami.</figcaption>
 </figure>
 
-Bu Rempi, yang belakangan kami sapa Mak Rempi, istri Pak Jasmadi. Dari anak, kini menjadi istri juragan ciu setelah usaha ciu ayahnya diteruskan oleh sang suami.
+Dalam keributan kecil itu pula kami berkenalan dengan Pak Jasmadi, tuan rumah sekaligus orang di balik suplai ciu terbaik di Banyumas Raya. Suasana berangsur cair dan Bu Rempi menjadi lebih hangat. Sehangat ciu yang disuguhkan kepada kami.
 
-Dalam keributan kecil itu pula kami berkenalan dengan Pak Jasmadi, tuan rumah sekaligus orang di balik suplai ciu terbaik di Banyumas Raya. Suasana berangsur cair dan Bu Rempi menjadi lebih hangat. Sehangat ciu yang disuguhkan kepada kami. 
-
-Pak Jasmadi sempat menjadi penjual sayur di sebuah pasar di bilangan Cilacap sampai ia mesti pindah lapak karena tempatnya berjualannya kena gusur. Sayang, lapak baru tidak membawa peruntungan yang sama. Maka ia kemudian memilih banting setir menjadi petani sekaligus pembuat ciu di Desa Cikakak bersama Bu Rempi, sang istri yang sekaligus putri dari juragan ciu di daerah tersebut. Sejak kecil, ibu yang hingga kini masih terlihat awet muda itu sudah sering membantu orangtuanya meracik minuman alkohol tradisional ini. 
+Pak Jasmadi sempat menjadi penjual sayur di sebuah pasar di bilangan Cilacap sampai ia mesti pindah lapak karena tempatnya berjualannya kena gusur. Sayang, lapak baru tidak membawa peruntungan yang sama. Maka ia kemudian memilih banting setir menjadi petani sekaligus pembuat ciu di Desa Cikakak bersama Bu Rempi, sang istri yang sekaligus putri dari juragan ciu di daerah tersebut. Sejak kecil, ibu yang hingga kini masih terlihat awet muda itu sudah sering membantu orangtuanya meracik minuman alkohol tradisional ini.
 
 **Baca Juga: [Dimabuk Kepayang Ciu Ginseng](https://spektakel.id/sorotan/dimabuk-kepayang-ciu-ginseng)**
 
@@ -34,9 +33,8 @@ Setelah resmi gulung tikar dari usahanya berjualan sayur, Pak Jasmadi menyampaik
 
 <figure>
   <img src="/images/migrated/inline/ciu-cikakak-3-3756a9.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Pak Jasmadi dan Bu Rempi terus bekerja selama proses penyulingan ciu berlangsung. Dari sekadar mengecek besaran api, memastikan pasokan air pendingin terjaga, hingga mengumpulkan ragi-ragi bekas untuk dijadikan tape.</figcaption>
 </figure>
-
-Pak Jasmadi dan Bu Rempi terus bekerja selama proses penyulingan ciu berlangsung. Dari sekadar mengecek besaran api, memastikan pasokan air pendingin terjaga, hingga mengumpulkan ragi-ragi bekas untuk dijadikan tape.
 
 *“Sekali waktu datang mereka yang berseragam. Turun dari mobil, pasang wajah sok seram.”*
 
@@ -46,13 +44,12 @@ Pada awal kariernya sebagai produsen ciu, ia pernah ditangkap tiga kali dalam ti
 
 **Ironi Pandemi**
 
-Setelah sekian lama kucing-kucingan dengan aparat, belakangan Pak Jasmadi dan para pengrajin ciu lainnya justru dirangkul pemerintah. Ironisnya, situasi darurat pandemi yang menciptakan gencatan senjata sementara di antara mereka. Sebabnya, ciu bisa menjadi bahan baku hand sanitizer yang krusial untuk mencegah penularan COVID-19. Meskipun program tersebut bukan tanpa perkara. 
+Setelah sekian lama kucing-kucingan dengan aparat, belakangan Pak Jasmadi dan para pengrajin ciu lainnya justru dirangkul pemerintah. Ironisnya, situasi darurat pandemi yang menciptakan gencatan senjata sementara di antara mereka. Sebabnya, ciu bisa menjadi bahan baku hand sanitizer yang krusial untuk mencegah penularan COVID-19. Meskipun program tersebut bukan tanpa perkara.
 
 <figure>
   <img src="/images/migrated/inline/ciu-cikakak-13-385300.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Ciu buatan Pak Jasmadi yang siap diedarkan kepada para <em>reseller</em>. Untuk membedakan ciu kualitas satu dan dua, Pak Jasmadi mencampurkan teh ke dalam ciu kualitas dua sebagai penanda.</figcaption>
 </figure>
-
-Ciu buatan Pak Jasmadi yang siap diedarkan kepada para *reseller*. Untuk membedakan ciu kualitas satu dan dua, Pak Jasmadi mencampurkan teh ke dalam ciu kualitas dua sebagai penanda.
 
 Ketetapan harga yang terlalu rendah dibandingkan dengan harga pasaran membuat Pak Jasmadi dan Bu Rempi enggan ikut serta. Selisihnya bisa mencapai Rp5.000 per liter. Jika ciu kualitas satu buatan mereka biasa dibanderol Rp25.000  per liter, maka pemerintah desa hanya menghargainya di kisaran Rp20.000.
 
@@ -64,25 +61,23 @@ Selain membuat ciu, Pak Jasmadi juga memiliki sawah hasil tabungannya selama ini
 
 <figure>
   <img src="/images/migrated/inline/ciu-cikakak-1-0c62a8.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Mak Rempi menggunakan ragi-ragi sisa proses penyulingan untuk dijadikan tape.</figcaption>
 </figure>
-
-Mak Rempi menggunakan ragi-ragi sisa proses penyulingan untuk dijadikan tape. 
 
 Di usianya yang sudah uzur, belum terlihat tanda-tanda ketiga anaknya mau melanjutkan bisnis ciu yang ia rintis. Meskipun tentu saja tebersit keinginan dari pasutri ini bahwa ada salah satu dari keempat anak bisa meneruskan sembari mengurus mereka di usia tua. Kami lantas iseng bertanya, apa syarat untuk meneruskan usaha ciunya? Yang pertama dan terutama kepekaan untuk membedakan kualitas nomor satu dan kualitas di bawahnya. Kedua, sebagaimana bisnis lain, yaitu kejelian untuk membaca selera pasar.
 
 **Jaminan Mutu**
 
-Bagi Pak Jasmadi, kualitas adalah nomor satu. Keterampilan, kepekaan, dan kesabaran adalah tiga modal utama untuk menghasilkan ciu dengan kualitas yang baik. Ketiganya diperlukan dalam sepanjang proses pembuatan ciu. Kepekaan misalnya dibutuhkan kala memilih bahan baku yang baik, yang terdiri dari ketela atau pun gula tebu. Keterampilan terutama dibutuhkan dalam proses pengolahan bahan baku dalam proses fermentasi. Hingga kesabaran dalam proses penyulingan. Maklum ciu terbaik dihasilkan dari penyulingan dengan api yang lebih kecil yang membuat prosesnya semakin lama. 
+Bagi Pak Jasmadi, kualitas adalah nomor satu. Keterampilan, kepekaan, dan kesabaran adalah tiga modal utama untuk menghasilkan ciu dengan kualitas yang baik. Ketiganya diperlukan dalam sepanjang proses pembuatan ciu. Kepekaan misalnya dibutuhkan kala memilih bahan baku yang baik, yang terdiri dari ketela atau pun gula tebu. Keterampilan terutama dibutuhkan dalam proses pengolahan bahan baku dalam proses fermentasi. Hingga kesabaran dalam proses penyulingan. Maklum ciu terbaik dihasilkan dari penyulingan dengan api yang lebih kecil yang membuat prosesnya semakin lama.
 
 <figure>
   <img src="/images/migrated/inline/ciu-cikakak-5-1-aa2224.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Proses pergantian bahan baku penyulingan dibantu oleh seorang asisten. Sekali putaran penyulingan berlangsung selama kurang lebih 4 jam sebelum bahan baku diganti dengan yang baru.</figcaption>
 </figure>
-
-Proses pergantian bahan baku penyulingan dibantu oleh seorang asisten. Sekali putaran penyulingan berlangsung selama kurang lebih 4 jam sebelum bahan baku diganti dengan yang baru.
 
 Ketiga hal itu berpadu di dapur tradisional mereka setiap kali proses pembuatan ciu berlangsung. Biasanya, jika tidak ada aral melintang proses penyulingan memakan waktu sekitar 5 hari. Dalam rentang waktu itulah asap terus menerus mengepul dari dapur mereka.
 
-Sedikit demi sedikit bahan baku ciu dipanaskan, kemudian disuling di atas tungku buatan sendiri. Kelihatan sederhana, tetapi dengan sistem yang kompleks. Tungku mereka untuk menyuling sepintas tidak berbeda dengan tungku tradisional umumnya. Selain bahwa keduanya dikelilingi tembok semen yang bagian atasnya digenangi air sebagai pendingin pipa penyulingan. Pun panci hasil modifikasi sendiri yang dirancang sedemikian rupa sehingga akan menampung uap penyulingan dan mengalirkannya lewat pipa kecil sampai keluar menjadi cairan ciu yang ditampung di galon-galon plastik. 
+Sedikit demi sedikit bahan baku ciu dipanaskan, kemudian disuling di atas tungku buatan sendiri. Kelihatan sederhana, tetapi dengan sistem yang kompleks. Tungku mereka untuk menyuling sepintas tidak berbeda dengan tungku tradisional umumnya. Selain bahwa keduanya dikelilingi tembok semen yang bagian atasnya digenangi air sebagai pendingin pipa penyulingan. Pun panci hasil modifikasi sendiri yang dirancang sedemikian rupa sehingga akan menampung uap penyulingan dan mengalirkannya lewat pipa kecil sampai keluar menjadi cairan ciu yang ditampung di galon-galon plastik.
 
 Selama proses itu, Pak Jasmadi dan Bu Rempi tidak berhenti mengecek setiap prosesnya dibantu seorang asisten. Di sela-sela waktu, Bu Rempi mengumpulkan ragi-ragi sisa untuk dijadikan tape. Sementara Pak Jasmadi bolak-balik memilah dan memotong stok kayu bakar yang menumpuk di bagian depan rumah mereka untuk menjaga besaran api selama proses penyulingan.
 
@@ -90,9 +85,8 @@ Setelah beres, pasutri ini akan menyiapkan bahan baku baru dengan melakukan ferm
 
 <figure>
   <img src="/images/migrated/inline/ciu-cikakak-8-1-667b5b.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Pak Jasmadi memilah stok kayu bakar untuk memastikan besaran api tetap stabil selama proses penyulingan. Pasokannya didapat dari penjual kayu bakar.</figcaption>
 </figure>
-
-Pak Jasmadi memilah stok kayu bakar untuk memastikan besaran api tetap stabil selama proses penyulingan. Pasokannya didapat dari penjual kayu bakar.
 
 Ketelatenan dalam setiap proses pembuatannya membuat ciu lebih enak dan ‘tinggi’. Saya sendiri mengenal salah satu pembuat minuman keras tradisional/lokal, kebanyakan dari mereka melakukan fermentasi dan destilasi – penyulingan sendiri. Biasanya, semakin lama dan pelan prosesnya, alkohol yang terkandung dalam minuman bakal semakin tinggi.
 

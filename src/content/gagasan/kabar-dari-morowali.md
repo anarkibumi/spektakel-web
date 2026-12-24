@@ -18,9 +18,8 @@ Sehari-hari kami ditopang oleh hasil pertanian, baik untuk makan, bayar listrik,
 
 <figure>
   <img src="/images/migrated/inline/abe-2-48900f.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Penulis sedang di kebun cabai mertua.</figcaption>
 </figure>
-
-Penulis sedang di kebun cabai mertua.
 
 Semula masyarakat tak terlalu pusing dengan persoalan Covid-19. Namun, setelah minggu lalu Sulteng positif 2 orang dan meninggal 1 orang, dan Morowali ODP 4 orang, situasi mulai berubah. Secara psikologis masyarakat terganggu, namun aktivitas manusia relatif normal terutama di sektor pertanian dan nelayan.
 
@@ -30,9 +29,8 @@ Adapun harga yang relatif rendah dan stabil ada di sayuran seperti tomat, terong
 
 <figure>
   <img src="/images/migrated/inline/desa-abe-e7e2d0.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Pemandangan desa Sampeantaba, tempat tinggal penulis.</figcaption>
 </figure>
-
-Pemandangan desa Sampeantaba, tempat tinggal penulis.
 
 Untuk sektor dimana petani dan nelayan berdaulat atasnya, tak ada pengaruh signifikan. Tapi beberapa produk yang harus didatangkan dari luar, lumayan fluktuatif harganya - seperti popok, minyak goreng, gula pasir.
 
@@ -42,9 +40,8 @@ Karena massifnya informasi, sebagian warga mulai bersikap waspada dan tetap menj
 
 <figure>
   <img src="/images/migrated/inline/mandi-di-irigasi-d9602f.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Menemani anak-anak berenang di saluran irigasi. Bahagia itu sederhana.</figcaption>
 </figure>
-
-Menemani anak-anak berenang di saluran irigasi. Bahagia itu sederhana.
 
 Kami petani, tetap menjalankan aktivitas seperti biasa; ke kebun, olah tanah, tanam dan merawat lahan. Tetap bercerita dan minum kopi sambil *udad-udud*membahas Covid-19 di kota. Ya, kami berpikir bahwa itu penyakit orang kota dan jauh.
 

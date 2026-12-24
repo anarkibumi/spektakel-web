@@ -25,9 +25,8 @@ Yet no less captivating is the everyday life unfolding around the ruins. Ancient
 
 <figure>
   <img src="/images/migrated/inline/1-2-7e7d56.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Wild <em>pandan</em> and <em>rumbai</em> leaves growing abundantly around Candi Muaro Jambi have long been harvested by local communities as raw materials for traditional weaving across generations. (Photo: Spektakel/Surini Widyawati)</figcaption>
 </figure>
-
-Wild *pandan* and *rumbai* leaves growing abundantly around Candi Muaro Jambi have long been harvested by local communities as raw materials for traditional weaving across generations. (Photo: Spektakel/Surini Widyawati)
 
 My curiosity deepened. Who still knew how to weave these leaves? Did anyone still hold that knowledge? I began going from village to village, accompanied by a young local man who knew many of the elders in the area. Eventually, he led me to a modest, peaceful stilt house. Its yard was lush with *toga*—traditional household medicinal plants—a quiet sign that whoever lived here did not merely draw from nature, but tended to it in return.
 
@@ -41,9 +40,8 @@ The house was more than a dwelling. It was a studio, a workshop, and a living ga
 
 <figure>
   <img src="/images/migrated/inline/4-7-e6e0a7.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Nyai Hawo, one of the very few <em>pandan</em> and <em>rumbai</em> weavers remaining in the villages surrounding Candi Muaro Jambi. (Photo: Spektakel/Surini Widyawati)</figcaption>
 </figure>
-
-Nyai Hawo, one of the very few *pandan* and *rumbai* weavers remaining in the villages surrounding Candi Muaro Jambi. (Photo: Spektakel/Surini Widyawati)
 
 Nyai began weaving as a child, learning simply by watching her mother’s hands. In her family, weaving was never merely a skill; it was an heirloom. Today she stands as the second generation—and perhaps the last person still practicing the craft as a livelihood.
 
@@ -61,9 +59,8 @@ A *lapik primping* is a ceremonial sleeping mat for infants, edged with stitched
 
 <figure>
   <img src="/images/migrated/inline/7-4-c54ac9.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Dried <em>pandan</em> and <em>rumbai</em> leaves, ready to be shaped into a variety of woven forms. (Photo: Spektakel/Surini Widyawati)</figcaption>
 </figure>
-
-Dried *pandan* and *rumbai* leaves, ready to be shaped into a variety of woven forms. (Photo: Spektakel/Surini Widyawati)
 
 *Lapik* mats were also used as seating during marriage vows—known as *lapik bontak*—and as a shroud mat beneath the body in funerary rites. From birth to death, in other words, the people of Muaro Jambi once lived their lives atop *lapik*. Today, however, their use has grown increasingly rare.
 
@@ -75,9 +72,8 @@ Demand, too, has dried up. The price of a handwoven piece—reflecting the labor
 
 <figure>
   <img src="/images/migrated/inline/6-4-1e180f.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>One of the <em>lapik</em> mats woven by Nyai Hawo. (Photo: Spektakel/Surini Widyawati)</figcaption>
 </figure>
-
-One of the *lapik* mats woven by Nyai Hawo. (Photo: Spektakel/Surini Widyawati)
 
 That afternoon, as we prepared to leave, Nyai picked up one of her woven *terendak* sun hats and placed it on her head. Then she began to sing an old song titled *Terendak*—her voice quiet yet steady, rising and falling like an incantation that bound memory together. In my eyes, Nyai was no mere artisan. She was a keeper of memory, a binder of eras.
 

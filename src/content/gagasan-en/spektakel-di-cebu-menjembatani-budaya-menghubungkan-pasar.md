@@ -25,9 +25,8 @@ And indeed, after two days of taking in Cebu, the sensation was less like arrivi
 
 <figure>
   <img src="/images/migrated/inline/ceb-cebu-from-air-a07ed1.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Cebu seen from the air. &quot;<em>Just a one-hour difference, like Jakarta and Bali.</em>&quot; That was the passing thought as our plane landed in Cebu—close in time, and closer still in sensibility. Source: Spektakel.</figcaption>
 </figure>
-
-Cebu seen from the air. "*Just a one-hour difference, like Jakarta and Bali.*" That was the passing thought as our plane landed in Cebu—close in time, and closer still in sensibility. Source: Spektakel.
 
 ### Cebu Creative Entertainment Business Forum (CEB Forum)
 
@@ -39,9 +38,8 @@ For Spektakel, the forum felt like a hall of mirrors—a space where the very de
 
 <figure>
   <img src="/images/migrated/inline/ceb-spektakel-with-luze-ccc1f3.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Spektakel shares the stage with Dimitri Josephine of Luze Studio and Anderson Tan of Anderson Management Capital during the “Strategic Insights” session examining the future trajectory of Southeast Asia’s creative industries. Source: Cebu Chamber of Commerce &amp; Industry.</figcaption>
 </figure>
-
-Spektakel shares the stage with Dimitri Josephine of Luze Studio and Anderson Tan of Anderson Management Capital during the “Strategic Insights” session examining the future trajectory of Southeast Asia’s creative industries. Source: Cebu Chamber of Commerce & Industry.
 
 ### The History of Cebu
 
@@ -51,9 +49,8 @@ Its relationship with Manila is inseparable. While Manila evolved into the seat 
 
 <figure>
   <img src="/images/migrated/inline/ceb-city-e4ab84.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>&quot;<em>Cebu, Queen City of the South. A historic port city long serving as a commercial gateway, now emerging as a hub for the Philippines’ creative industries.</em>&quot; Source: Wikipedia.</figcaption>
 </figure>
-
-"*Cebu, Queen City of the South. A historic port city long serving as a commercial gateway, now emerging as a hub for the Philippines’ creative industries.*" Source: Wikipedia.
 
 In the modern era, Cebu remains home to the nation’s second-largest international port after Manila. Small wonder, then, that goods, people, and ideas continue to circulate through the city with such steady momentum.
 
@@ -69,9 +66,8 @@ The creative industries in Cebu and across the Philippines are actively carving 
 
 <figure>
   <img src="/images/migrated/inline/ceb-ikuko-kogiso-eb0b3b.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Ikuko Kogiso of Creative Minds LLC delivers a keynote on how Southeast Asia and Japan can forge deeper creative-industry partnerships. Source: Cebu Chamber of Commerce &amp; Industry.</figcaption>
 </figure>
-
-Ikuko Kogiso of Creative Minds LLC delivers a keynote on how Southeast Asia and Japan can forge deeper creative-industry partnerships. Source: Cebu Chamber of Commerce & Industry.
 
 *Fourth*, Cebu is positioning itself as a “second hub” alongside Manila—smaller yet more agile, geographically closer to wider Southeast Asian networks, and offering more competitive production costs.
 
@@ -107,9 +103,8 @@ For us, that reception affirmed that Spektakel’s thesis resonates well beyond 
 
 <figure>
   <img src="/images/migrated/inline/ceb-spektakel-present-f3bb90.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Spektakel co-founder Dimas Jayasrana delivers the presentation “Building the Bridge: Shared Roots &amp; Creative Futures Across Southeast Asia.” Source: Cebu Chamber of Commerce &amp; Industry.</figcaption>
 </figure>
-
-Spektakel co-founder Dimas Jayasrana delivers the presentation “Building the Bridge: Shared Roots & Creative Futures Across Southeast Asia.” Source: Cebu Chamber of Commerce & Industry.
 
 ### What Comes Next?
 
@@ -121,9 +116,8 @@ Spektakel returned from Cebu with renewed conviction: that building a bridge bet
 
 <figure>
   <img src="/images/migrated/inline/ceb-welcome-dinner-979845.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>A warm evening at the welcome dinner: an easygoing cross-border gathering rich with conversation, laying the groundwork for new collaborative bridges. Source: Cebu Chamber of Commerce &amp; Industry.</figcaption>
 </figure>
-
-A warm evening at the welcome dinner: an easygoing cross-border gathering rich with conversation, laying the groundwork for new collaborative bridges. Source: Cebu Chamber of Commerce & Industry.
 
 ### Impressions of Cebu
 
@@ -133,9 +127,8 @@ Remarkably, even though many speakers were meeting for the first time, rapport f
 
 <figure>
   <img src="/images/migrated/inline/ceb-speakers-76d679.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Spontaneous camaraderie: CEB Forum speakers and participants unwind over an evening in Cebu, sharing laughter and stories across national lines. Source: Luze Studio.</figcaption>
 </figure>
-
-Spontaneous camaraderie: CEB Forum speakers and participants unwind over an evening in Cebu, sharing laughter and stories across national lines. Source: Luze Studio.
 
 More importantly, the openness around sharing knowledge felt palpable. Speakers and attendees alike had little interest in merely showcasing individual achievements; they genuinely wanted to listen, learn, and explore ways of working together.
 

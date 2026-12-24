@@ -23,9 +23,8 @@ According to Director General of Culture Hilmar Farid, these figures reflect not
 
 <figure>
   <img src="/images/migrated/inline/publikasi-pendataan-e82032.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Campaign visual distributed across various online channels.</figcaption>
 </figure>
-
-Campaign visual distributed across various online channels.
 
 In its [official press release](https://www.kemdikbud.go.id/main/blog/2020/04/ini-dua-skema-bantuan-untuk-pekerja-seni-terdampak-covid19), the Directorate General of Culture stated that it had prepared two relief schemes. The first targets those earning under Rp10 million per month who have no other occupation outside the arts, have a family to support, and have not yet received assistance such as the Family Hope Program (*Program Keluarga Harapan*, or PKH) or other social aid. Under this scheme, Kemendikbud plans to integrate arts workers' data into the Ministry of Social Affairs' existing PKH database.
 
@@ -39,9 +38,8 @@ Meanwhile, for Pak Marsam Mulyo Atmojo, head of the [Paguyuban Wayang Orang Bhar
 
 <figure>
   <img src="/images/migrated/inline/warga-menonton-2-da8a5b.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Residents watch the opening of the 2019 <a href="https://spektakel.id/sorotan/festival-mbok-sri-mulih-merayakan-petani-dan-hati" target="_blank" rel="noopener noreferrer">Festival Mbok Sri Mulih</a> in Klaten, Central Java. Photo: Sanggar Rojolele.</figcaption>
 </figure>
-
-Residents watch the opening of the 2019 [Festival Mbok Sri Mulih](https://spektakel.id/sorotan/festival-mbok-sri-mulih-merayakan-petani-dan-hati) in Klaten, Central Java. Photo: Sanggar Rojolele.
 
 Such skepticism is entirely understandable. Proper data collection, archiving, and processing have never been part of our institutional culture. All too often, surveys are conducted with no clear end in sight. Moreover, the fact that a data-gathering effort was only launched amid an acute crisis underscores how neglected cultural practitioners and creative workers have long been.
 
@@ -59,9 +57,8 @@ These associations and unions serve as an institutional home for arts, cultural,
 
 <figure>
   <img src="/images/migrated/inline/kasrun-f938b7.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Kasrun, a sound-system rental entrepreneur in Jatilawang, Banyumas, Central Java. Photo: personal archive.</figcaption>
 </figure>
-
-Kasrun, a sound-system rental entrepreneur in Jatilawang, Banyumas, Central Java. Photo: personal archive.
 
 Individual creative workers join an association that registers them as members. Armed with comprehensive data, associations across similar professional lines then form or affiliate with labor unions. These unions, in turn, actively lobby the government on policies shaping their working ecosystem. According to 2017 figures, France had 1.5 million registered associations and 2,300 official foundations. Most of these associations are grassroots organizations run by volunteers active in culture, sports, recreation, advocacy, and social services.
 
@@ -73,9 +70,8 @@ David explained that the *Partial Unemployment* policy is a mechanism that allow
 
 <figure>
   <img src="/images/migrated/inline/wayang-suket-2-1-3695a7.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Badriyanto, a <a href="https://spektakel.id/ini-indonesia/gema-semangat-mbah-gepuk" target="_blank" rel="noopener noreferrer">*wayang suket*</a> (grass puppet) artisan from Purbalingga. Photo: Asep Triyatno.</figcaption>
 </figure>
-
-Badriyanto, a [*wayang suket*](https://spektakel.id/ini-indonesia/gema-semangat-mbah-gepuk) (grass puppet) artisan from Purbalingga. Photo: Asep Triyatno.
 
 Nor do they only communicate with the government. Unions also compile data from their member associations on the number of staff and artists covered, as well as the number of canceled projects—including work involving freelancers. Associations then attach proof of these projects, whether signed contracts or prospective engagements supported by verifiable correspondence such as emails and/or other records. This data is subsequently used to negotiate with sponsors so that associations can still recover partial payment for canceled events.
 
@@ -85,9 +81,8 @@ The system is far from perfect; Sonia herself acknowledged that the process take
 
 <figure>
   <img src="/images/migrated/inline/sync-6-1-287adb.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>In a two-hour charity concert from home, Didi Kempot raised Rp4 billion in donations. Photo: Alfi Prakoso.</figcaption>
 </figure>
-
-In a two-hour charity concert from home, Didi Kempot raised Rp4 billion in donations. Photo: Alfi Prakoso.
 
 Returning to the Indonesian context, Kemendikbud's data collection is an initial step whose communication, distribution, and implementation must be critically evaluated. More broadly, the discourse surrounding the arts, culture, and creative labor needs to widen its spectrum. Does a village *dangdut* *sound system* rental operator, for example, count as a creative worker? If so, perhaps it is high time we brought them into the conversation about the fate of creative workers amid the pandemic.
 

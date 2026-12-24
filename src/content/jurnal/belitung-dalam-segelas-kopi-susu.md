@@ -18,9 +18,8 @@ Dalam novel-novel itu, sang penulis selalu membumbui ceritanya dengan kebiasaan 
 
 <figure>
   <img src="/images/migrated/inline/image2-e1512828892554-7ea3cf.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Warung Kopi Kong Djie sudah membuka 18 cabang di Belitung dan beberapa cabang di kota-kota lain.</figcaption>
 </figure>
-
-Warung Kopi Kong Djie sudah membuka 18 cabang di Belitung dan beberapa cabang di kota-kota lain.
 
 Saya mampir ke warung kopi Kong Djie di Tanjung Pandan, Kabupaten Belitung. Warung yang sudah menyeduh kopi sejak 1943 ini tampil dalam kesederhanaan. Tempat yang tidak terlalu luas, meja dan kursi tanpa sandaran yang terbuat dari kayu, menggunakan pendingin ruangan alami, dan gelas-gelas kaca rumahan untuk menyajikan kopi. Walaupun sederhana, warung kopi ini selalu terisi penuh oleh para pelanggannya.
 
@@ -36,15 +35,13 @@ Karena saya bukan peminum kopi kelas berat, semua elemen yang ada di dalam gelas
 
 <figure>
   <img src="/images/migrated/inline/image3-e1512834463420-3a6b8c.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Ibu Pembuat Kopi sedang menuang kopi yang telah disaring ke teko-teko tinggi khas Warung Kopi Kong Djie.</figcaption>
 </figure>
-
-Ibu Pembuat Kopi sedang menuang kopi yang telah disaring ke teko-teko tinggi khas Warung Kopi Kong Djie.
 
 <figure>
   <img src="/images/migrated/inline/image1-2-e1512836011255-11d687.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Segelas kopi susu di warung kopi ini dihargai Rp10.000.</figcaption>
 </figure>
-
-Segelas kopi susu di warung kopi ini dihargai Rp10.000.
 
 Sayangnya, jadwal acara reuni yang padat membuat saya harus buru-buru menghabiskan segelas kopi susu itu, meskipun bukan begitu seharusnya menikmati kopi di Belitung. Satu teguk kopi tampaknya selalu diikuti dengan obrolan panjang antarpelanggan, seperti dua orang bapak-bapak yang mejanya saya ‘tumpangi’ ini.
 
@@ -52,15 +49,13 @@ Sedari tadi, mereka membicarakan soal Ketua DPR RI yang ditangkap atas tuduhan k
 
 <figure>
   <img src="/images/migrated/inline/image1-e1512834423209-b8032c.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Bapak-bapak yang sibuk membicarakan masalah politik di Belitung dan tingkat nasional.</figcaption>
 </figure>
-
-Bapak-bapak yang sibuk membicarakan masalah politik di Belitung dan tingkat nasional.
 
 <figure>
   <img src="/images/migrated/inline/image3-1-e1512836231643-881b71.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Salah satu pelanggan yang tengah menikmati segelas kopinya.</figcaption>
 </figure>
-
-Salah satu pelanggan yang tengah menikmati segelas kopinya.
 
 “Budaya ngopi di Belitung memang kuat sekali,” kata Mas Theo yang memandu tur dalam reuni kali ini. Menurutnya, warung kopi berfungsi sebagai tempat keluar-masuknya informasi dan sosialisasi bagi masyarakat Belitung. Tak heran jika siapa saja bisa duduk berjam-jam di warung kopi dan membicarakan apa saja, mulai dari gosip tetangga hingga masalah politik.
 

@@ -20,9 +20,8 @@ Titik balik baru terasa dua dekade terakhir, mencapai puncaknya pada Kongres Keb
 
 <figure>
   <img src="/images/migrated/inline/delanggu-526e8a.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Bakdo Kupat - Mengabadikan para seniman yang &quot;nguri-uri kebudayaan&quot;; menghidupi tradisi gamelan di atas panggung, bukan sekadar menjaga benda mati. (Foto: Dok. Sanggar Rojolele)</figcaption>
 </figure>
-
-Bakdo Kupat - Mengabadikan para seniman yang "nguri-uri kebudayaan"; menghidupi tradisi gamelan di atas panggung, bukan sekadar menjaga benda mati. (Foto: Dok. Sanggar Rojolele)
 
 Landasan hukumnya adalah UU No. 5 Tahun 2017. Undang-undang ini melakukan manuver radikal: negara ditegaskan bukan lagi sebagai "pencipta" atau penentu tunggal budaya, melainkan hanya sebagai fasilitator. Kini, birokrasi dipaksa belajar mengelola kebudayaan melalui sistem yang lebih terukur; mulai dari Pokok Pikiran Kebudayaan Daerah (PPKD) hingga Rencana Induk Pemajuan Kebudayaan.
 
@@ -36,21 +35,19 @@ Namun kesederhanaan logika ini melahirkan ketegangan struktural. Secara normatif
 
 <figure>
   <img src="/images/migrated/inline/fest-kp-muka-f36d6a.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Suasana Festival Kampung Muka di Pademangan, jakarta Utara: Contoh konkret panggung komunitas yang menjadi simpul penggerak ekosistem budaya lokal di tingkat akar rumput. (Foto: Arsip Spektakel)</figcaption>
 </figure>
-
-Suasana Festival Kampung Muka di Pademangan, jakarta Utara: Contoh konkret panggung komunitas yang menjadi simpul penggerak ekosistem budaya lokal di tingkat akar rumput. (Foto: Arsip Spektakel)
 
 Platform Indonesiana acap kali dipahami secara sederhana; sebuah program pendanaan festival budaya. Cara pandang itu terlalu sempit karena platform ini bukan sekadar skema hibah, melainkan bagian dari perubahan besar dalam tata kelola kebudayaan Indonesia, perubahan yang lahir dari sejarah panjang perdebatan identitas, reformasi hukum, serta pergeseran paradigma negara terhadap kebudayaan.
 
-Strategi Kebudayaan 2018 sendiri menetapkan visi yang ambisius: “Indonesia Bahagia berlandaskan keanekaragaman budaya yang mencerdaskan, mendamaikan dan menyejahterakan rakyat Indonesia seluruhnya” 
+Strategi Kebudayaan 2018 sendiri menetapkan visi yang ambisius: “Indonesia Bahagia berlandaskan keanekaragaman budaya yang mencerdaskan, mendamaikan dan menyejahterakan rakyat Indonesia seluruhnya”
 
-Terlihat pergeseran paradigma yang signifikan; kebudayaan tidak lagi dibingkai sebagai pelestarian tradisi belaka, melainkan pondasi kesejahteraan dan kebahagiaan kolektif. Presiden Joko Widodo dalam pidato penutupan kongres menekankan pentingnya “nguri-uri kebudayaan”;  untuk menghidupi, bukan sekadar menjaga. 
+Terlihat pergeseran paradigma yang signifikan; kebudayaan tidak lagi dibingkai sebagai pelestarian tradisi belaka, melainkan pondasi kesejahteraan dan kebahagiaan kolektif. Presiden Joko Widodo dalam pidato penutupan kongres menekankan pentingnya “nguri-uri kebudayaan”;  untuk menghidupi, bukan sekadar menjaga.
 
 <figure>
   <img src="/images/migrated/inline/kebaya-week-dbb0fc.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Kebaya Week - Tradisi yang terus hidup dan relevan: Peragaan busana kebaya dan batik dengan iringan musik live di ruang publik, mencerminkan pergeseran kebudayaan sebagai sistem hidup yang memiliki dimensi sosial dan ekonomi. (Foto: Arsip Spektakel)</figcaption>
 </figure>
-
-Kebaya Week - Tradisi yang terus hidup dan relevan: Peragaan busana kebaya dan batik dengan iringan musik live di ruang publik, mencerminkan pergeseran kebudayaan sebagai sistem hidup yang memiliki dimensi sosial dan ekonomi. (Foto: Arsip Spektakel)
 
 Dalam konteks sosial kontemporer, pendekatan ini relevan. Indonesia menghadapi fragmentasi identitas, polarisasi politik, disrupsi teknologi, serta ketimpangan pertukaran budaya global. Banyak komunitas budaya di daerah lemah dalam tata kelola kelembagaan dan keterbatasan sumber daya. Platform Indonesiana mencoba menjawab problem tersebut dengan memperkuat simpul-simpul lokal melalui dukungan ekosistem festival.
 
@@ -60,13 +57,12 @@ Dimensi ekonomi mempertegas dilema ini. Gagasan Dana Perwalian Kebudayaan yang j
 
 <figure>
   <img src="/images/migrated/inline/ozma-panggung-543c4a.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Jembatan lintas budaya di panggung terbuka: Kolaborasi musisi Jazz dengan seniman tradisional calung Banyumasan, sebagai upaya menciptakan &quot;interaksi lintas kelompok&quot; dan merumuskan identitas kebangsaan yang dinamis. (Foto: Arsip Spektakel)</figcaption>
 </figure>
-
-Jembatan lintas budaya di panggung terbuka: Kolaborasi musisi Jazz dengan seniman tradisional calung Banyumasan, sebagai upaya menciptakan "interaksi lintas kelompok" dan merumuskan identitas kebangsaan yang dinamis. (Foto: Arsip Spektakel)
 
 ### Infrastruktur atau Sekadar Proyek?
 
-Secara historis, posisi Platform Indonesiana dapat dibaca sebagai fase transisi. Sejak 1918, kebudayaan menjadi arena perumusan identitas. Pada UUD 1945, Pasal 32 menegaskan kewajiban negara memajukan kebudayaan di tengah peradaban dunia, menjamin kebebasan masyarakat dalam memelihara budaya, serta menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional. 
+Secara historis, posisi Platform Indonesiana dapat dibaca sebagai fase transisi. Sejak 1918, kebudayaan menjadi arena perumusan identitas. Pada UUD 1945, Pasal 32 menegaskan kewajiban negara memajukan kebudayaan di tengah peradaban dunia, menjamin kebebasan masyarakat dalam memelihara budaya, serta menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional.
 
 Di tahun 2017, reformasi hukum memberi kerangka sistematis. Pada 2018, strategi jangka panjang dirumuskan. Platform Indonesiana muncul sebagai alat operasional dari rangkaian tersebut.
 
@@ -74,9 +70,8 @@ Platform ini mencerminkan pergeseran paradigma: dari kebudayaan sebagai warisan 
 
 <figure>
   <img src="/images/migrated/inline/pawai-jakarta-eed3ea.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Pawai budaya Betawi - Kemeriahan pawai penari tradisional di jalan raya: Contoh festival budaya yang menggerakkan komunitas, namun juga memicu pertanyaan tentang risiko &quot;festivalisasi&quot; atau reduksi budaya menjadi sekadar peristiwa tahunan. (Foto: Arsip Spektakel)</figcaption>
 </figure>
-
-Pawai budaya Betawi - Kemeriahan pawai penari tradisional di jalan raya: Contoh festival budaya yang menggerakkan komunitas, namun juga memicu pertanyaan tentang risiko "festivalisasi" atau reduksi budaya menjadi sekadar peristiwa tahunan. (Foto: Arsip Spektakel)
 
 Apakah Platform Indonesia sudah menjadi tonggak reformasi kebijakan kebudayaan Indonesia atau sekadar fase administratif dalam siklus anggaran, amat bergantung pada kemampuannya melampaui logika proyek. Jika ternyata berhasil memperkuat kelembagaan lokal, menciptakan kemandirian ekonomi budaya, dan membangun jaringan lintas sektor yang bertahan tanpa intervensi konstan negara, maka ia layak disebut infrastruktur kebudayaan. Bila tidak, sekadar menjadi rangkaian festival yang dikelola secara administratif.
 

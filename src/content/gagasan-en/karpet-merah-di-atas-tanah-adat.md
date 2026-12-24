@@ -27,9 +27,8 @@ The attendance of state officials at cultural events is nothing new. What warran
 
 <figure>
   <img src="/images/migrated/inline/image-1-article-ari-c81624.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption><em>Sinjang Krui</em>. (Photo: Elly Dharmawanti)</figcaption>
 </figure>
-
-*Sinjang Krui*. (Photo: Elly Dharmawanti)
 
 Within socio-cultural spaces, this generates a subtle, rarely spoken friction—as though bureaucratic rank carried greater spiritual weight than customary time itself. In many instances, *adat* elders are left waiting in the wings, swallowing their discomfort as ceremonies stall over a "last-minute schedule change" handed down from above.
 
@@ -43,9 +42,8 @@ Pierre Bourdieu described this dynamic as a manifestation of symbolic power: aut
 
 <figure>
   <img src="/images/migrated/inline/image-2-article-ari-c5e71e.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Performance of the <em>Sumbuk Heling</em> dance. (Photo: Dwi Rino)</figcaption>
 </figure>
-
-Performance of the *Sumbuk Heling* dance. (Photo: Dwi Rino)
 
 We have grown accustomed to banners where officials' faces loom larger than the performing arts themselves. Their names are announced ahead of the artists, customary leaders, or community organizers. Even official documentation of cultural events frequently foregrounds "the attendance of the Regent or Mayor" over the substance and value of the gathering itself.
 
@@ -59,9 +57,8 @@ In an increasingly visual society, an official's arrival is no longer mere atten
 
 <figure>
   <img src="/images/migrated/inline/image-3-article-ari-8961b6.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Visitors at a cultural event dancing alongside performers. (Photo: Dwi Rino)</figcaption>
 </figure>
-
-Visitors at a cultural event dancing alongside performers. (Photo: Dwi Rino)
 
 Those symbols do serve a function: they signal the state's presence, confer legitimacy, and attract support. Yet when the symbol begins to eclipse the substance, meaning erodes. Cultural spaces cease to be about who is represented and become about who is displayed. Appreciation shifts from the artwork to the camera lens, from process to portrait, from lived witness to download metrics.
 
@@ -77,9 +74,8 @@ We need to reimagine how public officials enter the people's cultural spaces—n
 
 <figure>
   <img src="/images/migrated/inline/image-4-artcile-ari-ff5441.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption><em>Satu Suro</em> observance at Mount Kawi.</figcaption>
 </figure>
-
-*Satu Suro* observance at Mount Kawi.
 
 Imagine a customary procession beginning on time because everyone involved respects the local rhythm. Imagine a mayor arriving early, taking a seat in the back row, listening until the very end, and departing without needing to be named from the podium. Imagine a cultural gathering whose visual record captures villagers' smiles, children's dances, and ancestral teachings—not merely a collage of protocol photo ops.
 
@@ -95,9 +91,8 @@ As a nation, we possess an incalculable wealth of traditions—from rice rituals
 
 <figure>
   <img src="/images/migrated/inline/image-5-artcile-ari-9eb5eb.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>The <em>Malamang</em> tradition in West Sumatra.</figcaption>
 </figure>
-
-The *Malamang* tradition in West Sumatra.
 
 May this essay be read not merely as a grievance, but as an invitation to envision a more civil society—one where leaders are known not by their billboards, but by their attentiveness; where cultural gatherings are never delayed for an official, but kept to their appointed hour out of mutual respect.
 

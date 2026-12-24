@@ -31,9 +31,8 @@ Spellbound, Kowjer began to move along with them, mirroring their dance while si
 
 <figure>
   <img src="/images/migrated/inline/tari-seka-besar-2-2c6926.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption><em>Tari Seka Besar</em> performed as a welcoming tradition when my fellow researchers and I arrived on Masela Island.</figcaption>
 </figure>
-
-*Tari Seka Besar* performed as a welcoming tradition when my fellow researchers and I arrived on Masela Island.
 
 Day after day, he repeated those steps and that song, until at last the community realized Kowjer was not possessed. He was creating—bringing something far greater to life. He titled the song *"Pipyo Mkyalimyese Wullyo"*, or "Look How Beautiful That Goat's Coat Is."
 
@@ -45,9 +44,8 @@ Yet the term with the deepest resonance is *wneyseka*. It carries a meaning that
 
 <figure>
   <img src="/images/migrated/inline/tari-seka-besar-3-906d8a.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Women dancers performing the <em>npeya</em> section of <em>Tari Seka Besar</em>.</figcaption>
 </figure>
-
-Women dancers performing the *npeya* section of *Tari Seka Besar*.
 
 These words are not mere labels; they are guardians of a philosophy. They record how the people of Masela view the world: that dancing is not a solitary pursuit, but a social act, and singing is meant not merely to entertain, but to connect. Every step taken together is a living portrait of the spirit of *gotong royong* (mutual cooperation).
 
@@ -61,9 +59,8 @@ The dancers' very first movement is called *newtala*. Its steps reflect the unio
 
 <figure>
   <img src="/images/migrated/inline/tari-seka-besar-4-3e516e.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>A group of men preparing to perform <em>Tari Seka Besar</em>.</figcaption>
 </figure>
-
-A group of men preparing to perform *Tari Seka Besar*.
 
 Then comes a gentler movement danced by the women, known as *npeya*. Neither decoration nor afterthought, feminine grace in Masela is understood as emerging from emotional strength—a quiet, understated vitality that is unmistakably felt. *Npeya* is a gesture of love and solidarity accompanying those who walk at the front lines, a kind of prayer chanted through motion.
 
@@ -75,9 +72,8 @@ All of this unfolds to the pulse of the *praya*—a large, elongated tubular *ti
 
 <figure>
   <img src="/images/migrated/inline/tifa-b98502.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>The <em>tifa</em> drum that accompanies <em>Tari Seka Besar</em>.</figcaption>
 </figure>
-
-The *tifa* drum that accompanies *Tari Seka Besar*.
 
 In every strike of the *praya* lives a renewed spirit—like dawn breaking open the night and stirring life awake. There is no *Seka* without the boom of the *praya*, that large, elongated tubular *tifa* drum. Its sound is forceful and deep, like a rooster crowing at first light: a sign of readiness, the start of the day, and here, the cue to begin dancing.
 

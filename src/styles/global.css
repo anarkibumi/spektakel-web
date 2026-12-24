@@ -47,14 +47,64 @@
   color: var(--color-ink-primary);
 }
 .prose-spektakel h2 {
-  font-size: 1.375rem;
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-top: 2.25rem;
+  margin-bottom: 0.85rem;
+  letter-spacing: -0.015em;
+  color: var(--color-ink-primary);
+}
+.prose-spektakel h3 {
+  font-size: 1.225rem;
   font-weight: 700;
-  margin-top: 2rem;
-  margin-bottom: 0.75rem;
+  line-height: 1.35;
+  margin-top: 1.85rem;
+  margin-bottom: 0.65rem;
   letter-spacing: -0.01em;
+  color: var(--color-ink-primary);
+}
+.prose-spektakel h4 {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--color-ink-primary);
+}
+.prose-spektakel strong,
+.prose-spektakel b {
+  font-weight: 700;
+  color: var(--color-ink-primary);
 }
 .prose-spektakel p {
   margin-bottom: 1.15rem;
+}
+.prose-spektakel ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+  margin: 0.75rem 0 1.25rem;
+}
+.prose-spektakel ol {
+  list-style: decimal;
+  padding-left: 1.5rem;
+  margin: 0.75rem 0 1.25rem;
+}
+.prose-spektakel li {
+  margin-bottom: 0.45rem;
+}
+.prose-spektakel a {
+  color: var(--color-brand-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.prose-spektakel a:hover {
+  color: var(--color-brand-hover);
+}
+.prose-spektakel hr {
+  border: 0;
+  border-top: 1px solid var(--color-border-subtle);
+  margin: 2rem 0;
 }
 .prose-spektakel blockquote {
   font-family: var(--font-serif);
@@ -66,7 +116,7 @@
   color: var(--color-ink-muted);
 }
 .prose-spektakel figure {
-  margin: 1.75rem 0;
+  margin: 2rem 0;
 }
 .prose-spektakel img {
   width: 100%;
@@ -76,11 +126,13 @@
   display: block;
 }
 .prose-spektakel figcaption {
-  margin-top: 0.5rem;
+  margin-top: 0.625rem;
+  padding: 0 0.25rem 0.75rem;
+  border-bottom: 1px solid var(--color-border-subtle);
   font-size: 0.8125rem;
-  line-height: 1.5;
+  line-height: 1.55;
   color: var(--color-ink-muted);
-  font-style: italic;
+  font-style: normal;
 }
 .prose-spektakel .baca-juga {
   margin: 1.75rem 0;

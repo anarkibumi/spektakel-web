@@ -18,9 +18,8 @@ Tas besar gembolan berwarna biru usang, ada bolongan di sudut-sudut bawah, penan
 
 <figure>
   <img src="/images/migrated/inline/arcida-3-648fa5.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Salah satu penjual sepatu keliling dengan gembolan biru berisikan sepatu jajaannya.</figcaption>
 </figure>
-
-Salah satu penjual sepatu keliling dengan gembolan biru berisikan sepatu jajaannya.
 
 Mereka menjual sepatu 'aspal' berbagai merk. dibagi dua jenis saja; sepatu kets kasual dan formal. Sepatu aspal kets kasual merk ternama macam Adidas dan Nike serta sepatu formal merk Yongki Komaladi adalah produk utama yang dijaja.
 
@@ -60,25 +59,20 @@ Berbincang kami, sembari saya melihat dan memilah sepatu yang sekiranya punya po
 
 Saya *ngakak*.
 
- 
-
 *****
 
- 
-
-Deni Gelideur Gentayangan adalah satu dari sekian banyak penjaja sepatu keliling. Profesi Deni Gelideur Gentayangan sebelum menjadi markerter "sepatu aseli dari pabrik" adalah penjahit di konveksi kelas rumahan. Sayangnya dia harus mengakhiri karir karena sepupunya yang satu tempat kerja membawa kabur motor majikan. 
+Deni Gelideur Gentayangan adalah satu dari sekian banyak penjaja sepatu keliling. Profesi Deni Gelideur Gentayangan sebelum menjadi markerter "sepatu aseli dari pabrik" adalah penjahit di konveksi kelas rumahan. Sayangnya dia harus mengakhiri karir karena sepupunya yang satu tempat kerja membawa kabur motor majikan.
 
 Deni tinggal bersama beberapa koleganya di satu kontrakan. Mereka semua punya bos yang sama. Mereka berbagi wilayah jajahan. Mulai beroperasi jam 5 pagi, biasanya pulang jam 12 malam, ada juga yang berangkat selepas waktu Ashar - tergantung trayek mana yang mereka ambil.
 
 Nama 'Gentayangan' bukan sembarang nama. Gentayangan adalah nama kelompok mereka—berasal dari pekerjaan mereka yang membuat mereka keliling kota Jakarta secara acak, layaknya hantu gentayangan, mereka hadir di waktu dan tempat tanpa dapat diduga.
 
-Itulah yang dituturkan Kang Ucha, yang nama aslinya Rahmat Hidayat - pemuda umur akhir 39 tahun. Menurut Kang Ucha, nama Gentayangan lengkapnya adalah Arcida Gentayangan. Arcida adalah akronim dari Anak Remaja Cinta Damai. 
+Itulah yang dituturkan Kang Ucha, yang nama aslinya Rahmat Hidayat - pemuda umur akhir 39 tahun. Menurut Kang Ucha, nama Gentayangan lengkapnya adalah Arcida Gentayangan. Arcida adalah akronim dari Anak Remaja Cinta Damai.
 
 <figure>
   <img src="/images/migrated/inline/arcida-1-6c4bd2.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Kang Ucha alias Rahmat Hidayat tergabung dalam Arcida Gentayangan, salah satu kelompok penjual sepatu keliling. Seperti namanya, mereka berkeliling kota Jakarta secara acak macam hantu gentayangan.</figcaption>
 </figure>
-
-Kang Ucha alias Rahmat Hidayat tergabung dalam Arcida Gentayangan, salah satu kelompok penjual sepatu keliling. Seperti namanya, mereka berkeliling kota Jakarta secara acak macam hantu gentayangan.
 
 Kang Ucha sudah 20 tahun berprofesi sebagai penjaja sepatu keliling. Si Bos yang disebut-sebut oleh Deni adalah pelindung mereka dan Kang Ucha sudah nunut Si Bos sejak remaja hingga hari ini. Si Bos menyediakan kontrakan, jaminan kesehatan, serta modal dagang berupa unit sepatu yang siap dijual.
 
@@ -90,13 +84,12 @@ Kang Ucha paling senior diantara Deni serta kawan-kawannya. Biasanya anak baru a
 
 <figure>
   <img src="/images/migrated/inline/arcida-2-ff6718.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Setiap penjual sepatu keliling dibekali segembol sepatu oleh sosok yang dipanggil Si Bos. Tak ada kompensasi bagi Si Bos, ia hanya melepasnya dengan harga dasar untuk kemudian dijual para penjaja di kisaran 100-200 ribu.</figcaption>
 </figure>
-
-Setiap penjual sepatu keliling dibekali segembol sepatu oleh sosok yang dipanggil Si Bos. Tak ada kompensasi bagi Si Bos, ia hanya melepasnya dengan harga dasar untuk kemudian dijual para penjaja di kisaran 100-200 ribu.
 
 Saat ini ada 7 orang dalam kelompok Kang Ucha. Mereka tinggal di Pasar Minggu, dekat stasiun, area yang dikenal dengan nama Kampung Jawa. Sebelumnya ada 40 orang dalam kelompok tersebut, tetapi perlahan mereka membuat "kelompok pecahan".
 
-"Kelompok pecahan" bekas anak buah Si Bos, memutuskan untuk membuka usaha jaja sepatu keliling sendiri. Tidak ada konflik soal ini, semua bisa dibicarakan dan dimusyawarahkan, jelas Kang Ucha. Hampir semuanya berasal dari Sukabumi, termasuk Si Bos. Mereka dari satu 'kemanoran' (istilah wilayah kelurahan - gabungan beberapa desa dalam bahasa mereka) - dan tali persaudaraan primordial adalah mata uang utama. Semacam kontrak kerja otomatis. 
+"Kelompok pecahan" bekas anak buah Si Bos, memutuskan untuk membuka usaha jaja sepatu keliling sendiri. Tidak ada konflik soal ini, semua bisa dibicarakan dan dimusyawarahkan, jelas Kang Ucha. Hampir semuanya berasal dari Sukabumi, termasuk Si Bos. Mereka dari satu 'kemanoran' (istilah wilayah kelurahan - gabungan beberapa desa dalam bahasa mereka) - dan tali persaudaraan primordial adalah mata uang utama. Semacam kontrak kerja otomatis.
 
 Sistem berdasarkan rasa percaya satu sama lain ini bukannya tidak rawan masalah. Penipuan dengan cara membawa lari barang dagangan pernah terjadi. Ada yang skala besar. Si Bos sendiri pernah tertipu, barangnya sebanyak satu mobil boks dibawa kabur. Ketika Kang Ucha saya tanya bagaimana Si Bos mengatasi persoalan semacam itu, jawabannya sederhana; "diikhlaskan saja", ujar Kang Ucha sembari tertawa.
 

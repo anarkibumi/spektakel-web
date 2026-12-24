@@ -18,9 +18,8 @@ Setibanya di Lembah Besoa, penginapan adalah destinasi pertama yang kami tuju. H
 
 <figure>
   <img src="/images/migrated/inline/lore-2-1-9eb7b3.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Kalamba di komplek megalit Pokekea</figcaption>
 </figure>
-
-Kalamba di komplek megalit Pokekea
 
 Ritme hidup di Lembah Besoa dan Lembah Bada sama saja. Berjalan perlahan tanpa gemuruh. Harum lembahnya pun mirip. Kami bertemu dan mampir sejenak ke rumah seseorang. Bapal berbadan tegap dan tinggi besar itu memperkenalkan diri sebagai Tarzan. Meski kami yakin itu bukan nama aslinya, tetapi beliau bersikeras meminta untuk dipanggil demikian. Kemana pun pergi, ia lebih suka bertelanjang kaki, kecuali saat ke gereja. Halaman rumahnya cukup luas dan tertata apik. Rerumputan dipangkas sempurna dan berbagai tanaman dari hutan tumbuh subur asri. Rumahnya yang besar hampir selesai dibangun dengan cita rasa modern.
 
@@ -28,9 +27,8 @@ Istrinya menemani kami beberapa saat sebelum akhirnya pamit pergi bekerja, berda
 
 <figure>
   <img src="/images/migrated/inline/lore-2-2-6369c9.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Hutan dataran tinggi Lore</figcaption>
 </figure>
-
-Hutan dataran tinggi Lore
 
 Baiklah, Pak Tarzan, kami pamit dulu. Karena obrolan hangat tadi, kami jadi lupa bahwa kami belum mengunjungi satu megalit pun di Lembah Besoa. Sayangnya, baru kami sadari setelah berlalu, kami lupa berfoto bersama Pak Tarzan. Maka jadi satu tekad, jika pergi ke Besoa lagi, kami akan kunjungi Pak Tarzan lalu berfoto bersama.
 
@@ -38,9 +36,8 @@ Kemudian kami langsung menuju situs Pokekea demi melihat bukti keagungan kalamba
 
 <figure>
   <img src="/images/migrated/inline/lore-2-3-99f1fe.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Megalit di halaman rumah di Lembah Napu</figcaption>
 </figure>
-
-Megalit di halaman rumah di Lembah Napu
 
 Ya, ribuan tahun usianya. Demikianlah keterangan yang kami dapatkan dari Juru Pelihara Situs Pokekea, Sunardi. Paling tidak itulah yang disampaikan oleh para peneliti pada Sunardi. Sayangnya, dari keterangan Sunardi diketahui bahwa penelitian yang dilakukan oleh para peneliti Indonesia ini masih bersifat sporadis saja. Belum pernah dilakukan penelitian yang berkesinambungan dan masif tentang budaya megalitikum di seluruh kawasan Plato Lore. Di salah satu situs pun belum pernah. Penelitian hanya berjalan maksimal satu bulan saja dan paling sering hanya setahun sekali datangnya.
 

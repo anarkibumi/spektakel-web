@@ -25,9 +25,8 @@ Two hours into the journey, the sky began to darken, with Ugai still three hours
 
 <figure>
   <img src="/images/migrated/inline/sikerei-perempuan-dengan-sampannya-645033.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>A female <em>sikerei</em> from Matotonan paddling her canoe.</figcaption>
 </figure>
-
-A female *sikerei* from Matotonan paddling her canoe.
 
 At 8:51 p.m., our boat pulled up to the bank at Ugai. Yen called out in a tongue unfamiliar to me—surely Mentawai. Before long, small points of light came bobbing toward us out of the forest, accompanied by the quiet giggles of children. They reached for our bags. “Let the kids carry our gear. That’s usually how it works when guests arrive,” Yen said. “Just have a little money ready for them,” he explained.
 
@@ -47,9 +46,8 @@ Aman Tonem’s house stood on stilts, roofed with dried sago leaves, its floorbo
 
 <figure>
   <img src="/images/migrated/inline/berjalan-melewati-gereja-6b1dcb.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Aman Tonem, a <em>sikerei</em> from Ugai.</figcaption>
 </figure>
-
-Aman Tonem, a *sikerei* from Ugai.
 
 We walked around the Mentawai settlement in Ugai, trading *aloita* over and over with villagers we passed along the way. I noticed a fairly large wooden stilt building with a corrugated zinc roof and a cross mounted above its main door. “Many Mentawai people are Catholic,” Yen said. “There are Muslims, too. Their mosque is in Butui, the neighboring hamlet.”
 
@@ -61,9 +59,8 @@ That morning, we followed Aman Tonem and Aman Poli into the forest to make *kabi
 
 <figure>
   <img src="/images/migrated/inline/membuat-kabit-305b1d.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Aman Tonem and Aman Poli making <em>kabit</em>, a traditional bark-cloth loincloth.</figcaption>
 </figure>
-
-Aman Tonem and Aman Poli making *kabit*, a traditional bark-cloth loincloth.
 
 On our second day in Mentawai, a midday rain broke over Butui village, just south of Ugai. As we took shelter under the eaves of a villager’s house, the *adzan*—the Islamic call to prayer—suddenly echoed from a loudspeaker across the way. The building looked remarkably like a Javanese *pendopo*, fenced in slats of bamboo and rattan and topped with a roof reminiscent of a *srotong*, a traditional house style of Central Java.
 
@@ -81,9 +78,8 @@ Martinus came by Aman Tonem’s *uma*. He is a *sipatiti*, a traditional Mentawa
 
 <figure>
   <img src="/images/migrated/inline/prosesi-tatto-fb7b12.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>The traditional Mentawai tattooing process.</figcaption>
 </figure>
-
-The traditional Mentawai tattooing process.
 
 The technique remains deeply traditional. The only pigment is a black ink mixed from sugarcane juice and soot scraped from the wick of an oil lamp. The tattooing tool is a wooden stick fitted with a needle—plant thorns were once used in its place—and each needle is used for only a single session. After dipping the tip in ink, the artist rests the needle against the skin and taps the top of the stick gently, again and again, with a piece of wood. Every so often, Andrew winced through the pain.
 
@@ -97,9 +93,8 @@ That evening, people crowded into Aman Tonem’s *uma*, where we were seated bes
 
 <figure>
   <img src="/images/migrated/inline/sikerei-menari-ccd67d.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>The <em>sikerei</em> performing <em>maturuk</em>, the Mentawai word for “to dance.”</figcaption>
 </figure>
-
-The *sikerei* performing *maturuk*, the Mentawai word for “to dance.”
 
 The dancers were *sikerei*, dressed in short skirts of long leaves woven together with tree roots or rattan, falling just above the knee. Their dance is called *Turuk*. Its movements mimic birds, snakes, or monkeys, each gesture carrying its own philosophy. Yen told us the dance embodies love and affection; the interplay of eagle and monkey symbolizes peace among clans—different creatures sharing the same forest in harmony. *Turuk* is performed during feasts, to welcome guests, or as a dance of farewell.
 
@@ -113,9 +108,8 @@ The Mentawai are not going anywhere; we are the ones going to them. Day by day, 
 
 <figure>
   <img src="/images/migrated/inline/sikerei-berjalan-diatas-tanah-yang-akan-dijadikan-trans-ment-5f7f45.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>The government is carving a modern road straight through the Mentawai forest.</figcaption>
 </figure>
-
-The government is carving a modern road straight through the Mentawai forest.
 
 Today, the West Sumatra provincial government is pushing ahead with the Trans-Mentawai Highway project. Near Aman Tonem’s home, trees have already been felled as far as the eye can see. “This will be paved before long,” he said. Tourism is remaking the face of the Mentawai people’s home.
 

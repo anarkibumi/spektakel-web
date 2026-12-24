@@ -30,9 +30,8 @@ The shop, just as it always has, continues to deal in local agricultural harvest
 
 <figure>
   <img src="/images/migrated/inline/ko-rumen-saat-sedang-memilah-cengkih-6b0f22.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>(Left) Rumen The amid his busy routine running Toko Harapan Karya. (Right) A Toko Harapan Karya worker sorting nutmeg seeds by hand; according to <em>Ko</em> Rumen, this method is far more effective than using a machine, which risks damaging the quality of the nutmeg. (Photo: Spektakel/Fadriah Syuaib).</figcaption>
 </figure>
-
-(Left) Rumen The amid his busy routine running Toko Harapan Karya. (Right) A Toko Harapan Karya worker sorting nutmeg seeds by hand; according to *Ko* Rumen, this method is far more effective than using a machine, which risks damaging the quality of the nutmeg. (Photo: Spektakel/Fadriah Syuaib).
 
 We stepped closer and greeted a man approaching middle age, unassuming in a T-shirt and knee-length shorts. He wore an old pair of flip-flops, yet moved with quick, nimble steps—now tending to farmers who arrived to sell their spices, now pausing to chat casually with other visitors, ourselves included. Rumen The, a Chinese-Ternate man, represents the second generation of his family to run the business, having inherited the shop from his late father in 2015.
 
@@ -44,9 +43,8 @@ Just as an art gallery has a curator, Rumen The is the spice curator of Toko Har
 
 <figure>
   <img src="/images/migrated/inline/pegawai-ko-rumen-yang-tengah-bekerja-c6605b.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Differences in clove color serve as one indicator of a seedling&#x27;s origin and the quality of cultivation. (Photo: Spektakel/Fadriah Syuaib)</figcaption>
 </figure>
-
-Differences in clove color serve as one indicator of a seedling's origin and the quality of cultivation. (Photo: Spektakel/Fadriah Syuaib)
 
 Meanwhile, the sacks of nutmeg were sorted by texture. Cupping a handful in his right hand, Rumen explained, "Now this, in local terms, is called *biji botak licin*—smooth bald seed. It means the fruit dried cleanly, with no wrinkles or cracks." Then, holding out his left fist, he added, "Whereas this is *biji botak pecah*—cracked bald seed—meaning the surface shrank as it dried, leaving it split and shriveled."
 
@@ -66,9 +64,8 @@ Rumen also noted that cloves from Ternate and Tidore are exceptionally good beca
 
 <figure>
   <img src="/images/migrated/inline/7-3-e70007.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>A mound of nutmeg seeds at Toko Harapan Karya. (Photo: Spektakel/Fadriah Syuaib)</figcaption>
 </figure>
-
-A mound of nutmeg seeds at Toko Harapan Karya. (Photo: Spektakel/Fadriah Syuaib)
 
 Most of the harvests farmers sell to spice shops in Ternate have already been dried, spread out under the sun for days until completely cured. "Now, to tell whether a nutmeg has dried properly, you tap them together like this," Rumen explained, pinching two nutmegs between the thumbs and index fingers of both hands and knocking them together. A sharp, solid clack rang out. "This one is good. Solid inside, no hollow space. If it's hollow, that means too much fungus or moisture got into the seed. Like this one—it breaks easily and sounds empty inside," Rumen continued, demonstrating with another seed. Even so, he added, nutmeg retains value even when its physical appearance falls short. "Every spice, in whatever condition, can still find a use and a buyer here," he said, referring to his shop.
 
@@ -76,9 +73,8 @@ In the past, nutmeg used to be sold still inside its outer shell, even after tho
 
 <figure>
   <img src="/images/migrated/inline/proses-pemilahan-cengkih-di-toko-ko-rumen-3c1446.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Local workers separating clove buds from their stems. Locally, this activity is known as &#x27;<em>cude</em> cengkeh&#x27;. (Photo: Andri Saputra)</figcaption>
 </figure>
-
-Local workers separating clove buds from their stems. Locally, this activity is known as '*cude* cengkeh'. (Photo: Andri Saputra)
 
 Nutmeg and clove trees respond differently to the weather. Nutmeg trees bear fruit two to three times a year, whereas clove trees do not. Cloves are far more sensitive. "Clove trees are really finicky, you know. Sometimes if it's too hot or too cold, they refuse to flower or fruit. Especially during weather shifts that bring out all kinds of blights—like back during Covid. Cloves slowed way down. Nearly seven years passed—since 2017—before they bore a proper crop again in 2023," Rumen revealed. And when a harvest is finally abundant, the price of cloves tumbles. "A kilo can drop to just Rp54,000," he said.
 
@@ -98,9 +94,8 @@ Nearly an hour into our visit, I began to notice just how Rumen keeps people com
 
 <figure>
   <img src="/images/migrated/inline/gudang-penyimpanan-ko-rumen-414318.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>A Toko Harapan Karya worker amid mounds of <em>fuli</em> (mace). (Photo: Andri Saputra)</figcaption>
 </figure>
-
-A Toko Harapan Karya worker amid mounds of *fuli* (mace). (Photo: Andri Saputra)
 
 Usually, farmers bring their harvests to middlemen they have known for years—like a woman waiting quietly at the front of the shop. In her hand was a red plastic bag, the round contours of nutmeg seeds pressing visibly against its sides. "Are you selling those, *Ci*?" I asked her. That simple question struck up an acquaintance, and I learned her name was Munira.
 
@@ -124,9 +119,8 @@ Rumen's words struck a nerve for me as someone from Ternate. The reality is unde
 
 <figure>
   <img src="/images/migrated/inline/bunga-cengkih-ko-rumen-cdae41.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption><em>Fuli</em> (mace) harvested from nutmeg trees, commonly used as a raw ingredient in cosmetics or as a flavoring in sodas. (Photo: Andri Saputra)</figcaption>
 </figure>
-
-*Fuli* (mace) harvested from nutmeg trees, commonly used as a raw ingredient in cosmetics or as a flavoring in sodas. (Photo: Andri Saputra)
 
 When he brought up the mines, my heart stirred. I found myself wanting to read Rumen's thoughts from another angle: why does agriculture remain so central to his mind today? Is it simply because Rumen The is a spice middleman? Or is he urging us to think seriously about the long-term fate of these orchards?
 

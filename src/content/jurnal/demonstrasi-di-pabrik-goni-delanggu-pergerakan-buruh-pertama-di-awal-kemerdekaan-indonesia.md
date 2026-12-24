@@ -18,11 +18,10 @@ Di awal abad ke-20, pernah berdiri sebuah pabrik karung goni di Delanggu yang be
 
 <figure>
   <img src="/images/migrated/inline/mbahdali1i-4a1575.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Gedung-gedung bekas pabrik goni yang terbengkalai (Foto: SPEKTAKEL/Risna Anggaresa)</figcaption>
 </figure>
 
-Gedung-gedung bekas pabrik goni yang terbengkalai (Foto: SPEKTAKEL/Risna Anggaresa)
-
-Di antara para pekerjanya ada seorang teknisi mesin yang bernama Mbah Dali, seorang petani Delanggu yang saat ini sudah berusia lebih dari 80 tahun yang juga menjadi saksi hidup masa jaya pabrik goni. Di usia produktifnya, Mbah Dali pernah menjadi teknisi yang bertugas merakit dan memperbaiki mesin-mesin yang ada di pabrik. Mesin-mesin dibawa dalam keadaan belum terpasang—berbekal gambar teknik dan panduan dari pengawasnya, Mbah Dali pun merangkainya. 
+Di antara para pekerjanya ada seorang teknisi mesin yang bernama Mbah Dali, seorang petani Delanggu yang saat ini sudah berusia lebih dari 80 tahun yang juga menjadi saksi hidup masa jaya pabrik goni. Di usia produktifnya, Mbah Dali pernah menjadi teknisi yang bertugas merakit dan memperbaiki mesin-mesin yang ada di pabrik. Mesin-mesin dibawa dalam keadaan belum terpasang—berbekal gambar teknik dan panduan dari pengawasnya, Mbah Dali pun merangkainya.
 
 “*Jaman rumiyin niku krungu sirene nggih mangkat*(zaman dulu kalau mendengar sirene ya berangkat),” ujar Mbah Dali sembari memutar-mutar telunjuknya di samping wajah beliau. “I*suk sore Mas* (pagi dan sore, Mas),” tambahnya.
 
@@ -30,9 +29,8 @@ Keberadaan pabrik goni turut memanfaatkan peran lahan sekitar sekitar. Sawah-saw
 
 <figure>
   <img src="/images/migrated/inline/mbahdali2-ff6f4f.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Potret Mbah Dali, buruh tani sekaligus juga tukang gali kubur di Delanggu. Di masa produktifnya dulu ia adalah salah satu teknisi mesin di pabrik goni Delanggu. (Foto: SPEKTAKEL/Risna Anggaresa)</figcaption>
 </figure>
-
-Potret Mbah Dali, buruh tani sekaligus juga tukang gali kubur di Delanggu. Di masa produktifnya dulu ia adalah salah satu teknisi mesin di pabrik goni Delanggu. (Foto: SPEKTAKEL/Risna Anggaresa)
 
 Produksi karung goni dari Pabrik Karung Delanggu tergolong masif, di masa perang dunia kedua, goni-goni ini digunakan untuk mengangkut logistik serta basis pertahanan. Selain masif, karung goni produksi Delanggu terkenal kuat karena melalui *quality control*yang ketat. Mbah Dali menuturkan, karung-karung yang selesai diproduksi harus diisi penuh dengan pasir dan dijatuhkan dari ketinggian sebelum didistribusikan. Jika setelah dijatuhkan karung tersebut tidak sobek atau pecah, maka karung itulah yang lolos pengecekan kualitas.
 
@@ -40,21 +38,19 @@ Seiring dengan perkembangan industri di sana, dinamika masyarakat Delanggu pun b
 
 <figure>
   <img src="/images/migrated/inline/mbahdali3-310b6d.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Rumah di bekas area komplek pegawai administratif dan pejabat pabrik goni di Delanggu. (Foto: SPEKTAKEL/Risna Anggaresa)</figcaption>
 </figure>
-
-Rumah di bekas area komplek pegawai administratif dan pejabat pabrik goni di Delanggu. (Foto: SPEKTAKEL/Risna Anggaresa)
 
 Pekerja lepas hanya memperoleh gaji sepersepuluh dari gaji pekerja administratif. Timpangnya upah juga ditambah dengan timpangnya fasilitas dan sembako yang mereka terima. Pekerja administratif memperoleh sembako dan sandang setiap bulannya, sedangkan buruh lepas tidak memperoleh jatah dengan porsi yang sama.
 
-“*Mboten sedanten, tapi kathah* (tidak semua, tetapi banyak),” jelasnya mengenai skala keterlibatan teman-teman buruhnya dalam aksi pemogokkan tersebut. 
+“*Mboten sedanten, tapi kathah* (tidak semua, tetapi banyak),” jelasnya mengenai skala keterlibatan teman-teman buruhnya dalam aksi pemogokkan tersebut.
 
 Aksi mogok berlangsung bertahap dan berlangsung dalam dua periode. Periode pertama berlangsung pada 26 Mei 1948 yang berjalan selama dua jam. Tuntutan utama pada aksi ini adalah kesetaraan dan pemenuhan hak sembako dan sandang untuk pekerja lepas. Aksi mogok ini lalu dilanjut di hari berikutnya yang berlangsung selama setengah hari. Pada puncaknya, lebih dari 15 ribu pekerja melakukan pemogokan kerja. Di aksi kedua, para pekerja menuntut kenaikan upah dan perbaikan kualitas kondisi kerja. Pemerintah Indonesia melakukan mediasi antara pekerja dan pabrik, melalui perdana menteri Mohammad Hatta, pertemuan diadakan untuk menjadi ruang diskusi yang menghasilkan kesepakatan bahwa sebagian tuntutan dari buruh akan dipenuhi. Gaung kesepakatan ini diudarakan melalui Radio Yogyakarta, dan akhirnya pada tanggal 18 Juli 1948, para buruh kembali bekerja seperti biasanya.
 
 <figure>
   <img src="/images/migrated/inline/mbahdali4-bbc904.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Sejak pabrik goni ditutup pada 1992, kehidupan di Delanggu pelan tapi pasti juga melambat—kembali mengikuti ritme pertanian desa. (Foto: SPEKTAKEL/Risna Anggaresa)</figcaption>
 </figure>
-
-Sejak pabrik goni ditutup pada 1992, kehidupan di Delanggu pelan tapi pasti juga melambat—kembali mengikuti ritme pertanian desa. (Foto: SPEKTAKEL/Risna Anggaresa)
 
 Aksi mogok ini adalah salah satu kejadian besar dalam industri di Indonesia dan merupakan momen demonstrasi dan pemogokan kerja besar yang terjadi di periode awal kemerdekaan. Aksi ini memberikan dampak besar terhadap perekonomian lokal dan nasional karena terganggunya proses produksi karung, namun selain itu juga menjadi tonggak sejarah perjuangan kaum buruh untuk pemenuhan haknya. Dari segi politik, keterlibatan PKI melalui Sarbupri dalam pengerahan dan organisasi masa turut memperkuat PKI pengaruh politik mereka di Delanggu dan Klaten. Aksi mogok di Delanggu juga menjadi sebuah pengingat tentang kompleksitas hubungan isu ekonomi dan sosial, dinamika ketenagakerjaan, dan kesadaran kolektif para buruh tentang pentingnya solidaritas antar buruh untuk pemenuhan kesejahteraan bersama.
 
@@ -64,9 +60,8 @@ Ditutupnya pabrik goni di tahun 1992 tidak mungkin tidak memberikan dampak signi
 
 <figure>
   <img src="/images/migrated/inline/mbahdali5-832de1.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Mbah Dali dan tangannya yang telah mengambil banyak peran seiring dengan perubahan dinamika Delanggu dari masa ke masa. (Foto: SPEKTAKEL/Risna Anggaresa)</figcaption>
 </figure>
-
-Mbah Dali dan tangannya yang telah mengambil banyak peran seiring dengan perubahan dinamika Delanggu dari masa ke masa. (Foto: SPEKTAKEL/Risna Anggaresa)
 
 Sepanjang perjalanan hidup Mbah Dali, sejak bubarnya pabrik goni, beliau melakoni beragam peran dan profesi. Di samping kehidupannya sebagai petani, Mbah Dali pernah menjadi kusir delman, menyewakan maeso (kerbau) sebelum beliau jual dan menjadi traktor - yang kembali dijual oleh mbah Dali. Bahkan, Mbah Dali juga menjadi penggali kubur yang masih dilakoninya hingga saat ini. Sebagaimana kehidupan yang dilakoni mbah Dali, Delanggu memasuki babak baru di mana pertanian pelan kembali menjadi tumpuan. Para eks-buruh pabrik banyak yang masih memiliki minat dan keterampilan di bidang pertanian memutuskan kembali menjadi buruh tani seperti Mbah Dali.
 
@@ -74,9 +69,8 @@ Apa yang terjadi di Delanggu saat ini adalah riuh pudar yang menjadi sebuah kete
 
 <figure>
   <img src="/images/migrated/inline/mbahdali6-b735e0.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Puing-puing bekas pabrik yang ditumbuhi tanaman liar menjadi sisa-sisa sejarah manufaktur di Delanggu. (Foto: SPEKTAKEL/Risna Anggaresa)</figcaption>
 </figure>
-
-Puing-puing bekas pabrik yang ditumbuhi tanaman liar menjadi sisa-sisa sejarah manufaktur di Delanggu. (Foto: SPEKTAKEL/Risna Anggaresa)
 
 “*Nggih manfaate nggih kulo dadi rumongso gadhah rencang* (Ya manfaatnya bergabung dengan serikat itu membuat saya merasa punya teman),” ucapnya.
 

@@ -23,9 +23,8 @@ In the early twentieth century, a gunny sack factory named NV Vlasfabrieken De L
 
 <figure>
   <img src="/images/migrated/inline/mbahdali1i-4a1575.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>The abandoned buildings of the former gunny sack factory (Photo: SPEKTAKEL/Risna Anggaresa)</figcaption>
 </figure>
-
-The abandoned buildings of the former gunny sack factory (Photo: SPEKTAKEL/Risna Anggaresa)
 
 Among those workers was Mbah Dali, a machine technician—and now a Delanggu farmer well past eighty—who remains a living witness to the factory’s golden era. In his prime, Mbah Dali assembled and repaired the plant’s machinery. Equipment arrived unassembled in crates; armed only with technical blueprints and guidance from his supervisors, he pieced the machines together.
 
@@ -35,9 +34,8 @@ The factory also drew deeply on the surrounding farmland. Local rice fields were
 
 <figure>
   <img src="/images/migrated/inline/mbahdali2-ff6f4f.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Portrait of Mbah Dali, a farmhand and gravedigger in Delanggu. In his younger years, he worked as a machine technician at the Delanggu gunny sack factory. (Photo: SPEKTAKEL/Risna Anggaresa)</figcaption>
 </figure>
-
-Portrait of Mbah Dali, a farmhand and gravedigger in Delanggu. In his younger years, he worked as a machine technician at the Delanggu gunny sack factory. (Photo: SPEKTAKEL/Risna Anggaresa)
 
 Output from the Delanggu Gunny Sack Factory was massive. During the Second World War, its sacks hauled military supplies and fortified defensive perimeters. Beyond sheer volume, Delanggu sacks were prized for their durability, enforced through rigorous quality control. As Mbah Dali explained, finished sacks had to be packed full of sand and dropped from a height before they could leave the warehouse. Only the sacks that survived the drop without tearing or bursting passed inspection.
 
@@ -45,9 +43,8 @@ As industry expanded, however, life in Delanggu grew far more stratified. Inequa
 
 <figure>
   <img src="/images/migrated/inline/mbahdali3-310b6d.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>A house in the former residential complex for administrative staff and officials of the Delanggu gunny sack factory. (Photo: SPEKTAKEL/Risna Anggaresa)</figcaption>
 </figure>
-
-A house in the former residential complex for administrative staff and officials of the Delanggu gunny sack factory. (Photo: SPEKTAKEL/Risna Anggaresa)
 
 Casual workers earned barely a tenth of what administrative employees took home. That wage gap was compounded by glaring disparities in benefits and basic provisions: administrative staff received monthly rations of staple foods (*sembako*) and clothing, while day laborers received nowhere near the same share.
 
@@ -57,9 +54,8 @@ The strike unfolded in two distinct phases. The first began on May 26, 1948, wit
 
 <figure>
   <img src="/images/migrated/inline/mbahdali4-bbc904.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Since the gunny sack factory closed in 1992, life in Delanggu has gradually slowed—returning once more to the cadence of rural agriculture. (Photo: SPEKTAKEL/Risna Anggaresa)</figcaption>
 </figure>
-
-Since the gunny sack factory closed in 1992, life in Delanggu has gradually slowed—returning once more to the cadence of rural agriculture. (Photo: SPEKTAKEL/Risna Anggaresa)
 
 The Delanggu walkout stands as a landmark episode in Indonesian industrial history—one of the earliest large-scale demonstrations and labor strikes of the post-independence era. Halting sack production sent shockwaves through both local and national economies, while cementing the strike as a milestone in workers’ struggle for their rights. Politically, the involvement of the Indonesian Communist Party (PKI) through the plantation workers’ union Sarbupri in mobilizing and organizing the masses also deepened the party’s political foothold across Delanggu and Klaten. Above all, the Delanggu strike remains a reminder of how tightly economic and social grievances intertwine, of the shifting dynamics of labor, and of workers’ collective awakening to the power of solidarity in securing shared welfare.
 
@@ -69,9 +65,8 @@ When the gunny sack factory finally shuttered in 1992, the blow to Delanggu’s 
 
 <figure>
   <img src="/images/migrated/inline/mbahdali5-832de1.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Mbah Dali and his weathered hands, which have turned to many trades as Delanggu’s fortunes shifted over the decades. (Photo: SPEKTAKEL/Risna Anggaresa)</figcaption>
 </figure>
-
-Mbah Dali and his weathered hands, which have turned to many trades as Delanggu’s fortunes shifted over the decades. (Photo: SPEKTAKEL/Risna Anggaresa)
 
 In the decades since the factory closed, Mbah Dali has worn many hats. Alongside farming, he drove a horse-drawn *delman* carriage, rented out *maeso* (water buffalo) before selling them to buy a tractor—which he eventually sold as well—and even took up gravedigging, work he still performs today. Just as Mbah Dali adapted, Delanggu entered a new chapter in which agriculture slowly reclaimed center stage. Former factory workers who still held the knack and appetite for the land returned, like Mbah Dali, to life as farmhands.
 
@@ -79,9 +74,8 @@ What defines Delanggu today is a fading clamor that has settled into stillness. 
 
 <figure>
   <img src="/images/migrated/inline/mbahdali6-b735e0.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>The ruins of the former factory, now overgrown with wild plants, stand as quiet remnants of Delanggu’s manufacturing past. (Photo: SPEKTAKEL/Risna Anggaresa)</figcaption>
 </figure>
-
-The ruins of the former factory, now overgrown with wild plants, stand as quiet remnants of Delanggu’s manufacturing past. (Photo: SPEKTAKEL/Risna Anggaresa)
 
 “*Nggih manfaate nggih kulo dadi rumongso gadhah rencang*—the good thing about joining a union is that it makes me feel I have friends,” he said.
 

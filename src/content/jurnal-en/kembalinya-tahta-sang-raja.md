@@ -25,9 +25,8 @@ When I visited Sanggar Rojolele, I met Mas Eksan, a young farmer who is also one
 
 <figure>
   <img src="/images/migrated/inline/beras-rojolele-yang-siap-didistribusikan-14729f.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Rojolele rice ready for distribution. (Photo: SPEKTAKEL/Risna Anggaresa.)</figcaption>
 </figure>
-
-Rojolele rice ready for distribution. (Photo: SPEKTAKEL/Risna Anggaresa.)
 
 The production volume of the Rojolele rice variety was deemed insufficient to meet the quantities demanded by the New Order government’s rice self-sufficiency drive. In a single year, Rojolele paddy yields only two harvests. Compared with varieties like IR64 and hybrids, which can be harvested up to four times a year, Rojolele naturally fell out of favor. Its stalks also reach heights of 180 centimeters, making the plants prone to flattening under strong winds—one of the frequent causes of crop failure, alongside pests.
 
@@ -39,9 +38,8 @@ Still relatively young, Mas Eksan is a former factory laborer from Batam who dec
 
 <figure>
   <img src="/images/migrated/inline/suasana-delanggu-dengan-pertanian-dan-industrinya-1-011f7c.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>A view of Delanggu, framed by its agriculture and industry. (Photo: SPEKTAKEL/Risna Anggaresa.)</figcaption>
 </figure>
-
-A view of Delanggu, framed by its agriculture and industry. (Photo: SPEKTAKEL/Risna Anggaresa.)
 
 According to Mas Eksan, the reality of farming in Delanggu does not match the luster of its famous name. The struggles facing Delanggu’s farmers and agricultural ecosystem run deeper than one-off crop sales or harvest prices—a truth Mas Eksan realized firsthand once he stepped into the fields himself.
 
@@ -51,9 +49,8 @@ Sanggar Rojolele grew out of Mas Eksan and fellow Delanggu farmers’ determinat
 
 <figure>
   <img src="/images/migrated/inline/piranti-tani-yang-disimpan-dalam-museum-sanggar-rojolele-ala-ab648f.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Traditional farming implements preserved in the Sanggar Rojolele museum. These tools are still used by Delanggu’s farming community today. (Photo: SPEKTAKEL/Risna Anggaresa.)</figcaption>
 </figure>
-
-Traditional farming implements preserved in the Sanggar Rojolele museum. These tools are still used by Delanggu’s farming community today. (Photo: SPEKTAKEL/Risna Anggaresa.)
 
 “The bureaucracy from the lowest level up to the top is muddled—it exists, yet feels like a vacuum. Whenever a region’s farmers’ groups die out, it’s a sign that agriculture there isn’t moving forward. Something has to be fixed.”
 
@@ -61,9 +58,8 @@ Reviving the glory of Rojolele rice is one of Sanggar Rojolele’s central ambit
 
 <figure>
   <img src="/images/migrated/inline/tangkai-pada-rojolele-srinuk-yang-disimpan-di-museum-sanggar-1bbafc.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>A stalk of Rojolele Srinuk preserved at the Sanggar Rojolele museum. (Photo: SPEKTAKEL/Risna Anggaresa.)</figcaption>
 </figure>
-
-A stalk of Rojolele Srinuk preserved at the Sanggar Rojolele museum. (Photo: SPEKTAKEL/Risna Anggaresa.)
 
 ### The Mbok Sri Festival and the Work of Keeping Memory Alive
 
@@ -73,9 +69,8 @@ The return of Rojolele through its derivative strains does not mean Sanggar Rojo
 
 <figure>
   <img src="/images/migrated/inline/mas-eksan-di-halaman-depan-sanggar-rojolele-883ec6.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Mas Eksan in the front yard of Sanggar Rojolele. (Photo: SPEKTAKEL/Risna Anggaresa.)</figcaption>
 </figure>
-
-Mas Eksan in the front yard of Sanggar Rojolele. (Photo: SPEKTAKEL/Risna Anggaresa.)
 
 The work of tending memory takes shape as gratitude. The farming elders at Sanggar Rojolele strive to pass down their accumulated knowledge and local wisdom to younger generations, cultivating their interest in agriculture so they are not uprooted from their cultural heritage. The studio also serves as a hub for learning and collaboration, conceived as a space for conversation across generations, professions, and communities.
 
@@ -85,9 +80,8 @@ One expression of this is a regular calendar of arts and cultural gatherings. It
 
 <figure>
   <img src="/images/migrated/inline/markas-sanggar-rojolele-di-delanggu-267ad8.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Sanggar Rojolele’s headquarters in Delanggu. (Photo: SPEKTAKEL/Risa Anggaresa.)</figcaption>
 </figure>
-
-Sanggar Rojolele’s headquarters in Delanggu. (Photo: SPEKTAKEL/Risa Anggaresa.)
 
 Invoking Dewi Sri, the goddess of fertility in Javanese mythology, the Mbok Sri Festival plays a dual role: as a communal celebration and as an anchor of memory so that Rojolele takes root not only in the paddy plots, but also in the hearts of the wider public. Gathering around woven *tampah* trays laid with whole spiced *ayam ingkung* chicken, *sayur lodeh* vegetable stew, steamed rice with *sambal gereh* salted-fish chili paste, and toasted coconut *srundeng*, the festival becomes a collective ritual of prayer for blessed harvests to come and gratitude for those already gathered. So deeply held is this thanksgiving rite that a failed harvest was once thought to follow when prayers and offerings were neglected.
 
@@ -95,9 +89,8 @@ At one point, the festival nearly fell through for lack of funds. Refusing to le
 
 <figure>
   <img src="/images/migrated/inline/lukisan-diorama-tentang-interaksi-raja-kasunanan-solo-dan-pe-13099c.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>A painted diorama depicting an encounter between the king of Kasunanan Solo and a Delanggu farmer. (Photo: SPEKTAKEL/Risna Anggaresa.)</figcaption>
 </figure>
-
-A painted diorama depicting an encounter between the king of Kasunanan Solo and a Delanggu farmer. (Photo: SPEKTAKEL/Risna Anggaresa.)
 
 “For the village elders, Mbok Sri brings back a kind of nostalgia—that old sense of harmony and *guyub*, warm neighborly solidarity among farmers, truly comes alive again, something many feel has started to fade these days,” Mas Eksan explained.
 
@@ -107,9 +100,8 @@ Today, Rojolele is no longer a fleeting rice variety passing into memory. It has
 
 <figure>
   <img src="/images/migrated/inline/di-sela-sela-pekerjaannya-sebagai-petani-eksan-juga-aktif-me-a18df3.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Between his days working the fields, Eksan also helps organize and drive the Mbok Sri Festival. (Photo: SPEKTAKEL/Risna Anggaresa.)</figcaption>
 </figure>
-
-Between his days working the fields, Eksan also helps organize and drive the Mbok Sri Festival. (Photo: SPEKTAKEL/Risna Anggaresa.)
 
 Research and breeding efforts did not stop once Rojolele Srinuk took root in Delanggu’s paddies. A newer, more refined strain called Rojolele 104 is currently in development—an independent initiative led by Nursanto Herlambang, one of the activists who originally gathered surviving Rojolele seeds kept by local farmers. Designed as a further innovation to achieve stronger yields, the project also stands as a quiet critique of the stalled roadmap for Rojolele seed development, pushing to ensure that the grain’s revival does not stop at simply returning to the fields. Rojolele’s ongoing breeding will also be one of the key conversations at this year’s Mbok Sri Festival.
 

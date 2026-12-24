@@ -254,9 +254,8 @@ Contoh Dampak:
 
 <figure>
   <img src="/images/migrated/inline/2-2-92cc47.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>**D5. Transaksi (<em>Economic Exchange</em>)**</figcaption>
 </figure>
-
-**D5. Transaksi (*Economic Exchange*)**
 
 Festival menciptakan aktivitas ekonomi riil: dari tiket, merchandise, makanan, hingga penjualan karya.
 

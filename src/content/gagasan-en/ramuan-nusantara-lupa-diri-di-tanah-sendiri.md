@@ -27,9 +27,8 @@ These figures confirm that Indonesia’s pharmacopeial wealth is both real and t
 
 <figure>
   <img src="/images/migrated/inline/data-1-sumber-kemenkes-1-38ed1f.jpg" alt="Spektakel Archive" loading="lazy" />
+  <figcaption><strong>Data Map of the Research on Medicinal Plants and Jamu (RISTOJA).</strong> RISTOJA records more than 30,000 medicinal plant species across Nusantara—a fact underscoring that Indonesia’s biodiversity constitutes the world’s largest living pharmacy. (Source: Ministry of Health)</figcaption>
 </figure>
-
-**Data Map of the Research on Medicinal Plants and Jamu (RISTOJA).** RISTOJA records more than 30,000 medicinal plant species across Nusantara—a fact underscoring that Indonesia’s biodiversity constitutes the world’s largest living pharmacy. (Source: Ministry of Health)
 
 ### Between Knowledge and Living Practice
 
@@ -43,9 +42,8 @@ Yet a troubling fragility runs beneath this richness. Much of this knowledge pas
 
 <figure>
   <img src="/images/migrated/inline/penjual-rempah-sumber-katadata-1-811d40.jpg" alt="Spektakel Archive" loading="lazy" />
+  <figcaption><strong>Spice Market.</strong> Indonesia’s traditional markets are, in truth, open-air laboratories: thousands of botanical ingredients—from ginger and cardamom to cinnamon—lie waiting to be valued anew as pillars of healing. (Source: Katadata)</figcaption>
 </figure>
-
-**Spice Market.** Indonesia’s traditional markets are, in truth, open-air laboratories: thousands of botanical ingredients—from ginger and cardamom to cinnamon—lie waiting to be valued anew as pillars of healing. (Source: Katadata)
 
 ### From Tropical Forests to Western Laboratories
 
@@ -59,9 +57,8 @@ This amnesia did not happen by accident. Several structural forces have graduall
 
 <figure>
   <img src="/images/migrated/inline/bali-wellness-retreat---sumber-nyuh-bali-resort-d7628f.jpg" alt="Spektakel Archive" loading="lazy" />
+  <figcaption><strong>Yoga in Bali.</strong> Yoga and meditation now serve as the global face of Bali’s wellness tourism. Ironically, the archipelago’s own indigenous healing practices are still too often overlooked at home. (Source: Nyuh Bali Resort)</figcaption>
 </figure>
-
-**Yoga in Bali.** Yoga and meditation now serve as the global face of Bali’s wellness tourism. Ironically, the archipelago’s own indigenous healing practices are still too often overlooked at home. (Source: Nyuh Bali Resort)
 
 Research into medicinal flora also remains severely constrained. Although RISTOJA holds a vast repository of data on traditional formulations, only a handful of remedies have cleared clinical trials to earn formal recognition as *fitofarmaka* (clinically validated phytopharmaceuticals). As a result, *jamu* still struggles for scientific legitimacy in the eyes of much of the public.
 
@@ -79,9 +76,8 @@ Bali is witnessing a similar recalibration. Spas that once treated *boreh* as an
 
 <figure>
   <img src="/images/migrated/inline/tradisi-balian-sumber-kompas-99c9a1.jpg" alt="Spektakel Archive" loading="lazy" />
+  <figcaption><strong>The Balian Tradition.</strong> Dayak <em>balian</em> practice weaves together prayer, botanical remedies, and ritual as a unified path to healing—anchoring body, spirit, and nature in a wholeness the modern world is actively searching for today. (Source: Kompas)</figcaption>
 </figure>
-
-**The Balian Tradition.** Dayak *balian* practice weaves together prayer, botanical remedies, and ritual as a unified path to healing—anchoring body, spirit, and nature in a wholeness the modern world is actively searching for today. (Source: Kompas)
 
 Inside academia, universities such as UGM and ITB have begun investigating medicinal plants using RISTOJA datasets as a scientific baseline. Such efforts create space for ancestral remedies to earn rigorous validation within modern science without being severed from their local ecological and cultural context.
 
@@ -99,9 +95,8 @@ Then there is *hattra* from Madura, a postpartum care tradition integrating herb
 
 <figure>
   <img src="/images/migrated/inline/jahmu-sumber-the-busy-woman-project-247768.jpg" alt="Spektakel Archive" loading="lazy" />
+  <figcaption><strong>Modern Jamu Products.</strong> In the West, <em>jamu</em> is repackaged into trendy beverages with organic certifications and premium price tags. The irony is striking: what was once dismissed as old-fashioned at home becomes an aspirational lifestyle product abroad. (Source: The Busy Woman Project)</figcaption>
 </figure>
-
-**Modern Jamu Products.** In the West, *jamu* is repackaged into trendy beverages with organic certifications and premium price tags. The irony is striking: what was once dismissed as old-fashioned at home becomes an aspirational lifestyle product abroad. (Source: The Busy Woman Project)
 
 Modernization, understood this way, need not mean erasing cultural roots. Rather, it can serve as a method for reformulating ancestral knowledge so that it speaks fluently to the present—honoring its origins while opening new avenues for growth.
 
@@ -115,9 +110,8 @@ Further still, traditional healing can operate as a potent instrument of cultura
 
 <figure>
   <img src="/images/migrated/inline/dapur---sumber-dekorasi-dapur-minimalis-via-pinterest-fb1c44.jpg" alt="Spektakel Archive" loading="lazy" />
+  <figcaption><strong>Traditional Kitchen.</strong> In modest kitchens like this, <em>jamu</em> is born. Generational knowledge of turmeric, ginger, <em>temulawak</em>, and dozens of other spices has been passed down without textbooks—carried solely through memory and palate. (Source: Pinterest)</figcaption>
 </figure>
-
-**Traditional Kitchen.** In modest kitchens like this, *jamu* is born. Generational knowledge of turmeric, ginger, *temulawak*, and dozens of other spices has been passed down without textbooks—carried solely through memory and palate. (Source: Pinterest)
 
 While the global wellness industry sells luxury retreats, exorbitant spa packages, and cold-pressed detox juices in sleek glass bottles, Nusantara’s healing traditions remain grounded in the everyday. They live in home kitchens, backyard plots, daily rituals, and our quiet reciprocity with the surrounding landscape.
 
@@ -141,9 +135,8 @@ The full RISTOJA dataset is publicly accessible via the [official Ministry of He
 
 <figure>
   <img src="/images/migrated/inline/data-2-sumber-kemenkes-3-8b5c7e.jpg" alt="Spektakel Archive" loading="lazy" />
+  <figcaption><strong>Efficacy and Informant Chart.</strong> RISTOJA data also maps thousands of formulations targeting conditions ranging from common coughs to cancer. Compiled from hundreds of ethnic communities, it forms a nationwide mosaic of Nusantara’s health knowledge. (Source: Ministry of Health)</figcaption>
 </figure>
-
-**Efficacy and Informant Chart.** RISTOJA data also maps thousands of formulations targeting conditions ranging from common coughs to cancer. Compiled from hundreds of ethnic communities, it forms a nationwide mosaic of Nusantara’s health knowledge. (Source: Ministry of Health)
 
 ### A Path Toward Optimism
 

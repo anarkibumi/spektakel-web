@@ -20,21 +20,19 @@ Penduduk di ibukota Sumba Timur, Waingapu, mayoritas beragama Kristen. Tak heran
 
 <figure>
   <img src="/images/migrated/inline/20170810_134132-1-5a3c00.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Kuda-kuda peliharaan di Sumba Timur.</figcaption>
 </figure>
-
-Kuda-kuda peliharaan di Sumba Timur.
 
 “Di sini semua orang bisa menjalankan ibadah dengan tenang. Toleransi sangat kami junjung tinggi,” ungkap Umbu Kudu, sahabat kami dari Kampung Rende, tak lama setelah kami berjumpa di bandara.
 
 Padang sabana yang mengering di kanan kiri menjadi selendang panjang bagi para wisatawan yang baru keluar dari Waingapu. Jalanan beraspal mulus nirgelombang membujur sepanjang perjalanan. Lurus dan sepi adalah kata yang tepat untuk menggambarkan jalan darat di pulau ini, ditambah kuda yang berlarian dan arakan awan.
 
-Dengan nilai-nilai budaya yang masih kental, Kampung Adat Rende adalah destinasi wajib pertama yang letaknya sekitar dua jam dari Waingapu, yaitu di Kecamatan Melolo. 
+Dengan nilai-nilai budaya yang masih kental, Kampung Adat Rende adalah destinasi wajib pertama yang letaknya sekitar dua jam dari Waingapu, yaitu di Kecamatan Melolo.
 
 <figure>
   <img src="/images/migrated/inline/20170809_071346-cc48ed.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Kampung adat Rende, Sumba Timur.</figcaption>
 </figure>
-
-Kampung adat Rende, Sumba Timur.
 
 “Selamat datang di Rende. Kalian harus menginap di kampung ini, dua atau tiga malam,” ajak Umbu Kudu. “Di kampung kami semua ramah. Semua pemandu wisata. Tak ada yang berani macam-macam di kampung ini,” ungkapnya.
 
@@ -42,9 +40,8 @@ Benar saja, sesampainya di Rende kami disambut gembira. Teh dan kopi disuguhkan.
 
 <figure>
   <img src="/images/migrated/inline/20170809_065304-91e51b.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Kain tenun sedang dijemur di beranda rumah adat.</figcaption>
 </figure>
-
-Kain tenun sedang dijemur di beranda rumah adat.
 
 “Untuk urusan musyawarah kami jagonya. Bagi kami semua ada solusinya. Saling menghargai, yang dalam bahasa Sumba disebut hori patembi, sangat kami junjung tinggi,” ungkap Charles Tanda, salah satu warga Kampung Adat Rende yang diangguki oleh warga lainnya.
 
@@ -56,9 +53,8 @@ Matahari lengser, udara malam bersiap datang. Namun, Rende masih ceria. Sambil m
 
 <figure>
   <img src="/images/migrated/inline/20170811_182406-1-ebb9cc.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Sirih pinang, lazim digunakan sebagai bagian dari ramah tamah.</figcaption>
 </figure>
-
-Sirih pinang, lazim digunakan sebagai bagian dari ramah tamah.
 
 “Cobalah sedikit pinang sirih ini atau mereka tersinggung,” ungkap Umbu Kudu sambil menyodorkan sekotak pinang sirih. Tatapan mata para wanita yang duduk bersila di lantai kayu beralaskan tikar jerami di rumah duka menyiratkan kami untuk harus mencoba.
 

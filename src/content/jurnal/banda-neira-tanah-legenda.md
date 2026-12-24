@@ -20,9 +20,8 @@ Kisah pembantaian masyarakat Banda dimulai pada tahun 1621. Dipimpin oleh Gubern
 
 <figure>
   <img src="/images/migrated/inline/banda-5-e1ef21.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Buah pala, komoditas dengan harga setinggi langit pada abad 16. Menjadi komoditas rebutan negara-negara Eropa. Tidak sekedar sebagai penyedap rasa, buah pala juga dianggap ampuh sebagai obat.</figcaption>
 </figure>
-
-Buah pala, komoditas dengan harga setinggi langit pada abad 16. Menjadi komoditas rebutan negara-negara Eropa. Tidak sekedar sebagai penyedap rasa, buah pala juga dianggap ampuh sebagai obat.
 
 Salah satu pulau di Banda, bahkan menjadi catatan penting sejarah dunia. Pada tahun 1616, Inggris tiba di Pulau Run dan melakukan kontrak dagang dengan penduduk setempat yang menyatakan Inggris membeli rempah-rempah, khususnya pala, di pulau tersebut. Namun, pada akhirnya Inggris menyatakan bahwa Pulau Run merupakan wilayah koloni mereka. Belanda yang kala itu sudah menguasai Maluku tidak rela melepaskan Pulau Run kepada Inggris, hingga keduanya menyatakan perang.
 
@@ -32,9 +31,8 @@ Kepulauan Banda juga memanggul sejarah sebagai tempat pembuangan bagi tahanan po
 
 <figure>
   <img src="/images/migrated/inline/banda-4-334a6c.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Lansekap Banda yang tidak salah bila disebut sebagai kepingan surga Timur Indonesia.</figcaption>
 </figure>
-
-Lansekap Banda yang tidak salah bila disebut sebagai kepingan surga Timur Indonesia.
 
 Terlepas dari guratan kelam sejarahnya, Kepulauan Banda adalah gambaran dari ‘surga dunia’. Lansekap alam yang indah sungguh tidak terbantahkan. Panorama hijau yang melingkupi pulau-pulau serta gunung, berpadu dengan alam bawah laut yang mencengangkan.
 
@@ -42,24 +40,21 @@ Serpihan peninggalan zaman kolonial masih ada, seperti Benteng Belgica - merupak
 
 <figure>
   <img src="/images/migrated/inline/banda-2-3dc182.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Rumah Hatta dan Sjahrir selama pengasingan. Karena posisinya yang strategis, sehingga dari sini kita bisa melihat ke segala penjuru pulau.</figcaption>
 </figure>
-
-Rumah Hatta dan Sjahrir selama pengasingan. Karena posisinya yang strategis, sehingga dari sini kita bisa melihat ke segala penjuru pulau.
 
 Kala itu keberadaan Benteng Belgica memudahkan VOC mengawasi kapal-kapal yang keluar masuk Banda. Di bagian tengah benteng terdapat sebuah ruang terbuka luas untuk para tahanan. Di tengah ruang terbuka, pengunjung bisa melihat dua buah sumur rahasia yang konon menghubungkan benteng dengan pelabuhan dan Benteng Nassau yang berada di tepi pantai.
 
 <figure>
   <img src="/images/migrated/inline/banda-3-a741e7.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Banda juga surganya para pecinta snorkeling. Kejernihan air laut dengan pemandangan alam bawah laut yang luar biasa, menjadikan Banda sebagai salah satu destinasi utama.</figcaption>
 </figure>
-
-Banda juga surganya para pecinta snorkeling. Kejernihan air laut dengan pemandangan alam bawah laut yang luar biasa, menjadikan Banda sebagai salah satu destinasi utama.
 
 Kuliner Banda khas dengan olahan ikan. Di beberapa sudut Banda Neira, terdapat penjual ikan asar - ikan asap yang umumnya tuna berukuran sedang. Dijual bersama buras dan suami, serta sambal rica sebagai pelengkap. Buras terbuat dari beras, seperti lontong dengan cita rasa yang lebih gurih.
 
 <figure>
   <img src="/images/migrated/inline/banda-1-5324ff.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Teh kayu manis, minuman harian warga Banda.</figcaption>
 </figure>
-
-Teh kayu manis, minuman harian warga Banda.
 
 Sedangkan suami terbuat dari ubi kayu yang diparut, diperas sari patinya, lantas dikukus. Biasanya di meja sang penjaja, suami berbentuk kerucut, sebelum akhirnya dipotong sesuai keinginan pembeli. Suami cita rasanya cenderung tawar, dengan tekstur padat agak kenyal.

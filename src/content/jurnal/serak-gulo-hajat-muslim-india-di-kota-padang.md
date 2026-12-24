@@ -22,9 +22,8 @@ Keragaman budaya lainnya terlihat dari budaya serak gulo yang dilakukan oleh war
 
 <figure>
   <img src="/images/migrated/inline/serak-gulo-1-1-254ede.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Tradisi Serak Gulo digelar setiap tahun oleh masyarakat keturunan India yang tinggal di Padang, terutama di kawasan Pasar Batipuh, Kecamatan Padang Selatan. Sumber foto: Jelajah Nagari Awak.</figcaption>
 </figure>
-
-Tradisi Serak Gulo digelar setiap tahun oleh masyarakat keturunan India yang tinggal di Padang, terutama di kawasan Pasar Batipuh, Kecamatan Padang Selatan. Sumber foto: Jelajah Nagari Awak.
 
 Serak gulo atau dalam bahasa Tamilnya Sinni Fottu yang berarti pelemparan gula ini merupakan salah satu identitas perpaduan keagamaan dan budaya dari masyarakat keturunan India yang berada di Kota Padang. Tradisi ini sudah berlangsung ratusan tahun diperkirakan sejak abad ke-17.
 
@@ -32,19 +31,17 @@ Bagi masyarakat muslim keturunan India di Kota Padang, pelaksanaan tradisi ini m
 
 <figure>
   <img src="/images/migrated/inline/serak-gulo-2-900785.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Gula-gula dalam bungkusan kecil dibawa ke atas atap masjid yang dihias bendera berbentuk segitiga berwarna hijau. Sumber foto: Jelajah Nagari Awak.</figcaption>
 </figure>
 
-Gula-gula dalam bungkusan kecil dibawa ke atas atap masjid yang dihias bendera berbentuk segitiga berwarna hijau. Sumber foto: Jelajah Nagari Awak.
-
-Tradisi tersebut dilaksanakan di Masjid Muhammadan, yaitu rumah ibadah yang dibangun oleh India Muslim, terdiri dari tiga lantai bercorak arsitektur India. Hingga kini, masjid itu tetap eksis. Unsur India pada masjid dapat dilihat dari bagian depan masjid, kaca jendela, dan langit-langit. 
+Tradisi tersebut dilaksanakan di Masjid Muhammadan, yaitu rumah ibadah yang dibangun oleh India Muslim, terdiri dari tiga lantai bercorak arsitektur India. Hingga kini, masjid itu tetap eksis. Unsur India pada masjid dapat dilihat dari bagian depan masjid, kaca jendela, dan langit-langit.
 
 Masjid Muhammadan tercatat sebagai salah satu masjid tertua di Kota Padang selain Masjid Raya Ganting yang merupakan masjid tertua di kota itu. Masjid ini dibangun pada tahun 1843 oleh komunitas Muslim asal India yang datang bersama tentara Inggris dan membentuk permumikan di dekat pelabuhan Muara yang saat itu menjadi pusat perniagaan. Tempat masjid ini berdiri oleh masyarakat Minangkabau dijuluki sebagai Kampung Keling.
 
 <figure>
   <img src="/images/migrated/inline/serak-gulo-3-cb48d4.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Di bawah, masyarakat sudah menunggu untuk menangkap gula-gula dengan menyiapkan karung, kantong plastik, bahkan baju sendiri. Sumber foto: HaluanID.</figcaption>
 </figure>
-
-Di bawah, masyarakat sudah menunggu untuk menangkap gula-gula dengan menyiapkan karung, kantong plastik, bahkan baju sendiri. Sumber foto: HaluanID.
 
 Masjid ini pada awalnya terbuat dari kapur, pasir, dan gula. Pada awal abad ke-20, konstruksinya ditingkatkan menggunakan semen tanpa mengubah bentuk aslinya. Menurut dokuemntasi Balai Pelestarian Cagar Budaya (BPSB) setempat, terdapat inkripsi berabjad Jawi dalam bidang segi empat yang terbuat dari marmer bertuliskan angka "9-12-1343 H" (sekitar tahun 1924). Inkripsi ini diduga merupakan tanggal renovasi masjid dari bahan kayu menjadi tembok.
 
@@ -54,9 +51,8 @@ Tahap awal dari rangkaian upacara serak gulo dimulai dari pembungkusan gula yang
 
 <figure>
   <img src="/images/migrated/inline/serak-gulo-4-5ed4a6.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Setelah berdoa bersama, para pemuda dan tetua yang berada di atas atap masjid melemparkan gula ke ratusan warga yang sudah menanti. Sumber foto: treatID.</figcaption>
 </figure>
-
-Setelah berdoa bersama, para pemuda dan tetua yang berada di atas atap masjid melemparkan gula ke ratusan warga yang sudah menanti. Sumber foto: treatID.
 
 Tiap masyarakat yang menjadi peserta dalam upacara ini memberikan gulanya kepada panitia pelaksana secara sukarela. Gula yang digunakan berupa gula pasir. Tidak ada ketentuan untuk jumlahnya, sesuai dengan keinginan dan nadzarnya. Setelah semua gula terbungkus dengan rapi dan disimpan di salah satu rumah warga yang telah ditunjuk.
 

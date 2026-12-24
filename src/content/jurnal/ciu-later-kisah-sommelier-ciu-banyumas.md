@@ -20,9 +20,8 @@ Desa Cikakak, Windunegara dan Wlahar Kecamatan Wangon Banyumas adalah dua desa y
 
 <figure>
   <img src="/images/migrated/inline/dapur-ciu-e8517c.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Dapur ciu di Desa Cikakak. Kita tidak bisa mengunjungi begitu saja karena alasan keamanan. Dok: Setyo Nurdiono M.</figcaption>
 </figure>
-
-Dapur ciu di Desa Cikakak. Kita tidak bisa mengunjungi begitu saja karena alasan keamanan. Dok: Setyo Nurdiono M.
 
 Tentu sebagai [minol tradisional](https://spektakel.id/sorotan/alkohol-nusantara), para pengrajin serta penjual ciu berhadapan langsung dengan perkara hukum. Produsen yang kesemuanya rumahan mesti "kucing-kucingan" dengan aparat keamanan karena razia kerap dilakukan. Bila Anda ingin [mengunjungi dapur pembuatan ciu di Banyumas](https://spektakel.id/plesir/intip-dapur-ciu-di-cikakak), ada tata cara yang mesti dilalui karena para pengrajin akan selalu menaruh curiga ke pendatang. Ini soal keamanan dan kelangsungan hidup mereka.
 
@@ -32,9 +31,8 @@ Ada penjual ciu yang mencampur air atau ethanol dan ini tentu tindakan anasir ya
 
 <figure>
   <img src="/images/migrated/inline/distilasi-ciu-b78c3b.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Proses distilasi ciu. Bukan hanya soal bahan baku, tata cara mengolah akan menentukan hasil akhir. Dok: Setyo Nurdiono M.</figcaption>
 </figure>
-
-Proses distilasi ciu. Bukan hanya soal bahan baku, tata cara mengolah akan menentukan hasil akhir. Dok: Setyo Nurdiono M.
 
 Proses menentukan rasa dan kualitas ciu sepenuhnya ada di tangan pengrajin, namun para penjual seperti Wawie juga memiliki hak intervensi. Wawie bersama pengrajin bersama melakukan uji rasa untuk menentukan tipe serta kualitas ciu yang dirasa cocok dengan selera pasar. Bila uji rasa ini sudah disepakati, maka perjanjian bisnis bisa dilaksanakan.
 
@@ -42,9 +40,8 @@ Bisnis ciu Wawie mendapatkan tentangan dari orang tua dan istri, tapi Wawie memu
 
 <figure>
   <img src="/images/migrated/inline/wawie-2-24569a.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Wawie (40), dianggap sebagai kurator ulung ciu di wilayah Kabupaten Banyumas. Dok: Cahyo Prihantoro.</figcaption>
 </figure>
-
-Wawie (40), dianggap sebagai kurator ulung ciu di wilayah Kabupaten Banyumas. Dok: Cahyo Prihantoro.
 
 Tiga puluh liter ciu per malam dengan omset Rp. 1.800.000 / malam tentu terasa sulit ditolak. Tapi sebagaimana bisnis di area abu-abu, semua itu datang dengan harga. Seperti halnya pengrajin, sebagai penjual Wawie juga memiliki resiko terkena razia aparat keamanan.
 
@@ -52,9 +49,8 @@ Wawie jelas pernah kena razia. Pengalaman-pengalaman terkena razia itulah yang m
 
 <figure>
   <img src="/images/migrated/inline/ciu-dalam-genggaman-20912f.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Ciu dalam genggaman. Warna bening agak kekuningan, membedakan ciu dengan air putih biasa. Dok: Cahyo Prihantoro.</figcaption>
 </figure>
-
-Ciu dalam genggaman. Warna bening agak kekuningan, membedakan ciu dengan air putih biasa. Dok: Cahyo Prihantoro.
 
 Dan sebagai pebisnis ciu ulung, Wawie juga paham bagaimana membangun relasi yang dinamis dengan aparat keamanan. Uang setoran bulanan adalah media penjaga hubungan baik yang paling utama, walau bukan jaminan pasti usahanya tidak terkena razia. Ini adalah bentuk hubungan yang rentan serta *toxic* tetapi mesti dilakukan. Wawie paham itu dan sejauh ini ia merasa baik-baik saja.
 
@@ -64,9 +60,8 @@ Maka Pemda Banyumas bersama aparat mendatangi para pengrajin ciu, kali ini bukan
 
 <figure>
   <img src="/images/migrated/inline/kemasan-ciu-bcb656.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Kemasan sederhana, rasa sungguh kaya. Dok: Cahyo Prihantoro.</figcaption>
 </figure>
-
-Kemasan sederhana, rasa sungguh kaya. Dok: Cahyo Prihantoro.
 
 Sebaliknya, bagi Wawie dan konsumen seperti saya, situasi ini jelas menyulitkan. Pasokan ciu di pasaran mendadak berkurang secara dramatis. Barang kurang - permintaan tinggi - harga naik. Itu hukum pasar 101.
 

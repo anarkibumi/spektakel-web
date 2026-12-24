@@ -16,19 +16,18 @@ Matahari merangkak tinggi saat rombongan dalang, Sih Agung Prasetyo bergerak men
 
 Sisa hujan tadi malam membuat tanah *jemek* (lembek) dan *lunyu*(licin). Menapaki pematang menuju lokasi yang hanya sekitar 200 meter dari bibir jalan kampung itu, jadi terasa cukup melelahkan.
 
-Blok Segenggong berada di cekungan luas yang menjadi ceruk penampung aliran air dari sekitarnya. Tak aneh jika di area sawah ini selalu basah meski musim kemarau panjang sekalipun. Akibatnya sebagian besar petak sawah di blok Segenggong berupa *embel* lumpur hisap. Kedalaman lumpur bervariasi dari setinggi dada orang dewasa, seleher, atau bahkan lebih dalam lagi.   
+Blok Segenggong berada di cekungan luas yang menjadi ceruk penampung aliran air dari sekitarnya. Tak aneh jika di area sawah ini selalu basah meski musim kemarau panjang sekalipun. Akibatnya sebagian besar petak sawah di blok Segenggong berupa *embel* lumpur hisap. Kedalaman lumpur bervariasi dari setinggi dada orang dewasa, seleher, atau bahkan lebih dalam lagi.
 
 <figure>
   <img src="/images/migrated/inline/dalang-1-c64097.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Dalang Sih Agung Prasetyo menggelar pementasan wayang serangga di tengah sawah di Desa Baleagung, Grabag, Magelang. Tanpa penonton, pertunjukan &quot;Donga Seko Sawah&quot; ini merupakan perantara doa para petani di sekitar wilayah tersebut.</figcaption>
 </figure>
 
-Dalang Sih Agung Prasetyo menggelar pementasan wayang serangga di tengah sawah di Desa Baleagung, Grabag, Magelang. Tanpa penonton, pertunjukan "Donga Seko Sawah" ini merupakan perantara doa para petani di sekitar wilayah tersebut.
+Belakangan petani di desa ini mengeluh sawahnya diserang hama tikus. Tanpa predator, tikus berada di puncak rantai makanan sehingga populasinya berlebih. Jumlah burung hantu dan ular di sawah berkurang drastis akibat diburu. Tanpa musuh alami, tikus berkembang biak tak terkendali hingga rakus menggasak lahan pertanian.
 
-Belakangan petani di desa ini mengeluh sawahnya diserang hama tikus. Tanpa predator, tikus berada di puncak rantai makanan sehingga populasinya berlebih. Jumlah burung hantu dan ular di sawah berkurang drastis akibat diburu. Tanpa musuh alami, tikus berkembang biak tak terkendali hingga rakus menggasak lahan pertanian.   
+“Mereka minta bagaimana kalau kita menggelar doa agar hama di sawah bisa dikendalikan,” kata Sih Agung Prasetyo saat dijumpai di rumahnya di Dusun Sudimoro, Desa Baleagung, awal Februari lalu.
 
-“Mereka minta bagaimana kalau kita menggelar doa agar hama di sawah bisa dikendalikan,” kata Sih Agung Prasetyo saat dijumpai di rumahnya di Dusun Sudimoro, Desa Baleagung, awal Februari lalu.  
-
-Sih Agung mengusulkan ritual doa dikemas dalam pertunjukan sederhana wayang. Karakter dan ceritanya diambil dari tema wayang serangga yang cocok dengan pesan menjaga lingkungan. Warga sepakat. Pertunjukan wayang serangga disepakati digelar di salah satu petak sawah habis panen di blok Segenggong. 
+Sih Agung mengusulkan ritual doa dikemas dalam pertunjukan sederhana wayang. Karakter dan ceritanya diambil dari tema wayang serangga yang cocok dengan pesan menjaga lingkungan. Warga sepakat. Pertunjukan wayang serangga disepakati digelar di salah satu petak sawah habis panen di blok Segenggong.
 
 Pementasan wayang digelar sederhana tanpa penonton. Sih Agung hanya mengajak lima orang penabuh gender, bende, dan peniup suling anggota grup karawitan Sumanggem.
 
@@ -36,9 +35,8 @@ Pementasan wayang digelar sederhana tanpa penonton. Sih Agung hanya mengajak lim
 
 <figure>
   <img src="/images/migrated/inline/sawah-1-65320d.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Lanskap sawah di Desa Baleagung. Umumnya areal sawah di Kecamatan Grabag, Bandongan, Windusari, dan Kaliangkrik, berada di areal berbukti-bukit dengan ketinggian berbeda-beda.</figcaption>
 </figure>
-
-Lanskap sawah di Desa Baleagung. Umumnya areal sawah di Kecamatan Grabag, Bandongan, Windusari, dan Kaliangkrik, berada di areal berbukti-bukit dengan ketinggian berbeda-beda.
 
 Pemahaman kebanyakan orang soal serangga identik dengan hama. Padahal hanya sekitar satu persen dari keseluruhan jenis serangga yang berbahaya bagi kesehatan manusia. Seperti lalat tsetse pembawa penyakit tidur di Afrika serta pinjal atau kutu busuk yang diyakini sebagai pembawa bibit tifus dan pes.
 
@@ -48,7 +46,7 @@ Mereka “diangkut” dari Asia, kemudian menjelajah Eropa, hingga mendarat di A
 
 **Baca juga: [Wayang Orang Padepokan Tjipta Boedaja, Sepenggal Doa dari Tutup Ngisor](https://spektakel.id/ini-indonesia/wayang-orang-padepokan-tjipta-boedaja-sepenggal-doa-dari-tutup-ngisor)**
 
-Larva lalat Hessien memakan getah batang gandum yang melemahkan tanaman, sehingga gabuk tidak menghasilkan biji-bijian. Invasi lalat Hessien di Amerika tahun 1836 menyebabkan gagal panen gandum meluas yang memperparah krisis ekonomi setahun setelahnya.  
+Larva lalat Hessien memakan getah batang gandum yang melemahkan tanaman, sehingga gabuk tidak menghasilkan biji-bijian. Invasi lalat Hessien di Amerika tahun 1836 menyebabkan gagal panen gandum meluas yang memperparah krisis ekonomi setahun setelahnya.
 
 Hal serupa juga terjadi dalam kasus serangan masif kumbang Jepang, ngengat gipsi, lalat buah Mediterania, dan rama-rama ekor coklat di perkebunan buah di Amerika Serikat. Di tanah kelahirannya, serangga-serangga ini memiliki pemangsa alami yang tidak ditemui di tanah rantau.
 
@@ -60,25 +58,23 @@ Sujono pencipta wayang serangga menjelaskan, banyak petani sekarang yang tidak m
 
 <figure>
   <img src="/images/migrated/inline/sawah-2-c19893.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Petani sedang memanen. Dalam beberapa kasus, ada ketimpangan pemahaman tentang pestisida dan serangga oleh petani. Bahwa seluruh serangga mesti diberantas semua, tanpa melihat keseimbangan ekosistem sawah yang lebih luas.</figcaption>
 </figure>
-
-Petani sedang memanen. Dalam beberapa kasus, ada ketimpangan pemahaman tentang pestisida dan serangga oleh petani. Bahwa seluruh serangga mesti diberantas semua, tanpa melihat keseimbangan ekosistem sawah yang lebih luas.
 
 Lahir, besar, dan tinggal di lingkungan persawahan, Sujono khatam seluk beluk pertanian. Dia paham betul bagaimana segala produk kimia pemacu hasil panen, mencekik petani pelan-pelan.
 
 Petani ketergantungan pada produk pabrik—begitu Sujono mengistilahkan pupuk kimia dan obat pembasmi serangga—yang diyakini sebagai kunci keberhasilan panen. Sehingga petani kebacut tidak pede jika tidak menghadirkan segala macam obat dan pupuk pada awal masa tanam. Selesai panen, petani biasanya mengistirahatkan lahan. Setelahnya tanah dibajak dan ditebar pupuk urea untuk persiapan tanam.
 
-Sedikitnya tiga sampai empat kali sawah dicekoki pupuk selama satu kali masa tanam. Itu belum termasuk penyemprotan obat kimia untuk membasmi serangga atau tanaman pengganggu.  
+Sedikitnya tiga sampai empat kali sawah dicekoki pupuk selama satu kali masa tanam. Itu belum termasuk penyemprotan obat kimia untuk membasmi serangga atau tanaman pengganggu.
 
 <figure>
   <img src="/images/migrated/inline/lukisan-sujono-5a5838.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Lukisan Sujono, pembuat wayang serangga, menampilkan salah satu karakter ciptaannya.</figcaption>
 </figure>
-
-Lukisan Sujono, pembuat wayang serangga, menampilkan salah satu karakter ciptaannya.
 
 “Saya membuat wayang, topeng, atau tarian bertema serangga itu bentuk keprihatinan. Petani menanam selalu pakai pestisida. Sudah ketergantungan. Kalau tidak pakai pestisida merasa tidak akan sukses bercocok tanam,” kata Sujono.
 
-Padahal modal untuk membeli pupuk dan obat kimia pembasmi hama tidak murah. Tidak *cucuk* (seimbang) dengan harga jual hasil tani yang kepastian harganya hanya Tuhan dan tengkulak yang tahu.  
+Padahal modal untuk membeli pupuk dan obat kimia pembasmi hama tidak murah. Tidak *cucuk* (seimbang) dengan harga jual hasil tani yang kepastian harganya hanya Tuhan dan tengkulak yang tahu.
 
 “Sekarang produksi yang dibuat pabrik, terus naik harganya. Tidak ada cerita harga pupuk dan pestisida turun. Tapi [harga] hasil, petani hanya ngikut. Tidak bisa menentukan. Itu kalau dari cara bermain kan selalu kalah. Petani selalu kalah.”
 
@@ -92,9 +88,8 @@ Di sisi lain, mendorong petani beralih ke pertanian organik bukan perkara gampan
 
 <figure>
   <img src="/images/migrated/inline/sujono-cd0c6c.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Sujono mulai membuat karakter wayang serangga sejak pertengahan 2000-an. Sebelumnya ia memang hobi membuat ukiran topeng-topeng kayu yang masih mengikuti pakem perwayangan.</figcaption>
 </figure>
-
-Sujono mulai membuat karakter wayang serangga sejak pertengahan 2000-an. Sebelumnya ia memang hobi membuat ukiran topeng-topeng kayu yang masih mengikuti pakem perwayangan.
 
 **Bertemu Wayang Serangga**
 
@@ -114,9 +109,8 @@ Kali pertama membuat wayang serangga, Sujono memanfaatkan bahan bekas karpet tal
 
 <figure>
   <img src="/images/migrated/inline/wayang-serangga-e9a3be.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Dua karakter wayang serangga yang dibuat Sujono. Dalam satu set wayang serangga bikinannya biasa terdapat 50 karakter berdasarkan peran mereka di ekosistem alami sawah.</figcaption>
 </figure>
-
-Dua karakter wayang serangga yang dibuat Sujono. Dalam satu set wayang serangga bikinannya biasa terdapat 50 karakter berdasarkan peran mereka di ekosistem alami sawah.
 
 Seingatnya, sudah 5 set wayang berhasil dibuat yang masing-masing terdiri dari 50 karakter serangga. Tiga set wayang dikoleksi warga negara Amerika Serikat, pemilik museum wayang di Kemang, Jakarta Selatan.
 
@@ -124,7 +118,7 @@ Dua set wayang lainnya diboyong kolektor Vietnam dan Belanda. “Saya kalau biki
 
 Sujono menciptakan seluruh karakter wayang serangga berdasarkan pengamatan langsung. Dia telah mengumpulkan sekitar 50 karakter aneka jenis serangga.
 
-Masing-masing karakter mewakili perannya di dunia serangga. Kecuali kepala, Sujono menambahkan aksesoris pada tubuh serangga untuk menegaskan perannya sebagai antagonis atau protagonis.       
+Masing-masing karakter mewakili perannya di dunia serangga. Kecuali kepala, Sujono menambahkan aksesoris pada tubuh serangga untuk menegaskan perannya sebagai antagonis atau protagonis.
 
 Aksesoris dikreasikan mengikuti karakter serangga. Misal nyamuk yang mewakili hewan rakus, ditambah properti agar nyamuk kelihatan lebih *kreng* (sangar). “Ada sayap-sayap tambahan, kemudian mahkota. Ditambah jalu-jalu. Kebutuhan karya pentas itu sebenarnya.”
 

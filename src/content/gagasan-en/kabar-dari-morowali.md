@@ -23,9 +23,8 @@ Day to day, everything we rely on comes from the harvest—putting food on the t
 
 <figure>
   <img src="/images/migrated/inline/abe-2-48900f.jpg" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>The author in his father-in-law’s chili plot.</figcaption>
 </figure>
-
-The author in his father-in-law’s chili plot.
 
 At first, people here paid little mind to COVID-19. That began to shift last week, however, after Central Sulawesi recorded two confirmed cases and one death, while Morowali logged four residents under monitoring (*ODP*). Psychologically, the mood has grown unsettled, yet daily life continues much as before—especially in farming and fishing.
 
@@ -35,9 +34,8 @@ Prices that have remained relatively low and steady are mostly for vegetables—
 
 <figure>
   <img src="/images/migrated/inline/desa-abe-e7e2d0.jpg" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>A view of Sampeantaba village, where the author lives.</figcaption>
 </figure>
-
-A view of Sampeantaba village, where the author lives.
 
 In sectors where farmers and fishers hold real sovereignty, there has been no significant disruption. It is the goods brought in from outside—diapers, cooking oil, granulated sugar—whose prices have swung sharply.
 
@@ -47,9 +45,8 @@ Still, the sheer volume of that information has put some residents on guard, and
 
 <figure>
   <img src="/images/migrated/inline/mandi-di-irigasi-d9602f.jpg" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Keeping the children company as they swim in an irrigation canal. Happiness is a simple thing.</figcaption>
 </figure>
-
-Keeping the children company as they swim in an irrigation canal. Happiness is a simple thing.
 
 As farmers, we carry on with our routines: heading to the fields, turning the soil, planting, tending the plots. We still swap stories over coffee, smoking (*udad-udud*) while talking about COVID-19 in the cities. To us, it felt like an urban affliction—something distant.
 

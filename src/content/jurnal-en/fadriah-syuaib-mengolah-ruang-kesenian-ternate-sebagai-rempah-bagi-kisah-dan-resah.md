@@ -25,9 +25,8 @@ Even today, Ternate remains an intensely alive city. “In any 24 hours, somethi
 
 <figure>
   <img src="/images/migrated/inline/artikel-profil-fadriah6-9fcfea.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Fadriah in front of her artworks, which frequently give voice to ecological issues, women’s experiences, and social dynamics in Ternate and Eastern Indonesia.</figcaption>
 </figure>
-
-Fadriah in front of her artworks, which frequently give voice to ecological issues, women’s experiences, and social dynamics in Ternate and Eastern Indonesia.
 
 ### A computer technician itching to hold a brush
 
@@ -41,9 +40,8 @@ Even so, her first job was as a computer technician, putting to work the bachelo
 
 <figure>
   <img src="/images/migrated/inline/artikel-profil-fadriah7-f9f1f1.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>One of the exhibitions organized by Fadriah and fellow artists in Ternate.</figcaption>
 </figure>
-
-One of the exhibitions organized by Fadriah and fellow artists in Ternate.
 
 A rare and enduring bond formed between the two women—one Batak, one Ternatan. Grace opened her personal library of art books to Fadriah and spurred her to rally other local artists to mount a show together. In 2004, they staged an exhibition titled *Bicara Bahasaku* (“Speak My Language”). The theme was chosen to gather collective memory and shared hope in the aftermath of the sectarian conflicts that had torn through Maluku from 1999 to 2000. As one of the earliest post-conflict exhibitions, it offered a space to narrate the shared trauma of those years through artists’ eyes.
 
@@ -57,9 +55,8 @@ More broadly, her art channels her own restlessness and stories as a woman, alon
 
 <figure>
   <img src="/images/migrated/inline/artikel-profil-fadriah5-b5d134.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Fadriah working on one of the paintings for her 2020 solo exhibition.</figcaption>
 </figure>
-
-Fadriah working on one of the paintings for her 2020 solo exhibition.
 
 She found herself drawn to conducting deeper research into the soil she calls home. Going elsewhere and finding recognition in wider art circles paradoxically brought Fadriah closer to understanding the place she inhabits as Ternate. Spices—above all *cengkih* (cloves), one of the island’s defining signatures—are a subject she is exploring intently. In one ongoing long-term project, she traces and builds relationships with networks of clove farmers and middlemen, examining how their agricultural practices operate today.
 
@@ -75,9 +72,8 @@ Among her circle in Ternate, Fadriah has earned a new nickname: the *juru kunci*
 
 <figure>
   <img src="/images/migrated/inline/artikel-profil-fadriah8-f6b8ea.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Alongside her peers in Ternate’s art ecosystem, she actively organizes creative programs and cultural dialogues at Benteng Oranje.</figcaption>
 </figure>
-
-Alongside her peers in Ternate’s art ecosystem, she actively organizes creative programs and cultural dialogues at Benteng Oranje.
 
 When asked what hopes she holds for what comes next, Fadriah describes them as modest, tangible plans for the not-too-distant future. Alongside continuing to explore space in her own artworks and exhibitions, she is currently collecting art-literacy books for Magazin Art Space. “For any friends who have books in their collection and are willing to donate, our doors are wide open,” she says. Fadriah stresses that she wants to teach curatorial skills to young people—a craft she believes is vital for telling stories in any artistic medium, knowing both what to say and how to say it.
 

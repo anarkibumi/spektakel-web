@@ -18,9 +18,8 @@ Menurut Dirjen Kebudayaan, Hilmar Farid, data ini mencerminkan sebaran pekerja s
 
 <figure>
   <img src="/images/migrated/inline/publikasi-pendataan-e82032.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Visual kampanye yang disebarkan melalui berbagai kanal daring.</figcaption>
 </figure>
-
-Visual kampanye yang disebarkan melalui berbagai kanal daring.
 
 Melalui [rilisnya](https://www.kemdikbud.go.id/main/blog/2020/04/ini-dua-skema-bantuan-untuk-pekerja-seni-terdampak-covid19), Direktorat Jenderal Kebudayaan menjelaskan bila pihaknya telah menyiapkan dua skema bantuan. Pertama, bagi mereka dengan kriteria berpenghasilan di bawah 10 juta Rupiah per bulan, tidak punya pekerjaan lain selain berkesenian, sudah berkeluarga, dan belum mendapat bantuan seperti Program Keluarga Harapan (PKH) atau bantuan sosial lainnya. Dalam skema ini, Kemendikbud akan mengintegrasikan data pekerja seni ke dalam PKH yang ada di Kementerian Sosial.
 
@@ -34,9 +33,8 @@ Sedangkan bagi Pak Marsam Mulyo Atmojo, ketua [Paguyuban Wayang Orang Bharata](h
 
 <figure>
   <img src="/images/migrated/inline/warga-menonton-2-da8a5b.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Warga menonton pembukaan <a href="https://spektakel.id/sorotan/festival-mbok-sri-mulih-merayakan-petani-dan-hati" target="_blank" rel="noopener noreferrer">Festival Mbok Sri Mulih</a> 2019, Klaten - Jawa Tengah. Dok: Sanggar Rojolele.</figcaption>
 </figure>
-
-Warga menonton pembukaan [Festival Mbok Sri Mulih](https://spektakel.id/sorotan/festival-mbok-sri-mulih-merayakan-petani-dan-hati) 2019, Klaten - Jawa Tengah. Dok: Sanggar Rojolele.
 
 Skeptisisme semacam itu sebetulnya bisa dipahami. Proses pendataan, pengarsipan, dan pengolahan data yang layak tidak pernah menjadi bagian dari budaya kita. Sering kali pendataan yang dilakukan tak jelas juntrungannya. Dan lagi, bahwa inisiatif pendataan baru dijalankan di kondisi genting seperti sekarang juga menunjukkan abainya kita terhadap pelaku dan pekerja kreatif.
 
@@ -54,9 +52,8 @@ Asosiasi serta serikat pekerja inilah yang menjadi rumah bagi para pelaku seni b
 
 <figure>
   <img src="/images/migrated/inline/kasrun-f938b7.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Kasrun, pengusaha penyewaan alat tata suara di Jatilawang, Banyumas - Jawa Tengah. Dok: pribadi.</figcaption>
 </figure>
-
-Kasrun, pengusaha penyewaan alat tata suara di Jatilawang, Banyumas - Jawa Tengah. Dok: pribadi.
 
 Pekerja-pekerja kreatif secara individu tergabung dalam suatu asosiasi yang mendaftarkan mereka sebagai anggota. Dengan data yang lengkap, asosiasi-asosiasi dari lini profesi serupa lantas membentuk atau tergabung dalam serikat pekerja. Serikat-serikat pekerja inilah yang kemudian aktif melobi pemerintah tentang kebijakan-kebijakan terkait ekosistem kerja mereka. Menurut data tahun 2017, tercatat 1.5 juta asosiasi dan 2.300 yayasan resmi di Prancis. Sebagian besar asosiasi adalah organisasi akar rumput yang dijalankan oleh sukarelawan yang aktif di bidang budaya, olahraga, rekreasi, serta advokasi dan layanan sosial.
 
@@ -68,9 +65,8 @@ David menjelaskan, kebijakan *Partial Unemployment* adalah perangkat yang memung
 
 <figure>
   <img src="/images/migrated/inline/wayang-suket-2-1-3695a7.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Badriyanto, pengrajin<a href="https://spektakel.id/ini-indonesia/gema-semangat-mbah-gepuk" target="_blank" rel="noopener noreferrer">wayang suket</a>dari Purbalingga. Dok: Asep Triyatno.</figcaption>
 </figure>
-
-Badriyanto, pengrajin[wayang suket](https://spektakel.id/ini-indonesia/gema-semangat-mbah-gepuk)dari Purbalingga. Dok: Asep Triyatno.
 
 Tidak hanya berkomunikasi dengan pemerintah. Serikat-serikat pekerja juga mengkompliasi data-data dari asosiasi di bawah naungan mereka tentang jumlah pegawai/seniman yang ditanggung serta jumlah proyek yang dibatalkan, termasuk pekerja lepas. Asosiasi kemudian melampirkan bukti proyek, baik berupa kontrak yang sudah ditandatangan maupun potensi proyek dengan bukti komunikasi seperti surel dan/atau bentuk lainnya yang dapat diverifikasi. Data ini kemudian digunakan untuk bernegosiasi dengan para sponsor agar asosiasi tetap mendapatkan sebagian pembayaran dari acara yang dibatalkan.
 
@@ -80,9 +76,8 @@ Sistem ini tidak sempurna, Sonia sendiri mengakui bahwa prosesnya memakan waktu 
 
 <figure>
   <img src="/images/migrated/inline/sync-6-1-287adb.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>2 jam konser amal dari rumah, Didi Kempot kumpulkan donasi Rp. 4 miliar. Dok: Alfi Prakoso.</figcaption>
 </figure>
-
-2 jam konser amal dari rumah, Didi Kempot kumpulkan donasi Rp. 4 miliar. Dok: Alfi Prakoso.
 
 Kembali ke konteks di Tanah Air, pendataan yang dilakukan Kemendikbud adalah langkah awal yang harus dievaluasi cara komunikasi, distribusi, serta pemanfaatannya. Lebih jauh lagi, diskursus mengenai sektor seni budaya dan pekerja kreatif juga perlu diperluas spektrumnya. Apakah, misalnya, tukang sewa *sound system* pertunjukan dangdut di desa-desa termasuk dalam kategori pekerja kreatif? Jika ya, mungkin sudah saatnya kita memasukkan mereka dalam pembicaraan seputar nasib pekerja kreatif di tengah pandemi.
 

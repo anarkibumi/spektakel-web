@@ -30,9 +30,8 @@ Ada dua versi asal muasal nama Gondangdia. Versi pertama menyebutkan nama Gondan
 
 <figure>
   <img src="/images/migrated/inline/gondangdia-lampau-da325c.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Penampakan area Gondangdia tempo dulu.</figcaption>
 </figure>
-
-Penampakan area Gondangdia tempo dulu.
 
 Di sebelah stasiun, ada Pasar Boplo, yang terbakar di tahun 2012 – kemudian kini disebut Pasar Gondangdia. Pasar Boplo berasal dari gedung NV De Bouwploeg - perusahaan yang memberikan jasa perumahan mewah di kawasan Menteng dan Gondangdia. Gedung kantornya kini menjadi Masjid Cut Mutia. Nama Boplo diberikan bumiputera untuk mempermudah penyebutan nama gedung tersebut.
 
@@ -42,8 +41,6 @@ Di sebelah stasiun, ada Pasar Boplo, yang terbakar di tahun 2012 – kemudian ki
 
 N.V. de Bouwploeg (pengucapan Melayu Betawi: Boplo) adalah perusahaan real estat pertama di Hindia Belanda yang didirikan pada tahun 1912 oleh arsitek Pieter Adriaan Jacobus Moojen guna mengembangkan wilayah Nieuw-Gondangdia (kawasan Menteng).
 
- 
-
 <figure>
   <img src="/images/migrated/inline/cut-mutia-88d71b.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
 </figure>
@@ -52,9 +49,8 @@ Tampakan bangunan N.V. de Bouwploeg hari ini. Keindahannya tertutup oleh banguna
 
 <figure>
   <img src="/images/migrated/inline/kunstring-781f82.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Sejak April 2013, bangunan ini dibuka kembali dengan nama Tugu Kunstkring Paleis, dan dikelola oleh Tugu Hotels &amp; Restaurant Group sebagai restoran dan kafe kelas atas.</figcaption>
 </figure>
-
-Sejak April 2013, bangunan ini dibuka kembali dengan nama Tugu Kunstkring Paleis, dan dikelola oleh Tugu Hotels & Restaurant Group sebagai restoran dan kafe kelas atas.
 
 Kembali ke area stasiun dan bicara soal tempat makan dan jajan, Gondangdia adalah surga kecil. Ragam makanan serta jajanan terhampar di semua sisi jalan area stasiun. Tersedia sejak jam makan siang hingga makan malam. Bila Anda naik kereta dan turun di stasiun ini, baik di pintu keluar Utara maupun Selatan, Anda seperti dihadang oleh beragam pilihan makanan.
 

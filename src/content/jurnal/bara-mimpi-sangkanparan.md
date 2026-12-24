@@ -20,9 +20,8 @@ Sejak 2008, Sangkanparan mengadakan program ‘Praktek Kerja Industri’ (Praker
 
 <figure>
   <img src="/images/migrated/inline/teras-2-687022.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Pelatihan produksi film pendek adalah satu dari sekian banyak aktivitas untuk peserta Prakerin. Para peserta tidak hanya diajarkan hal teknis, tetapi juga pengetahuan pengelolaannya.</figcaption>
 </figure>
-
-Pelatihan produksi film pendek adalah satu dari sekian banyak aktivitas untuk peserta Prakerin. Para peserta tidak hanya diajarkan hal teknis, tetapi juga pengetahuan pengelolaannya.
 
 Sangkanparan sendiri dibentuk pada Oktober 2002. Berawal kala Insan masih menjadi mahasiswa di Akademi Seni Desain Indonesia (ASDI), Surakarta, di mana ia dan teman-temannya membuat gerakan desain grafis lokal yang kemudian berkembang ke aktivitas film.
 
@@ -40,9 +39,8 @@ Para peserta mengurus kebutuhan hariannya secara kolektif dan mandiri. Menurut I
 
 <figure>
   <img src="/images/migrated/inline/teras-1-285e0f.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Para peserta Prakerin juga diajarkan untuk mengelola alat-alat produksi serta pemutaran film. Mulai dari bagaimana cara menggulung kabel, hingga menyimpan proyektor video dengan baik.</figcaption>
 </figure>
-
-Para peserta Prakerin juga diajarkan untuk mengelola alat-alat produksi serta pemutaran film. Mulai dari bagaimana cara menggulung kabel, hingga menyimpan proyektor video dengan baik.
 
 Kegiatan Prakerin itu sendiri tidak terbatas hanya mengenai film, tetapi banyak jenis kegiatan kreatif seperti teater, sablon cukil, tata panggung pertunjukan, desain grafis, dan masih banyak lagi. Hal ini dilakukan karena variasi siswa jurusan yang mengikuti Prakerin di Sangkanparan bertambah.
 
@@ -52,9 +50,8 @@ Seperti yang diungkapkan oleh Serli Astari (16) dan Hana Sayidah (16) siswa SMKN
 
 <figure>
   <img src="/images/migrated/inline/layar-tancep-ba0f0a.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Selain pelatihan, Sangkanparan juga rajin memutarkan film ke desa-desa dengan program Bioskop Keliling mereka. Sudah 2 tahun ini Sangkanparan dipercaya oleh Dinas Pariwisata Kabupaten Cilacap untuk mengelola mobil Bioling mereka.</figcaption>
 </figure>
-
-Selain pelatihan, Sangkanparan juga rajin memutarkan film ke desa-desa dengan program Bioskop Keliling mereka. Sudah 2 tahun ini Sangkanparan dipercaya oleh Dinas Pariwisata Kabupaten Cilacap untuk mengelola mobil Bioling mereka.
 
 “Babeh mengajarkan kami banyak hal, seperti bagaimana mempersiapkan peralatan untuk pemutaran layar tancep, merawat proyektor. Guru kami juga sangat merekomendasikan Sangkanparan sebagai tempat Prakerin, seperti halnya kakak kelas kami yang memberitahu kami bila sudah banyak karya film yang lahir dari Sangkanparan menerima penghargaan di tingkat nasional. Hal-hal itu memantapkan niat kami untuk mengajukan diri sebagai peserta Prakerin di Sangkanparan,” jelas Hana dengan lugas.
 
@@ -68,9 +65,8 @@ Insan juga memperhatikan fenomena kualitas daya pikir kritis para peserta yang t
 
 <figure>
   <img src="/images/migrated/inline/suting-91c979.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Pendampingan siswa dalam proses suting mereka.</figcaption>
 </figure>
-
-Pendampingan siswa dalam proses suting mereka.
 
 “Seperti ada jurang yang lebar antara apa yang diajarkan di kelas dengan realita lapangan. Tambah sedih ketika tiap tahun aku selalu menemukan masalah-masalah yang sama, seperti tidak pernah ada perbaikan dari pihak sekolah. Mereka seperti lepas tangan dan tidak membaca sama sekali catatan yang aku berikan kepada mereka.”
 
@@ -82,9 +78,8 @@ Tiap tahun, Insan selalu membuat catatan evaluasi dan ia berikan kepada pihak se
 
 <figure>
   <img src="/images/migrated/inline/teras-3-b6fd98.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Variasi kegiatan Prakerin di Sangkanparan. Mulai dari sablon cukil, lukis sepatu, hingga pelatihan tata panggung.</figcaption>
 </figure>
-
-Variasi kegiatan Prakerin di Sangkanparan. Mulai dari sablon cukil, lukis sepatu, hingga pelatihan tata panggung.
 
 “Ya aku tetap akan memberikan yang terbaik bagi para siswa peserta Prakerin di Sangkanparan. Proses pengajarannya dibawa santai. Aku mengajak teman-teman baik dari Sangkanparan maupun luar, untuk berkontribusi pengetahuan dari berbagai bidang. Sering aku ajak teman-teman teater, musik, seni rupa, dan bidang lain yang ada di Cilacap untuk mengisi kelas Prakerin.”
 
@@ -98,9 +93,8 @@ Proses ini bukannya tanpa hasil. Sejak 2008 hingga hari ini, sudah ada 12 anak y
 
 <figure>
   <img src="/images/migrated/inline/menang-fest-64389f.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Salah satu anak didik Sangkanparan yang memenangkan festival untuk kategori pelajar.</figcaption>
 </figure>
-
-Salah satu anak didik Sangkanparan yang memenangkan festival untuk kategori pelajar.
 
 Seperti Muslihan, yang saat ini sedang menjalani studi S1 di Fakultas Film dan Televisi Institut Kesenian Jakarta, mengambil mayor dokumenter. Muslihan adalah mantan siswa SMKN 1 Kebumen, mendapatkan Beasiswa Unggulan dari film dokumenternya “Jenitri” yang juga memenangkan beberapa penghargaan.
 
@@ -114,14 +108,11 @@ Insan bersama teman-teman Sangkanparannya terus menjaga bara mimpi mereka, sebis
 
 <figure>
   <img src="/images/migrated/inline/workshop-42478a.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Sangkanparan juga mengisi pelatihan di sekolah-sekolah, tidak hanya di wilayah Cilacap, bahkan sampai ke Kebumen dan Purworejo.</figcaption>
 </figure>
-
-Sangkanparan juga mengisi pelatihan di sekolah-sekolah, tidak hanya di wilayah Cilacap, bahkan sampai ke Kebumen dan Purworejo.
 
 “Usaha mewujudkan mimpi membangun rumah pendidikan itu dilakukan dengan berbagai cara. Salah satunya ikut presentasi di acara [Akatara](https://akatara.id/) kemarin. Aku tidak pasang target apapun, tetapi belajar untuk berjejaring lebih luas, siapa tahu akan memberikan hal berguna untuk Sangkanparan."
 
 “Saat ini, kami tetap fokus pada apa yang kami bisa lakukan, walau pun kecil-kecil. Menambah alat praktek Prakerin yang saat ini belum seberapa, atau membeli pompa air hasil dari uang tabungan Sangkanparan ditambah sumbangan dari teman-teman," ujarnya sambil terkekeh dan menutup obrolan kami.
-
- 
 
 **Dengarkan juga obrolan kepala editor kami, Shuliya Ratanavara, bersama Insan Indah Pribadi dan Dewi Kusumawati di kanal podcast [Shuli's Onto Something](https://open.spotify.com/episode/7LySyoInKUgGBWWnD30P91?si=9B3cL7zsS4S79sg5Yu-gSA).*

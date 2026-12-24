@@ -28,9 +28,8 @@ Mereka meramu sagu (*metroxilon sagu*) dan beberapa tanaman hutan lain sebagai s
 
 <figure>
   <img src="/images/migrated/inline/membuat-sagu-8832e0.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Proses mengolah sagu.</figcaption>
 </figure>
-
-Proses mengolah sagu.
 
 Kemudian, karena prinsip nomaden yang mereka anut, rumah yang mereka buat bentuknya sederhana saja. Rumah berukuran kecil yang biasa mereka sebut *dego-dego* itu berdiri di atas empat tiang kayu, dibuat panggung dengan pelepah kayu atau kelapa sebagai alasnya. Untuk atap, mereka menggunakan daun woka (*nibung/oncosperma tigillarium*) atau daun sagu. Bila mereka pergi ke tempat lain, *dego-dego* ini biasanya dibiarkan saja berdiri. Mereka akan membuat *dego-dego* baru di tempat yang mereka tuju. Hal tersebut karena *dego-dego* dapat dijadikan simbol identitas bagi masyarakat Togutil. Kita tidak bisa sembarangan masuk ke dalam *dego-dego* apalagi merusaknya. Simbol kepemilikan pribadi itu diakui bersama.
 
@@ -38,9 +37,8 @@ Parang, panah, dan tombak merupakan alat-alat yang mereka gunakan untuk menunjan
 
 <figure>
   <img src="/images/migrated/inline/ramuan-obat-30187e.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Ramuan obat tradisional masyarakat Togutil.</figcaption>
 </figure>
-
-Ramuan obat tradisional masyarakat Togutil.
 
 Tentu masyarakat Togutil yang telah tinggal di pemukiman buatan pemerintah tidak melulu berburu dan meramu lagi. Jelasnya, mereka tidak lagi nomaden. Teknologi pertanian pun perlahan mereka pelajari. Berbagai tanaman produktif mereka tanam di kebun-kebun mereka. Mereka masih meramu sagu diselingi singkong dan ubi. Teknik pengolahan sagu mereka aplikasikan pula ke kedua tanaman tadi. Mereka juga terkadang membeli beras, meski sagu masih menjadi pilihan utama.
 
@@ -54,9 +52,8 @@ Seperti di berbagai tempat di jazirah Maluku, tari Cakalele juga merupakan bagia
 
 <figure>
   <img src="/images/migrated/inline/nyaman-cakalele-14f038.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Nyaman Agung, salah satu kontributor Spektakel, sedang menjajal tari Cakalele, dipandu oleh seorang maestro.</figcaption>
 </figure>
-
-Nyaman Agung, salah satu kontributor Spektakel, sedang menjajal tari Cakalele, dipandu oleh seorang maestro.
 
 Bila ingin merasakan nuansa seni yang lebih rileks, ada *salumbe*. Ejawantah ekspresi seni masyarakat Togutil ini berupa syair-syair berisikan petuah atau riwayat yang dilantunkan dengan iringan pukulan tifa yang sejiwa. Jika senandungnya tentang nasihat dan pelajaran moral, maka tifa dipukul lirih saja. Demikian untuk menambah dalam makna. Sedangkan jika syairnya tentang riwayat masa lalu, pukulan tifa dinaikkan temponya untuk menambah bobot cerita itu. Dalam mengekspresikan *salumbe*, perempuan dan lelaki tidak ada bedanya. Tidak ada perbedaan perlakuan gender dalam budaya tutur Togutil.
 
@@ -64,17 +61,15 @@ Namun, ada perbedaan dalam penamaan*salumbe*. *Salumbe* adalah payung besarnya, 
 
 <figure>
   <img src="/images/migrated/inline/elisabet-patani-meastro-salumbe-dea91d.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Elisabet Patani, salah seorang maestro salumbe.</figcaption>
 </figure>
-
-Elisabet Patani, salah seorang maestro salumbe.
 
 Selain itu, saat ini di kampung-kampung pemukiman masyarakat Togutil telah terbentuk sebuah grup musik yang mereka namakan Orkes. Grup musik yang hanya bermain di acara-acara keagamaan ini memang berada di bawah naungan gereja. Jelas musik yang mereka mainkan telah terpengaruh budaya luar. Meskipun demikian, lirik-lirik yang dinyanyikan masih menggunakan bahasa asli Togutil.
 
 <figure>
   <img src="/images/migrated/inline/grup-orkes-19ab86.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Grup orkes.</figcaption>
 </figure>
-
-Grup orkes.
 
 Satu grup orkes terdiri dari gitar bas bersenar dua dan tiga buah gitar kecil yang bernama *kuti-kuti*. Gitar-gitar kecil ini bersenar tiga, empat, dan lima. Uniknya, gitar bas dan gitar-gitar kecil ini tidak menggunakan senar yang biasa dipakai untuk alat musik petik umumnya, melainkan tali pancing yang ukurannya berbeda-beda, dari ukuran terkecil hingga ukuran besar untuk gitar bas, sesuai kebutuhan suara yang ingin dihasilkan dengan masing-masing gitar tadi.
 
@@ -106,9 +101,8 @@ Berbagai kriya lokal dapat dimajukan sebagai tawaran cendera mata untuk tamu yan
 
 <figure>
   <img src="/images/migrated/inline/memasak-dengan-bambu-16948c.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Memasak dengan bambu.</figcaption>
 </figure>
-
-Memasak dengan bambu.
 
 Pembentukan kelompok-kelompok di antara masyarakat Togutil juga diperlukan. Bukan untuk memisahkan mereka secara sosial kemasyarakatan, namun kelompok-kelompok kecil akan lebih mudah diberdayakan. Kemudian, pengetahuan yang mereka dapatkan lebih mudah pula untuk diteruskan ke masyarakat umum. Ada dua kelompok yang perlu dibentuk saat ini, yaitu kelompok pengelola wisata dan kelompok seni budaya.
 

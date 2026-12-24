@@ -16,39 +16,36 @@ Mari bayangkan, kamu sedang terjebak di tengah kemacetan kota dengan cuaca terik
 
 Salah satu yang pelepas dahaga yang saya rekomendasikan adalah limun. Apalagi jika Anda sedang berada di Pekalongan. Rasanya yang relatif ringan dengan sentuhan soda yang halus dijamin akan mengembalikan gairah Anda menjalani hari setelah diterpa terik matahari dan dihadang kemacetan Jl. Mas Mansyur.
 
-Karakter tekstur dan rasanya dijamin tidak membuat sakit dan gatal kerongkongan. Bagi sebagian orang, minuman ini juga mungkin akan membawa Anda bernostalgia ke masa kecil. 
+Karakter tekstur dan rasanya dijamin tidak membuat sakit dan gatal kerongkongan. Bagi sebagian orang, minuman ini juga mungkin akan membawa Anda bernostalgia ke masa kecil.
 
 <figure>
   <img src="/images/migrated/inline/limun-oriental-cap-nyonya-8-428643.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Beberapa rasa klasik Limun Oriental Cap Nyonya yang terus bertahan dari zaman ke zaman.</figcaption>
 </figure>
-
-Beberapa rasa klasik Limun Oriental Cap Nyonya yang terus bertahan dari zaman ke zaman.
 
 Rasanya persis seperti saat kamu dan teman-teman iseng membeli limun sepulang sekolah dengan beberapa keping uang receh, lalu meminumnya dengan riang sembari bercanda menuju rumah, kemudian dimarahi orang tua sebagai buah dari kekhawatiran mereka karena anaknya yang meminum “minuman rasa-rasa.” Walau begitu, kamu tak merasa takut dan bahkan malah meminumnya lebih banyak di keesokan hari, setidaknya hingga kamu akhirnya terkena pilek karena terlalu banyak meminum air dingin.
 
 Keinginan untuk menyeruput beberapa botol limun dan merasakan suasana masa kecil ini lah yang pada akhirnya membawa saya bersama seorang sahabat untuk kembali menyambangi Cap Nyonya di awal bulan lalu. Lokasinya ada di bilangan Jetayu, persis di belakang Museum Batik Pekalongan dan Taman Jetayu yang selalu ramai di akhir pekan walau gerusan rob mulai mengancam. Perjalanan dari Pemalang ditempuh sekitar satu jam naik motor, melewati kawasan konveksi dan industri garmen di Comal dan Sipait yang tak pernah beristirahat sepanjang hari.
 
-Jika ditilik dari sejarahnya, limun dibawa Belanda ke Indonesia. Tak terhitung berapa banyak kerat yang dibawa, namun satu alasan yang jelas, limun dibawa karena mahalnya soda kala itu. 
+Jika ditilik dari sejarahnya, limun dibawa Belanda ke Indonesia. Tak terhitung berapa banyak kerat yang dibawa, namun satu alasan yang jelas, limun dibawa karena mahalnya soda kala itu.
 
 <figure>
   <img src="/images/migrated/inline/limun-oriental-cap-nyonya-5-97f168.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Potret pegawai Limun Oriental Cap Nyonya yang sudah turut membangun bisnis ini dari generasi ke generasi.</figcaption>
 </figure>
-
-Potret pegawai Limun Oriental Cap Nyonya yang sudah turut membangun bisnis ini dari generasi ke generasi.
 
 Namanya Orang Indonesia, barang impor tersebut sudah tentu diduplikasi dan dimodifikasi sedemikian rupa sampai lebih klop dengan lidah lokal kita. Maka pada awal abad ke-20, mulai banyak muncul pabrik-pabrik limun di beberapa daerah. Limun Oriental Cap Nyonya di Pekalongan salah satunya.
 
-Mulai berdiri sejak 1920, Limun Oriental Cap Nyonya masih bertahan hingga sekarang dan menjadi ikon. Kini bisnis keluarga ini dilanjutkan oleh Bernadi Sunyoto, generasi kesekian yang kembali memutar roda bisnis Limun Oriental Cap Nyonya setelah sebelumnya sempat kembang kempis. 
+Mulai berdiri sejak 1920, Limun Oriental Cap Nyonya masih bertahan hingga sekarang dan menjadi ikon. Kini bisnis keluarga ini dilanjutkan oleh Bernadi Sunyoto, generasi kesekian yang kembali memutar roda bisnis Limun Oriental Cap Nyonya setelah sebelumnya sempat kembang kempis.
 
-Untung saja ada Ko Didi, kalau tidak mungkin saya sudah tak lagi bisa mengalami kenikmatan limun legendaris ini. Untung pula Limun Oriental Cap Nyonya letaknya di Pekalongan yang letaknya dekat dari Pemalang, kampung saya. Jadi bukan perkara rumit untuk memenuhi dahaga saya akan minuman ini. 
+Untung saja ada Ko Didi, kalau tidak mungkin saya sudah tak lagi bisa mengalami kenikmatan limun legendaris ini. Untung pula Limun Oriental Cap Nyonya letaknya di Pekalongan yang letaknya dekat dari Pemalang, kampung saya. Jadi bukan perkara rumit untuk memenuhi dahaga saya akan minuman ini.
 
 Peredaran minuman soda lokal memang perlahan mulai berkurang. Apalagi sejak masuknya minuman soda merek luar negeri yang makin menjadi dengan menjamurnya mini market di pelosok negeri. Tidak sampai di situ, pamor limun juga sempat digebuk jajanan kopi dan boba yang begitu menyebar begitu masif sampai ke kota-kota kecil.
 
 <figure>
   <img src="/images/migrated/inline/limun-oriental-cap-nyonya-10-cfb3b3.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Limun Oriental Cap Nyonya masih mempertahankan resep dan kemasan autentiknya sejak zaman baheula.</figcaption>
 </figure>
-
-Limun Oriental Cap Nyonya masih mempertahankan resep dan kemasan autentiknya sejak zaman baheula.
 
 Tapi toh Cap Nyonya dan beberapa limun lokal lainnya masih tetap menemukan jalannya. Sebut saja Cap 66, Semeru, Tirta Agung Ngoro, Indo Saparella, Badak, dan Elang. Namun, bagi saya Cap Nyonya tetap istimewa. Keberadaannya tak bisa dilepaskan begitu saja, khususnya bagi masyarakat pantai utara Jawa Tengah.
 
@@ -60,9 +57,8 @@ Warung Limun Oriental Cap Nyonya tak ramai siang itu, hanya ada beberapa muda-mu
 
 <figure>
   <img src="/images/migrated/inline/limun-oriental-cap-nyonya-12-3a27d7.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Limun Oriental Cap Nyonya rasa moka yang rupanya jadi rasa pertama yang dikembangkan oleh bisnis legendaris ini.</figcaption>
 </figure>
-
-Limun Oriental Cap Nyonya rasa moka yang rupanya jadi rasa pertama yang dikembangkan oleh bisnis legendaris ini.
 
 Sudah belasan kali saya mengunjungi Cap Nyonya hanya untuk membeli sebotol limun. Namun, justru pertemuan pertama sekitar pertengahan 2017 lalu lah yang sejujurnya lebih menarik. Berbekal modal iseng untuk mengunjungi tempat baru seperti biasa, saya malah bisa bertemu dan mengobrol bersama Bernadi Sunyoto, sang juragan limun kita. Saya pun mengetahui sejak saat itu, kalau kopi moka adalah varian rasa limun yang pertama kali dibuat. “Sekarang kami punya lima rasa (red: per 2017). Kami juga tak memakai gula biang seperti limun lainnya,” ujarnya dengan percaya diri.
 
@@ -70,9 +66,8 @@ Sejatinya, Bernadi tak perlu repot-repot untuk meyakinkan saya saat itu. Limunny
 
 <figure>
   <img src="/images/migrated/inline/limun-oriental-cap-nyonya-9-8937bb.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Dinding kedai Limun Oriental Cap Nyonya yang sepintas nampak seperti museum sejarah perjalanan bisnis ini dari masa ke masa.</figcaption>
 </figure>
-
-Dinding kedai Limun Oriental Cap Nyonya yang sepintas nampak seperti museum sejarah perjalanan bisnis ini dari masa ke masa.
 
 **Bergerak Melintasi Zaman**
 
@@ -80,13 +75,12 @@ Sebagai generasi baru penerus bisnis yang sudah berjalan lebih dari seabad ini, 
 
 Sejak 2017 hingga kini, Cap Nyonya berhasil menambah empat rasa baru sehingga kini tersedia sembilan rasa, mulai dari kopi moka, frambozen, orange, manga, sirsak, lemon, sarsaparilla, nanas, hingga bubble gum sebagai varian terbaru.
 
-Selain menambah rasa, Bernadi juga meng-update kedainya yang sederhana. Kedai itu tak banyak berubah sejak lima tahun lalu. Hanya lebih rapi ketimbang saat saya berkunjung ke sana untuk kali pertama. 
+Selain menambah rasa, Bernadi juga meng-update kedainya yang sederhana. Kedai itu tak banyak berubah sejak lima tahun lalu. Hanya lebih rapi ketimbang saat saya berkunjung ke sana untuk kali pertama.
 
 <figure>
   <img src="/images/migrated/inline/limun-oriental-cap-nyonya-11-f09694.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Bukan hanya rasa limun yang autentik, suasana kedai yang masih tak jauh berubah dengan kondisi awal pun akan membawa Anda bertualang melintasi waktu ke masa yang lampau.</figcaption>
 </figure>
-
-Bukan hanya rasa limun yang autentik, suasana kedai yang masih tak jauh berubah dengan kondisi awal pun akan membawa Anda bertualang melintasi waktu ke masa yang lampau.
 
 Ia juga menata ulang kedainya agar lebih apik saat dipotret untuk media sosial sembari mengedepankan posisi brandnya sebagai brand legendaris yang sudah melintasi zaman. Puluhan cangkir yang berjejer rapi di lemari kayu, beberapa bingkai perangko jaman dulu, bahkan mesin ketik dan radio di sudut kanan adalah setitik hasil pemikirannya untuk meembawa Cap Nyonya melintasi zaman.
 
@@ -94,9 +88,8 @@ Saya sendiri merasa seperti sedang berada di ruang non-smoking milik Warung Kopi
 
 <figure>
   <img src="/images/migrated/inline/limun-oriental-cap-nyonya-4-50b6f3.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Limun Oriental Cap Nyonya masih mempertahankan metode produksi yang autentik. Dalam perjalanannya, penerus bisnis ini memilih untuk tetap mempertahankan beberapa pakem yang menjadikan Limun Oriental Cap Nyonya istimewa, ketimbang mengikuti tren yang justru berisiko merusak kualitas produk yang sudah teruji kualitas dan kecocokannya dengan lidah masyarakat sekitar.</figcaption>
 </figure>
-
-Limun Oriental Cap Nyonya masih mempertahankan metode produksi yang autentik. Dalam perjalanannya, penerus bisnis ini memilih untuk tetap mempertahankan beberapa pakem yang menjadikan Limun Oriental Cap Nyonya istimewa, ketimbang mengikuti tren yang justru berisiko merusak kualitas produk yang sudah teruji kualitas dan kecocokannya dengan lidah masyarakat sekitar.
 
 Sejak awal Bernadi memang tak punya niatan untuk merombak kedai warisan leluhurnya itu. Bangunan indis dengan tiang kayu itu akan tetap berdiri. Paling-paling, ia hanya akan mengecat ulang bangunan dengan warna krem yang selalu sama, itu pun dilakukan kala lapisan cat yang ada mulai digerogoti cuaca Pekalongan yang begitu panas.
 

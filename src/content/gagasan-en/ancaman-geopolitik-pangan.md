@@ -29,9 +29,8 @@ Slowly but surely, the world is confronting acute scarcity. Arable land and fres
 
 <figure>
   <img src="/images/migrated/inline/1-9febd0.jpg" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>A fruit vendor at Pasar Induk Kramat Jati. To this day, Jakarta’s central wholesale market supplies foodstuffs to processing industries of all scales—from humble roadside <em>warung</em> eateries to major factories.</figcaption>
 </figure>
-
-A fruit vendor at Pasar Induk Kramat Jati. To this day, Jakarta’s central wholesale market supplies foodstuffs to processing industries of all scales—from humble roadside *warung* eateries to major factories.
 
 Since the 2008 global food crisis, prices have remained stubbornly high. Both the UN Food and Agriculture Organization (FAO) and the WFP warned that food crises capable of triggering political instability across the globe would recur. True enough, the 2011 food crisis sparked riots followed by political revolutions across the Arab world. The fall of Ben Ali in Tunisia, Hosni Mubarak in Egypt, and Muammar Gaddafi in Libya was, in part, the story of nations reliant on imports for 90 percent of their food.
 
@@ -57,9 +56,8 @@ Like a broken record playing on loop, Indonesia remains a resource-rich nation p
 
 <figure>
   <img src="/images/migrated/inline/4-d377cc.jpg" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Dozens of <em>Warga Lumbung</em> (community members) wait in line for their turn to collect free groceries through the <em>Lumbung Pangan</em> initiative. Over more than a year of operation, <em>Lumbung Pangan</em> has provided free access to staple foods and cooking spices for residents—both those living near the distribution site and others arriving from further afield.</figcaption>
 </figure>
-
-Dozens of *Warga Lumbung* (community members) wait in line for their turn to collect free groceries through the *Lumbung Pangan* initiative. Over more than a year of operation, *Lumbung Pangan* has provided free access to staple foods and cooking spices for residents—both those living near the distribution site and others arriving from further afield.
 
 Conversely, flagship government initiatives such as the Food Estate Program under the Masterplan for the Acceleration and Expansion of Indonesia’s Economic Development visibly favor large corporations. Investors consistently take precedence over farmers in state priorities.
 

@@ -12,7 +12,7 @@ status: "published"
 rubrik: "ini-indonesia"
 ---
 
-Tak perlu lagi perkenalan yang bertele-tele tentang Ahmad Tohari. Bila Anda sedang membaca tulisan ini di gawai, Googling saja nama Beliau dan *voila*, ratusan rujukan siap menceritakan Anda tentang sosok ini. 
+Tak perlu lagi perkenalan yang bertele-tele tentang Ahmad Tohari. Bila Anda sedang membaca tulisan ini di gawai, Googling saja nama Beliau dan *voila*, ratusan rujukan siap menceritakan Anda tentang sosok ini.
 
 Di usianya yang menginjak 72 tahun, sastrawan asal Banyumas yang namanya digunakan menjadi salah satu tempat wisata sastra di Banyumas, Omah Sastra Ahmad Tohari’, ini ternyata masih rutin menjaga kebugarannya. Walaupun tentu saja Pak Tohari, sapaan akrabnya, tidak bisa menghindar dari beberapa penyakit orang tua seperti gula dan tekanan darah tinggi. Menariknya, untuk tetap bugar, ternyata Pak Tohari biasa melakukan peregangan berupa yoga yang gerakannya Ia buat sendiri.
 
@@ -20,15 +20,14 @@ Lain kebugaran lain kesenangan, Pak Tohari adalah seorang ‘mancing mania’ ya
 
 <figure>
   <img src="/images/migrated/inline/at---sir-4-f1e82d.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Kepala editor Spektakel bersama sastrawan legendaris Ahmad Tohari. Kopi panas dan obrolan hangat jadi sambutan yang selepas perjalanan dari Purbalingga ke Jatilawang.</figcaption>
 </figure>
-
-Kepala editor Spektakel bersama sastrawan legendaris Ahmad Tohari. Kopi panas dan obrolan hangat jadi sambutan yang selepas perjalanan dari Purbalingga ke Jatilawang.
 
 Selain memancing, kisah hidupnya dengan tempe bongkrek juga tak kalah menarik. Baginya, tempe bongkrek bukan sekadar makanan, tapi juga sesuatu yang traumatik sekaligus beraroma harum. Namun kini tempe bongkrek, menurutnya, tak lebih dari cerita masa lalu yang masih ada tetapi substansinya telah berbeda.
 
 Obrolan kami terjadi di meja makan rumahnya, pagi jelang siang. Lengkap dengan jamuan pisang rebus dan apa lagi kalau bukan tempe mendoan buatan sang istri, Ibu Syamsiah. Ketika dalam perjalanan ke rumahnya, saya tak begitu hirau tentang sosok yang akan saya temui. Tentu saya punya kesadaran utuh tentang dirinya, tetapi rasa sungkan baru hadir ketika kami tiba di halaman rumahnya dan disambut nyonya rumah. Ditemani oleh kontributor Spektakel, Muhammad Zacky serta Mas Setyo Nugroho, saya memberanikan diri untuk mengucap salam dan melakukan obrolan ini.
 
-Ahmad Tohari yang pernah menjajal kehidupan urban di Jakarta akhirnya kembali ke akarnya di Desa Tinggarjaya, Kecamatan Jatilawang. Lewat matanya Tohari mempersepsikan modernitas dan tradisi dari dua semesta yang berbeda.  
+Ahmad Tohari yang pernah menjajal kehidupan urban di Jakarta akhirnya kembali ke akarnya di Desa Tinggarjaya, Kecamatan Jatilawang. Lewat matanya Tohari mempersepsikan modernitas dan tradisi dari dua semesta yang berbeda.
 
 **Di usia muda bapak yang baru 72 tahun ini apa kiranya ritual atau aktivitas tertentu untuk menjaga kebugaran di pagi hari mungkin?**
 
@@ -40,7 +39,7 @@ Saya memancing sejak anak-anak, karena saya lahir boleh dibilang di tengah sawah
 
 **Tadi Bapak sempat bilang ada falsafahnya?**
 
-Ya, kamu ngerti joran enggak? Gagang pancing. Dulu ketika kecil saya buat itu dari bambu. Diserut betul itu, lantas dirawat betul. Di pangkalnya besar sampai di ujungnya sangat kecil, sehingga lentur sekali. Dan lenturnya itu, lho. Jadi saya suka kelenturan. Lurus, lentur, tidak mudah patah. Itu semacam jiwa saya; tumbuh ideal tapi juga mau berdamai, juga fleksibel. Saya tidak ngotot, tapi saya punya idealisme. 
+Ya, kamu ngerti joran enggak? Gagang pancing. Dulu ketika kecil saya buat itu dari bambu. Diserut betul itu, lantas dirawat betul. Di pangkalnya besar sampai di ujungnya sangat kecil, sehingga lentur sekali. Dan lenturnya itu, lho. Jadi saya suka kelenturan. Lurus, lentur, tidak mudah patah. Itu semacam jiwa saya; tumbuh ideal tapi juga mau berdamai, juga fleksibel. Saya tidak ngotot, tapi saya punya idealisme.
 
 Memancing kan juga berbeda dengan menembak. Kalau memancing itu kan kamu memberikan umpan. Kalau mau dimakan, kalau tidak ya tidak apa. Tidak seperti menembak, menembak itu kan membunuh dengan kejam. Dan saya orang beriman. Jadi begitu niat mau pergi memancing, saya sudah punya niat. Saya berusaha mau mencari rezekinya gusti Allah dengan memancing. Apapun hasilnya, harus dipertanggungjawabkan dengan niat. Jangan seperti orang-orang kaya yang memancing. Ikan-ikan sudah disiksa, lalu digunting, kemudian dilepas lagi.
 
@@ -56,9 +55,8 @@ Tulisan-tulisannya Ahmad Tohari berhasil menorehkan warnanya sendiri dalam khaza
 
 <figure>
   <img src="/images/migrated/inline/at-3-1-1a92e3.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Di meja makan, Pak Tohari bercerita tentang perjalanan hidupnya. Mulai dari kegemarannya memancing hingga prosesnya menjadi seorang penulis.</figcaption>
 </figure>
-
-Di meja makan, Pak Tohari bercerita tentang perjalanan hidupnya. Mulai dari kegemarannya memancing hingga prosesnya menjadi seorang penulis.
 
 Perjalanan Ahmad Tohari sebagai penulis tidaklah sebentar. Ia telah melalui banyak masa kehidupan. Ia pernah mengalami meminjam mesin tik untuk menulis, menghadapi situasi politik yang pelik, kondisi budaya, dan sebagainya. Akan tetapi, tulisan-tulisannya tetap bisa kita nikmati sampai dengan saat ini, tulisan yang banyak mengangkat kegelisahan tentang kehidupan wong cilik dan keluguannya. Bahkan beberapa di antaranya, seperti *Ronggeng Dukuh Paruk*, masih terus naik cetak sampai dengan sekarang karena masih terus diminati.
 
@@ -78,15 +76,11 @@ Tahun 1992 diberi ijon (membeli dengan sistem kredit) oleh Gramedia. Mereka bila
 
 Begini. Itu berjalan secara apa ya, (seperti) dalam suatu proses panjang yang tidak terencana. Saya tidak pernah bermimpi jadi penulis. Itu perlu dicatat. Tapi, ada proses yang tidak saya sadari dan ternyata merupakan syarat menjadi penulis, yaitu saya sangat suka membaca. Kenapa saya sangat suka membaca? Ini juga ada awalnya saya sangat suka mendengarkan dongeng. Saya dulu sering menuntut Mbakyu saya mendongeng, menuntut guru-guru saya mendongeng. Ternyata ini merupakan titik awal berkembangnya ruang imajinasi di kepala saya. Karena sudah ada ruang imajinasi di kepala saya, maka setiap teks cerita akan saya lahap secepatnya. Itu mulai sejak saya SD, terus sampai saya SMP dan SMA.
 
-Boleh dikatakan semasa SMA saya sudah membaca seluruh novel Indonesia waktu itu. Mungkin kamu tidak mendengar ada novel Indonesia yang bernama Mencari Pencuri Anak Perawan. Lalu ada novel lagi Setahun di Bedahulu, Pahlawan Minahasa. Semua saya baca. Sebagian di perpustakaan sekolah ketika SMP, sebagian pinjam dari satu guru. Kebetulan salah satu guru punya ruang baca yang luas. Kalau tidak ada bacaan lagi, saya akan lari ke Jakarta, ke pasar buku loak di Kramat. 
+Boleh dikatakan semasa SMA saya sudah membaca seluruh novel Indonesia waktu itu. Mungkin kamu tidak mendengar ada novel Indonesia yang bernama Mencari Pencuri Anak Perawan. Lalu ada novel lagi Setahun di Bedahulu, Pahlawan Minahasa. Semua saya baca. Sebagian di perpustakaan sekolah ketika SMP, sebagian pinjam dari satu guru. Kebetulan salah satu guru punya ruang baca yang luas. Kalau tidak ada bacaan lagi, saya akan lari ke Jakarta, ke pasar buku loak di Kramat.
 
 Memang rakus, saya ini rakus. Jadi waktu saya belum menulis saya sudah membaca. Selain itu kebetulan memang saya hobi membuat catatan harian sejak SMA. Jadi saya setiap hari menulis catatan harian di buku tulis tebal sampai penuh dan saya begitu lagi secara terus-menerus, (sampai) saya masih ingat catatan harian saya pada 6 Juli 1966.
 
- 
-
 "Mungkin dari pengalaman seperti itu, (akhirnya) saya mengantar (tulisan) ke Kompas dengan kaki gemetar tentu saja. Eh, ternyata diterima."
-
- 
 
 Begini bunyinya, jam 2 siang saya masuk Pasar Wage Purwokerto saya terkesan di los terasi. Ada kakek-kakek tidak pakai baju cuma pakai sarung aja berdiri, duduk dan melayani pembeli, dan dagangannya adalah gunung terasi di depannya. Tapi yang paling menarik bukan terasi atau kakeknya. Melainkan cucunya cantik sekali, hahaha. Hal-hal semacam itu saya tulis. Rupanya ini kan dari awal saya sudah aktif melahirkan gagasan menjadi teks sejak saya SMA.
 
@@ -94,9 +88,8 @@ Begini bunyinya, jam 2 siang saya masuk Pasar Wage Purwokerto saya terkesan di l
 
 <figure>
   <img src="/images/migrated/inline/at-2-1-e41e02.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Sebelum wawancara dimulai, Pak Tohari tidak lupa mengenakan topi fedora andalannya</figcaption>
 </figure>
-
-Sebelum wawancara dimulai, Pak Tohari tidak lupa mengenakan topi fedora andalannya
 
 **Lalu titik di mana Bapak memutuskan untuk menjadi seorang penulis itu kapan?**
 
@@ -118,7 +111,7 @@ Sebetulnya saya menulis untuk apa sih. Ini yang perlu dicatat. Apakah demi eksis
 
 Ketika menjadi redaktur di majalah Amanah, di bawah naungan majalah Kartini, maka majalah Kartini menuntut semua redaktur untuk membikin novel pendek, atau cerita panjang, atau pendek. Saya terjadwal giliran juga. Waduh ini majalah Kartini, ya isinya kayak gitu, ya. Tapi kan saya redaktur yang harus taat dengan yang gaji saya, ya, kan. Lukman Umar itu namanya.
 
-Saya menulis, saya bikin tentang gadis bernama Hana dan pensiun Bupati di Garut, itu judul ceritanya, “Bulan Kuning Telah Tenggelam”. Roman banget itu. Tapi itu karena terpaksa, kalau aslinya enggak, karena gini, kamu tahu ya kalau saya lahir di pesantren? Orientasi jiwa kita akan mencari sangkan paraning dumadi, mencari asal muasal kita. Di mana mencari Tuhan seperti itu. Saya sering gelisah Tuhan itu di mana sih, di masjid, di gereja, di sajadah, apa di Al-quran. 
+Saya menulis, saya bikin tentang gadis bernama Hana dan pensiun Bupati di Garut, itu judul ceritanya, “Bulan Kuning Telah Tenggelam”. Roman banget itu. Tapi itu karena terpaksa, kalau aslinya enggak, karena gini, kamu tahu ya kalau saya lahir di pesantren? Orientasi jiwa kita akan mencari sangkan paraning dumadi, mencari asal muasal kita. Di mana mencari Tuhan seperti itu. Saya sering gelisah Tuhan itu di mana sih, di masjid, di gereja, di sajadah, apa di Al-quran.
 
 Lama sekali kegelisahan itu, mencari di mana Tuhan ini. Lalu saya teringat dalam satu pengajian. Ada Kyai yang menceritakan hadist Qudsi yang sangat panjang, menceritakan dialog seorang penghuni neraka dengan Tuhan. Dia bertanya kepada Tuhan: Ya Tuhan, kenapa engkau masukkan aku ke neraka-Mu? Tuhan menjawab, kamu Saya masukkan ke neraka-Ku karena kamu tidak menjenguk tetanggamu yang sakit. Ini hadist. Kyai saya menjelaskan, jadi kalau ada tetangga yang sakit kita wajib menjenguknya, memberikan empati. Bilamana perlu memberikan bantuan untuk berobat atau makanan. Kalau tidak, kamu akan masuk neraka.
 
@@ -126,7 +119,7 @@ Tafsir ini saya kembangkan sendiri. Tetangga kan bisa personal, bisa seseorang. 
 
 **Novel serta cerita Pak Tohari sudah menginspirasi banyak orang mulai dari penelitian skripsi, dari ranah akademis, sampai film. Kalau ngomongin film, dari sudut pandang Pak Tohari sebagai penulis novelnya, apa ada hal esensial yang hilang dari film tersebut, yang mestinya muncul karena itu jadi penentu jalan cerita atau narasi yang Bapak sampaikan lewat tulisan?**
 
-Saya punya pandangan seperti ini. Dan ini saya kira pandangan yang rasional. ya. Novel adalah suatu medium yang menggunakan bahasa, sedangkan film menggunakan media gambar, kalau dipaksakan sama itu mustahil. 
+Saya punya pandangan seperti ini. Dan ini saya kira pandangan yang rasional. ya. Novel adalah suatu medium yang menggunakan bahasa, sedangkan film menggunakan media gambar, kalau dipaksakan sama itu mustahil.
 
 *Ronggeng Dukuh Paruk* misalnya, kalau dibaca itu 18 jam baru selesai. Di film Darah dan Mahkota Ronggeng (1983) dan Sang Penari (2011) itu kalau tidak salah hanya 90 menit, kan jadi tidak mungkin semuanya muncul. Saya berharap esensi-esensi di novel itu ada yang muncul, misalnya di Ronggeng Dukuh Paruk itu yang saya harapkan muncul adalah nilai-nilai kemanusiaannya, bagaimana menceritakan masyarakat-masyarakat miskin yang menarik simpati masyarakat. Di film yang kedua, mending lumayan karena itu muncul dan kekejaman terhadap komunis juga muncul. Nah, yang paling repot memang di Darah dan Mahkota Ronggeng itu melulu mengambil sisi seksnya. Saya hargai itu, tapi itu berbeda dengan yang saya mau. Saya memang tidak begitu suka dengan film Darah dan Mahkota Ronggeng, terlalu menunjukkan vulgar seperti itu.
 
@@ -134,9 +127,8 @@ Padahal di novel unsur-unsur erotis bukan tujuan utama. Cerita tentang buka kela
 
 <figure>
   <img src="/images/migrated/inline/at-5-b3da5f.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Segelas teh jahe panas, kopi hitam manis, serta pisang rebus dan tempe mendoan menjadi pengiring obrolan sepanjang wawancara.</figcaption>
 </figure>
-
- Segelas teh jahe panas, kopi hitam manis, serta pisang rebus dan tempe mendoan menjadi pengiring obrolan sepanjang wawancara.
 
 **Yang terbaru itu Direktorat Jenderal kebudayaan membuat Sandiwara Sastra, salah satunya berjudul “Catatan untuk Emak”. Itu sandiwara radio, Pak, dibawakan Reza Rahadian dan Happy Salma. Ketika saya dengarkan, saya kira itu terlalu mendayu-dayu, Pak. Terlalu melankolis. Filmnya pun, saya cuma nonton Sang Penari, saya mendapat impresi yang sama, kok sedih banget kayaknya film ini. Padahal ketika saya baca novelnya, novel Bapak itu cukup keras, cukup marah, tapi sekaligus juga marahnya orang desa. Marah tapi nrimo karena bisa apa. Menurut Bapak, apakah orang-orang terlalu rumit, ya, orang untuk menerjemahkan dan menginterpretasikan ulang teks yang seperti itu?**
 
@@ -160,13 +152,9 @@ Jadi dalam novel Ronggeng Dukuh Paruk, sebetulnya puncaknya adalah ketika Rasus
 
 Iya, melampiaskan kegelisahan saya. Begini, saya itu mulai gelisah saat tahun 1965 peristiwa G30S saya menjadi saksi mata secara tidak sengaja. Eh, pernah ada yang disengaja menonton eksekusi, menonton orang-orang PKI yang berdiri, kemudian ditembak dari belakang. Saya di sana, [dan] ada satu peristiwa yang saya tidak bisa ceritakan karena luar biasa biadabnya. Saya pikir Nazi Jerman pun tidak akan melakukan itu.
 
-Membunuh, kan, tetap ada adatnya. Tapi ini membunuh (yang) sungguh tidak beradab. Saya tidak mau menceritakannya. Kalaupun ada film, *The Act of Killing* (2012), itu kan rekonstruksi. Saya nonton live, itu lebih kejam dari film. Di situ saya mempertanyakan tentang kemanusiaan, keindonesiaan, keislaman, kepancasilaan, saya gelisah. Kenapa kok bisa begitu. 
-
- 
+Membunuh, kan, tetap ada adatnya. Tapi ini membunuh (yang) sungguh tidak beradab. Saya tidak mau menceritakannya. Kalaupun ada film, *The Act of Killing* (2012), itu kan rekonstruksi. Saya nonton live, itu lebih kejam dari film. Di situ saya mempertanyakan tentang kemanusiaan, keindonesiaan, keislaman, kepancasilaan, saya gelisah. Kenapa kok bisa begitu.
 
 "Jadi dalam novel Ronggeng Dukuh Paruk, sebetulnya puncaknya adalah ketika Rasus pulang dari tugas, dan menemukan desanya yang sudah hancur dan Srintil yang sudah gila. Itu puncaknya."
-
- 
 
 Jadi dalam novel *Ronggeng Dukuh Paruk*, sebetulnya puncaknya itu ketika Rasus pulang dari tugas, melihat desanya sudah hancur dan menemukan Srintil yang sudah gila. Itu puncaknya. Bahwa saya mengawali dengan romantisme Lengger, pornografi Lengger, itu untuk menipu pembaca. Sebab, kalau saya langsung di depan, wah saya dianggap PKI betul! Kan, itu [terbit] tahun 80 loh. Pak Harto masih sangat berjaya. Jadi, saya tipu dulu. Ketika pembaca sudah asyik, barulah sampai ke tujuan utama. Dan itu kegelisahan karena saya saksi mata. Jadi saya menulis dengan sepenuh jiwa, (dengan) kegelisahan yang sangat mendalam.
 
@@ -174,13 +162,13 @@ Saya ingat setelah selesai (tulisan tersebut), saya seperti kehabisan energi unt
 
 **Bapak tadi sempat cerita bahwa sebelum menulis, Bapak suka mendengar dongeng. Menurut Bapak, apakah menurut bapak menulis yang baik adalah seperti mendongeng?**
 
-Ketika Mbakyu saya cerita tentang Jaka Kendil, Bawang Merah Bawang Putih, Kancil, Lalu di musala, saya mendengar cerita tentang surga yang bidadarinya cantik sekali, kulitnya putih, pakaiannya sutra hijau, itu membuat saya berimajinasi macam-macam. Nah, itu menguatkan kekuatan imajinasi. Cara saya mendongeng itu, dipertegas oleh ahli sastra Indonesia, Sapardi Djoko Damono. Wah, itu kan dia tukang dongeng paling (baik). [Saya] memang saya cuma menceritakan apa yang ada, tanpa memasukkan ideologi, tanpa memasukkan keinginan saya. 
+Ketika Mbakyu saya cerita tentang Jaka Kendil, Bawang Merah Bawang Putih, Kancil, Lalu di musala, saya mendengar cerita tentang surga yang bidadarinya cantik sekali, kulitnya putih, pakaiannya sutra hijau, itu membuat saya berimajinasi macam-macam. Nah, itu menguatkan kekuatan imajinasi. Cara saya mendongeng itu, dipertegas oleh ahli sastra Indonesia, Sapardi Djoko Damono. Wah, itu kan dia tukang dongeng paling (baik). [Saya] memang saya cuma menceritakan apa yang ada, tanpa memasukkan ideologi, tanpa memasukkan keinginan saya.
 
 Tidak seperti itu. Kalau saya menceritakan soal Ronggeng, itu bukan berarti saya ingin menjayakan sekali Ronggeng yang seperti itu: penuh minuman keras, perjudian, dan perselingkuhan. Tidak begitu. Itu cuma cerita saja, saya tidak memasukkan kehendak pribadi (apapun).
 
 **Pendongeng yang baik itu seperti apa sih Pak? Tadi, kan, Bapak bilang Pak Sapardi yang paling baik. Banyak orang yang kan yang mencoba menjadi pendongeng sekarang. Tapi Menurut Bapak bagaimana?**
 
-Pendongeng yang baik ialah yang bisa membawa pendengarnya ke alam dongeng itu. Jadi si pendengar atau pembaca ikut bermain di dalam cerita. Saya sepertinya banyak mendapat respon seperti itu, banyak sekali pembaca yang mengatakan: dia seperti merasa ada di dalam cerita. 
+Pendongeng yang baik ialah yang bisa membawa pendengarnya ke alam dongeng itu. Jadi si pendengar atau pembaca ikut bermain di dalam cerita. Saya sepertinya banyak mendapat respon seperti itu, banyak sekali pembaca yang mengatakan: dia seperti merasa ada di dalam cerita.
 
 Tapi ada satu lagi, lho. Diksi. Diksi yang kuat, diksi yang mengesankan, akan membawa pembaca melayang ke alam dongengnya.
 
@@ -194,19 +182,14 @@ Saya sebetulnya tidak terlalu egois keluarga, karena saya menulis untuk Indonesi
 
 <figure>
   <img src="/images/migrated/inline/at-4-2-3a86cf.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Kekhasan Ahmad Tohari menceritakan persoalan-persoalan hidup <em>wong cilik</em> berangkat dari kegelisahannya tentang keberadaan Tuhan. Dari hasil tafsirannya terhadap tafsir-tafsir, ia menemukan Tuhan mewujud di diri orang-orang terpinggirkan.</figcaption>
 </figure>
-
-Kekhasan Ahmad Tohari menceritakan persoalan-persoalan hidup *wong cilik* berangkat dari kegelisahannya tentang keberadaan Tuhan. Dari hasil tafsirannya terhadap tafsir-tafsir, ia menemukan Tuhan mewujud di diri orang-orang terpinggirkan.
 
 **Kalau yang sudah ditulis, ada yang didedikasikan untuk cucu Pak?**
 
 Ada satu cucu saya yang kelihatan sangat suka menulis. Dia, kan, tahu di rumah ada buku-buku yang pakai nama saya, buku-buku tulisan saya. Lalu mereka tanya, kenapa namaku ada di sini [novel saya]. Lho itu kan buku saya, [jawab saya]. Kamu juga bisa seperti itu nanti kalau kamu rajin menulis. Dia suka corat-coret di mana saja. “Oh iya, saya pengin jadi penulis juga kalau begitu.” Tapi, dia masih kelas 3 SD, masih panjang perjalanannya! Hahaha.
 
- 
-
 “Mendengar suara Srintil yang melolong itu, Rasus seperti mendengar jerit seorang ibu yang sedang berada di hadapan di kematian, yang jauh lebih dahsyat daripada maut.”
-
- 
 
 **Pak Tohari, saya sebagai orang awam, kadang suka berpikir kalau Pak Tohari itu bersama kawan-kawan seangkatan punya grup WhatsApp enggak, ya. Maksudnya, Bapak masih berkomunikasi enggak dengan penulis seangkatan?**
 
@@ -227,7 +210,5 @@ Ah! Baru 72 tahun! Hahaha….
 **Baik Pak Tohari, terima kasih atas waktunya, saya sudah diizinkan mampir….**
 
 Ya, tentu saja! Sudah saya tunggu sejak kemarin. Mudah-mudahan wawancara ini bermanfaat dan menginspirasi. Karena itu yang ingin saya sampaikan, bahwa Indonesia ini masih butuh ribuan penulis (dan) pendongeng. Dengan mendongeng, kita coba menyalakan lilin-lilin kecil di jiwa-jiwa. Iya, membuka dunia baru bagi mereka yang masih berkembang.
-
- 
 
 **Dengarkan obrolan penuh kami dengan Ahmad Tohari di podcast [Shuli's Onto Something](https://open.spotify.com/episode/2bfpSK4dtUwB52puqLLdEO?si=Y9d_xBunT2yA5OF_DHyeaw).*

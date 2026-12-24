@@ -12,7 +12,7 @@ status: "published"
 rubrik: "ini-indonesia"
 ---
 
-Ketika saya tiba di Pulau Masela, Tari Seka Besar digelar untuk menyambut tetamu. Namun, sepanjang saya di sana, kian hari kian jelas: tarian ini menyimpan esensi yang lebih besar daripada sekadar tarian sambutan. 
+Ketika saya tiba di Pulau Masela, Tari Seka Besar digelar untuk menyambut tetamu. Namun, sepanjang saya di sana, kian hari kian jelas: tarian ini menyimpan esensi yang lebih besar daripada sekadar tarian sambutan.
 
 Di masa lalu, Tari Seka Besar dibawakan untuk mengantar para ksatria menuju medan perang. Ia dipercaya memberi keberanian dan perlindungan spiritual. Kini, ia tampil dalam berbagai acara: penyambutan tamu, pernikahan adat, hingga festival budaya. Namun, meski panggungnya bergeser, semangatnya tetap, yaitu untuk menjaga warisan nilai-nilai kebersamaan.
 
@@ -26,9 +26,8 @@ Terpukau, Kowjer pun ikut bergerak, seperti tarian mereka, sembari menyanyikan m
 
 <figure>
   <img src="/images/migrated/inline/tari-seka-besar-2-2c6926.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Tari Seka Besar yang dipertunjukkan sebagai tradisi penyambutan tamu saat saya dan teman-teman peneliti lain tiba di Pulau Masela.</figcaption>
 </figure>
-
-Tari Seka Besar yang dipertunjukkan sebagai tradisi penyambutan tamu saat saya dan teman-teman peneliti lain tiba di Pulau Masela. 
 
 Hari demi hari, gerak dan lagu itu ia ulang. Hingga akhirnya, masyarakat sadar, Kowjer tidak kerasukan. Ia tengah mencipta—menghidupkan sesuatu yang lebih besar. Lagu itu ia beri judul "Pipyo Mkyalimyese Wullyo" atau “Lihatlah Betapa Indahnya Buluh Kambing Itu”.
 
@@ -40,9 +39,8 @@ Namun, yang paling kuat resonansinya adalah "*wneyseka*". Istilah ini mengandung
 
 <figure>
   <img src="/images/migrated/inline/tari-seka-besar-3-906d8a.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Para penari perempuan yang menarikkan bagian &quot;<em>npeya</em>&quot; dalam pertunjukan Tari Seka Besar.</figcaption>
 </figure>
-
-Para penari perempuan yang menarikkan bagian "*npeya*" dalam pertunjukan Tari Seka Besar.
 
 Kata-kata ini bukan sekadar penamaan, melainkan penjaga filosofi. Mereka merekam cara masyarakat Masela melihat dunia. Bahwa menari bukanlah aktivitas individu, melainkan tindakan sosial dan menyanyi tidak hanya untuk menghibur, tetapi menghubungkan. Bahwa setiap langkah yang diambil bersama adalah gambaran hidup dari semangat gotong royong.
 
@@ -56,9 +54,8 @@ Kali pertama kaki-kaki para penari bergerak, itu disebut "*newtala*". Gerakannya
 
 <figure>
   <img src="/images/migrated/inline/tari-seka-besar-4-3e516e.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Sekelompok laki-laki yang akan mempertunjukkan Tari Seka Besar.</figcaption>
 </figure>
-
-Sekelompok laki-laki yang akan mempertunjukkan Tari Seka Besar. 
 
 Lalu, ada gerakan lembut yang ditarikan oleh para perempuan, disebut "*npeya*". Bukan hiasan ataupun pelengkap, kelembutan perempuan bagi masyarakat Masela dianggap lahir dari kekuatan emosional, semangat yang tidak begitu gamblang namun terasa. Npeya adalah bentuk kasih dan dukungan yang mengiringi para penempuh jalan di garis depan, semacam doa yang dilantunkan dalam bentuk gerakan.
 
@@ -66,13 +63,12 @@ Setelahnya, ada "*nweuk*", gerakan hentakan kaki yang penuh ketegasan. Simbol pe
 
 Di tengah lingkaran itu, penari utama, *ayowane*, berdiri sebagai penentu arah. Bukan hanya dalam komposisi tarian, tapi dalam filosofi yang dibawa. Seorang ayowane adalah haluan perahu dalam imajinasi masyarakat pesisir yang mengarungi gelombang kehidupan tanpa kehilangan arah. Ia adalah figur yang menegaskan bahwa dalam setiap kelompok, selalu ada pemimpin yang tak hanya berjalan di depan, tetapi juga membawa keyakinan bersama.
 
-Semua ini bergerak dalam irama yang dipandu oleh dentuman praya—tifa besar yang menyerupai tabung panjang. Bunyi yang dihasilkannya menghentak dan dalam, menyerupai kokok ayam jantan pagi hari. Ia adalah tanda kesiapan, tanda awal hari, dan dalam tarian ini: tanda untuk mulai bergerak bersama. Praya bukan sekadar alat musik, ia adalah jantung tarian. Praya menentukan ritme, mengatur napas, dan menghidupkan energi kolektif penari. 
+Semua ini bergerak dalam irama yang dipandu oleh dentuman praya—tifa besar yang menyerupai tabung panjang. Bunyi yang dihasilkannya menghentak dan dalam, menyerupai kokok ayam jantan pagi hari. Ia adalah tanda kesiapan, tanda awal hari, dan dalam tarian ini: tanda untuk mulai bergerak bersama. Praya bukan sekadar alat musik, ia adalah jantung tarian. Praya menentukan ritme, mengatur napas, dan menghidupkan energi kolektif penari.
 
 <figure>
   <img src="/images/migrated/inline/tifa-b98502.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Alat musik Tifa yang menjadi pengiring Tari Seka Besar.</figcaption>
 </figure>
-
-Alat musik Tifa yang menjadi pengiring Tari Seka Besar. 
 
 Dalam hentakan praya, terkandung semangat baru—seperti fajar yang membelah malam dan membangkitkan kehidupan. Tidak ada Seka tanpa dentuman praya—tifa besar yang menyerupai tabung panjang. Bunyi yang dihasilkannya menghentak dan dalam, menyerupai kokok ayam jantan pagi hari. Tanda kesiapan, tanda awal hari, dan di sini: tanda untuk mulai menari.
 

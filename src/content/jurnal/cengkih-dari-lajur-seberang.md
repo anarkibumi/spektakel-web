@@ -20,9 +20,8 @@ Pekarangan itu berada di depan rumah Dayo, konturnya berundak, dikelilingi pohon
 
 <figure>
   <img src="/images/migrated/inline/rumah-pak-daiyo-9f1243.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Rumah Pak Dayo di Desa Moya. (Foto: Spektakel/Aiya Lee).</figcaption>
 </figure>
-
-Rumah Pak Dayo di Desa Moya. (Foto: Spektakel/Aiya Lee).
 
 Dayo sendiri merupakan petani yang cukup populer di Moya. Perawakannya ramah, berwawasan terbuka, sehingga membuat siapa pun betah jadi lawan bicara. Usianya sekitar 40-an, anaknya tiga, isterinya tampak muda dan sangat sederhana. Rumah mereka tidak besar, berwarna kuning pudar, tertumpu di atas struktur kayu yang dijadikan panggung. Kamar mandi dan rak pengasapan cengkih berada di halaman belakang, terpisah dari bangunan utama. Tidak hanya Dayo dan keluarganya yang tinggal di rumah ini. Di kolom panggung, Dayo merakit kandang sederhana untuk belasan ekor ayam peliharaan mereka. Satu lagi, mereka punya pengawal berkaki empat. Boy, kucing kesayangan Dayo.
 
@@ -32,9 +31,8 @@ Dayo dan petani-petani cengkih di Ternate tidak melihat cengkih sebagai tanaman.
 
 <figure>
   <img src="/images/migrated/inline/cengkih-eb9978.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Bunga cengkih yang sudah dikeringkan. (Foto: Spektakel/Aiya Lee)</figcaption>
 </figure>
-
-Bunga cengkih yang sudah dikeringkan. (Foto: Spektakel/Aiya Lee)
 
 Barangkali benar, sebagai seorang petani, Dayo paham betul bagaimana memperlakukan tanaman yang diasuhnya secara turun-temurun. Kebun-kebun cengkih di Ternate adalah lungsuran generasi lama yang diserahkan kepada para petani sebagai ahli waris. Seperti sebuah produk, cengkih diserahkan dengan “‘buku panduan’ lisan” yang sarat petuah. Agar cengkih bisa mekar dan tetap menjadi tulang punggung dapur, Dayo harus patuh pada segala nilai yang dititipkan; termasuk menggelar ritual Doa Salamat kepada Tuhan, dan memuliakan panen cengkih pertama untuk diserahkan kepada Sultan Ternate sebagai penghormatan tanah adat.
 
@@ -44,8 +42,7 @@ Di selasar rumah yang lapang, Dayo menyambung kesahnya. Kali ini tentang hidup y
 
 <figure>
   <img src="/images/migrated/inline/suasana-desa-pak-daiyo-2-f3b0db.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Suasana Desa Moya yang dikenal sebagai salah satu penghasil komoditas kualitas wahid di Ternate. (Foto: Spektakel/Aiya Lee)</figcaption>
 </figure>
-
-Suasana Desa Moya yang dikenal sebagai salah satu penghasil komoditas kualitas wahid di Ternate. (Foto: Spektakel/Aiya Lee)
 
 Sepasang cangkir yang berpindah dari pekarangan ke selasar perlahan kehilangan muatan. Teh tanpa gula itu menuju tandas di atas meja. Petang jadi malam, tidak ada lagi gradasi langit atau bahkan awan hitam. Semua gelap, pekat. Aroma rempah telah mengendap jadi lembap, entah lembap karena hujan atau karena peluh kerja keras Dayo. Istri dan anak-anaknya sudah terjaga di dalam kamar. Boy dan ayam-ayam mereka tak lagi bersuara. Malam itu, Dayo umpama ranting tua yang ditakdirkan berbunga hingga patah. Siklusnya itu-itu saja. Tidur, bangun, mengurus keluarga, cengkih, membaca peluang, mematuhi wasiat, lelah, mengeluh, bangkit, dan mengulanginya berkali-kali sebagai seorang laki-laki. Begitupun tentang cengkih, seberapa agung sejarah berkelakar, Dayo dan petani-petani lain tidak pernah tahu ke mana cengkih-cengkih itu berakhir? Apakah akan jadi catatan sejarah, parfum, obat, atau hanya jadi benda mati di timbangan tengkulak?

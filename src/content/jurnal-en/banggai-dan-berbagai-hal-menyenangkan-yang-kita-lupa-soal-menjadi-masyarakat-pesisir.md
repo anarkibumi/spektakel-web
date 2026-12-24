@@ -24,9 +24,8 @@ Sulawesi, of course, is indispensable to any conversation about the archipelago�
 
 <figure>
   <img src="/images/migrated/inline/banggai-1-d364c4.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>A medium-sized boat commonly used for fishing in Banggai.</figcaption>
 </figure>
-
-A medium-sized boat commonly used for fishing in Banggai.
 
 Sulawesi’s coastal communities have harvested the bounty of their seas for generations. Yet from the late 1970s onward, they began eagerly reaping another kind of maritime harvest: tourism. From the 1980s through the turn of the millennium, North Sulawesi’s Bunaken Marine Park reigned supreme. Its fame spread so widely across the globe that in 1991 the Indonesian government officially designated it a National Park.
 
@@ -42,9 +41,8 @@ Judged by its tourism potential, Banggai holds its own against any of its Sulawe
 
 <figure>
   <img src="/images/migrated/inline/banggai-2-c148e2.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Piala Waterfall in Luwuk.</figcaption>
 </figure>
-
-Piala Waterfall in Luwuk.
 
 Banggai Regency is hemmed in by rolling hills and shallow shores. These ranges create a coastal-hillside landscape dotted with natural waterfalls. Around the town of Luwuk, waterfalls abound—some easily accessible, others tucked away in remote corners. Even so, the allure of a waterfall is hard to resist, drawing plenty of visitors willing to make the trek. Salodik, Piala, Laumarang, and Tontouan are among Luwuk’s better-known falls. That means countless others remain unpublicized, waiting to be Instagrammed—and quite possibly still undiscovered, ready to be named on a whim by whoever stumbles upon them first.
 
@@ -52,9 +50,8 @@ Then there is Kilo 5 Beach. This narrow strip of white sand meets shallow water 
 
 <figure>
   <img src="/images/migrated/inline/banggai-3-9810db.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Kilo Lima Beach in Luwuk.</figcaption>
 </figure>
-
-Kilo Lima Beach in Luwuk.
 
 This idyllic scene plays out in charming contrast to the bustle of town just steps away, with motorbikes humming past and commerce in full swing. It is entirely possible that while you float in the water admiring clownfish darting through sea anemones, a motorcycle dealer across the road is haggling with a customer over a down payment.
 
@@ -64,17 +61,15 @@ Meanwhile, Banggai Islands Regency offers an abundance of white-sand beaches and
 
 <figure>
   <img src="/images/migrated/inline/banggai-4-f5c1ba.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Paisu Pook in the Banggai Islands.</figcaption>
 </figure>
-
-Paisu Pook in the Banggai Islands.
 
 Banggai Laut Regency, for its part, takes justifiable pride in its gorgeous beaches and captivating underwater world. Little wonder, given that the waters around Banggai town are blessed with dive sites that serve as the natural habitat of the Banggai cardinalfish. This endemic species has long been prized by ornamental fish traders and enthusiasts both at home and abroad. To date, there are 14 standout dive sites worthy of being called the jewels of Banggai Laut Regency—not counting the hidden ones yet to be mapped.
 
 <figure>
   <img src="/images/migrated/inline/banggai-5-fef3e7.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>A school of Banggai cardinalfish in Banggai Laut.</figcaption>
 </figure>
-
-A school of Banggai cardinalfish in Banggai Laut.
 
 Banggai Laut Regency is also home to Paisu Batongan, a brackish lake not far from Mbuang-Mbuang village in Bokan Kepulauan subdistrict. Its waters shelter three species of stingless jellyfish found in only five places across Indonesia—the other four being the Derawan Islands in East Kalimantan, the Togean Islands in Central Sulawesi, Muna Island in Southeast Sulawesi, and the Sagaf Islands (Misool) in West Papua.
 
@@ -82,9 +77,8 @@ The three stingless jellyfish species inhabiting Paisu Batongan are the spotted 
 
 <figure>
   <img src="/images/migrated/inline/banggai-6-e66b2e.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>A moon jellyfish in Paisu Batongan, Banggai Laut.</figcaption>
 </figure>
-
-A moon jellyfish in Paisu Batongan, Banggai Laut.
 
 Beyond the destinations listed above, a coastal journey is infinitely richer when you get to know the people who live there. A culture steeped in salt air, forged beneath blazing sun and endless blue horizons, naturally differs from communities raised far inland. Savor that difference—because in Banggai, you are never far from the sea.
 

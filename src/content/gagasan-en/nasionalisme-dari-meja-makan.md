@@ -27,9 +27,8 @@ In his August 14, 1945 address before the BPUPKI (the Investigating Committee fo
 
 <figure>
   <img src="/images/migrated/inline/4master-foto-web-052a98.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>A communal <em>ngariung</em> meal in Cianjur, complete with side dishes and fresh vegetables harvested straight from the garden of Kang Dudu, a vegetable grower in Tunggilis Pojok village.</figcaption>
 </figure>
-
-A communal *ngariung* meal in Cianjur, complete with side dishes and fresh vegetables harvested straight from the garden of Kang Dudu, a vegetable grower in Tunggilis Pojok village.
 
 For that reason, Bung Karno argued, the state must be grounded in the principles of kinship, mutual aid, *gotong royong* (communal cooperation), and social justice—while dismantling individualism and liberalism.
 
@@ -41,9 +40,8 @@ It is not only salt—50 percent of which we buy from Australia, India, Singapor
 
 <figure>
   <img src="/images/migrated/inline/5-031dc9.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Kang Dudu picks lemons straight from his garden. He was among the first farmers to clear and cultivate land in Tunggilis Pojok. The plot originally belongs to a political party chairman in Jakarta; Kang Dudu works it under a temporary land-use arrangement that remains valid only until the owner decides to repurpose the land.</figcaption>
 </figure>
-
-Kang Dudu picks lemons straight from his garden. He was among the first farmers to clear and cultivate land in Tunggilis Pojok. The plot originally belongs to a political party chairman in Jakarta; Kang Dudu works it under a temporary land-use arrangement that remains valid only until the owner decides to repurpose the land.
 
 The mantra of liberalization—the legitimate offspring of globalization—has been treated like an unquestionable *fatwa*. The floodgates of economic openness were thrown wide open without safeguards. As a result, corporate cartels have tightened their grip on the agricultural sector, dominating it from upstream to downstream. They control the entire food supply chain: from research, patents, seeds, fertilizers, and pesticides to processing, distribution, retail, and price speculation on commodity exchanges—even dictating government policy.
 
@@ -53,9 +51,8 @@ Food and beverage processing rests in the hands of Nestlé, Kraft, Unilever, and
 
 <figure>
   <img src="/images/migrated/inline/6-7ab2db.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Eco21 <em>mendoan</em> batter flour and <em>kecap</em>, locally produced processed foods from Banyumas. The popularity of <em>tempe mendoan</em>—the region’s signature fried tempeh delicacy—has spurred the development of local processed-food products that offer consumers a homegrown alternative.</figcaption>
 </figure>
-
-Eco21 *mendoan* batter flour and *kecap*, locally produced processed foods from Banyumas. The popularity of *tempe mendoan*—the region’s signature fried tempeh delicacy—has spurred the development of local processed-food products that offer consumers a homegrown alternative.
 
 Speaking on the foundations of national resilience at the groundbreaking ceremony for the Faculty of Agriculture at the University of Indonesia in Bogor on April 27, 1952, Bung Karno reiterated: "Food is a matter of life and death for the nation." Allowing foreign powers to control our food supply is tantamount to mortgaging the nation’s destiny. As the bedrock of national life and resilience, food sovereignty is non-negotiable. Accordingly, the liberalization of the agricultural sector must be brought under control.
 
@@ -63,9 +60,8 @@ Volatility in global food prices shows no sign of subsiding. Echoing projections
 
 <figure>
   <img src="/images/migrated/inline/8-08a0dd.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Shallots—one of Indonesia’s staple commodities whose distribution channels are tightly entangled with middlemen and food mafias.</figcaption>
 </figure>
-
-Shallots—one of Indonesia’s staple commodities whose distribution channels are tightly entangled with middlemen and food mafias.
 
 The decline of our agricultural sector cannot be divorced from the absence of regulations and policies that side with farmers—policies that instead favor heavyweight investors. Beyond merely offering protection and improving farmer welfare, the competitiveness of the agricultural sector must be vigorously strengthened so it is not crushed by global competition. Without self-reliance and food sovereignty, the nation’s future remains deeply precarious.
 

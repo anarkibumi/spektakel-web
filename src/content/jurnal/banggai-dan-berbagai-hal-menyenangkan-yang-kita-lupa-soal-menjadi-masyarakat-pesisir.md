@@ -18,9 +18,8 @@ Sulawesi, tentu saja, adalah salah satu elemen terpenting saat kita berbicara te
 
 <figure>
   <img src="/images/migrated/inline/banggai-1-d364c4.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Perahu ukuran sedang yang biasa digunakan untuk mencari ikan di Banggai.</figcaption>
 </figure>
-
-Perahu ukuran sedang yang biasa digunakan untuk mencari ikan di Banggai.
 
 Masyarakat pesisir Sulawesi telah sejak lama memanen hasil lautnya. Namun, mulai akhir 1970an, mereka mulai riuh memanen keuntungan bahari lainnya, yaitu pariwisata. Sejak dekade 1980an hingga awal milenium, Taman Laut Bunaken di Sulawesi Utara menjadi primadona. Namanya sangat terkenal di seluruh dunia sampai-sampai pada tahun 1991 Pemerintah Indonesia meresmikannya sebagai Taman Nasional.
 
@@ -36,9 +35,8 @@ Jika ditilik dari potensi wisatanya, Banggai tidak kalah dari kawasan-kawasan te
 
 <figure>
   <img src="/images/migrated/inline/banggai-2-c148e2.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Air terjun Piala di Luwuk.</figcaption>
 </figure>
-
-Air terjun Piala di Luwuk.
 
 Kabupaten Banggai dikelilingi perbukitan dan pantai-pantai dangkal. Jajaran bukit yang terdapat di daerah ini membentuk lanskap bukit berpantai dan sejumlah air terjun alami. Di sekitar Kota Luwuk terdapat banyak sekali air terjun. Beberapa mudah dijangkau, beberapa lagi terletak di lokasi-lokasi yang terpencil. Meski begitu, pesona air terjun sulit ditolak, sehingga banyak orang bersedia mengunjunginya. Air terjun Salodik, Piala, Laumarang dan Tontouan adalah beberapa dari sejumlah air terjun yang cukup dikenal publik di Luwuk. Artinya, masih banyak air terjun yang belum dipublikasikan, menunggu di-instagram-kan. Bisa jadi masih ada air terjun-air terjun yang belum ditemukan dan kelak akan dinamai sesuai kemauan penemunya.
 
@@ -46,9 +44,8 @@ Lalu, ada Pantai Kilo 5. Pantai berpasir putih ini tidak lebar, berair dangkal, 
 
 <figure>
   <img src="/images/migrated/inline/banggai-3-9810db.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Pantai Kilo Lima di Luwuk.</figcaption>
 </figure>
-
-Pantai Kilo Lima di Luwuk.
 
 Pengalaman estetis tersebut kontras ditingkahi kesibukan kota yang berlangsung tidak jauh dari situ, semisal lalu-lalang kendaraan bermotor dan sibuknya perdagangan. Jadi, bukannya tidak mungkin saat kita berenang mengagumi kelucuan ikan badut yang menari di antara anemon, agen motor di seberang jalan sedang tawar-menawar uang muka kredit dengan kliennya.
 
@@ -58,17 +55,15 @@ Sementara itu, Kabupaten Banggai Kepulauan menawarkan lebih banyak pantai berpas
 
 <figure>
   <img src="/images/migrated/inline/banggai-4-f5c1ba.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Paisu Pook di Banggai Kepulauan.</figcaption>
 </figure>
-
-Paisu Pook di Banggai Kepulauan.
 
 Sedangkan Kabupaten Banggai Laut jumawa dengan pantai-pantai cantiknya dan alam bawah lautnya yang menawan. Hal ini wajar, sebab Kota Banggai dilimpahi titik-titik selam yang merupakan habitat ikan hias kardinal Banggai. Ikan endemik ini sejak lama telah menjadi idola para pedagang dan pencinta ikan hias dari dalam dan luar negeri. Hingga saat ini ada 14 titik selam yang layak dijadikan primadona Kabupaten Banggai Laut; belum termasuk titik-titik yang masih tersembunyi.
 
 <figure>
   <img src="/images/migrated/inline/banggai-5-fef3e7.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Sekumpulan Banggai Cardinal Fish di Banggai Laut.</figcaption>
 </figure>
-
-Sekumpulan Banggai Cardinal Fish di Banggai Laut.
 
 Kabupaten Banggai Laut juga memiliki Paisu Batongan, yaitu danau berair payau yang terletak tidak jauh dari Desa Mbuang-Mbuang, Kecamatan Bokan Kepulauan. Di sana hidup tiga spesies ubur-ubur tak bersengat yang hanya dapat ditemui di lima tempat di Indonesia. Empat tempat lainnya adalah Kepulauan Derawan, Kalimantan Timur; Kepulauan Togean, Sulawesi Tengah; Pulau Muna, Sulawesi Tenggara; dan Kepulauan Sagaf (Misool), Papua Barat.
 
@@ -76,9 +71,8 @@ Tiga spesies ubur-ubur tak bersengat yang berumah di Paisu Batongan adalah ubur-
 
 <figure>
   <img src="/images/migrated/inline/banggai-6-e66b2e.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Ubur-ubur Rembulan di Paisu Batongan, Banggai Laut.</figcaption>
 </figure>
-
-Ubur-ubur Rembulan di Paisu Batongan, Banggai Laut.
 
 Selain berbagai destinasi yang disebutkan di atas, pelesiran ke kawasan pesisir tentu akan lebih menyenangkan bila kita mengakrabi para penduduknya. Kebudayaan mereka yang terbangun beraroma laut, di bawah terik matahari dan biru cakrawala tentunya berbeda dengan masyarakat yang berkembang jauh dari laut. Nikmati perbedaannya, karena di Banggai, Anda tidak akan pernah berada jauh dari laut.
 

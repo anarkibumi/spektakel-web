@@ -42,9 +42,8 @@ Menyoal pamor kuliner Indonesia yang kerap kali dinilai turun pamor, bagi chef y
 
 <figure>
   <img src="/images/migrated/inline/ragil-3-d89537.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Chef Ragil dan Tim Nusa Indonesian Gastronomy biasa melakukan riset ke daerah-daerah yang memiliki kuliner Indonesia yang unik.</figcaption>
 </figure>
-
-Chef Ragil dan Tim Nusa Indonesian Gastronomy biasa melakukan riset ke daerah-daerah yang memiliki kuliner Indonesia yang unik.
 
 Bersama Nusa Indonesian Gastronomy, Chef Ragil kian mengeksplorasi kuliner Indonesia terutama menyoal bahan-bahan masakan. Demi menciptakan cita rasa dan kreasi masakan Indonesia yang menarik serta kaya rasa, tak jarang chef kelahiran 1973 ini kerap melakukan perjalanan ke berbagai daerah guna mendapatkan bahan-bahan masakan.
 

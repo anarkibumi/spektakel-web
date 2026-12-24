@@ -18,9 +18,8 @@ Tiap musimnya, pohon durian akan berbunga lebat. Putik bunga ini kemudian berjat
 
 <figure>
   <img src="/images/migrated/inline/kembang-duren-474a48.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Tampilan <em>cengkaruk</em> yang sudah dibersihkan dan siap diolah.</figcaption>
 </figure>
-
-Tampilan *cengkaruk* yang sudah dibersihkan dan siap diolah.
 
 Di Tanjung Barat- Jagakarsa, kampung Betawi tempat penulis tinggal, hingga ujung tahun 80an masih banyak pohon durian di kebun serta pekarangan rumah. Berburu Karuk menjadi ritual wajib dikala musimnya. Dimulai sejak pukul 2 hingga 4 dini hari, saat kembang-kembang ini berjatuhan. Bukan cerita aneh, para pemburu kadang kena sial tertimpa durian pula!
 
@@ -36,9 +35,8 @@ Tekstur dari kembang durian ketika sudah matang dan dimakan terasa kenyal sepert
 
 <figure>
   <img src="/images/migrated/inline/tumis-1-62ac11.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Tumis karuk siap saji. Bisa ditambah ikan teri atau irisan jengkol. Sedap! Kredit foto: Gramha.net.</figcaption>
 </figure>
-
-Tumis karuk siap saji. Bisa ditambah ikan teri atau irisan jengkol. Sedap! Kredit foto: Gramha.net.
 
 Bumbu serta cara masaknya sederhana saja:
 
@@ -67,8 +65,6 @@ Bumbu serta cara masaknya sederhana saja:
 - 1 potong laos.
 
 - 1 cangkir air.
-
- 
 
 **Cara memasak:**
 

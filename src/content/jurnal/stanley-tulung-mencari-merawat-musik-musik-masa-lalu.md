@@ -32,9 +32,8 @@ Sebelum ia mulai menelusuri jejak-jejak musik masa lampau dan orang-orang menyeb
 
 <figure>
   <img src="/images/migrated/inline/jopie-item-358739.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Yopie Item, salah satu gitaris legendaris Indonesia yang menjadi pintu pertama Stanley untuk bertemu banyak musisi senior Indonesia.</figcaption>
 </figure>
-
-Yopie Item, salah satu gitaris legendaris Indonesia yang menjadi pintu pertama Stanley untuk bertemu banyak musisi senior Indonesia.
 
 Jopie Item, Benny Mustafa, dan Sadikin Zuchra adalah musisi Indonesia generasi 50-60an yang pertama ditemui Stanley saat ia memulai ‘peziarahan’ menelusuri jejak musik Indonesia era transisi tersebut. Pertemuan itu cukup berkesan baginya, terutama dengan Sadikin Zuchra atau yang kerap Stanley sapa dengan Om Ikin. “Sadikin Zuchra itu dihormati karena skill musiknya bagus, attitude-nya keren. Bahkan seorang Jopie Item aja manggil dia om karena bapaknya Jopie aja main sama dia,” ujar Stanley mengingat-ingat obrolannya di rumah Sadikin Zuchra, di Jalan Probolinggo, Menteng.
 
@@ -46,9 +45,8 @@ Tidak ada maksud tertentu Stanley memilih musisi tersebut sebagai titik awalnya 
 
 <figure>
   <img src="/images/migrated/inline/st3-e0a261.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Di rumahnya, tertumpuk berbagai berkas serta foto-foto langka musisi Indonesia era 50-60an yang Stanley banyak dapatkan langsung dari tangan pertama.</figcaption>
 </figure>
-
-Di rumahnya, tertumpuk berbagai berkas serta foto-foto langka musisi Indonesia era 50-60an yang Stanley banyak dapatkan langsung dari tangan pertama.
 
 Saat Idris memainkan biola dengan mengadaptasi teknik bermain rebah, seketika Canlo Ponti, seorang produser ternama asal Italia berlari kecil mendekat ke panggung. Canlo tampak khusyuk dan terpukau dengan apa yang dimainkan oleh Idris. Selesai manggung Idris diminta foto oleh Canlo Ponti. Mendengar itu Stanley sedikit curiga, ia meminta bukti lebih lanjut soal fotonya. Ketika benar apa yang diucap Idris bukan candaan, Stanley takjub, “Sebenarnya musisi-musisi kita ada di level yang sama seperti musisi dunia. Hanya memang, harus diakui, kiblat musik tidak di sini.”
 
@@ -62,9 +60,8 @@ Pada saat itu Soekarno mengajak The Lensoist untuk tampil dalam acara Konferensi
 
 <figure>
   <img src="/images/migrated/inline/the-lensoist-2bd40e.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Upaya yang dilakukan Soekarno untuk menggantikan tren musik dan tarian dari budaya asing yang biasanya kerap dijumpai dalam ballroom atau kelab akhirnya diwujudkan melalui gagasan grup musik The Lensoist dan tari lenso.</figcaption>
 </figure>
-
-Upaya yang dilakukan Soekarno untuk menggantikan tren musik dan tarian dari budaya asing yang biasanya kerap dijumpai dalam ballroom atau kelab akhirnya diwujudkan melalui gagasan grup musik The Lensoist dan tari lenso.
 
 Pada medio 50an, Soekarno memang cenderung sengit dengan musik Barat. Produk kultur tersebut dianggap kontra-revolusioner, dan ia berikan cap musik ‘ngak-ngik-ngok’. Pesan tersebut banyak dipropagandakan lewat siar-siar radio. Lebih lanjut, pada tahun 1959 sempat dibuat peraturan yang melarang pemutaran lagu-lagu rock dan sejenisnya yang berasal dari luar negeri, terutama Barat. Melihat fenomena tersebut dibentuklah The Lensoist sebagai wujud representasi dari musik khas Indonesia. Namun seiring kudeta militer oleh angkatan darat yang berjalan lancar, perlahan budaya Barat juga masuk secara subur, dan The Lensoist tergantikan.
 
@@ -78,9 +75,8 @@ Menurutnya seorang tokoh yang layak mendapatkan penghargaan ialah mereka yang be
 
 <figure>
   <img src="/images/migrated/inline/empat-nada-af2d0d.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Berdasarkan catatan Frans Sartono pada 19 September 2021, Empat Nada pernah mengiringi sederet biduan top selama kurun 1967-1968. Mereka antara lain Tetty Kadi, Anna Mathovani, Lilies Suryani, Ernie Djohan, Deddy Damhudi, Ronie Yus, dan The Begoes.</figcaption>
 </figure>
-
-Berdasarkan catatan Frans Sartono pada 19 September 2021, Empat Nada pernah mengiringi sederet biduan top selama kurun 1967-1968. Mereka antara lain Tetty Kadi, Anna Mathovani, Lilies Suryani, Ernie Djohan, Deddy Damhudi, Ronie Yus, dan The Begoes. 
 
 ## Memegang KTP Para Musisi 50-60an
 

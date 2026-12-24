@@ -26,9 +26,8 @@ Most residents of East Sumba's capital, Waingapu, are Christian, so it is no sur
 
 <figure>
   <img src="/images/migrated/inline/20170810_134132-1-5a3c00.jpg" alt="Spektakel archive photo" loading="lazy" />
+  <figcaption>Domesticated horses in East Sumba.</figcaption>
 </figure>
-
-Domesticated horses in East Sumba.
 
 “Here, everyone can worship in peace. Tolerance is something we hold in the highest regard,” said Umbu Kudu, our friend from Kampung Rende, shortly after meeting us at the airport.
 
@@ -38,9 +37,8 @@ Steeped in living tradition, *Kampung Adat* Rende is an essential first stop, ly
 
 <figure>
   <img src="/images/migrated/inline/20170809_071346-cc48ed.jpg" alt="Spektakel archive photo" loading="lazy" />
+  <figcaption><em>Kampung Adat</em> Rende, East Sumba.</figcaption>
 </figure>
-
-*Kampung Adat* Rende, East Sumba.
 
 “Welcome to Rende. You must stay here in the village for two or three nights,” Umbu Kudu urged us. “In our village, everyone is welcoming. Everyone here is a guide. No one dares cause trouble in this *kampung*,” he added.
 
@@ -48,9 +46,8 @@ True to his word, we were met with genuine joy upon arriving in Rende. Tea and c
 
 <figure>
   <img src="/images/migrated/inline/20170809_065304-91e51b.jpg" alt="Spektakel archive photo" loading="lazy" />
+  <figcaption>Woven <em>tenun</em> textiles drying on the veranda of a traditional house.</figcaption>
 </figure>
-
-Woven *tenun* textiles drying on the veranda of a traditional house.
 
 “When it comes to talking things through, we are second to none. For us, every problem has a solution. Mutual respect—what we call *hori patembi* in Sumbanese—is something we deeply uphold,” said Charles Tanda, a resident of *Kampung Adat* Rende, as neighbors nodded in agreement.
 
@@ -62,9 +59,8 @@ As the sun slipped lower and the evening chill began to gather, Rende remained b
 
 <figure>
   <img src="/images/migrated/inline/20170811_182406-1-ebb9cc.jpg" alt="Spektakel archive photo" loading="lazy" />
+  <figcaption><em>Sirih pinang</em>—betel nut and leaf—customarily offered as a gesture of hospitality.</figcaption>
 </figure>
-
-*Sirih pinang*—betel nut and leaf—customarily offered as a gesture of hospitality.
 
 “Try a little of this *pinang sirih*, or they might feel slighted,” Umbu Kudu said, holding out a box of betel nut and leaf. The gaze of the women seated cross-legged on woven straw mats over the wooden floor of the mourning house quietly signaled that we ought to partake.
 

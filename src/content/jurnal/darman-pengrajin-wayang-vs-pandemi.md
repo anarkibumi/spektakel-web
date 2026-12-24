@@ -20,9 +20,8 @@ Begitu suara hati Sudarman Siswa Pangrawit, atau akrab dipanggil Darman (50) - s
 
 <figure>
   <img src="/images/migrated/inline/darman-1-82665e.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Darman memberikan pelatihan ke peserta magang SMK di Sangkanparan.</figcaption>
 </figure>
-
-Darman memberikan pelatihan ke peserta magang SMK di Sangkanparan.
 
 Selain pengrajin wayang, Darman juga berprofesi sebagai *pranayagan* (penabuh alat musik wayang) yang tentu saja profesi ini mengalami nasib serupa. Semua jadwal pertunjukan wayang luluh lantak. Tak ada pertunjukan, tak ada pemasukan.
 
@@ -30,9 +29,8 @@ Darman tinggal bersama istri dan 4 orang anak. Dengan kondisi ekonomi yang pas-p
 
 <figure>
   <img src="/images/migrated/inline/darman-2-362a0f.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Darman tengah mengerjakan wayang kulit. Karyanya sering dipesan oleh dalang-dalang ternama.</figcaption>
 </figure>
-
-Darman tengah mengerjakan wayang kulit. Karyanya sering dipesan oleh dalang-dalang ternama.
 
 Tentu Darman tidak pernah bermaksud mengabaikan anjuran untuk tetap di rumah, namun ia dan istrinya tak mungkin berdiam diri. Kebutuhan dapur harus dipenuhi secara harian. Beberapa pesanan wayang buatannya dibatalkan meski beberapa sudah keburu tergarap. Tabungan habis dan tak ada lagi yang bisa dipakai untuk sekedar membeli beras. Darman tidak punya lahan sawah atau kebun untuk digarap.
 

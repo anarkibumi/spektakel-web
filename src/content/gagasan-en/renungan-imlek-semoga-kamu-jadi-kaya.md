@@ -30,9 +30,8 @@ Toward the end of the clip, Chieng recounted how Chinese people pray to the God 
 
 <figure>
   <img src="/images/migrated/inline/opini-imlek-1-2-cd4ef6.jpg" alt="Spektakel documentation" loading="lazy" />
+  <figcaption><em>Chai Sen Ye</em> is the God of Wealth in Taoist belief. You can find his likeness in figurines displayed by ethnic Chinese merchants. We believe that placing this deity’s image in a place of business will invite a smooth flow of fortune.</figcaption>
 </figure>
-
-*Chai Sen Ye* is the God of Wealth in Taoist belief. You can find his likeness in figurines displayed by ethnic Chinese merchants. We believe that placing this deity’s image in a place of business will invite a smooth flow of fortune.
 
 *First*, Chinese society endured periods of extreme poverty that drove people to work relentlessly to improve their lot. The Cultural Revolution launched by Mao Zedong in the 1960s to purge Western capitalist influence severely battered China’s economy, leaving much of the country’s rural population living below the poverty line by the time Mao died in 1976. Following Mao’s death, Deng Xiaoping gradually consolidated power and introduced a new doctrine: “*Poverty is not socialism, to be rich is glorious*!”
 
@@ -42,9 +41,8 @@ Beyond modern history, Chinese reverence for wealth has been documented since an
 
 <figure>
   <img src="/images/migrated/inline/opini-imlek-4-1e2547.jpg" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Glodok Market, bustling even on ordinary days, grows even more congested in the weeks leading up to <em>Imlek</em>. Semi-permanent stalls selling festive ornaments crowd the market until they spill over onto the sidewalks. The din of shoppers mingles with bumper-to-bumper traffic against a festive backdrop awash in red and gold.</figcaption>
 </figure>
-
-Glodok Market, bustling even on ordinary days, grows even more congested in the weeks leading up to *Imlek*. Semi-permanent stalls selling festive ornaments crowd the market until they spill over onto the sidewalks. The din of shoppers mingles with bumper-to-bumper traffic against a festive backdrop awash in red and gold.
 
 Visit the *pecinan*—Chinatown—in your own city, and you will be greeted by the bustle of *Tenglang* preparing for the holidays, stocking up on all manner of *Imlek* essentials. Take Glodok, for instance. In the days before the New Year, a market already lively on normal days becomes even more jubilant. Red and gold sweep across the entire district—two colors that symbolize prosperity.
 
@@ -60,9 +58,8 @@ Moreover, bonds of kinship and family in Chinese society run remarkably deep. It
 
 <figure>
   <img src="/images/migrated/inline/opini-imlek-3-4a1527.jpg" alt="Spektakel documentation" loading="lazy" />
+  <figcaption><em>Kue keranjang</em> becomes a staple offering at many neighborhood provision shops in the run-up to <em>Imlek</em>. This sweet delicacy is among the essential foods eaten during the New Year celebrations—so that, as the saying goes, one’s fortune will stick just as fast as the cake itself.</figcaption>
 </figure>
-
-*Kue keranjang* becomes a staple offering at many neighborhood provision shops in the run-up to *Imlek*. This sweet delicacy is among the essential foods eaten during the New Year celebrations—so that, as the saying goes, one’s fortune will stick just as fast as the cake itself.
 
 Money and material goods thus serve as a conduit for showing affection in practical ways—even after a loved one has passed away. Chinese tradition includes the practice of burning spirit money folded into the shape of gold ingots, alongside paper replicas of material assets such as houses, cars, and clothing, as provisions for the departed in the afterlife. Typically, these offerings are burned on the first anniversary of a family member’s passing.
 

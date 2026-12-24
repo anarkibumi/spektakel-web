@@ -26,9 +26,8 @@ Watching that video served as a quiet reminder that a market can function like a
 
 <figure>
   <img src="/images/migrated/inline/4-3-a83b0f.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Pak Mujianto’s pineapple stall—he is one of the longtime vendors woven into the fabric of Pasar Legi Solo. (Photo: Spektakel/Ignasius Satrio Krissuseno)</figcaption>
 </figure>
-
-Pak Mujianto’s pineapple stall—he is one of the longtime vendors woven into the fabric of Pasar Legi Solo. (Photo: Spektakel/Ignasius Satrio Krissuseno)
 
 On another occasion, I had the chance to spend a few days living in at the headquarters of Sumber Pangan Jaya—a food-supply company run by a group of young Javanese men in Solo, led by Mas Tiead. The venture grew out of a series of efforts to “conquer the markets” across Greater Solo and its surroundings, turning them into an agile fleet of vegetable runners, an extension of the nearby markets.
 
@@ -40,9 +39,8 @@ The clamor of a market—especially a traditional one—might appear to be a sys
 
 <figure>
   <img src="/images/migrated/inline/sumber-pangan-jaya-5-1-e4975c.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>The Sumber Pangan Jaya team’s daily market rounds, operating as an extension of the vegetable vendors at Pasar Legi Solo. (Photo: Spektakel/Ignasius Satrio Krissuseno)</figcaption>
 </figure>
-
-The Sumber Pangan Jaya team’s daily market rounds, operating as an extension of the vegetable vendors at Pasar Legi Solo. (Photo: Spektakel/Ignasius Satrio Krissuseno)
 
 The choreographed workflow of Mas Krisna, Mas Yova, and Bang Ambon—members of the Sumber Pangan Jaya team—offers a fitting reflection of that “messy” order. Their hands move swiftly to pick out produce matching their checklists, met by vendors just as quick to field rapid-fire questions and count out change when needed. They also have to improvise on the spot whenever an item is out of stock or prices shift overnight. “With so many lists and stops to cover inside the market, doing this vegetable run honestly feels like playing a video game,” Bang Ambon joked.
 
@@ -54,9 +52,8 @@ There is order, and there is disorder; there are goods, and there is exchange. I
 
 <figure>
   <img src="/images/migrated/inline/2-1-ca10e4.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Vegetable vendors at Pasar Induk Kramatjati handling dozens of transactions in a single night on a purely manual system. (Photo: Spektakel/Shuliya Ratanavara)</figcaption>
 </figure>
-
-Vegetable vendors at Pasar Induk Kramatjati handling dozens of transactions in a single night on a purely manual system. (Photo: Spektakel/Shuliya Ratanavara)
 
 Look closely at these human networks inside the market, and you realize they form a system that even the most cutting-edge algorithm would struggle to replicate. Picture wholesale hubs like Pasar Legi Solo, which I visited, or Jakarta’s Pasar Induk Kramatjati: every single day, staggering volumes of money and produce circulate through them. Who knows how many tons of harvest are unloaded each night only to vanish by dawn, or how many hundreds of millions of rupiah change hands across those wholesale stalls before sunrise.
 
@@ -70,9 +67,8 @@ Sadly, the word “traditional” sometimes carries a faint derogatory undertone
 
 <figure>
   <img src="/images/migrated/inline/3-3-2149b8.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>A shopper at Pasar Legi Solo; retail customers typically begin arriving only after dawn. (Photo: Spektakel/Ignasius Satrio Krissuseno)</figcaption>
 </figure>
-
-A shopper at Pasar Legi Solo; retail customers typically begin arriving only after dawn. (Photo: Spektakel/Ignasius Satrio Krissuseno)
 
 In fact, what we call modern retail—mini-markets, supermarkets, and shopping malls—probably could not stand independently of traditional markets either. By tagging along with Sumber Pangan Jaya, I got to ride with them as they delivered stock to those very venues so often labeled “modern markets.”
 
@@ -86,9 +82,8 @@ Look closely, and the *chaotic order* of the market appears fairly universal—a
 
 <figure>
   <img src="/images/migrated/inline/6-3-cb950d.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Shoppers at Pasar Induk come from all walks of life: the first wave is usually made up of fellow suppliers and distributors like itinerant vegetable sellers, followed by <em>warung</em> owners, and later household retail shoppers. (Photo: Spektakel/Ignasius Satrio Krissuseno)</figcaption>
 </figure>
-
-Shoppers at Pasar Induk come from all walks of life: the first wave is usually made up of fellow suppliers and distributors like itinerant vegetable sellers, followed by *warung* owners, and later household retail shoppers. (Photo: Spektakel/Ignasius Satrio Krissuseno)
 
 Even within Solo alone, he observed, some markets are well-maintained and have received building revitalizations, while others on the outskirts are left behind. “Take Pasar Siliran—vendors and buyers just get by on their own; you don’t see any presence from the relevant authorities,” he said.
 
@@ -98,9 +93,8 @@ Beyond infrastructure, he also senses a social web growing underneath the market
 
 <figure>
   <img src="/images/migrated/inline/8-2-95a129.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Beyond the buying and selling of food, human interactions and exchanges of value are what fill the days at many traditional markets. (Photo: Spektakel/Ignasius Satrio Krissuseno)</figcaption>
 </figure>
-
-Beyond the buying and selling of food, human interactions and exchanges of value are what fill the days at many traditional markets. (Photo: Spektakel/Ignasius Satrio Krissuseno)
 
 There exists a relationship of trust—and dependency—between middlemen (*tengkulak*) and farmers, as well as with distributors, that can sometimes prove lopsided. “Even if you offer farmers a higher price, they won’t necessarily sell to you. They usually hold back because they prefer someone who’ll buy out the entire harvest at once. Distributors, meanwhile, even though we offer better rates, sometimes don’t need that much volume. On the flip side, when farmers sell to middlemen, the prices can drop so low that stock ends up going to waste,” he explained as we chatted while picking out vegetables.
 
@@ -114,9 +108,8 @@ While in Solo, I also had the chance to visit one of the markets that incubated 
 
 <figure>
   <img src="/images/migrated/inline/5-4-8718e4.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Mbah Pun has been selling at Pasar Legi Solo since 1965. (Photo: Spektakel/Ignasius Satrio Krissuseno)</figcaption>
 </figure>
-
-Mbah Pun has been selling at Pasar Legi Solo since 1965. (Photo: Spektakel/Ignasius Satrio Krissuseno)
 
 At 80 years old, *Simbah*—as elders are affectionately called—has been selling bean sprouts since 1965: from the predawn hours before Indonesia’s New Order era even began, right up to the predawn hours of today. As customers came and went, she calmly sorted mung beans from sprouts in a woven bamboo *tampah* tray while we talked, speaking cheerfully about her daily routine of trading without taking days off.
 
@@ -132,9 +125,8 @@ From one season to the next, from one upheaval to another, the market’s pulse 
 
 <figure>
   <img src="/images/migrated/inline/pasar-tradisional-monumen-hidup-afa770.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Pak Mujianto, a pineapple vendor at Pasar Legi Solo whose stall was relocated when the market underwent redevelopment. (Photo: Spektakel/Ignasius Satrio Krissuseno)</figcaption>
 </figure>
-
-Pak Mujianto, a pineapple vendor at Pasar Legi Solo whose stall was relocated when the market underwent redevelopment. (Photo: Spektakel/Ignasius Satrio Krissuseno)
 
 “We adapt from one discovery to the next, day by day. We find our working patterns through what we actually live through on the ground—both emotionally and physically,” said Mas Tiead. He shared how tricky and emotionally draining it can be when market prices swing without warning. For him, his team, and everyone else working the market, the *chaos* that surfaces from one day to the next is always met with breathing room and backup solutions.
 
@@ -148,9 +140,8 @@ From what I’ve observed, a market’s monumental quality isn’t even permanen
 
 <figure>
   <img src="/images/migrated/inline/10-2-3095cd.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>The bustle of buying and selling at Pasar Induk Kramatjati, Jakarta. (Photo: Spektakel/Shuliya Ratanavara)</figcaption>
 </figure>
-
-The bustle of buying and selling at Pasar Induk Kramatjati, Jakarta. (Photo: Spektakel/Shuliya Ratanavara)
 
 As a physical site, it lost its heyday—at least through my eyes as a local regular—after the old building was demolished, every vendor was relocated, and the site was redeveloped into a multi-story complex. Between 2023 and 2024, construction on the revitalized market was rushed so it could be inaugurated promptly. Yet by 2025, a full year after its ribbon-cutting and at the time of this writing, the newly revitalized market building still sits idle—empty day after day, devoid of sellers or shoppers, sealed behind a tall fence.
 

@@ -22,15 +22,15 @@ Ia berhenti melangkah lantaran hendak mengecek buah-buah kopi yang belum sempat 
   <img src="/images/migrated/inline/spektakel_kopi-kunang-1-63ad13.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
 </figure>
 
-Buah tanaman kopi yang ditanam Kunang selama dua tahun belakangan sebagai salah satu komoditas. Sebelumnya, tanaman kopi di Sarongge dan Tunggilis Pojok, biasanya ditanam sebagai pagar lahan sayur. 
+Buah tanaman kopi yang ditanam Kunang selama dua tahun belakangan sebagai salah satu komoditas. Sebelumnya, tanaman kopi di Sarongge dan Tunggilis Pojok, biasanya ditanam sebagai pagar lahan sayur.
 
 Bibit kopi dijual ke petani seharga Rp2.000 per batang. Harganya naik sebesar kira-kira Rp2.000 hingga Rp3.000 ketika dilepas ke pembeli yang bukan petani. “Bibit [kopi] saya diberi cuma-cuma oleh Babe,” papar Kunang sambil mengaduk minuman kopi.
 
-“Babe” yang dimaksud Kunang adalah Tosca Santoso. Tosca, demikian ia biasa dipanggil, sejak bertahun-tahun silam mendampingi petani di Dusun Sarongge dan Dusun Tunggilis Pojok, Kecamatan Ciputri, Kabupaten Cianjur, Jawa Barat. Sebelum 2018, sejumlah petani di Sarongge hanya menanam sayur-mayur. Dua tahun belakangan, mereka mulai menanam kopi. Menanam dengan sukarela. 
+“Babe” yang dimaksud Kunang adalah Tosca Santoso. Tosca, demikian ia biasa dipanggil, sejak bertahun-tahun silam mendampingi petani di Dusun Sarongge dan Dusun Tunggilis Pojok, Kecamatan Ciputri, Kabupaten Cianjur, Jawa Barat. Sebelum 2018, sejumlah petani di Sarongge hanya menanam sayur-mayur. Dua tahun belakangan, mereka mulai menanam kopi. Menanam dengan sukarela.
 
 Lazimnya di Sarongge, “Petani menanam kopi sebagai pagar lahan sayur,” kata Tosca saat dihubungi melalui telepon beberapa waktu lalu. Ia terbiasa menyempatkan waktu ke Sarongge, setidak-tidaknya sekali dalam sebulan. Persinggahannya tak lagi intens semenjak pandemi virus korona. Nyaris setengah tahun ia tak bercakap-cakap dengan petani di tepi lahan, atau sekadar mengucap salam ketika melewati mereka yang tengah bekerja di huma.
 
-“Babe belum sempat lihat kopi Bapak [Kunang menyebut dirinya] berbuah. Barangkali, ya, barangkali, Babe akan senang lihat pohon [kopi] saya akhirnya belajar berbuah, gemuk dan merah,” papar Kunang, yang bersambut senyum sang istri. Buah-buah kopi Kunang, memang, seperti dikatakannya, gemuk dan merah. Daunnya hijau segar. Sekali melewati satu lajur tanaman kopi Kunang, terasa betapa subur setiap bagian pada satu batangnya. 
+“Babe belum sempat lihat kopi Bapak [Kunang menyebut dirinya] berbuah. Barangkali, ya, barangkali, Babe akan senang lihat pohon [kopi] saya akhirnya belajar berbuah, gemuk dan merah,” papar Kunang, yang bersambut senyum sang istri. Buah-buah kopi Kunang, memang, seperti dikatakannya, gemuk dan merah. Daunnya hijau segar. Sekali melewati satu lajur tanaman kopi Kunang, terasa betapa subur setiap bagian pada satu batangnya.
 
 Subur, sesudah perjuangan keras selama dua tahun—dan terus berlanjut, semoga. Sebab, bagaimanapun, “Perputaran uang kebun kopi itu lambat. Sementara dapur harus ada substitusinya,” kata Tosca, yang berkukuh ingin dituliskan sebagai “petani saja” dalam artikel ini. Maka, papar Tosca, “Petani kopi juga menanam sayur-mayur.”
 
@@ -42,7 +42,7 @@ Sebelum mulai menanam kopi dua tahun lalu, petani-petani di Sarongge dan Tunggil
 
 Tahun pertama dan kedua penanaman merupakan masa-masa terberat petani kopi. Bibit begitu ringkih ketika memasuki musim kemarau. Pupuk yang ditaburkan ke sekitar tanaman kopi pada akhirnya turut menyuburkan rumput-rumput liar. Sementara alang-alang, jika tak lekas disiangi, akan memperlambat pertumbuhan bibit kopi. Artinya, harus mengupah orang lain untuk menyiangi—dengan tangan, atau dibabat—dengan mesin, ketika rumput sudah rimbun menjulang.
 
-Itulah mengapa kebun kopi petani kerap berpindah tangan dalam tahun pertama dan tahun kedua penanaman. Terlalu berat memanggul ongkos. Sementara kebun kopi belum mampu menghasilkan buah. Tapi itu baru soal biaya tenaga kerja. Belum bicara soal modal pupuk. Tanaman kopi membutuhkan paling tidak dua kali pemupukan dalam setahun. Lumrahnya, pemupukan berseling-seling dengan panen raya dan panen sela. Memupuk, panen raya, memupuk lagi, kemudian panen sela. 
+Itulah mengapa kebun kopi petani kerap berpindah tangan dalam tahun pertama dan tahun kedua penanaman. Terlalu berat memanggul ongkos. Sementara kebun kopi belum mampu menghasilkan buah. Tapi itu baru soal biaya tenaga kerja. Belum bicara soal modal pupuk. Tanaman kopi membutuhkan paling tidak dua kali pemupukan dalam setahun. Lumrahnya, pemupukan berseling-seling dengan panen raya dan panen sela. Memupuk, panen raya, memupuk lagi, kemudian panen sela.
 
 Kebun kopi di Dusun Sarongge dan Dusun Tunggilis Pojok berada pada kemiringan lereng. Aksesnya jauh dari desa terdekat. Jalanan tak selamanya beraspal. Tak selamanya berbatu. Selamanya menanjak.
 
@@ -50,19 +50,18 @@ Kebun kopi di Dusun Sarongge dan Dusun Tunggilis Pojok berada pada kemiringan le
 
 <figure>
   <img src="/images/migrated/inline/spektakel_ee-b86bc0.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Ee Sulaeman, salah seorang petani yang ikut mulai menanam kopi pada 2018 dengan bibit dari Babe.</figcaption>
 </figure>
 
-Ee Sulaeman, salah seorang petani yang ikut mulai menanam kopi pada 2018 dengan bibit dari Babe.
+Kebun garapan Mamun berada jauh dalam kedalaman hutan. Pada gigir bukit, mendekati puncak-puncak Gunung Geulis. “Kepikiran biaya mengupah orang untuk memanen kopi,” katanya kemudian, “karena saya enggak bisa panen sendiri. Bisa-bisa enggak kepanen semua kopinya.” Ia menunduk, tertawa, lalu menoleh ke Ee Sulaeman, yang ikut tertawa. Melahirkan rasa gembira.
 
-Kebun garapan Mamun berada jauh dalam kedalaman hutan. Pada gigir bukit, mendekati puncak-puncak Gunung Geulis. “Kepikiran biaya mengupah orang untuk memanen kopi,” katanya kemudian, “karena saya enggak bisa panen sendiri. Bisa-bisa enggak kepanen semua kopinya.” Ia menunduk, tertawa, lalu menoleh ke Ee Sulaeman, yang ikut tertawa. Melahirkan rasa gembira. 
-
-Seperti Mamun, lelaki berusia 65 tahun yang kerap disapa Mang Ee itu juga menggarap kebun kopi di Tunggilis Pojok. Bersebelahan dengan garapan Mamun. Ia menanam 1.970 tanaman kopi pada luasan yang setara Mamun. Luas lahan sama, tetapi jumlah tanaman kopinya berselisih cukup banyak. 
+Seperti Mamun, lelaki berusia 65 tahun yang kerap disapa Mang Ee itu juga menggarap kebun kopi di Tunggilis Pojok. Bersebelahan dengan garapan Mamun. Ia menanam 1.970 tanaman kopi pada luasan yang setara Mamun. Luas lahan sama, tetapi jumlah tanaman kopinya berselisih cukup banyak.
 
 Rupanya berkaitan dengan jarak antar tanaman. Mamun memberi jarak dua meter antartanaman kopinya. Sedangkan Ee, “ada yang [berjarak] dua meter. Ada yang 2,5 meter. Pokoknya 2018 mah intinya nanam aja dulu,” papar Ee yang berpindah rumah dari Tunggilis Pojok ke Sarongge. Ia mengamini keluhan Mamun. Baik tentang biaya upah tenaga kerja maupun pengangkutan—ya, pupuk, ya, panen—pada kemiringan lereng. “Kalau masih bisa angkut sendiri, alhamdulilah,” kata Ee yang disusul anggukan Mamun.
 
 **Memuliakan Nilai Suatu Perjuangan**
 
-Seandainya Kunang duduk di depan meja yang sama dengan Mamun dan Ee, agaknya pembahasan tentang karung-karung pupuk akan berlanjut hingga Mamun melewatkan makan, lagi. “Dulu saya mencicil untuk mengangkut pupuk,” kata Kunang bernostalgia. Mencicil tenaga. 
+Seandainya Kunang duduk di depan meja yang sama dengan Mamun dan Ee, agaknya pembahasan tentang karung-karung pupuk akan berlanjut hingga Mamun melewatkan makan, lagi. “Dulu saya mencicil untuk mengangkut pupuk,” kata Kunang bernostalgia. Mencicil tenaga.
 
 Ada setidak-tidaknya dua cara menjual pupuk di Sarongge: sudah dalam karung, atau berbentuk gundukan. Yang terakhir, artinya pengemasan berikut pengangkutannya mesti dipikirkan oleh petani pembeli pupuk. “Saya beli satu ton pupuk. Pupuk gunungan [gundukan],” Kunang mengingat-ingat sambil mengelus-elus Boi, anak anjingnya. Saat itu Kunang tak berkehendak mengupah orang untuk membantunya. Maka ia harus memikirkan cara mengangkut pupuk, sendirian.
 
@@ -72,11 +71,10 @@ Tibalah hari yang dinanti-nantikan Kunang—tapi, agaknya, kurang membuat nyaman
 
 <figure>
   <img src="/images/migrated/inline/spektakel_kunang-3-de482c.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Mamun, salah seorang petani kopi di Tunggilis Pojok meracikkan kopi hasil panennya.</figcaption>
 </figure>
 
-Mamun, salah seorang petani kopi di Tunggilis Pojok meracikkan kopi hasil panennya.
-
-Tosca mendirikan sebuah tempat pengolahan kopi di Sarongge. Panen kopi petani Tunggilis Pojok, Sarongge dan Pakuon—juga di Kabupaten Cianjur—selalu dibeli oleh Tosca. Sembari membeli, Tosca selalu mengingatkan supaya petani mau menjual buah-buah kopi yang merah matang, bukan hijau atau kuning. Merah ceri, begitu sebutan untuk buah-buah kopi berwarna kirmizi. 
+Tosca mendirikan sebuah tempat pengolahan kopi di Sarongge. Panen kopi petani Tunggilis Pojok, Sarongge dan Pakuon—juga di Kabupaten Cianjur—selalu dibeli oleh Tosca. Sembari membeli, Tosca selalu mengingatkan supaya petani mau menjual buah-buah kopi yang merah matang, bukan hijau atau kuning. Merah ceri, begitu sebutan untuk buah-buah kopi berwarna kirmizi.
 
 Harga beli tingkat kebun untuk buah kopi ceri basah Arabica sebesar Rp8.000/kg. Di beberapa tempat lain, jika menjual buah-buah yang masih hijau, harganya Rp5.000/kg.
 

@@ -22,9 +22,8 @@ Desa Legoksari (Nglamuk) berhubungan erat dengan cerita mengenai Ki Ageng Makuku
 
 <figure>
   <img src="/images/migrated/inline/srinthil-nawon-madu-9a24fb.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Srinthil Nawon Madu.</figcaption>
 </figure>
-
-Srinthil Nawon Madu.
 
 Rupanya, usaha Ma Kuw Kwan ini berhasil, sehingga wilayah Kedu pun terkenal karena hasil pertaniannya. Keberhasilan ini terdengar sampai telinga Sunan Kudus. Lalu Sunan Kudus mengutus salah satu santrinya yang bernama Bramanthi untuk membawakan tiga macam bibit tanaman untuk diberikan kepada Ma Kuw Kwan, yaitu bibit padi raja lele, bibit padi cempa, dan bibit tanaman tak bernama (yang kelak dikenal sebagai tembakau). Dengan tambahan bibit-bibit ini, lahan pertanian pertanian yang dikelola Ma Kuw Kwan semakin berkembang. Wilayah Kedu pun semakin masyhur kesuburannya. Dengan lidah Jawa, nama Ma Kuw Kwan sendiri kemudian lebih dikenal masyarakat sekitarnya sebagai Ki Ageng Makukuhan.
 
@@ -34,9 +33,8 @@ Suatu saat, Sunan Kudus memanggil Ki Ageng Makukuhan, karena sudah lama ia tidak
 
 <figure>
   <img src="/images/migrated/inline/ilustrasi-sunan-2bb417.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Ilustrasi oleh Agus Setiawan Astu Prastidya</figcaption>
 </figure>
-
-Ilustrasi oleh Agus Setiawan Astu Prastidya
 
 *Idig* atau rigen yang dilemparkan Sunan Kudus ternyata jatuh di Lamuk, yang membuat sebagian tanah Lamuk amblas, melesak, menyerupai cekungan (legok). Wilayah yang cekung inilah yang sekarang disebut sebagai Dusun Lamuk Legok. Sesuai petunjuk Sunan Kudus, akhirnya Ki Ageng Makukuhan mengutus santrinya yang bernama Dewi Sri Manthili untuk menyebar dukut sewu (**3**) di wilayah tersebut.
 
@@ -48,9 +46,8 @@ Ketiganya kemudian berbagi tugas. Dewi Sri Ijo bertugas menjaga dan memelihara t
 
 <figure>
   <img src="/images/migrated/inline/ilustrasi-dewi-sri-6d4199.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Ilustrasi oleh Agus Setiawan Astu Prastidya</figcaption>
 </figure>
-
-Ilustrasi oleh Agus Setiawan Astu Prastidya
 
 Keampuhan tanaman tembakau sebagai obat rupanya terdengar sampai telinga Mbok Rondho. Dirinya yang sudah lama terbaring lumpuh mengutus suaminya untuk mencari daun tembakau tersebut sampai ke lereng Gunung Sumbing. Setelah daun tembakau itu didapatkannya, Mbok Rondho merajang daun tersebut lalu membalurkan ke seluruh tubuhnya. Tak dinyana, beberapa waktu kemudian penyakitnya tersembuhkan. Tubuhnya pulih seperti sediakala. Setelah dipakai obat, daun tembakau milik Mbok Rondho ternyata masih tersisa. Setelah beberapa waktu disimpan, daun tembakau tersebut berubah menjadi *benyek* (lengket) dan muncul *puthur* berwarna kuning. Dari daun tersebut tercium aroma yang khas. Karena menganggapnya berharga, Mbok Rondho mencoba menyelamatkan daun tersebut dengan cara dirajang lalu dijemur, agar bisa disimpan dan dimanfaatkan lagi suatu saat nanti.
 
@@ -65,8 +62,6 @@ Tidak cukup jelas siapa Mbok Rondho dan suaminya itu. Tetapi masyarakat Dusun La
 Jika dikaitkan dengan *kerata basa* (asal-usul bahasa), penamaan tembakau srinthil berasal dari kalimat “Sri-ne nginthil”. ‘Sri’ dalam kata ini merujuk kepada Dewi Sri, yang bagi masyarakat Jawa dipercaya sebagai dewi yang mengendalikan kehidupan, kekayaan, dan kemakmuran. Sedangkan kata ‘nginthil’ berarti mengikuti. Karena itu, jika tembakau miliknya menjadi tembakau srinthil, petani tembakau Dusun Lamuk Legok meyakini bahwa keberkahan Dewi Sri akan mengikutinya. Keberkahan ini dikaitkan dengan tingginya nilai ekonomis tembakau srinthil.
 
 Tingginya nilai ekonomis ini dipengaruhi, salah satunya, oleh tingginya permintaan pasar, sementara persediannya tidak banyak. Pada tahun 2009 harga tembakau srinthil mencapai Rp. 500 ribu−Rp. 700 ribu/kg. Bandingkan dengan harga tembakau rajangan bukan srinthil yang hanya Rp. 125 ribu/kg. Bahkan, pada tahun 2015, tembakau srinthil bisa mencapai Rp. 1,25 juta/kg ketika harga tembakau rajangan bukan srinthil pada tahun sama hanya seharga Rp. 55 ribu/kg. Karena harga srinthil yang fantastis ini, setiap kali *mbakon* (musim panen tembakau) petani di lereng Gunung Sumbing selalu berharap tembakau panenannya menjadi tembakau srinthil, agar kemakmuran dan kekayaan selalu mengikutinya (nginthil).[]
-
- 
 
 (1) *Moksa (Sansekerta) atau mokswa (Jawa) adalah sebuah konsep agama Hindu dan Buddha yang berarti pelepasan atau pembebasan dari ikatan duniawi dan pelepasan dari putaran reinkarnasi kehidupan. Moksa merupakan tujuan tertinggi dari kehidupan.*
 

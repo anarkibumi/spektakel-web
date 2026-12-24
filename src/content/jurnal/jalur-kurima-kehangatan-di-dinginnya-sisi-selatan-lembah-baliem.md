@@ -20,13 +20,10 @@ Dalam misi militer lanjutannya, kali ini lewat jalur darat, mereka menemukan bah
 
 Di sisi selatan lembah besar ini, terdapat jalur perjalanan bagi orang-orang yang minat berjalan kaki menempuh medan yang bervariasi. Jalur ini terkenal di luar Indonesia. Jalur Kurima namanya. Informasi untuk pergi menjelajahi jalur ini mudah ditemukan di internet, tetapi tentu saja dalam bahasa Inggris. Tidak banyak yang berbagi informasi soal penjelajahan jalur ini dalam bahasa Indonesia. Sedih.
 
- 
-
 <figure>
   <img src="/images/migrated/inline/jalur-kurima-2-ef4e96.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Lanskap Lembah Kurima</figcaption>
 </figure>
-
-Lanskap Lembah Kurima
 
 ## Menyusuri Jalur Kurima
 
@@ -38,9 +35,8 @@ Setelah menghabiskan kurang lebih 1,5 jam di dalam “minibus busuk” tadi, kam
 
 <figure>
   <img src="/images/migrated/inline/jalur-kurima-honai-di-kilise-0c892e.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Suasana kampung Kilise.</figcaption>
 </figure>
-
-Suasana kampung Kilise.
 
 Kami berjalan beriringan dari Sogokmo menuju Kilise. Sepuluh orang turis lokal, seorang orang pemandu perjalanan, dua orang koki, dan 20 orang pembawa barang. Perjalanan dilakukan dalam tempo yang sangat santai. Karena bentang alam yang indah, maka kami banyak berhenti untuk menikmati dan mengabadikannya. Setibanya di Kilise setelah 3 jam berjalan kaki, kami menemui satu kampung yang permai. “Wa wa wa wa wa wa,” diucapkan serempak oleh warga Kilise. Salam selamat datang ala Lembah Baliem. Keramahan dan senyum mereka terasa tulus. Satu penawar lelah setelah berjalan kaki naik dan turun perbukitan. Kami diinapkan di beberapa honai (rumah khas Papua) sebagai tempat bermalam. Akibat lokasi kampung yang berada di ketinggian sebuah ngarai, awan terlihat sama tinggi dengan posisi kami. Kesejukan memeluk erat, luar dan dalam.
 
@@ -56,9 +52,8 @@ Perjalanan tentu tidak semudah saya menulis tulisan ini. Jalan menurun terjal da
 
 <figure>
   <img src="/images/migrated/inline/jalur-kurima-jembatan-ingat-tuhan-2-3be509.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Jembatan gantung di atas sungai Baliem yang menghubungkan Kilise dan Ugem.</figcaption>
 </figure>
-
-Jembatan gantung di atas sungai Baliem yang menghubungkan Kilise dan Ugem.
 
 Medan perjalanan cukup menantang. Kami baru tiba di Ugem menjelang matahari terbenam. Sekali lagi kami menemui sebuah kampung yang telah terbiasa menerima tamu. Tetapi menurut sang tuan rumah, Pak Simson Siep, yang bekerja sebagai seorang guru merangkap Kepala Sekolah SD, kami adalah tamu lokal pertama yang datang setelah sekian lama. Mereka cukup takjub, karena yang terbiasa berkunjung ke daerah ini adalah para pelancong mancanegara. Buku tamu penuh dengan data tersebut.
 
@@ -68,13 +63,10 @@ Oh ya, hampir lupa, jalur atau jalan yang digunakan dalam perjalanan ini hanyala
 
 Di sepanjang perjalanan hari itu, kami berjalan sangat lambat, kami banyak dihibur oleh tingkah polah para pembawa barang. Mereka lebih memilih untuk berjalan bersama kami, meski tentunya barang-barang yang mereka bawa lebih berat. Ternyata itu menjadi ajang bagi mereka untuk bertukar informasi dengan kami. Di sepanjang perjalanan, mereka banyak bertanya soal berbagai isu di luar Papua. Mereka juga menjadikan kesempatan itu untuk menunjukkan berbagai kearifan lokal yang telah menjadi kebiasaan di Lembah Baliem. Misalnya, jika hari panas karena matahari bersinar terik, maka gunakanlah daun sirih untuk mendinginkan bagian-bagian tubuh.
 
- 
-
 <figure>
   <img src="/images/migrated/inline/jalur-kurima-televisi-kogoya-31e5c9.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Televisi Kogoya, pemuda Baliem yang bercita-cita menjadi Jungle Chef.</figcaption>
 </figure>
-
-Televisi Kogoya, pemuda Baliem yang bercita-cita menjadi Jungle Chef.
 
 “Petik daun sirih (yang tumbuh liar di Baliem), taruh di bagian tubuh yang terasa panas,” saran salah satu pembawa barang kami yang tidak tega melihat muka kami memerah karena kepanasan, ia bernama Televisi Kogoya. Iya, Televisi, nama aslinya memang itu.
 
@@ -86,13 +78,10 @@ Di Pilaba, sekali lagi kami menginap di rumah seorang guru. Hanya kali ini berbe
 
 Di hari terakhir perjalanan kami kembali ke arah Sogokmo. Untuk menemui kembali “minibus busuk” yang akan membawa kami ke Wamena. Jalurnya tidak terlalu panjang, hanya 2 jam jalan kaki menyusuri jalur yang menurun landai. Kali ini di akhir perjalanan kami menyeberangi Sungai Yetni yang bermuara ke Sungai Baliem pula. Jembatan yang kami gunakan untuk menyeberangi Sungai Yetni dalam keadaan sangat baik meski tidak terbuat dari beton. Jembatan kabel besi yang kokoh ini dicat berwarna kuning menyala. Seluruh kabel dan badan jembatannya! Saat kami bertanya mengapa, salah satu pembawa barang menjelaskan bahwa jembatan ini dibangun oleh pemerintah di era orde baru dan langsung dicat kuning saat itu. Oke, kami mengerti. Lantas untuk mudahnya, hal itu disemat sebagai nama jembatannya hingga sekarang, Jembatan Kuning. Jadi, saat jembatan itu direnovasi ataupun diperbaiki total, tetap akan dicat kuning. Identitas masa lalu yang mau tak mau jadi melekat erat.
 
- 
-
 <figure>
   <img src="/images/migrated/inline/jalur-kurima-jembatan-kuning-1-a6b884.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Jembatan Kuning, salah satu ikon wisata Lembah Baliem.</figcaption>
 </figure>
-
-Jembatan Kuning, salah satu ikon wisata Lembah Baliem.
 
 Sesampainya di “minibus busuk” kami berpamitan dengan para pembawa barang, tetapi ternyata mereka ingin ikut ke Kota Wamena pula. Pemandu kami menjelaskan bahwa orang-orang itu ingin ke kota untuk berbelanja, karena sekarang mereka sedang punya uang dari menjual jasa. Oh oke, baiklah. Akhirnya kami bersepakat untuk menyewakan satu lagi “minibus busuk” agar bisa pergi bersama ke kota. Kebetulan ada satu yang sedang menunggu penumpang di dekat situ. Jadilah kami semua kembali bersama ke Kota Wamena. Kata-kata perpisahan akhirnya kami ucapkan di depan hotel kami. Kami turun dan mereka akan pergi ke pasar. Entah kapan kami bisa bertemu kembali dengan manusia-manusia baik hati dan senang membantu ini.
 

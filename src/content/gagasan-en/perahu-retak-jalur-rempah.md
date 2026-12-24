@@ -29,9 +29,8 @@ Almost every afternoon, I make time to stop by Benteng Oranje, a heritage precin
 
 <figure>
   <img src="/images/migrated/inline/jalur-rempah-6-7e5081.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Fadriah and fellow cultural practitioners in Ternate in discussion at one of the spaces within the Benteng Oranje complex.</figcaption>
 </figure>
-
-Fadriah and fellow cultural practitioners in Ternate in discussion at one of the spaces within the Benteng Oranje complex.
 
 Located in the city of Ternate, Benteng Oranje is a Dutch-era fort that has been repurposed into a creative hub for cultural workers—a space that remains largely free and safe for both communities and the wider public. Normally, when I sit down with fellow community organizers, our conversations revolve around art and cultural life in Ternate: how our collectives are evolving, new cultural proposals, and ideas for keeping the local arts ecosystem alive—much like the work I do every day.
 
@@ -41,9 +40,8 @@ The three of us found ourselves asking: "What actually *is* the Spice Route prog
 
 <figure>
   <img src="/images/migrated/inline/jalur-rempah-2-1-865359.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Stage performances and traditional dances were ever-present entertainment fixtures in the ceremonial events that enlivened the <em>Muhibah Budaya Jalur Rempah</em> program. (Photo: ANTARA)</figcaption>
 </figure>
-
-Stage performances and traditional dances were ever-present entertainment fixtures in the ceremonial events that enlivened the *Muhibah Budaya Jalur Rempah* program. (Photo: ANTARA)
 
 From what I observed, the program only managed to engage a narrow slice of Ternate’s population. First, mostly young people from traditional arts and cultural *sanggar* (studios); for them, the Spice Route was simply an occasion to take the stage with spirited traditional dance and music. Second, preschool, kindergarten, and elementary school children; for them, it meant drawing and coloring competitions featuring spices. Third, the cooks hired to cater for visiting guests; for them, the Spice Route amounted to the desserts they served after visitors had dined on grilled fish and *papeda* (a staple dish made from sago), accompanied by pastries and spiced *kopi dabe*. And that was the full extent of what happened while the program ran.
 
@@ -55,9 +53,8 @@ And so it went: the Spice Route was reduced to mere fanfare, completely devoid o
 
 <figure>
   <img src="/images/migrated/inline/jalur-rempah-3-e6cc3b.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Local authorities during one of the ceremonial events of the <em>Muhibah Budaya Jalur Rempah</em> in North Maluku. (Photo: ANTARA)</figcaption>
 </figure>
-
-Local authorities during one of the ceremonial events of the *Muhibah Budaya Jalur Rempah* in North Maluku. (Photo: ANTARA)
 
 Forget about understanding that program—few people in Ternate even know that their own homeland was once renowned across the globe. I remember back in elementary school, our history lessons relied almost entirely on national textbooks. There is nothing wrong, of course, with Ternaten children learning about Majapahit, the Diponegoro War, and the familiar roll call of historical episodes from major centers of power, yet the consequence was that many people in Ternate grew up ignorant of their own history. It was only in 2007 that I came across a history book on the Sultanate of Ternate and discovered that Ternate had a long, storied past whose reach extended all the way to Europe. It felt like finding my own identity.
 
@@ -71,9 +68,8 @@ This brought to mind a meeting I once had with a farmer named Samsuddin Ade. He 
 
 <figure>
   <img src="/images/migrated/inline/jalur-rempah-4-ef04ea.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Samsuddin Ade, a spice farmer in Ternate, showing a handful of nutmeg seeds from his harvest.</figcaption>
 </figure>
-
-Samsuddin Ade, a spice farmer in Ternate, showing a handful of nutmeg seeds from his harvest.
 
 Our conversation was quite earnest. Om Udin spoke about his years as a farmer and the unusual way he relates to his trees. "When you plant nutmeg and cloves, your intention has to be for your children and grandchildren in the future. Even if we don’t live long enough to enjoy the harvest ourselves, our children, grandchildren, and descendants will. When you plant with that intention, they are bound to grow," he told me with quiet conviction.
 
@@ -89,9 +85,8 @@ The words of my father, Om Udin, and the *Kimalaha* embody ancestral intelligenc
 
 <figure>
   <img src="/images/migrated/inline/jalur-rempah-5-087822.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>The <em>Kimalaha</em>, or custodian of Mount Gamalama, who is also a spice farmer.</figcaption>
 </figure>
-
-The *Kimalaha*, or custodian of Mount Gamalama, who is also a spice farmer.
 
 In doing so, policymakers, visitors, students, and everyone involved in the program would come to understand the real condition of spice farming and spice culture today: how much is harvested each year, what price spices fetch when they are ready for market, how much arable land remains for spice cultivation, and how noble farmers like Om Udin and the *Kimalaha* transform simple arithmetic into a profound, deeply meaningful teaching that younger generations may not yet grasp. That way, all of us could learn from and participate in the spirit of *makududara* (mutual care and solidarity) they have practiced since time immemorial—both in conserving spice culture and in our everyday lives.
 
@@ -103,9 +98,8 @@ Cultural programs in any region truly ought to follow the grain of local cultura
 
 <figure>
   <img src="/images/migrated/inline/jalur-rempah-7-1-00b4c5.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>A local garden house (<em>rumah kebun</em>) in Ternate. In North Maluku, spice farmers and orchard owners typically keep a <em>rumah kebun</em> to rest between chores.</figcaption>
 </figure>
-
-A local garden house (*rumah kebun*) in Ternate. In North Maluku, spice farmers and orchard owners typically keep a *rumah kebun* to rest between chores.
 
 Guided by the wisdom of their ancestors, farmers have turned that heritage into their greatest source of resilience, from centuries past down to the present day. In reality, however, Indonesia’s state-sponsored historical programs fail to recognize this foundational truth as a genuine source of cultural reference and education.
 

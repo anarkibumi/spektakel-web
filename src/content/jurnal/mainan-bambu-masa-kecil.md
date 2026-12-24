@@ -20,9 +20,8 @@ Di bulan Ramadhan, tentu saja meriam bambu jadi menu wajib. Meriam bambu kami na
 
 <figure>
   <img src="/images/migrated/inline/bleguran-621733.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Bleguran atau Bledukan, meriam bambu dengan suara menggelegar. Permainan yang umum muncul di bulan Ramadhan.</figcaption>
 </figure>
-
-Bleguran atau Bledukan, meriam bambu dengan suara menggelegar. Permainan yang umum muncul di bulan Ramadhan.
 
 Biasanya bambu tiga ruas. Ruas pertama dan kedua dilubangi, dan ruas ketiga menjadi bokong meriam. Di bokong bambu, diberi lubang tembak. Bahan "mesiu"-nya adalah minyak tanah, tetapi kadang kami pakai karbit dan air. Suaranya lebih kencang, tetapi cepat merusak meriam.
 
@@ -32,9 +31,8 @@ Peluru favoritnya 'pentil' jambu air, nyolong di kebon Pak Haji Salik. Kalau tid
 
 <figure>
   <img src="/images/migrated/inline/pletokan-d75680.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Pletokan.</figcaption>
 </figure>
-
-Pletokan.
 
 Bagi penembak ulung, pletokan bisa bikin burung pipit atau kadal terkapar pingsan. Sampai dengan ujung 1980, Gintung masih ramai dengan hewan liar. Berbagai jenis burung, kadal, ular, hingga monyet. Di kali pun konon ada buaya putih (premium) dan tidak putih (reguler).
 
@@ -44,9 +42,8 @@ Bambu dibuat menjadi bilah-bilah. Panjangnya terserah, tergantung seberapa besar
 
 <figure>
   <img src="/images/migrated/inline/mobil-etek-9d2b1c.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Mobil etek.</figcaption>
 </figure>
-
-Mobil etek.
 
 Batang pohon salak adalah pilihan utama untuk menjadi alat pendorong sekaligus pengendali mobil - karena kelenturannya. Kami percaya, bila mobil etek memakai batang pohon salak, maka mobil bisa melesat bak [Dash! Yonkuro!](https://en.wikipedia.org/wiki/Dash!_Yonkuro)
 

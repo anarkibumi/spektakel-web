@@ -30,17 +30,15 @@ Sayangku, setiba di Wakai keseruan perjalanan mulai terjadi. Menurut rencana, da
 
 <figure>
   <img src="/images/migrated/inline/naik-kapal-kayu-ba282b.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Berlayar menggunakan kapal kayu kecil. Bila cuaca sedang bersahabat, duduk di ujung kapal sembari menatap lembayung senja, adalah suasana romansa yang tak tergantikan.</figcaption>
 </figure>
-
-Berlayar menggunakan kapal kayu kecil. Bila cuaca sedang bersahabat, duduk di ujung kapal sembari menatap lembayung senja, adalah suasana romansa yang tak tergantikan.
 
 Sayangku, perahu kayu kami berjalan lambat sekali. Singgah dari satu pulau ke pulau lain. Kami sampai di Pulau Papan jam 20.30 Waktu Indonesia Tengah. Total 8 jam kami tempuh. Kedatangan kami disambut oleh Bapak Isran sang tuan rumah. Sontak istri dan anaknya repot memasak makan malam untuk kami yang kecapaian setelah menempuh perjalanan udara dan laut. Dan semua terbayar dengan segarnya ikan bakar bumbu kacang khas Bajo Pulau Papan. Dua cething nasi habis dengan empat ekor ikan baronang segar. Kami pun terlelap bersama matinya genset sumber listrik di pulau ini.
 
 <figure>
   <img src="/images/migrated/inline/perkampungan-kabalutan-bbc0c9.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Perkampungan bajo di Kabalutan dilihat dari udara. Kredit foto: Rezza Zaenong.</figcaption>
 </figure>
-
-Perkampungan bajo di Kabalutan dilihat dari udara. Kredit foto: Rezza Zaenong.
 
 Sayangku. Keesokan harinya setelah leyeh-leyeh pagi dengan memandang halaman rumah yang isinya bening air lau, kami mulai beraktivitas. Kami mulai dengan berjalan keliling kampung. Di Pulau Papan, nyaris tidak ada tanah, hanya batu karang besar dan sedikit pasir pantai. Rumah-rumah berdiri di atas panggung kayu yang dipancangkan ke dalam laut. Dari satu rumah ke rumah lain dihubungkan dengan jalan yang terbuat dari panggung kayu.
 
@@ -50,9 +48,8 @@ Kami menyeberangi jembatan papan panjang. Alkisah, anak-anak kesulitan berangkat
 
 <figure>
   <img src="/images/migrated/inline/jembatan-pulau-papan-1cc2ae.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Jembatan Papan Panjang yang menjadi penghubung penting.</figcaption>
 </figure>
-
-Jembatan Papan Panjang yang menjadi penghubung penting.
 
 Sayangku. Saudara-saudara kita dari Bajo ini terkesan pendiam dan menyelidik pada awalnya. Matanya menatap tajam kepada kami para pendatang. Mata-mata yang terbiasa menantang terangnya matahari laut. Hanya mulut anak-anak polos yang berani menyapa, “Dari mana? Mau ke mana?” Namun setelah kami berbincang dan membuka diri menyebutkan nama kami masing masing beserta asalnya, mereka pun mulai terbuka berbincang ramah. Tandanya, ini masih Nusantara.
 
@@ -60,9 +57,8 @@ Sayangku, kami habiskan waktu bermain sampan bak suku Bajo. Hasilnya, kami lebih
 
 <figure>
   <img src="/images/migrated/inline/reef-191dbe.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Terumbu karang di titik selam California Reef. Kredit foto: Disparbud Tojo Una-una.</figcaption>
 </figure>
-
-Terumbu karang di titik selam California Reef. Kredit foto: Disparbud Tojo Una-una.
 
 Sayangku, kelakuan kami orang daratan menjadi tontonan mengasyikan bagi anak-anak kecil Bajo. Mungkin dalam benak mereka berisi tanda tanya, mana ada orang dewasa senang sekali melihat ikan kecil warna-warni. Karena bagi mereka, ikan yang besar lebih berharga untuk dimakan atau dijual. Jam makan siang pula yang menghentikan kelakuan kami. Kembali ikan segar menjadi santapan.
 
@@ -72,17 +68,15 @@ Sementara itu jadwal mencari pembuat kacamata selam khas Bajo juga tidak berhasi
 
 <figure>
   <img src="/images/migrated/inline/orang-bajo-kabalutan-b1caf2.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Orang-orang Bajo di Kabalutan. Ramah senyum, dengan tawa yang renyah.</figcaption>
 </figure>
-
-Orang-orang Bajo di Kabalutan. Ramah senyum, dengan tawa yang renyah.
 
 Sayangku. Di sini damai. Tidak ada kendaraan bermotor. Pengap asap knalpot tidak ada di peradaban manusia Bajo. Segar. Yang ada hilir mudik sampan berdayung dan sesekali perahu bermotor tempel ditemani suara deru air berombak memecah ketenangan laut di bawah panggung halaman rumah tempatku berteduh. Tiupan angin laut dan sesekali burung-burung laut terdengar bergantian pulang menuju sarangnya. Sayangku. Di tengah hujan kami disuguhi makanan bernama Binte, jagung berkuah. Kuahnya berupa kaldu jagung. Dan akan disatukan dengan jagung rebus ketika hendak dimakan saja. Atasnya ditaburi mie bihun goreng. Rasa kuah bisa kita atur sesuai lidah karena penyajian disertai jeruk, sambal, kecap dan garam.
 
 <figure>
   <img src="/images/migrated/inline/masak-binte-0472c7.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Perempuan Bajo sedang memasak Binte.</figcaption>
 </figure>
-
-Perempuan Bajo sedang memasak Binte.
 
 Sayangku. Katanya anak-anak mampu menghibur hati. Kala hujan angin timur tak henti, dua orang anak datang ke rumah yang kami tinggali. Kiman dan Arman namanya. Kiman mengalami nasib nahas. Ibunya sudah meninggal lebih dahulu, dan bapaknya mati diracun orang. Sayangku jangan menangis dulu, sebab dari Kiman ini pula saya tahu bahwa manik-manik yang kami bawa untuk oleh-oleh dipercaya mampu mengusir setan dan marabahaya. Maka kami menghabiskan senja dengan membuat gelang dan kalung manik-manik bersama-sama.
 
@@ -90,9 +84,8 @@ Anak-anak silih berganti datang meminta jajanan anak, roti, bahkan manik-manik. 
 
 <figure>
   <img src="/images/migrated/inline/anak-bajo-9aa661.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Anak Bajo dengan kacamata selam tradisionalnya.</figcaption>
 </figure>
-
-Anak Bajo dengan kacamata selam tradisionalnya.
 
 Sayangku, tidur di atas rumah papan rasanya berbeda. Kita bisa mendengar langkah orang di rumah lain dengan sangat jelas. Orang Bajo menyebut kayu-kayu penyusun rumah panggung dengan nama Kayu Pingsan. Maka tak heran tidur kami lelap bak orang pingsan...
 
@@ -102,17 +95,15 @@ Sayangku, kami bergegas menuju Dagat Molino. Dagat berarti air sedang Molino ber
 
 <figure>
   <img src="/images/migrated/inline/ubur-adc2b6.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Penampakan ubur-ubur tak bersengat.</figcaption>
 </figure>
-
-Penampakan ubur-ubur tak bersengat.
 
 Sayangku, karena terlalu pagi, jadi ubur-ubur baik hati ini masih kedinginan, mereka belum nampak di permukaan. Saya hanya bertemu sekitar ratusan saja. Ya sedikit, karena konon jika menjelang tengah hari ketika air sudah hangat, bisa sampai ribuan jumlahnya. Macam pemukiman padat penduduk di Jakarta. Makanya kita dilarang berenang dengan menggunakan fin, masuk air dengan melompat dan/atau melakukan gerakan yang mengejutkan. Ubur-ubur baik hati ini sensitif sekali, disentuh saja pusing apa lagi terkena hentakan kaki atau fin, sudah pasti mati.
 
 <figure>
   <img src="/images/migrated/inline/rumah-bajo-88cf42.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Rumah Bajo di atas air laut.</figcaption>
 </figure>
-
-Rumah Bajo di atas air laut.
 
 Sayangku, puas di Dagat Molino. Kami berburu pantai. Tak berapa jauh, terdapat pantai Karina. Pantai yang yahud. Konturnya lembut, dari bibir pantai pasir melandai sampai menjorok ratusan meter. Dasarnya pasir putih nan bersih sembari diselingi karang-karang laut yang indah berisi ikan lucu nan warna-warni. Sayangku,setelah puas main di Pantai Karina, kami menuju tujuan berikutnya; Pantai Barakuda. Konon dikedalaman airnya banyak terdapat ikan barakuda. Tapi karena kami kesini bukan untuk berburu barakuda, jadi kami melipir di pantainya saja.
 
@@ -120,9 +111,8 @@ Pantai Barakuda dipenuhi dengan tanaman ini, rumput laut liar, Nambo nama lokaln
 
 <figure>
   <img src="/images/migrated/inline/ikan-bakar-de6d0b.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Ikan segar hasil tangkapan sendiri. Cukup dengan bumbu sederhana, dibakar. Tampilannya saja sudah membuat liur menetes.</figcaption>
 </figure>
-
-Ikan segar hasil tangkapan sendiri. Cukup dengan bumbu sederhana, dibakar. Tampilannya saja sudah membuat liur menetes.
 
 Sayangku, kau jangan khawatir akan makanku. Dipantai ini pula kami bertemu dengan warga-warga lokal nelayan dari pulau lain. Jadilah kami menyaksikan warga lokal menombak ikan yang hasilnya untuk makan siang bersama di tengah pulau. Lani, pemuda setengah Bajo sebab bapaknya menikahi orang daratan, yang mengantar kami dari hari pertama sigap membuat perapian. Jadilah ikan bakar segar, benar-benar segar langsung dari laut, ditombak, bersihkan dan bakar. Cukup ditambah garam, cabai dan jeruk nipis. Bayangkan, sebuah pulau tanpa sinyal, di tepian pantainya ada asap membumbung tinggi dan kami berkerumun disekitar api karena menyantap bakaran ikan beramai-ramai. Ntap soul!
 

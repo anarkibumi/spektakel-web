@@ -20,9 +20,8 @@ Itu pesan balasan dari Pak Topo. Saya harus segera bergegas ke rumahnya. Ketika 
 
 <figure>
   <img src="/images/migrated/inline/lamuk-legok-lansekap-70fae3.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Lansekap Dusun Lamuk Legok, Temanggung - Jawa Tengah.</figcaption>
 </figure>
-
-Lansekap Dusun Lamuk Legok, Temanggung - Jawa Tengah.
 
 Pak Topo mengajak saya berjalan mengelilingi Dusun Lamuk Legok agar bisa melihat lebih dekat aktivitas keseharian warga. Saat itu sudah masuk awal panen, jadi saya bisa melihat warga mengolah hasil panen mereka. Daun tembakau yang baru dipanen adalah daun tembakau paling bawah, yang posisinya paling dekat dengan tanah. Semua warga Dusun Lamuk Legok adalah pemilik lahan (juragan) sekaligus petani tembakau. Dalam mengolah tanaman tembakau, warga pemilik tembakau biasanya  bekerja sama dengan famili kerabat laki-laki dari satu garis keturunan keluarga. Pak Topo, misalnya, akan mengajak ayah, paman dan keponakan laki-lakinya dalam mengolah lahan. Walaupun mereka termasuk juragan, namun mereka tetap turun ke ladang.
 
@@ -36,13 +35,12 @@ Pak Topo mengajak saya berjalan mengelilingi Dusun Lamuk Legok agar bisa melihat
 
 Pak Topo menyapa satu keluarga yang tengah mengeluarkan jemuran tembakau di atap rumah. Kesibukan mereka terlihat dari rumah Pak Topo yang letaknya lebih tinggi dari rumah mereka. Cara bertegur sapa antartetangga dengan teriakan merupakan hal yang wajar di sini. Apalagi pada masa penjemuran, obrolan semacam ini akan sering terdengar bersahutan. Sekadar menanyakan kabar atau pun bertanya tentang hasil panen. Komunikasi seperti ini akhirnya menjadi salah satu cara untuk mengetahui aktivitas tetangga. Di Dusun Lamuk Legok berlaku norma bahwa warga harus saling membantu terlebih lagi saat musim panen tembakau.
 
-Jarak rumah warga yang berdekatan semakin membuat hubungan antartetangga menjadi erat. Antara rumah warga satu dengan lainnya hanya dipisahkan oleh jalan dusun yang lebarnya sekitar 1–2 meter. Selain itu, warga yang tinggal dalam satu lingkungan biasanya masih memiliki hubungan kekerabatan. Namun karena kesibukan masing-masing warga saat mbakon, intensitas pertemuan warga menjadi berkurang. Di sinilah akhirnya tukang sayur keliling mengambil peran. Informasi mengenai aktivitas warga akan diketahui melalui tukang sayur keliling. 
+Jarak rumah warga yang berdekatan semakin membuat hubungan antartetangga menjadi erat. Antara rumah warga satu dengan lainnya hanya dipisahkan oleh jalan dusun yang lebarnya sekitar 1–2 meter. Selain itu, warga yang tinggal dalam satu lingkungan biasanya masih memiliki hubungan kekerabatan. Namun karena kesibukan masing-masing warga saat mbakon, intensitas pertemuan warga menjadi berkurang. Di sinilah akhirnya tukang sayur keliling mengambil peran. Informasi mengenai aktivitas warga akan diketahui melalui tukang sayur keliling.
 
 <figure>
   <img src="/images/migrated/inline/atap-rumah-21cb1d.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Atap rumah warga Dusun Lamuk Legok.</figcaption>
 </figure>
-
-Atap rumah warga Dusun Lamuk Legok.
 
 Ketika menjajakan dagangannya, tukang sayur ini tidak hanya berperan sebagai penjual. Ia juga berperan sebagai perantara dan penyampai pesan antarwarga dengan cara *gethok tular* (dari mulut ke mulut). Misalnya, warga yang sedang *nganjang* (meratakan rajangan tembakau di atas rigen) biasanya akan masak lebih banyak dari hari biasa sehingga dia akan memesan macam-macam bahan-bahan masakan. Dari pesanan warga itulah tukang sayur tahu kegiatan yang dilakukan warga. Tempat mangkal tukang sayur kebetulan berada di samping rumah Pak Topo. Sebelum berkeliling dusun, saya mengajaknya untuk berbincang. Di tengah perbincangan kami, seorang ibu datang menghampiri. Ia ingin memesan beberapa bahan makanan kepada tukang sayur.
 
@@ -58,9 +56,8 @@ Sayangnya, belakangan ini, kebiasaan seperti ini mulai luntur. Kebanyakan warga 
 
 <figure>
   <img src="/images/migrated/inline/aktivitas-warga-3f61ed.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Kegiatan warga dengan tembakau.</figcaption>
 </figure>
-
-Kegiatan warga dengan tembakau.
 
 Pak Topo berhenti di sebuah rumah seorang warga untuk menunjukkan kepada saya mengenai proses penjemuran tembakau. Di rumah itu, semua anggota keluarga tengah turun tangan menjemur tembakau. Ketika tim Narasi Indonesia mengambil video penjemuran, beberapa anggota keluarga itu malah berhenti dalam posisi siap grak! Mungkin mereka mengira saya sedang mengambil foto, karena saya dan tim menggunakan kamera DSLR untuk merekam.
 
@@ -100,9 +97,8 @@ Saya juga menjelaskan bahwa saya juga belum tahu apakah karya ini nantinya akan 
 
 <figure>
   <img src="/images/migrated/inline/planggrangan-d83db4.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Pembibitan tembakau.</figcaption>
 </figure>
-
-Pembibitan tembakau.
 
 Pak Topo mengajak kami ke rumah Mbah Karmin. Dalam perjalanan, kami berpapasan dengan beberapa warga. Saat saya melintas, mereka hanya sekilas menatap kami. Mereka hanya tersenyum sambil menganggukkan kepala tanda mempersilakan. Terlihat beberapa ibu berkumpul di teras rumah sembari menyuapi anak mereka. Ada juga yang terlihat mengobrol santai sambil *petan* (mencari kutu). Dari luar, rumah itu tampak sepi. Hanya ada pintu kayu di samping rumah yang sedikit terbuka. Pak Topo memanggil empunya rumah. Dengan tergopoh-gopoh seorang ibu berlari menuju ke arah pintu. Ia mempercepat langkah dengan berlari kecil sambil memegang kain jaritnya.
 
@@ -120,15 +116,14 @@ Waktu ke rumah Mbah Karmin untuk pertama kalinya, saya tidak bertemu istrinya. P
 
 <figure>
   <img src="/images/migrated/inline/mbah-karmin-98b81f.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Mbah Karmin.</figcaption>
 </figure>
-
-Mbah Karmin.
 
 Rumah Mbah Karmin terbilang luas. Bangunannya terlihat kokoh dengan penyangga rangka beton. Tembok di dalam rumahnya tidak dicat. Warna semen abu-abu tua pekat masih terlihat. Tanpa AC, rumah ini sudah terasa adem. Sebenarnya saya dipersilakan jika ingin memakai alas kaki. Namun saya sungkan, karena si pemilik rumah saja melepas alas kakinya. Saat berada di ruangan ini, kaki saya kedinginan karena harus menapak di lantai keramik. Padahal saya sudah pakai kaos kaki tebal.
 
 Kondisi ini menyebabkan saya harus bolak-balik ke kamar mandi untuk buang air kecil. Berkali-kali ke kamar mandi membuat lumayan pegal. Hal ini disebabkan kamar mandi di rumah Mbah Karmin berada di lantai bawah. Jadi, saya harus naik turun melewati anak tangga. Pertama kalinya ke kamar mandi ini, saya merasa asing karena tidak ada keran air. Rasanya jadi hening sekali kamar mandinya. Padahal, saya terbiasa menyalakan keran air jika sedang berada di kamar mandi. Rupanya saya harus terbiasa dengan keadaan ini, karena hal yang sama dijumpai di beberapa rumah warga. Cukup sulit juga sewaktu saya beradaptasi dengan hal ini. Tadinya saya menduga, warga memakai air PDAM atau air sumur untuk memenuhi kebutuhan air sehari-hari.
 
-Ternyata dugaan saya salah. Keengganan warga menggunakan sumur dikarenakan warga harus menggali sangat dalam untuk mencapai sumber air. Selain dari mata air pribadi, sumber air di dusun ini berasal dari sekitar. 15 mata air yang dikelola secara swadaya dan digunakan untuk umum. Tiga di antaranya merupakan mata air terbesar, yaitu Kali Ringin, Tuk Sanga, dan Depok. Dulu, seperti pernah dituturkan Mbah Karmin kepada saya, mata air di Sungai Ringin telah mencukupi kebutuhan seluruh warga masyarakat Lamuk Legok. Namun, karena populasi yang semakin bertambah, air yang berasal dari Sungai Ringin tidak bisa lagi memenuhi kebutuhan masyarakat Lamuk Legok. Hal ini memaksa sebagian warga untuk mencari sumber mata air baru. 
+Ternyata dugaan saya salah. Keengganan warga menggunakan sumur dikarenakan warga harus menggali sangat dalam untuk mencapai sumber air. Selain dari mata air pribadi, sumber air di dusun ini berasal dari sekitar. 15 mata air yang dikelola secara swadaya dan digunakan untuk umum. Tiga di antaranya merupakan mata air terbesar, yaitu Kali Ringin, Tuk Sanga, dan Depok. Dulu, seperti pernah dituturkan Mbah Karmin kepada saya, mata air di Sungai Ringin telah mencukupi kebutuhan seluruh warga masyarakat Lamuk Legok. Namun, karena populasi yang semakin bertambah, air yang berasal dari Sungai Ringin tidak bisa lagi memenuhi kebutuhan masyarakat Lamuk Legok. Hal ini memaksa sebagian warga untuk mencari sumber mata air baru.
 
 Air bersih seperti di tempat Mbah Karmin berasal dari mata air Tuk Curug Wali. Mata air Tuk Curug Wali ini ia cari bersama sejumlah warga. Tuk Curug Wali sampai saat ini masih dimanfaatkannya. Mata air sperti yang diusahakan Mbah Karmin inilah yang disebut warga Lamuk dengan ‘mata air pribadi’. Maksudnya, pengadaan dan pengelolaan mata air ini bersumber dari beberapa warga yang tergabung dalam satu kelompok. Anggota kelompok ini biasanya masih memiliki hubungan kekerabatan. Yang berhak memanfaatkan mata air tersebut hanyalah anggota kelompok tersebut. Namun, Mbah Karmin membolehkan siapa saja memanfaatkan air ini. Misalnya, saat ada tetangga yang memiliki hajat atau ada yang ingin memanfaatkan air untuk menyiram tanaman pada saat musim tanam. Untuk keperluan itulah Mbah Karmin memasang sambungan khusus yang bisa dibuka dan ditutup menggunakan kunci inggris. Hal ini agar orang lain yang membutuhkan air bisa memanfaatkannya tanpa merusak pipa.
 
@@ -138,9 +133,8 @@ Air yang mengalir ke rumah warga melalui selang dan pipa yang saya jumpai di jal
 
 <figure>
   <img src="/images/migrated/inline/skema-air-lemuk-cded80.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Skema distribusi air di dusun Lamuk Legok.</figcaption>
 </figure>
-
-Skema distribusi air di dusun Lamuk Legok.
 
 Pengadaan dan pengelolaan sumber air di Dusun Lamuk Legok merupakan hasil swadaya masyarakat melalui jimpitan sewu selawe. Jimpitan ini adalah iuran yang diperoleh dari warga dengan cara menghitung setiap pendapatan keluarga dari hasil penjualan tembakau. Setiap Rp1.000 yang diperoleh, Rp. 25 disumbangkan untuk iuran pembangunan desa. Misalnya dari hasil penjualan tembakau warga mendapat Rp. 1 juta, maka warga tersebut harus membayar iuran sebesar Rp. 25 ribu. Kepala desa, ketua RT, bendahara dusun dan tokoh masyarakat dikumpulkan untuk memusyawarahkan iuran ini. Dalam satu lingkungan RT akan dibentuk beberapa kelompok. Masing-masing kelompok memiliki ketua yang bertugas mendatangi tiap petani untuk mengarsip nilai produksi dan menarik uang iuran dari petani. Iuran tersebut kemudian diserahkan kepada ketua RT. Uang yang terkumpul ini nantinya akan digunakan untuk pembangunan desa dan merawat fasilitas desa. Seperti membangun sebuah sekolah dasar dan membangun jalan desa yang memakai aspal *hotmix*. Tadinya saya pikir mencari sumber air di daerah pegunungan itu mudah.
 
@@ -152,16 +146,12 @@ Wajar kalau Mbah Karmin menghabiskan banyak uang untuk rumah tersebut. Ia bangun
 
 “Kalau bukan karena tembakau, tidak bisa membangun rumah seperti ini,” ujarnya, bangga.
 
-Belakangan saya ketahui kalau saya terkecoh. Dari depan, rumah Mbah Karmin hanya tampak satu lantai saja. Ruang tamu tempat saya dan Pak Topo duduk, yang saya kira merupakan lantai pertama rumah itu. Ternyata ruang tamu itu adalah lantai tiga rumah tersebut. Sementara, rumah itu total memiliki lima lantai. Di bawah ruang tamu masih ada dua lantai lagi yang digunakan untuk gudang, dapur, dan kegiatan pribadi. 
+Belakangan saya ketahui kalau saya terkecoh. Dari depan, rumah Mbah Karmin hanya tampak satu lantai saja. Ruang tamu tempat saya dan Pak Topo duduk, yang saya kira merupakan lantai pertama rumah itu. Ternyata ruang tamu itu adalah lantai tiga rumah tersebut. Sementara, rumah itu total memiliki lima lantai. Di bawah ruang tamu masih ada dua lantai lagi yang digunakan untuk gudang, dapur, dan kegiatan pribadi.
 
 Sedangkan di atas ruang tamu, masih ada dua lantai yang difungsikan sebagai gudang dan tempat menjemur tembakau. Kelima lantai itu baru terlihat jelas dari samping rumah dan baru terasa jika harus melewati banyaknya anak tangga untuk menuju satu ruangan. Ruang tamu bersebelahan dengan ruang utama yang merupakan ruangan yang paling luas. Ruang utama merupakan ruang serbaguna. Fungsinya bisa disesuaikan dengan kebutuhan pemilik rumah. Bisa menjadi garasi, tempat menyimpan mesin rajang, atau dibiarkan kosong begitu saja. Ruang utama yang luas ini sudah jamak di rumah warga Dusun Lamuk Legok. Ruang utama pada umumnya didesain luas karena fungsinya untuk menampung *imbon* (peraman daun tembakau).
 
 Setelah mengenal ruang utama, saya diajak ke lantai atas. Ruangan ini difungsikan sebagai gudang penyimpanan. Terlihat alat pertanian seperti cangkul, sabit, linggis, dan tumpukan rigen di salah satu sudut ruangan. *Gobang* (bilah pisau untuk merajang tembakau) digantung berjejer rapi di tembok, sementara mesin rajang terlihat di sudut ruang lainnya. Ketika *mbakon* tiba, ruangan ini juga berfungsi sebagai tempat penyimpanan tembakau yang sudah dijemur. Di depan gudang terdapat ruang terbuka yang lapang. Jika masa jelang musim tanam, tempat ini berfungsi sebagai tempat pembibitan tembakau. Saat panen, ruang terbuka ini difungsikan sebagai tempat penjemuran tembakau. Dari ruang terbuka ini, masih ada anak tangga menuju atap rumah yang terbuat dari beton. Atap ini juga difungsikan sebagai tempat penjemuran.[]
 
- 
-
 (*) *Dialek Kedu adalah bagian dari dialek dalam bahasa Jawa yang dituturkan oleh penduduk di wilayah eks-Karesidenan Kedu (Kebumen, Magelang, Temanggung, Purworejo, dan Wonosobo). Dialek ini memiliki kekhasan karena merupakan campuran dialek Mataram/bandek (Yogya-Solo) dan dialek Banyumasan (ngapak). Ciri paling tampak adalah kosakatanya yang banyak memakai dialek ngapak namun diucapkan dalam tuturan yang agak bandek. Ciri lainnya adalah intonasi yang memanjang di permulaan dan pengujung kalimat. Biasanya menggunakan tambahan bunyi seperti “ooo….”, “eee….”, atau “ha…”. Contoh: “ha… nyong arep neng alas” (aku mau ke ladang)*.
-
- 
 
 Tulisan ini adalah cukilan dari buku berujudul **Srinthil; Pusaka Saujana Lereng Sumbing** karya Elva Laily yang diterbitkan oleh Pustaka Indonesia (ISBN: 978-602-1318-28-7). Bila Anda berminat untuk membeli buku ini, silahkan email kami di kontak@spektakel.id.

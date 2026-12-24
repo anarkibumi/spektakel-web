@@ -18,9 +18,8 @@ Salah satu kekayaan Sulawesi yang belum lama saya kunjungi adalah plato – data
 
 <figure>
   <img src="/images/migrated/inline/lore-1-2-515e0b.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Komplek megalit Pokekea</figcaption>
 </figure>
-
-Komplek megalit Pokekea
 
 Selain koleksi flora dan faunanya, Plato Lore juga menyimpan koleksi lain dalam bentuk peninggalan batu-batu besar (selanjutnya disebut megalit). Peninggalan kebudayaan manusia ini tersebar di Lembah Bada, Lembah Besoa (atau Behoa), dan Lembah Napu. Bahkan belakangan diketahui ada pula peninggalan megalit di selatan lembah Bada, yaitu di Lembah Rampi yang masuk dalam kawasan Kabupaten Luwu Utara, Sulawesi Selatan.
 
@@ -36,9 +35,8 @@ Bukan karena dekilnya, mereknya, tahun produksi atau sopirnya, Papa Dian. Masala
 
 <figure>
   <img src="/images/migrated/inline/lore-1-3-2b2320.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Tepian Danau Poso dari Dodoha Mosintuwu</figcaption>
 </figure>
-
-Tepian Danau Poso dari Dodoha Mosintuwu
 
 Selepas makan sore, saya memutuskan untuk menginap dulu di Tentena. Kota yang terbentang di salah satu sudut Danau Poso ini mempunyai aura yang kalem. Sepertinya, tidak salah untuk memperlambat tempo hidup, bernapas dalam-dalam, lalu tertular aura kalem itu. Kami pergi ke Dodoha Mosintuwu untuk menginap dan makan malam. Kami pun membuat janji untuk bertemu pemandu lokal kami saat makan malam di sana. Ia adalah sosok terpercaya rujukan teman baik saya dari Cinta Bumi Artisan. Tapi itu nanti. Sore itu sepertinya mandi dengan belaian sejuk air Danau Poso lebih masuk akal.
 
@@ -54,9 +52,8 @@ Dari pagi hingga petang kali bergerak memutari Lembah Bada. Hanya istirahat seje
 
 <figure>
   <img src="/images/migrated/inline/lore-1-1-781c55.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Patung Palindo, ikon megalit Lore</figcaption>
 </figure>
-
-Patung Palindo, ikon megalit Lore
 
 Mengenai posisinya yang miring, pemandu kami bercerita. Suatu ketika, seorang raja bersama balatentaranya dari daerah selatan datang menyerbu lembah Bada. Lalu, setelah berhasil menaklukkan Bada, ia ingin membawa sesuatu sebagai bukti penaklukannya. Maka, ia memerintahkan balatentaranya membongkar patung Palindo untuk dibawa pulang. Ratusan prajurit berangkat untuk mengerjakannya. Menjelang pekerjaan selesai, tiba-tiba tanah di sekitar patung longsor dan menimbun puluhan prajurit di bawahnya. Membawa kerugian cukup signifikan bagi sang raja. Maka, raja pun mengurungkan perintahnya dan pulang tanpa membawa tanda mata apapun dari Lembah Bada. Karena ulah sang raja dan balatentara itulah, patung Palindo saat ini menjadi miring posisinya.
 

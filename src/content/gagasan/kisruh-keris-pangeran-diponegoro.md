@@ -20,9 +20,8 @@ Jadi terlihat jelas bila keris yang disebut kepunyaan Pangeran Diponegoro itu ad
 
 <figure>
   <img src="/images/migrated/inline/pengembalian-keris-kumparan-0e575b.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Presiden Jokowi tampak bergunjing dengan Raja Willem-Alexander mengenai keris yang dikembalikan. Sumber foto: kumparan.com.</figcaption>
 </figure>
-
-Presiden Jokowi tampak bergunjing dengan Raja Willem-Alexander mengenai keris yang dikembalikan. Sumber foto: kumparan.com.
 
 Penamaan atau pemberian gelar pada sebuah keris sangatlah lazim. Penamaan atau pemberian gelar terhadap sebuah keris erat hubunganya dengan kesaktian serta sukma yang diberikan oleh keris kepada pemiliknya. Bisa jadi karena keris tersebut mampu mensukmakan Pangeran Diponegoro dalam mengatur strategi perang dengan Belanda saat itu—sehingga Sang Pangeran sulit dikalahkan.
 
@@ -32,9 +31,8 @@ Dalam masyarakat Jawa zaman lampau, keris juga adalah penanda status sosial. Ada
 
 <figure>
   <img src="/images/migrated/inline/keris-diponegoro-9ba011.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Penampakan keris Pangeran Diponegoro yang dikembalikan. Sumber foto: Dok. Pribadi Sri Margana.</figcaption>
 </figure>
-
-Penampakan keris Pangeran Diponegoro yang dikembalikan. Sumber foto: Dok. Pribadi Sri Margana.
 
 Keris Nogo Sosro bukanlah keris dengan *dhapur* biasa, yang boleh dipakai oleh sembarang orang bahkan bagi raja, adik raja, kakak raja, anak raja - juga tidak lepas dari etika pemakaian keris secara keseluruhan. Dalam etika pemakaian pusaka, Nogo Sosro hanya boleh dimiliki dan dipakai oleh seorang raja. Keris tersebut akan diwariskan kepada pengganti raja saat *lengser keprabon* (berhenti menjadi raja), sebagai penanda telah diserahkannya kekuasaan.
 
@@ -44,13 +42,12 @@ Pangeran Diponegoro adalah anak raja (HB III), akan tetapi bukan pewaris takhta.
 
 <figure>
   <img src="/images/migrated/inline/nogo-sosro-871ef9.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Relief naga dengan badan sampai ekor. Ini yang menandakan keris tersebut adalah dhapur Nogo Sosro. Sumber foto: Meiriko Nazamudin.</figcaption>
 </figure>
-
-Relief naga dengan badan sampai ekor. Ini yang menandakan keris tersebut adalah dhapur Nogo Sosro. Sumber foto: Meiriko Nazamudin.
 
 Patih Danurejo III condong setia kepada pihak Belanda dan menggunakan kekuasaannya secara berlebihan. Beliau menyerahkan pajak *pengarem-arem* kepada pemerintah Belanda, padahal pajak tersebut merupakan persembahan rakyat untuk Kesultanan Yogyakarta. Beliau juga menambah jumlah gerbang-gerbang pungutan (*tolpoorten*) yang disewakan kepada orang-orang Cina. Sepak terjangnya inilah yang membuat Pangeran Diponegoro menjadi murka dan menjadi salah satu pemicu pecahnya Perang Jawa (1825-1830).
 
-Sejarawan bernama [Peter Carey](https://translate.google.com/translate?u=https://en.wikipedia.org/wiki/Peter_Carey_(historian)&hl=id&sl=en&tl=id&client=srp) pernah melakukan pendataan pusaka-pusaka milik Pangeran Piponegoro. Dimuat pada bagian apendiks 11 dalam biografi Pangeran Diponegoro yang ditulisnya dengan judul *Kuasa Ramalan*. 
+Sejarawan bernama [Peter Carey](https://translate.google.com/translate?u=https://en.wikipedia.org/wiki/Peter_Carey_(historian)&hl=id&sl=en&tl=id&client=srp) pernah melakukan pendataan pusaka-pusaka milik Pangeran Piponegoro. Dimuat pada bagian apendiks 11 dalam biografi Pangeran Diponegoro yang ditulisnya dengan judul *Kuasa Ramalan*.
 
 Pada bagian tersebut, disebut bila Belanda merampas keris "Kyai Reso Gemilar" ketika menangkap Raden Ayu Mertonegoro dan ibunda Diponegoro, Raden Ayu Mangkorowati, di desa Karangwuni, Kulon Progo.
 
@@ -58,9 +55,8 @@ Bertautan dengan buku harian Mayor Edouard Errembault de Dudzeele yang mencatat:
 
 <figure>
   <img src="/images/migrated/inline/nogo-siluman-71cb86.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Keris ini disebut dhapur Nogo Siluman, hanya berupa relief kepala. Sumber foto: Meiriko Nazamudin.</figcaption>
 </figure>
-
-Keris ini disebut dhapur Nogo Siluman, hanya berupa relief kepala. Sumber foto: Meiriko Nazamudin.
 
 Jadi, menurut saya pribadi, keris yang dikembalikan bukanlah keris Nogo Siluman yang juga kemungkinan besar bukan milik Pangeran Diponegoro. Tetapi saya juga tidak berani menyebutkan bahwa keris tersebut milik Hamengku Buwono III, karena harus ada kajian yang lebih mendalam lagi.
 

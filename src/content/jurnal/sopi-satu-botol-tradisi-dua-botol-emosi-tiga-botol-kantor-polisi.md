@@ -24,9 +24,8 @@ Utamanya, sopi dipercaya sebagai medium untuk menghormati unsur-unsur di luar di
 
 <figure>
   <img src="/images/migrated/inline/distilasi-sopi-4291d5.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Proses distilasi Sopi.</figcaption>
 </figure>
-
-Proses distilasi Sopi.
 
 Penyebutan sopi bisa berganti tergantung lokasi. Ada yang menyebutnya sebagai moke, lalu ada pula yang menamakannya tuak kepala. Masing-masing mengacu kepada benda yang sama, minuman keras hasil distilasi. Bahannya pun bisa berbeda pula. Ada yang merupakan sadapan pohon aren (*arenga pinnata*) dan ada pula yang berasal dari air perasan sulur pohon lontar (*borassus flabellifer*).
 
@@ -34,9 +33,8 @@ Sebenarnya hal yang normal saja di mata masyarakat dari daerah lain di Indonesia
 
 <figure>
   <img src="/images/migrated/inline/rendaman-sopi-flores-9491f9.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Rendaman sopi Flores</figcaption>
 </figure>
-
-Rendaman sopi Flores
 
 Bedanya, di timur Indonesia hasil sadapan tadi akan direndam dulu. Bisa semalaman saja atau hingga tiga malam. Direndam dengan berbagai jenis rempah atau kulit kayu. Isi rendaman berbeda tergantung dari sang pembuat atau kebiasaan di daerah itu. Ada yang menambahkan ragi, banyak pula yang tidak. Setelahnya, cairan yang terfermentasi itu lalu didistilasi untuk mendapatkan sopi.
 
@@ -44,9 +42,8 @@ Proses distilasi dapat dilakukan secara berulang untuk semakin menambah tingkat 
 
 <figure>
   <img src="/images/migrated/inline/rendaman-sopi-timor-f68b3f.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Rendaman sopi Timor. Ramuannya rahasia.</figcaption>
 </figure>
-
-Rendaman sopi Timor. Ramuannya rahasia.
 
 Di pulau Timor bagian dari Indonesia, biasanya mereka enggan menyebutkan jenis-jenis campuran dalam rendamannya. “Rahasia dapur”, kata mereka sambil melempar senyum lebar. Para pembuat sopi di Ambon biasa mencampurkan bubuk akar Husor ke dalam rendaman. Belum jelas dari tumbuhan apa akar husor bisa didapatkan. Selain memberi aroma dan rasa, merendam rempah juga berguna agar hasil sadapan tidak menjadi manis atau bahkan mengeras. Bila sudah mengeras, maka mau tak mau sadapan tadi dimasak untuk dijadikan gula merah saja. Tidak akan bisa lagi dibuat sopi.
 
@@ -56,17 +53,15 @@ Namun, sering pula sopi menemani dalam bekerja. Pemandangan kaum pria menenteng 
 
 <figure>
   <img src="/images/migrated/inline/pak-dolo-sopi-7b526f.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Pak Dolof, pembuat sopi dari Kampung Aimere, Flores.</figcaption>
 </figure>
-
-Pak Dolof, pembuat sopi dari Kampung Aimere, Flores.
 
 Pada foto Pak Dolof sedang memeragakan cara memeras sulur pohon lontar untuk diambil sarinya. Setelah difermentasi semalaman, sari perasan itu kemudian disuling untuk memperoleh minuman beralkohol. Pak Dolof adalah salah satu pembuat sopi dari Kampung Aimere, kampung yang terkenal sebagai produsen sopi kualitas terbaik di Pulau Flores, Nusa Tenggara Timur. Kampung yang saat ini menjelma jadi satu destinasi wisata. Berkah dari konsistensi memproduksi sopi.
 
 <figure>
   <img src="/images/migrated/inline/sopi-1-324fd3.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Sopi BM alias Bakar Menyala, bukan buat sembarang orang.</figcaption>
 </figure>
-
-Sopi BM alias Bakar Menyala, bukan buat sembarang orang.
 
 Pada satu kesempatan Pak Dolof mengambil satu botol sopi yang sangat bening warnanya. Sebening air mineral botol yang biasa kita konsumsi. Ia lalu membukanya kemudian menuangkan sedikit ke dalam tutup botol. Ia sebar isinya diatas meja, diambilnya korek gas yang tergeletak lalu dibakarlah sebaran cairan tadi. Dengan instan cairan itu terbakar. Apinya kecil saja tetapi terlihat cantik. Pak Dolof melakukan itu semua dengan raut muka datar.
 

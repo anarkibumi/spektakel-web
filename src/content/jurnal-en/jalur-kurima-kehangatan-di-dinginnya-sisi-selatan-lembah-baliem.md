@@ -28,9 +28,8 @@ Along the southern rim of this great valley runs a trekking route for those keen
 
 <figure>
   <img src="/images/migrated/inline/jalur-kurima-2-ef4e96.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Landscape of the Kurima Valley</figcaption>
 </figure>
-
-Landscape of the Kurima Valley
 
 ## Walking the Kurima Trail
 
@@ -42,9 +41,8 @@ After roughly an hour and a half inside that beat-up minibus, we began walking t
 
 <figure>
   <img src="/images/migrated/inline/jalur-kurima-honai-di-kilise-0c892e.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>A glimpse of Kilise village.</figcaption>
 </figure>
-
-A glimpse of Kilise village.
 
 We walked in single file from Sogokmo to Kilise: ten domestic tourists, one trail guide, two cooks, and twenty porters. The pace was unhurried. Surrounded by such sweeping scenery, we stopped often to take it in and capture photographs. Three hours later, we arrived in Kilise, a picturesque village perched high above a gorge. *“Wa wa wa wa wa wa,”* the villagers called out in unison—the traditional Baliem Valley greeting. Their warmth and smiles felt completely genuine, an instant balm for legs tired from climbing and descending the hills. We were put up in several *honai* (traditional Papuan thatched dwellings) for the night. Because the village sits high along the rim of a canyon, the clouds seemed to drift level with where we stood. A crisp chill wrapped tightly around us, inside and out.
 
@@ -60,9 +58,8 @@ Of course, the trek was nowhere near as effortless as writing about it. First ca
 
 <figure>
   <img src="/images/migrated/inline/jalur-kurima-jembatan-ingat-tuhan-2-3be509.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>The suspension bridge over the Baliem River linking Kilise and Ugem.</figcaption>
 </figure>
-
-The suspension bridge over the Baliem River linking Kilise and Ugem.
 
 The terrain was demanding, and we didn’t reach Ugem until dusk was settling in. Once again, we found a village well accustomed to welcoming visitors. Yet according to our host, Pak Simson Siep—who worked as both a teacher and the principal of the local elementary school—we were the first domestic visitors to arrive in a very long time. They were genuinely surprised, since the travelers who usually passed through this region came from overseas. The guestbook was filled with foreign names to prove it.
 
@@ -74,9 +71,8 @@ We moved at a leisurely crawl that day, kept thoroughly entertained by the antic
 
 <figure>
   <img src="/images/migrated/inline/jalur-kurima-televisi-kogoya-31e5c9.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Televisi Kogoya, a young man from the Baliem Valley who dreams of becoming a Jungle Chef.</figcaption>
 </figure>
-
-Televisi Kogoya, a young man from the Baliem Valley who dreams of becoming a Jungle Chef.
 
 “Pick some betel leaves—they grow wild all over Baliem—and press them against whichever part of your body feels hot,” advised one of our porters, taking pity on our sun-flushed faces. His name was Televisi Kogoya. Yes, *Televisi*—that really was his given name.
 
@@ -90,9 +86,8 @@ On the final day of our trek, we headed back toward Sogokmo to rendezvous with t
 
 <figure>
   <img src="/images/migrated/inline/jalur-kurima-jembatan-kuning-1-a6b884.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Jembatan Kuning (the Yellow Bridge), one of the Baliem Valley’s landmarks.</figcaption>
 </figure>
-
-Jembatan Kuning (the Yellow Bridge), one of the Baliem Valley’s landmarks.
 
 Back at the beat-up minibus, we said our goodbyes to the porters—only to discover they wanted to ride into Wamena with us as well. Our guide explained that they wanted to go shopping in town, now that they had cash in hand from their wages. Fair enough. We agreed to charter a second beat-up minibus so everyone could travel into town together; as luck would have it, another one was parked nearby waiting for passengers. And so we all rolled back into Wamena side by side. Our final farewells took place outside our hotel. We stepped out while they headed onward to the market. Who knows when we will ever cross paths again with such kindhearted, generous souls.
 

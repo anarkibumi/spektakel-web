@@ -28,9 +28,8 @@ Saya manggut-manggut sembari bertanya bagaimana dia bisa tahu? Tampang saya ini 
 
 <figure>
   <img src="/images/migrated/inline/kretek-f1acc9.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Cengkeh adalah komponen penting dalam rokok kretek. Foto: bolehmerokok.com</figcaption>
 </figure>
-
-Cengkeh adalah komponen penting dalam rokok kretek. Foto: bolehmerokok.com
 
 “*I smell kretek! I can recognize it, there’s nothing smell like kretek! So I was looking around and I saw you – well, just a wild guess when I call and ask you if you’re from Indonesia!*”, jawab dia sambil tertawa.
 
@@ -46,13 +45,10 @@ Rupanya dia pernah tinggal di Indonesia selama 6 bulan untuk keperluan bisnis, b
 
 Pucuk dicinta, kopi pun tiba! Rezeki anak kretek! Tentu saja undangan itu saya amini sambil manggut-manggut kencang. Singkat cerita, kami menghabiskan waktu 20 menitan lanjut ngobrol, sambal menyeruput kopi, dan ya, makan donat!
 
- 
-
 <figure>
   <img src="/images/migrated/inline/kretek-2-510ffd.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Foto: bolehmerokok.com</figcaption>
 </figure>
-
-Foto: bolehmerokok.com
 
 Pengalaman kecil namun menarik karena kretek bukan sekali itu saja. Di beberapa perjalanan saya ke luar negeri, selalu ada momen-momen kecil yang lucu atau membuat haru. Di sebuah kafe kecil di Paris, pramusajinya bertanya sama saya – apa yang saya hisap.
 
@@ -68,9 +64,8 @@ Muantap pakdhe!
 
 <figure>
   <img src="/images/migrated/inline/rupa-kretek-3d2bb3.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Berbagai jenis merk yang beredar di pasaran. Banyak dari merk tersebut hanya beredar di wilayah tertetu. Foto: komunitaskretek.or.id</figcaption>
 </figure>
-
-Berbagai jenis merk yang beredar di pasaran. Banyak dari merk tersebut hanya beredar di wilayah tertetu. Foto: komunitaskretek.or.id
 
 Tentu tidak semua pengalaman saya manis-manis gurih seperti rasa kretek. Ada kalanya orang menunjukan ketidaksukaannya sangat karena bau kretek. Saya pun pernah diusir dari kafe karenanya. Waktu itu saya rada mabuk (kata “rada” disini sekedar penghalusan saja) – dan dengan gagahnya, saya bilang ke pramusaji yang mengusir saya, meminjam cerita diplomasi kreteknya H. Agus Salim;
 
@@ -88,17 +83,15 @@ Serakan catatan sejarah menyebutkan kisah kretek bermula dari kota Kudus. Tidak 
 
 <figure>
   <img src="/images/migrated/inline/nitisemito-37a72b.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Nitisemito dijuluki &#x27;Sang Raja&quot;, tutup usia ditahun 1953. Kisah hidupnya dituliskan dalam novel Sang Raja oleh Iksaka Banu.</figcaption>
 </figure>
-
-Nitisemito dijuluki 'Sang Raja", tutup usia ditahun 1953. Kisah hidupnya dituliskan dalam novel Sang Raja oleh Iksaka Banu.
 
 Namun bukan Djamari yang kemudian tercatat sebagai pengusaha kretek pertama di Indonesia. Adalah warga Kudus lain bernama Nitisemito yang menjadi entrepreneur di bisnis rokok kretek. Bersama istri, ia membangun kerajaan bisnis rokoknya. Awalnya ia melabeli produknya dengan nama “Rokok Tjap Kodok Mangan Ulo” (Rokok cap Kodok Makan Ular). Namun karena label itu jadi bahan tertawaan dan dianggap tidak membawa hoki, Nitisemito menggantinya dengan nama Tjap Bulatan Tiga.
 
 <figure>
   <img src="/images/migrated/inline/rokok-tiga-bal-a84b82.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Ilustrasi kemasan rokok Tiga Bal. Sumber: komunitaskretek.or.id</figcaption>
 </figure>
-
-Ilustrasi kemasan rokok Tiga Bal. Sumber: komunitaskretek.or.id
 
 Kotak pembungkus rokok ini bergambar tiga bulatan mirip bola, kemudian merek ini lebih dikenal pasar sebagai Bal Tiga. Merek Bal Tiga ini akhirnya menjadi merek resmi rokok produksi Nitisemito, dengan nama lengkap Tjap Bal Tiga H.M. Nitisemito. Secara resmi Bal Tiga lahir pada tahun 1914 di desa Jati, Kudus.
 
@@ -106,9 +99,8 @@ Hari ini 3 merk utama yang menguasai pasar domestik, namun kretek industri rumah
 
 <figure>
   <img src="/images/migrated/inline/pengepakan-kretek-674a58.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Pengepakan kretek tempo dulu. Foto dokumentasi Sampoerna.</figcaption>
 </figure>
-
-Pengepakan kretek tempo dulu. Foto dokumentasi Sampoerna.
 
 Mengingatkan saya akan momen bertahun lampau, makan di warteg bilangan Tebet. Siang itu cukup ramai, mayoritas pelanggannya adalah supir bajaj. Ketika sedang asyik makan, bapak di sebelah saya minta tolong diambilkan korek, hendak menyalakan rokoknya.
 

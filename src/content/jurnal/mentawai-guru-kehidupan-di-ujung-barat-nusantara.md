@@ -20,9 +20,8 @@ Sudah dua jam kami menyusuri sungai. Langit mulai gelap, sedangkan Desa Ugai mas
 
 <figure>
   <img src="/images/migrated/inline/sikerei-perempuan-dengan-sampannya-645033.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Sikerei perempuan dari Matotonan sedang berperahu.</figcaption>
 </figure>
-
-Sikerei perempuan dari Matotonan sedang berperahu.
 
 Pukul 20.51 perahu kami menepi di Ugai. Yen berteriak dengan bahasa yang asing bagiku. Mesti bahasa Mentawai. Tak lama kemudian, terlihat cahaya-cahaya mendekat ke arah kami dari dalam hutan. Terdengar suara anak-anak tertawa kecil. Mereka mengambil tas-tas kami. “Biar anak-anak ini yang bawa barang-barang kita. Kalo ada tamu, biasanya gitu,” kata Yen. “Siapkan uang saja buat mereka,” terangnya.
 
@@ -42,9 +41,8 @@ Rumah Aman Tonem adalah rumah panggung. Atapnya daun sagu kering. Lantai tidak l
 
 <figure>
   <img src="/images/migrated/inline/berjalan-melewati-gereja-6b1dcb.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Aman Tonem, Sikerei dari Ugai.</figcaption>
 </figure>
-
-Aman Tonem, Sikerei dari Ugai.
 
 Kami berkeliling ke pemukiman Mentawai di Ugai. Kata aloita sering terlontar lantaran kami sering disapa oleh penduduk yang berpapasan dengan kami. Saya melihat bangunan panggung dari kayu. Atapnya seng. Bangunannya lumayan besar. Ada lambang salib di atas pintu utama. “Orang Mentawai banyak yang beragama katolik,” kata Yen. “Ada pula yang Islam. Masjidnya di Butui, dusun sebelah.”
 
@@ -56,9 +54,8 @@ Pagi itu kami mengikuti Aman Tonem dan Aman Poli pergi ke hutan. Mereka akan mem
 
 <figure>
   <img src="/images/migrated/inline/membuat-kabit-305b1d.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Aman Tonem dan Aman Poli sedang membuat Kabit, cawat kulit kayu.</figcaption>
 </figure>
-
-Aman Tonem dan Aman Poli sedang membuat Kabit, cawat kulit kayu.
 
 Hari kedua di Mentawai hujan turun siang hari di Desa Butui, sebelah selatan Desa Ugai. Kami berteduh di depan rumah warga. Tiba-tiba menggema adzan dari pengeras suara. Sumbernya dari rumah di seberang kami berteduh. Bangunan itu menyerupai pendopo di Jawa. Pagarnya bilah-bilah bambu dan rotan. Atapnya menyerupai rumah *srotong*, rumah tradisional masyarakat Jawa Tengah.
 
@@ -76,9 +73,8 @@ Martinus datang ke *uma* Aman Tonem. Ia adalah *sipatiti*, seniman tato di Menta
 
 <figure>
   <img src="/images/migrated/inline/prosesi-tatto-fb7b12.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Proses membuat tato tradisi Mentawai.</figcaption>
 </figure>
-
-Proses membuat tato tradisi Mentawai.
 
 Pembuatan tato suku Mentawai sangat tradisional. Mereka hanya menggunakan tinta hitam yang berasal dari campuran air tebu dan sisa pembakaran sumbu lampu teplok. Alat tatonya dibuat dari kayu yang diberi jarum. Dulu mereka menggunakan duri tanaman sebagai jarumnya. Setiap jarum hanya digunakan satu kali menato. Ujung jarum dicelupkan ke dalam tinta. Jarum diletakkan di atas kulit. Bagian atas jarum dipukul pelan berulang-ulang dengan kayu. Andrew sesekali meringis menahan sakit.
 
@@ -92,9 +88,8 @@ Malam harinya orang-orang berkumpul di *uma* Aman Tonem. Kami diberi tempat dudu
 
 <figure>
   <img src="/images/migrated/inline/sikerei-menari-ccd67d.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Para Sikerei sedang &#x27;maturuk&#x27;, bahasa Mentawai untuk &quot;menari&quot;.</figcaption>
 </figure>
-
-Para Sikerei sedang 'maturuk', bahasa Mentawai untuk "menari".
 
 Para penari adalah *sikerei*. Mereka menggunakan semacam rok pendek dari daun-daun panjang yang menutup sampai ke atas lutut. Daun itu dianyam menggunakan akar pohon atau rotan. Tarian mereka disebut *Turuk*. Gerakannya kadang menyerupai burung, ular atau monyet. Gerak tari *Turuk* menyimpan filosofi tersendiri. Yen bilang gerakan *turuk* melambangkan cinta kasih. Gerakan burung elang dan monyet melambangkan perdamaian antarsuku. Meski berbeda jenis, mereka bisa hidup berdampingan di alam. *Turuk* biasa dilaksanakan saat hajatan, untuk menyambut tamu atau sebagai tarian perpisahan.
 
@@ -108,9 +103,8 @@ Orang Mentawai tidak pergi ke mana-mana. Kita mengunjunginya. Semakin hari semak
 
 <figure>
   <img src="/images/migrated/inline/sikerei-berjalan-diatas-tanah-yang-akan-dijadikan-trans-ment-5f7f45.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Pemerintah membuat akses jalan modern yang membelah hutan Mentawai.</figcaption>
 </figure>
-
-Pemerintah membuat akses jalan modern yang membelah hutan Mentawai.
 
 Saat ini, Pemerintah Provinsi Sumatera Barat tengah membuat proyek Jalan Trans Mentawai. Pohon sudah ditumbangkan sejauh mata memandang di dekat rumah Aman Tonem. “Ini nanti bakal diaspal,” katanya. Pariwisata mengubah wajah “rumah” orang Mentawai.
 

@@ -25,9 +25,8 @@ That evening, my wife picked out the loudest, flashiest shirt in the closet and 
 
 <figure>
   <img src="/images/migrated/inline/oml-crowd-1-1-620d15.jpg" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>The lively yet peaceful atmosphere of an OM Lorenza show. Audience members sway happily alongside friends on every side, savoring the strains of <em>Orkes Melayu</em> music—easy on the ears and gentle on the hips.</figcaption>
 </figure>
-
-The lively yet peaceful atmosphere of an OM Lorenza show. Audience members sway happily alongside friends on every side, savoring the strains of *Orkes Melayu* music—easy on the ears and gentle on the hips.
 
 For so long, *dangdut* lovers like me have yearned for the peaceful atmosphere of a *dangdut* concert. That was precisely the ambiance I recognized while watching clips of OM Lorenza’s performances. Beyond that, the unpretentious lyrics—so close to the everyday realities of ordinary rural folk—triggered a flashback to my own past as someone born and raised in a village. Take a few classics that still sound wonderful today: “Anak Singkong” by AT Mahmud, “Pria Idaman” and “Terkesima” by the King of Dangdut Rhoma Irama, or “Bimbang,” famously sung by the Queen of Dangdut Elvy Sukaesih. Those songs spoke deeply to teenagers growing up in the 1980s and ’90s. For me, vintage *dangdut* remains irreplaceable—at the very least, it still keeps me company during my midday rest after coming home from the fields.
 
@@ -39,9 +38,8 @@ More remarkable still were the props OM Lorenza’s fans brought along, evoking 
 
 <figure>
   <img src="/images/migrated/inline/oml_outfit-f93709.jpg" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>The sartorial flair of OM Lorenza fans fulfilling their musical devotion in Klaten.</figcaption>
 </figure>
-
-The sartorial flair of OM Lorenza fans fulfilling their musical devotion in Klaten.
 
 I decided to head toward the area near the stage, hoping to meet and chat with some interesting characters. Sure enough, I struck up a conversation with Agus Sa’bani, sporting round glasses and a flat cap. From him, I learned that the evening’s show was a *tasyakuran*—a thanksgiving celebration—marking the soft opening of Joglo Karya 44, owned by Wahyu Dwi Mulyanto, a local textile entrepreneur behind Gombal 44 who happens to be an *Orkes Melayu* devotee himself. Agus soon excused himself to coordinate with the musicians onstage. Moments later, a booming, gravelly voice rang out in greeting—the unmistakable call of Mas Joko Tambal Ban, as OM Lorenza’s MC is affectionately known—drawing an immediate roar of applause from the crowd. As the opening notes struck up, the heart of the mosh pit filled with fans swaying in an unhurried *joget*, moving to the hip-friendly beat of the *kendang*. Their grooves, I was certain, welled up from decades-old muscle memory, recalling the classic comedy scenes of Warkop DKI in the 1990s.
 
@@ -49,9 +47,8 @@ The crowd erupted as OM Lorenza launched into their viral signature hit, “Tamb
 
 <figure>
   <img src="/images/migrated/inline/oml-panggung-2-0499df.jpg" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>OM Lorenza performing onstage, entertaining a following that has now spread well beyond the districts surrounding Sukoharjo.</figcaption>
 </figure>
-
-OM Lorenza performing onstage, entertaining a following that has now spread well beyond the districts surrounding Sukoharjo.
 
 While happily swaying and snapping photos along the veranda of the *pendopo*, I met a middle-aged man. The camera in my hands caught his eye, and we fell into a long conversation. His name was Suparno—Nano to his friends—an agricultural irrigation officer in Bekonang, Sukoharjo. Nano had been following OM Lorenza’s shows for two years, long before the band began trending online. Since the start of February alone, he had already attended at least three of their gigs, mostly around Sukoharjo; tonight was his first time venturing out to Klaten. Tracking down their schedule had never been hard for Nano, since he lives next door to one of the band members. “Even now, it’s easy to find OM Lorenza’s tour dates—they’re all over TikTok,” he added with a chuckle. Nano follows the band to recapture the fond memories of his youth: going out to an *Orkes Melayu* show, dancing *dangdut*, and heading home afterward without a hint of trouble.
 
@@ -61,9 +58,8 @@ Haryanto and his fellow vintage-*dangdut* enthusiasts founded the OM Lorenza fan
 
 <figure>
   <img src="/images/migrated/inline/oml_outfit-2-6fde55.jpg" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Even though they play vintage <em>dangdut</em>, OM Lorenza draws fans across generations—including children and teenagers.</figcaption>
 </figure>
-
-Even though they play vintage *dangdut*, OM Lorenza draws fans across generations—including children and teenagers.
 
 Today, Haryanto and his fellow organizers coordinate several regional fan chapters, including branches in Lalung, Ngombakan, Karangwuni, Kerten, and Jati in Karanganyar. Strikingly, the fan club is far from an older-generation affair. Plenty of millennials and Gen Z youths have fallen under the spell of this retro *dangdut* wave, turning up proudly to OM Lorenza gigs in full vintage attire. It is a point of pride for Haryanto, too, given how thoroughly most young people have gravitated toward the modern *dangdut* scene.
 

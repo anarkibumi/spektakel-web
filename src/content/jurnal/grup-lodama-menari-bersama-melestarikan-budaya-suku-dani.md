@@ -24,9 +24,8 @@ Sekarang tercatat ada 50an orang yang menjadi anggotanya, mulai dari mereka yang
 
 <figure>
   <img src="/images/migrated/inline/lodama-didimus-8d861b.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Didimus Mabel, ikon Grup Lodama.</figcaption>
 </figure>
-
-Didimus Mabel, ikon Grup Lodama.
 
 Meski Grup Lodama fokus pada pelestarian budaya masyarakat Dani, mereka tak lupa untuk terus melakukan eksplorasi tentang hal-hal lain yang bisa disangkut pautkan dengan budaya tradisi mereka sepanjang hal tersebut masih dalam lingkaran laku seni budaya Dani.
 
@@ -42,9 +41,8 @@ Dagu mereka terangkat, tak lagi menempel di leher. Sinar mata pun entah bagaiman
 
 <figure>
   <img src="/images/migrated/inline/grup-lodama-bakar-batu-168665.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Anggota Grup Lodama tengah mempertunjukan metode memasak tradisional mereka: Bakar Batu.</figcaption>
 </figure>
-
-Anggota Grup Lodama tengah mempertunjukan metode memasak tradisional mereka: Bakar Batu.
 
 Selain berbagai penghargaan yang mereka terima dalam kompetisi tradisi lokal, dedikasi mereka juga dihargai melalui semakin maraknya kedatangan wisatawan ke Kampung Obia, markas grup Lodama. Wisatawan berdatangan untuk melihat bagaimana seharusnya budaya masyarakat Dani ditampilkan.
 
@@ -54,9 +52,8 @@ Setelah semua hal tadi purna, barulah sisanya dibagi kepada para anggota, tergan
 
 <figure>
   <img src="/images/migrated/inline/grup-lodama-pengunjung-bf6ed4.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Bersama wisatawan yang mampir ke Kampung Obia.</figcaption>
 </figure>
-
-Bersama wisatawan yang mampir ke Kampung Obia.
 
 Selain Grup Lodama ada 2 kelompok lagi di seputar Wamena yang masih teguh berusaha melestarikan budaya tradisi masyarakat Dani. Berarti hanya ada 3 kelompok saja untuk seluruh bagian Kabupaten Jayawijaya yang terdiri dari 40 distrik - daerah setingkat kecamatan. Itu pun dengan 2 kelompok berpusat di Distrik Kurulu, 1 kelompok lainnya berasal dari Distrik Siepkosi.
 

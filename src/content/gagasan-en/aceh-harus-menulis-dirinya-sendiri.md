@@ -28,9 +28,8 @@ As a preeminent ethnomusicologist, Margaret has dedicated nearly five decades to
 
 <figure>
   <img src="/images/migrated/inline/3-9-1a619e.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption><em>Rapai Dabôh</em>, a performing art that is also an expression of the Acehnese people’s spirituality and collective resilience. (Photo: hdrjournal.com)</figcaption>
 </figure>
-
-*Rapai Dabôh*, a performing art that is also an expression of the Acehnese people’s spirituality and collective resilience. (Photo: hdrjournal.com)
 
 ### To Edit Is to Reframe Our Way of Seeing
 
@@ -42,9 +41,8 @@ Yet the central question remains: do Acehnese people today truly read and intern
 
 <figure>
   <img src="/images/migrated/inline/4-9-79e7de.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption><em>Didong</em>, a distinctive Gayo performing art blending literature, vocal performance, and rhythmic bodily movement. (Photo: ReadersID)</figcaption>
 </figure>
-
-*Didong*, a distinctive Gayo performing art blending literature, vocal performance, and rhythmic bodily movement. (Photo: ReadersID)
 
 ### From Ceremony to Ecosystem
 
@@ -58,9 +56,8 @@ Such an ecosystem demands community-based documentation, contextual arts educati
 
 <figure>
   <img src="/images/migrated/inline/1-4-a4840b.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>A performance of the <em>Meusare-Sare</em> dance. In Acehnese, <em>meusare-sare</em> means “together.” True to its name, the dance reflects the community’s spirit of <em>gotong royong</em> (mutual cooperation) in their livelihoods, such as farming and fishing. (Photo: YouTube)</figcaption>
 </figure>
-
-A performance of the *Meusare-Sare* dance. In Acehnese, *meusare-sare* means “together.” True to its name, the dance reflects the community’s spirit of *gotong royong* (mutual cooperation) in their livelihoods, such as farming and fishing. (Photo: YouTube)
 
 ### The Ethics of Representation and Narrative Regeneration
 
@@ -72,9 +69,8 @@ On many occasions, I have said: become cultural ambassadors, not mere performers
 
 <figure>
   <img src="/images/migrated/inline/2-5-a52849.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>A distinctive Gayo performing art combining literature, music, and physical movement in appreciation of the natural world. (Photo: Merdeka &amp; Info Publik.)</figcaption>
 </figure>
-
-A distinctive Gayo performing art combining literature, music, and physical movement in appreciation of the natural world. (Photo: Merdeka & Info Publik.)
 
 ### Rewriting, Cultivating Anew
 

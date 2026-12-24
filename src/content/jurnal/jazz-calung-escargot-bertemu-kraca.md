@@ -20,9 +20,8 @@ Ozma, band jazz kampiun Prancis yang pada saat itu beranggotakan Stephane Scharl
 
 <figure>
   <img src="/images/migrated/inline/grup-kencana-laras-3-2cb6c0.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Anggota utama grup Kencana Laras, Banyumas.</figcaption>
 </figure>
-
-Anggota utama grup Kencana Laras, Banyumas.
 
 Email berbalas email dengan Cecile, diselingi Skype meeting untuk memadukan ide serta semangat kolaborasi. Dari Spektakel, munculah ide “berani”; residensi singkat di Banyumas Bersama grup calung setempat.
 
@@ -32,11 +31,10 @@ Mengutip [tulisan Asep Triyatno](https://www.spektakel.id/ini-indonesia/calung-b
 
 <figure>
   <img src="/images/migrated/inline/suasana-latihan-1-f8be19.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Kencana Laras Bersama Ozma untuk latihan.</figcaption>
 </figure>
 
-Kencana Laras Bersama Ozma untuk latihan.
-
-Kata “calung” berasal dari singkatan dalam bahasa Jawa, yaitu “*carang pring wulung*” yang memiliki arti pucuk bambu wulung atau “*pring dipracal melung*" – '*melung*' yang artinya bambu diraut bersuara nyaring. 
+Kata “calung” berasal dari singkatan dalam bahasa Jawa, yaitu “*carang pring wulung*” yang memiliki arti pucuk bambu wulung atau “*pring dipracal melung*" – '*melung*' yang artinya bambu diraut bersuara nyaring.
 
 Calung Banyumasan terdiri dari beberapa instrumen yaitu seperti gambang barung, gambang penerus, dhendem, kenong dan gong sebul yang dimainkan dengan cara disebul atau ditiup. Laras yang digunakan dalam kesenian musik Calung Banyumasan ini sama seperti laras Gamelan Jawa, yaitu *laras pelog* dan laras slendro, slendro.
 
@@ -46,21 +44,20 @@ Pada masa awal penyebaran Islam, seni calung digunakan sebagai alat untuk memang
 
 Kencana Laras pimpinan Bapak Agus Priyatno ini berdomisili di Baturraden, Purwokerto, Banyumas – beranggotakan manula-manula dari desa sekitar markasnya. Rerata para anggota Kencana Laras berumur 60 tahun ke-atas dan semuanya berprofesi sebagai petani atau buruh tani.
 
-Pak Agus memulai grup ini bukan sekadar berdasarkan kecintaannya akan musik calung, tetapi juga merespon permintaan warga-warga sepuh akan kegiatan selain turun sawah. Mereka ingin punya hobi yang bermakna. Maka dibentuklah grup Kencana Laras ini di tahun 2012. 
+Pak Agus memulai grup ini bukan sekadar berdasarkan kecintaannya akan musik calung, tetapi juga merespon permintaan warga-warga sepuh akan kegiatan selain turun sawah. Mereka ingin punya hobi yang bermakna. Maka dibentuklah grup Kencana Laras ini di tahun 2012.
 
 Setelah berembuk dengan Pak Agus, kami sepakati jadwal residensi dilaksanakan tanggal 19 hingga 20 November 2018, bertempat di rumah Pak Agus yang sekaligus markas Kencana Laras. Entah kenapa November 2018 cuaca amat mendukung, tak terlihat ada gejala akan hujan, sehingga Pak Agus berani memutuskan untuk berlatih di pelataran rumah, ketimbang mencari tempat lain.
 
 <figure>
   <img src="/images/migrated/inline/grup-kencana-laras-2-6e417e.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Anggota Kencana Laras cukup cair, siapapun boleh bergabung asal berkomitmen untuk latihan.</figcaption>
 </figure>
-
-Anggota Kencana Laras cukup cair, siapapun boleh bergabung asal berkomitmen untuk latihan.
 
 Sang istri bertugas untuk membantu mengelola jadwal latihan serta konsumsi untuk semua orang. Awalnya beliau ragu bila sekadar menyiapkan makanan rumahan masakan sendiri, tetapi kami meyakinkan beliau bila Ozma tidak perlu diperlakukan khusus, lebih dari bagaimana tamu dihormati sewajarnya.
 
 Ozma yang kala itu sudah ada di Yogyakarta, telah mendapatkan itinerari lengkap dengan semua rincian dari Spektakel. Minibus kami siapkan untuk mereka berpindah tempat dari Yogyakarta ke Baturraden dan selama ada di Banyumas.
 
-Pertemuan pertama Ozma dengan Kencana Laras terjadi ba’da Ashar. Tuan rumah terlihat agak grogi menyambut mitra kolaborasinya. 
+Pertemuan pertama Ozma dengan Kencana Laras terjadi ba’da Ashar. Tuan rumah terlihat agak grogi menyambut mitra kolaborasinya.
 
 “*Ndak* mas, saya grogi bukan karena mereka bule dan Bahasa Inggris saya hanya cukup '*yes'*or '*no*'. Saya takut musiknya *ga* ketemu”, jelas Pak Agus.
 
@@ -70,9 +67,8 @@ Rombongan Ozma terlihat hangat dan sangat ramah. Mereka amat menghargai kesediaa
 
 <figure>
   <img src="/images/migrated/inline/suasana-latihan-2-97aea9.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Selama latihan, mereka banyak coba-coba, mengenali gaya masing-masing.</figcaption>
 </figure>
-
-Selama latihan, mereka banyak coba-coba, mengenali gaya masing-masing.
 
 Kami membiarkan kedua belah pihak untuk mengakrabkan diri dahulu. Teh, kopi, serta berbagai rebusan tersaji untuk menemani mereka semua bercengkrama. Kami bahkan meminta kawan yang ditugaskan untuk menjadi penerjemah untuk tidak terlalu terlibat, agar proses komunikasinya berjalan alami.
 
@@ -108,9 +104,8 @@ Dan tibalah di hari puncak, 21 November. Panggung pertunjukan sudah berdiri mega
 
 <figure>
   <img src="/images/migrated/inline/suasana-check-sound-3-8c6d93.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Kencana Laras dan Ozma gladi resik sebelum pertunjukan.</figcaption>
 </figure>
-
-Kencana Laras dan Ozma gladi resik sebelum pertunjukan.
 
 Udara sejuk Baturraden menemani kerja di lapangan. Tenda-tenda untuk para penampil sudah tersedia rapih, lengkap dengan sajian untuk mereka. Baik Ozma maupun Kencana Laras, mereka berada di tenda yang sama, tak dibedakan. Keduanya sudah tampak akrab sekali.
 
@@ -136,9 +131,8 @@ Dilanjutkan dengan kolaborasi lagu kedua berjudul 'Baturraden' yang irama musik 
 
 <figure>
   <img src="/images/migrated/inline/pertunjukan-2-94644d.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Suasana konser Jazz Calung.</figcaption>
 </figure>
-
-Suasana konser Jazz Calung.
 
 Sekitar jam 21:30 pertunjukan usai. Ditutup oleh penampilan Ozma selama 50 menit yang tetap membius penonton. Sesuai klaim Ozma, paduan dari John Coltrane bermain bersama Rage Against The Machine, Ravi Shankar jamming dengan Pink Floyd or Amon Tobin remixing a la New Orleans fanfare – hadir di lereng gunung Slamet malam itu.
 

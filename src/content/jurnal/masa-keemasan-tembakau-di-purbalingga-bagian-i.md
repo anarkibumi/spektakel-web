@@ -20,9 +20,8 @@ Sebagian saham GMIT Cabang Banyumas diduga milik Jenderal M. Yusuf. Kegiatan ope
 
 <figure>
   <img src="/images/migrated/inline/iklan-van-nelle-2-2-80ba30.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Iklan Tembakau Van Nelle salah satu perusahaan tembakau yang mendirikan pabriknya di Purbalingga, cikal bakal berdirinya PT GMIT yang jadi penanda masa keemasan industri tembakau di kota tersebut.</figcaption>
 </figure>
-
-Iklan Tembakau Van Nelle salah satu perusahaan tembakau yang mendirikan pabriknya di Purbalingga, cikal bakal berdirinya PT GMIT yang jadi penanda masa keemasan industri tembakau di kota tersebut.
 
 GMIT mengolah tembakau jenis *Na-Oogst* setipe tembakau *Vosterlanden* yang menjadi komoditas utama. Bukan tanpa alasan, konsumen luar negeri memang menghendaki demikian. Sejak era kolonial, tembakau tersebut yang diekspor dari tanah Nusantara untuk pembungkus cerutu premium kesukaan orang Eropa.
 
@@ -40,9 +39,8 @@ Namun tak sedikit pula yang serius mengerjakan lahan tembakaunya. Beberapa yang 
 
 <figure>
   <img src="/images/migrated/inline/tembakau-na-oogst-1-89ab8a.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Tembakau Na-Oogst yang menjadi komoditas utama PT GMIT di masa kejayaannya. Tembakau jenis ini merupakan varietas yang banyak disukai pasar Eropa untuk membuat pembungkus cerutu.</figcaption>
 </figure>
-
- Tembakau Na-Oogst yang menjadi komoditas utama PT GMIT di masa kejayaannya. Tembakau jenis ini merupakan varietas yang banyak disukai pasar Eropa untuk membuat pembungkus cerutu.
 
 Ada perbedaan yang cukup mencolok antara tembakau yang ditanam GMIT dengan tembakau skala lokal atau tembakau rakyat. Tembakau GMIT mempertahankan per batangnya tidak bercabang dan konsisten berisi 9 sampai 10 daun (3 helai per pemetikan). Sementara tembakau rakyat berisi 16 helai untuk 4 bagian. Prinsip petani lokal, semakin bercabang justru semakin enak disesap. Ini dikarenakan kadar nikotinnya semakin naik. Kedua jenis ini sepakat 3-4 helai paling bawah dibuang karena biasanya kasar dan mudah robek. Yang termasuk dalam jenis tembakau rakyat ini adalah tembakau Genjah, Kemloko, Grompol, Kenanga, Gober hingga sang primadona dunia; tembakau Srinthil.
 
@@ -70,36 +68,31 @@ Makmurnya perusahaan tembakau itu masih tersisa menjelang kebangkrutannya. Menur
   <img src="/images/migrated/inline/pekerja-pt-gmit-2-49cdb2.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
 </figure>
 
- 
-
 Para pegawai PT GMIT sedang beraktivitas di area pabrik. Rentang usia mereka beragam. Mulai dari anak-anak hingga orang dewasa. Kebanyakan anak-anak ikut terlibat adalah mereka yang turut orangtuanya bekerja di pabrik.
 
 **Los/Gudang Tembakau**
 
-Untuk mempermudah proses awal pengolahan tembakau, bangunan los banyak menyertai keberadaan ladang-ladang tembakau yang tersebar di berbagai wilayah, tak terkecuali di Purbalingga. Los biasanya hanya sebagai tempat transit tanaman tembakau dari mulai persemaian bibit sampai pengeringan setelah panen. Dengan ukuran yang cukup luas, los menempati tanah-tanah kas desa atau tanah sewaan milik perorangan. 
+Untuk mempermudah proses awal pengolahan tembakau, bangunan los banyak menyertai keberadaan ladang-ladang tembakau yang tersebar di berbagai wilayah, tak terkecuali di Purbalingga. Los biasanya hanya sebagai tempat transit tanaman tembakau dari mulai persemaian bibit sampai pengeringan setelah panen. Dengan ukuran yang cukup luas, los menempati tanah-tanah kas desa atau tanah sewaan milik perorangan.
 
-Pada masa awal industri tembakau di Purbalingga, bangunan los masih sedikit. Berdasarkan peta terbitan Belanda yang memuat keberadaan *tabakloodsen* (gudang tembakau) di tahun 1917, tercatat hanya ada di Kandang Gampang, di Penaruban dekat jembatan lama Sungai Klawing, Karanglewas dan Walik di Kecamatan Kutasari, di Pacitan dan Patemon Kecamatan Bojongsari, serta di Karang Sentul dan Planjan Kecamatan Kalimanah. Di Purbalingga, bangunan los yang telah beralih menjadi permanen juga kerap dikenal sebagai gudang mbako/gudang pengering berjumlah sekitar 40 buah selama GMIT beroperasi. Beberapa diantaranya berada di Padamara, Bojongsari hingga Bobotsari. Tidak mudah melacak keberadaan bangunan ini, mengingat sebagian besar sudah dibongkar bertahun lampau. Diduga hanya dua yang tersisa dan telah beralih fungsi menjadi pabrik rambut palsu dan gudang Bulog. 
+Pada masa awal industri tembakau di Purbalingga, bangunan los masih sedikit. Berdasarkan peta terbitan Belanda yang memuat keberadaan *tabakloodsen* (gudang tembakau) di tahun 1917, tercatat hanya ada di Kandang Gampang, di Penaruban dekat jembatan lama Sungai Klawing, Karanglewas dan Walik di Kecamatan Kutasari, di Pacitan dan Patemon Kecamatan Bojongsari, serta di Karang Sentul dan Planjan Kecamatan Kalimanah. Di Purbalingga, bangunan los yang telah beralih menjadi permanen juga kerap dikenal sebagai gudang mbako/gudang pengering berjumlah sekitar 40 buah selama GMIT beroperasi. Beberapa diantaranya berada di Padamara, Bojongsari hingga Bobotsari. Tidak mudah melacak keberadaan bangunan ini, mengingat sebagian besar sudah dibongkar bertahun lampau. Diduga hanya dua yang tersisa dan telah beralih fungsi menjadi pabrik rambut palsu dan gudang Bulog.
 
 Bangunan los didesain dengan jendela selalu terbuka yang bertujuan mempermudah proses pengembunan daun-daun yang sedang digantang. Pengembunan berlangsung pada tengah malam sampai matahari bersiap menyapa. Dengan demikian daun memiliki tingkat kelembaban sesuai harapan; lentur atau nyir nyir wulu kalong dalam bahasa para mandor GMIT.
 
 **Baca juga: [Kretek dan Saya](https://spektakel.id/sorotan/kretek-dan-saya)**
 
-Aktivitas di bangunan los meningkat ketika masuk musim panen. Di tempat inilah daun tembakau disetorkan ke mandor untuk kemudian diikat dan ditusuk atau diunting guna persiapan pengeringan. Satu ikatan berisi 5-10 lembar daun. Saat ditusuk kondisi daun harus benar-benar baik. Tidak boleh sobek ataupun melintir. Setelahnya daun tembakau yang digantung akan diasapi supaya kering. Pengeringan semacam ini dikenal sebagai teknik fire cured yang menghasilkan tembakau dengan kadar gula rendah dan tinggi nikotin. 
+Aktivitas di bangunan los meningkat ketika masuk musim panen. Di tempat inilah daun tembakau disetorkan ke mandor untuk kemudian diikat dan ditusuk atau diunting guna persiapan pengeringan. Satu ikatan berisi 5-10 lembar daun. Saat ditusuk kondisi daun harus benar-benar baik. Tidak boleh sobek ataupun melintir. Setelahnya daun tembakau yang digantung akan diasapi supaya kering. Pengeringan semacam ini dikenal sebagai teknik fire cured yang menghasilkan tembakau dengan kadar gula rendah dan tinggi nikotin.
 
 Sebelum dikemas, daun-daun tembakau yang baru dipanen akan dikeringkan terlebih dulu di bangunan los. Bangunan non permanen ini dibuat tanpa banyak sekat atau penghalang. Los dalam bahasa Jawa berarti luas - lega. Ciri khasnya beratap welit (daun tebu kering), bertiang bambu dan berdinding anyaman bambu. Biasanya bangunan los memanjang Utara-Selatan dengan tujuan menghindari arah angin yang dapat merobohkan bangunan. Rata-rata berukuran panjang 100 meter, lebar 18 meter dengan tinggi 12 meter.
 
 <figure>
   <img src="/images/migrated/inline/bangunan-los-bfd727.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Bangunan los atau gudang tembakau merupakan tempat transit tembakau di tiap-tiap proses pengolahannya.</figcaption>
 </figure>
 
-Bangunan los atau gudang tembakau merupakan tempat transit tembakau di tiap-tiap proses pengolahannya.
-
-Pada saat proses pengeringan setiap los membutuhkan 200 tungku. GMIT mengkhususkan kayu karet saja yang baik untuk daun tembakau olahannya. Unit penggarangan begitu mereka menyebut spesialisasi pekerjaan di gudang pengering ini akan mulai beroperasi dari sore hingga pukul 22.00. Setelahnya api harus padam. Setelah kering barulah daun-daun dibawa ke Kandang Gampang untuk disortir oleh para perempuan yang menjadi pemilih tembakau. 
+Pada saat proses pengeringan setiap los membutuhkan 200 tungku. GMIT mengkhususkan kayu karet saja yang baik untuk daun tembakau olahannya. Unit penggarangan begitu mereka menyebut spesialisasi pekerjaan di gudang pengering ini akan mulai beroperasi dari sore hingga pukul 22.00. Setelahnya api harus padam. Setelah kering barulah daun-daun dibawa ke Kandang Gampang untuk disortir oleh para perempuan yang menjadi pemilih tembakau.
 
 Setelah melewati ketatnya pemilihan daun tembakau berkualitas, bahan utama cerutu ini masuk ke gudang afpak untuk proses akhir. Daun tembakau pilihan kemudian ditumpuk mencapai ketinggian sekira 3 meter dengan diameter 5 meter. Tumpukan ini dinamakan stapel. Dan untuk menjaga suhu tetap stabil, diantara stapel ditempatkan termometer. Jika gesekan antar daun mengakibatkan suhu meningkat, maka ada petugas yang siap sedia membongkar stapel. Keberadaan tumpukan tembakau pun akan dirotasi agar selalu terhindar dari panas berlebih. Apabila suhu stabil, penggarangan dapat berjalan lancar selama satu pekan. Jika suhu naik, maka dalam dua hari saja rotasi harus dilakukan. Petugas stapel sampai menggunakan bantuan galah untuk mengatur termometer hingga ketinggian tiga meter ini. Karena bila tembakau sampai gosong maka hanya akan menjadi barang afkir semata.
 
 Selain di Kandang Gampang, bangunan gudang afpak pun terdapat di kompleks perkotaan Purbalingga. Salah seorang keluarga bermarga Gan pemiliknya. Marga Gan dikenal sebagai pemilik sejumlah bisnis yang ada di Purbalingga. Salah satunya Gan Koen Lem. Saudara sepupu Gan Koen Se ini memiliki PT. Kembaran, salah satu tempat pengolahan tembakau pun banyak bermunculan. Bedanya sebagian besar adalah pabrik skala kecil yang memproduksi rokok untuk konsumsi lokal. Dan dari semua, PT. Kembaran dianggap GMIT paling berpengaruh di tingkat lokal. Sebagai taktik bisnis, GMIT pun menggandeng PT. Kembaran sebagai rekanan pada tahun 1975 dengan mengalihfungsikan tempat produksinya sebagai gudang afpak GMIT.
-
- 
 
 Tulisan ini adalah cukilan dari buku *Tembakau di Purbalingga*yang diterbitkan penulis bekerja sama dengan Sekretariat Dana Bagi Hasil Cukai Hasil Tembakau (DBHCHT) Bagian Perekonomian Sekretariat Daerah Kabupaten Purbalingga Tahun 2019.

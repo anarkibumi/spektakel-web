@@ -36,9 +36,8 @@ Let us return to first principles. Cultural diplomacy is the art of projecting n
 
 <figure>
   <img src="/images/migrated/inline/1-3-8044c8.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>A <em>wayang orang</em> performance by Padepokan Tjipta Boedaja from Tutup Ngisor hamlet, Sumber village, Magelang. (Photo: Padepokan Tjipta Boedaja archive)</figcaption>
 </figure>
-
-A *wayang orang* performance by Padepokan Tjipta Boedaja from Tutup Ngisor hamlet, Sumber village, Magelang. (Photo: Padepokan Tjipta Boedaja archive)
 
 The core functions of cultural diplomacy are to:
 
@@ -60,9 +59,8 @@ Countries like South Korea, with its *Hallyu* wave, or Japan, with its *kawaii* 
 
 <figure>
   <img src="/images/migrated/inline/6-5-e99c37.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption><em>Mendoan</em>, a signature fried tempeh delicacy from Banyumas worthy of serving as an instrument of Indonesian cultural diplomacy on the international stage. (Photo: Spektakel/Asep Triyatno)</figcaption>
 </figure>
-
-*Mendoan*, a signature fried tempeh delicacy from Banyumas worthy of serving as an instrument of Indonesian cultural diplomacy on the international stage. (Photo: Spektakel/Asep Triyatno)
 
 What, then, of Indonesia?
 
@@ -102,9 +100,8 @@ The irony is stark: while young Indonesian artists scrape together crowdfunding 
 
 <figure>
   <img src="/images/migrated/inline/5-6-439437.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>The <em>Mbok Sri Mulih</em> Festival in Delanggu, consistently organized by local villagers and steadily growing in scale, has become a defining symbol of community identity in Delanggu. (Photo: Sanggar Rojolele archive)</figcaption>
 </figure>
-
-The *Mbok Sri Mulih* Festival in Delanggu, consistently organized by local villagers and steadily growing in scale, has become a defining symbol of community identity in Delanggu. (Photo: Sanggar Rojolele archive)
 
 While other nations export their culture to project national identity, we export embarrassment through Instagram posts and travel orders stamped 'urgent.'
 

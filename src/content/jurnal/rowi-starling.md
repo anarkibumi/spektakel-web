@@ -18,9 +18,8 @@ Ini cerita tentang mereka. Salah satunya bernama Sabrowi, akrab dipanggil Rowi, 
 
 <figure>
   <img src="/images/migrated/inline/rowi-1-79a7c2.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Rowi dan sepeda andalannya, siap berkeliling ke taman-taman kota, proyek gedung atau perumahan, atau ke mana pun hingga ia distop sekelompok tukang ojek online yang sedang beristirahat di trotoar.</figcaption>
 </figure>
-
-Rowi dan sepeda andalannya, siap berkeliling ke taman-taman kota, proyek gedung atau perumahan, atau ke mana pun hingga ia distop sekelompok tukang ojek online yang sedang beristirahat di trotoar.
 
 Rowi lulusan Sekolah Menengah Kejuruan Nurul Ulum Pamekasan, Madura. Dia mengambil jurusan Teknik Komputer Jaringan. Tidak ada pekerjaan formal yang tersedia baginya selepas SMK, dan menjadi cleaning service kampus di Surabaya adalah kesempatan yang tak ia sia-siakan. Hingga suatu hari, ia dibujuk kakak iparnya untuk menjajal peruntungan di Jakarta, menjadi pedagang starling. Tanpa banyak pikir, Rowi berkemas dan Bis Madukismo mengantarkan dia ke Ibukota.
 
@@ -32,9 +31,8 @@ Ketika Rowi ditanya apakah mungkin ia atau rekannya belanja barang dagangan dari
 
 <figure>
   <img src="/images/migrated/inline/rowi-3-2a633c.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Sepeda beserta segala tetek-bengeknya yang dimodali Si Bos Starling.</figcaption>
 </figure>
-
-Sepeda beserta segala tetek-bengeknya yang dimodali Si Bos Starling.
 
 Bila sekiranya pembaca budiman penasaran, apa saja produk yang ada di sepeda starling, Rowi memberikan kami kesempatan untuk melakukan observasi. Dan ini daftarnya:
 
@@ -88,9 +86,9 @@ Bila sekiranya pembaca budiman penasaran, apa saja produk yang ada di sepeda sta
   <img src="/images/migrated/inline/rowi-4-5df301.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
 </figure>
 
-Rowi hanya membutuhkan waktu satu minggu "pelatihan". Dimulai dengan mengikuti si kakak ipar ke tempat dagangnya di area Karet-Kuningan, kemudian ia disuruh kembali ke kontrakan, menyusuri rute yang ia lewati sebelumnya. Perlahan ekspansi rute ia lakukan ke seputaran Menteng-Cikini. 
+Rowi hanya membutuhkan waktu satu minggu "pelatihan". Dimulai dengan mengikuti si kakak ipar ke tempat dagangnya di area Karet-Kuningan, kemudian ia disuruh kembali ke kontrakan, menyusuri rute yang ia lewati sebelumnya. Perlahan ekspansi rute ia lakukan ke seputaran Menteng-Cikini.
 
-Rekan-rekannya turut membantu dengan memberikan berbagai macam informasi yang dirasa berguna, mulai dari area yang dianggap rawan kejahatan, hingga informasi mengenai kegiatan-kegiatan di ruang publik yang dirasa berpotensi untuk meningkatkan penjualan. Selayaknya manusia, pedagang starling bukan tidak rentan dari tindak kejahatan. 
+Rekan-rekannya turut membantu dengan memberikan berbagai macam informasi yang dirasa berguna, mulai dari area yang dianggap rawan kejahatan, hingga informasi mengenai kegiatan-kegiatan di ruang publik yang dirasa berpotensi untuk meningkatkan penjualan. Selayaknya manusia, pedagang starling bukan tidak rentan dari tindak kejahatan.
 
 Beberapa kali Rowi mendengar kabar ada rekan sejawat dari kelompok yang berbeda, dirampas barang dagangannya oleh kelompok begal, ditipu, dan masih banyak musibah kriminal lainnya. Namun, hal itu tidak menyurutkan keberaniannya sedikitpun untuk terus berjualan. Baginya, semua sudah ditentukan oleh Maha Kuasa.
 
@@ -100,9 +98,8 @@ Bila nasib baik sedang menyapa, dalam semalam Rowi bisa mendapatkan pendapatan k
 
 <figure>
   <img src="/images/migrated/inline/rowi-5-c438d7.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Rowi beraksi menyiapkan pesanan pelanggan. Minuman panas ataupun dingin siap menghilangkan dahaga.</figcaption>
 </figure>
-
-Rowi beraksi menyiapkan pesanan pelanggan. Minuman panas ataupun dingin siap menghilangkan dahaga.
 
 Rowi tidak perlu khawatir soal stok air panas di termos dan persediaan es di tempat yang terpasang di belakang sepeda. Modus operandi umum para pedagang starling untuk memenuhi kebutuhan air panas serta es bila stok habis adalah dengan membelinya di warteg. Untuk air panas, tidak jarang pula mereka membeli dari warga.
 

@@ -27,9 +27,8 @@ Perhaps the conventional definition of a village is a bounded territory encompas
 
 <figure>
   <img src="/images/migrated/inline/makam-mbah-korip-bdd04a.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>The tomb of Mbah Korip. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)</figcaption>
 </figure>
-
-The tomb of Mbah Korip. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)
 
 Called a village, it is not quite a village; nor is it a district. At a glance, its name can be read as meaning livelihood (*kuripan* or *panguripan* in Javanese). Lore also traces the name to a revered elder, Mbah Korip, a renowned blacksmith who once lived in the area. According to the [Gandon Kyai Korip](https://pandefest.com/) Festival website—one of the official sites about Koripan created by Kranggan Village—the toponymy of Koripan refers to Mbah, Empu, or Kyai Korip, a maker of *tosan aji* (sacred heirloom blades such as *keris*, spears, machetes, and similar weapons) from the era of the Islamic Mataram Kingdom. Mbah Korip and Mbah Supa are regarded as the twin founders of Koripan’s community. Historical clues from their tombs and local archives indeed confirm that both were celebrated master smiths.
 
@@ -43,9 +42,8 @@ It is hard to explain how I happened to ‘wander’ into this singular place ca
 
 <figure>
   <img src="/images/migrated/inline/8_bengkel-kerja-mbah-slamet-dan-mbah-sri-1241ff.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>The workshop of Mbah Slamet and Mbah Sri. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)</figcaption>
 </figure>
-
-The workshop of Mbah Slamet and Mbah Sri. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)
 
 I first heard the name Koripan through the Gandon Kyai Korip Festival on May 20, 2025, a blacksmithing festival held in Kranggan, one of the villages within Koripan. Word of the event reached me less than a week before it began. Little more than idle curiosity drove my decision to attend the festivities from start to finish. I happened to have free time, and it struck me as intriguing—there aren’t many village festivals dedicated entirely to a single trade.
 
@@ -59,9 +57,8 @@ Returning from that festival opened a door to my next encounters—a doorway tha
 
 <figure>
   <img src="/images/migrated/inline/salah-satu-kijing-di-areal-makam-mbah-supa-145dd5.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>One of the <em>kijing</em> gravestones in the burial complex of Mbah Supa. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)</figcaption>
 </figure>
-
-One of the *kijing* gravestones in the burial complex of Mbah Supa. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)
 
 Through my layperson’s eyes, the festival in Kranggan might have seemed unremarkable in its programming compared to the slick concerts and cultural showcases circulating today. Yet simply watching who showed up stirred a deeper fascination. Veteran blacksmiths native to Koripan were there, alongside visitors from Greater Solo and beyond—instructors and students from ISI Surakarta’s Keris Craft and Creation program. They gathered under the shared roof of the blacksmithing world, united in recognizing Koripan as a pivotal center of the craft for generations. So after the festival ended, I decided to return and get to know the people who make up life in Koripan—a small mission to satisfy my curiosity: how strong is the name Koripan, and what force built it?
 
@@ -71,9 +68,8 @@ On my second visit with members of this blacksmithing district, a singular story
 
 <figure>
   <img src="/images/migrated/inline/5_bengkel-kerja-mbah-babe-81c742.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Mbah Babe’s workshop. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)</figcaption>
 </figure>
-
-Mbah Babe’s workshop. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)
 
 “Koripan used to be a market; now a mosque stands there. When I was a child, it was bustling, *mas*—then it died out, though the name lived on as Koripan Village,” he said. “It covers four *kelurahan*, which is why if you come looking for someone in Koripan knowing only their name, it’s tough—the area is huge. I still remember it clearly, really clearly, because I used to hang around that market all the time.”
 
@@ -87,9 +83,8 @@ In Koripan, the fire kindled in the days of Empu Supa and Empu Korip still burns
 
 <figure>
   <img src="/images/migrated/inline/2_arang-khusus-untuk-pandai-besi-di-rumah-mbah-babe-d90da8.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Specialty charcoal for blacksmithing, at Mbah Babe’s house. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)</figcaption>
 </figure>
-
-Specialty charcoal for blacksmithing, at Mbah Babe’s house. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)
 
 Today, the *besalen* follow a six-day rhythm—Monday through Saturday, with Sundays off. It is no longer like the old days, when, according to smiths now in their sixties and seventies, work went on without a single rest day, and a single *besalen* could keep its fire lit and hammers ringing for over a month straight. Even so, Koripan’s name continues to resonate.
 
@@ -99,9 +94,8 @@ Koripan still commands a reputation all its own, its name carrying far across th
 
 <figure>
   <img src="/images/migrated/inline/9_memasang-gagang-kepada-pisau-e8496b.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Fitting handles onto knives. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)</figcaption>
 </figure>
-
-Fitting handles onto knives. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)
 
 “Compared with goods from other villages, Koripan products can actually be outdone—with all due respect, plenty of other places make things that are cheaper or pricier,” said the businessman, born in 1962. “Yet according to the elders of old, the finest and most renowned work comes from Koripan. Whether knives or sickles, pardon me, people ask for Koripan. Buyers seek out Koripan from all over. Even from Kalimantan, customers come straight to me asking for Koripan goods, even though blades from China and elsewhere are readily available. Honestly, I don’t know whether they’re after the affordability or the keenness of the edge—or whether it’s simply the lingering aura of Ki Korip.”
 
@@ -115,9 +109,8 @@ It dawned on me that the blacksmith’s flame in Koripan has become a way of lif
 
 <figure>
   <img src="/images/migrated/inline/11_kumpulan-pisau-pak-tri-816248.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>An assortment of Pak Tri’s knives. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)</figcaption>
 </figure>
-
-An assortment of Pak Tri’s knives. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)
 
 Mbah Sri told me, “Truthfully, my grandson started out because he had his back against the wall. He had a family to support and needed work, and jobs are hard to come by right now, so he just tagged along with his grandparents. But he’s attentive, *mas*. Good at it. Seems he has a natural knack.” Sadly, I didn’t get the chance to speak with Mbah Sri and Mbah Slamet’s grandson, as he was out that day on a job for his other trade: catering.
 
@@ -129,9 +122,8 @@ Perhaps that is also why such a mutually sustaining ecosystem took root in Korip
 
 <figure>
   <img src="/images/migrated/inline/makan-mbah-supa-2a46d6.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>The tomb of Mbah Supa. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)</figcaption>
 </figure>
-
-The tomb of Mbah Supa. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)
 
 This brings me back to my time at the Gandon Kyai Korip Festival. Everything felt interconnected. The reverberating *gamelan* percussion throughout the festival was, in truth, not so different from the brisk, rhythmic clatter of hammers shaping sickles on the *gandon*. Like a feast accompanied by *karawitan* music, the blacksmiths’ strikes are a daily celebration of iron ready to be worked, a market still humming to receive their wares, and the cycles of planting and harvest tended with the sickles they forge.
 

@@ -22,9 +22,8 @@ Data ini menegaskan bahwa kekayaan kita nyata dan terdokumentasi. Namun, seberap
 
 <figure>
   <img src="/images/migrated/inline/data-1-sumber-kemenkes-1-38ed1f.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption><strong>Peta Data Riset Tumbuhan Obat dan Jamu (RISTOJA).</strong>RISTOJA mencatat lebih dari 30.000 spesies tanaman obat di Nusantara. Fakta ini menegaskan bahwa kekayaan alam Indonesia adalah apotek hidup terbesar dunia. (Sumber: Kemenkes)</figcaption>
 </figure>
-
-**Peta Data Riset Tumbuhan Obat dan Jamu (RISTOJA).**RISTOJA mencatat lebih dari 30.000 spesies tanaman obat di Nusantara. Fakta ini menegaskan bahwa kekayaan alam Indonesia adalah apotek hidup terbesar dunia. (Sumber: Kemenkes)
 
 ### Antara Pengetahuan dan Praktik yang Hidup
 
@@ -38,9 +37,8 @@ Namun, ada sisi rapuh yang tak bisa diabaikan. Banyak pengetahuan ini diwariskan
 
 <figure>
   <img src="/images/migrated/inline/penjual-rempah-sumber-katadata-1-811d40.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption><strong>Pasar Rempah</strong>. Pasar tradisional Indonesia sejatinya adalah laboratorium terbuka: ribuan bahan herbal tersedia, dari jahe, kapulaga, hingga kayu manis. Semua menunggu untuk kembali dihargai sebagai bagian dari penyembuhan. (Sumber: Katadata)</figcaption>
 </figure>
-
-**Pasar Rempah**. Pasar tradisional Indonesia sejatinya adalah laboratorium terbuka: ribuan bahan herbal tersedia, dari jahe, kapulaga, hingga kayu manis. Semua menunggu untuk kembali dihargai sebagai bagian dari penyembuhan. (Sumber: Katadata)
 
 ### Dari Hutan Tropis ke Laboratorium Barat
 
@@ -54,9 +52,8 @@ Fenomena ini tentu tidak terjadi begitu saja. Ada beberapa alasan yang membuat j
 
 <figure>
   <img src="/images/migrated/inline/bali-wellness-retreat---sumber-nyuh-bali-resort-d7628f.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption><strong>Yoga di Bali</strong>. Yoga dan meditasi kini menjadi wajah global dari wellness tourism di Bali. Ironinya, praktik penyembuhan lokal Nusantara seringkali masih dipandang sebelah mata di rumahnya sendiri. (Sumber: Nyuh Bali Resort)</figcaption>
 </figure>
-
-**Yoga di Bali**. Yoga dan meditasi kini menjadi wajah global dari wellness tourism di Bali. Ironinya, praktik penyembuhan lokal Nusantara seringkali masih dipandang sebelah mata di rumahnya sendiri. (Sumber: Nyuh Bali Resort)
 
 Selain itu, riset mengenai tanaman obat masih sangat terbatas. Padahal, RISTOJA menyimpan kekayaan data luar biasa tentang ramuan tradisional. Hanya sedikit yang berhasil melewati uji klinis hingga akhirnya diakui sebagai fitofarmaka. Kondisi ini membuat jamu kurang memiliki legitimasi ilmiah di mata sebagian masyarakat.
 
@@ -74,9 +71,8 @@ Bali pun tak ketinggalan. Spa-spa yang dulu sekadar menjadikan boreh sebagai pel
 
 <figure>
   <img src="/images/migrated/inline/tradisi-balian-sumber-kompas-99c9a1.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption><strong>Tradisi Balian</strong>. <em>Balian</em> oleh suku Dayak menggabungkan doa, ramuan, dan ritual sebagai jalan penyembuhan. Praktik yang menempatkan tubuh, jiwa, dan alam dalam satu kesatuan—sesuatu yang justru dicari dunia modern hari ini. (Sumber: Kompas)</figcaption>
 </figure>
-
-**Tradisi Balian**. *Balian* oleh suku Dayak menggabungkan doa, ramuan, dan ritual sebagai jalan penyembuhan. Praktik yang menempatkan tubuh, jiwa, dan alam dalam satu kesatuan—sesuatu yang justru dicari dunia modern hari ini. (Sumber: Kompas)
 
 Sementara itu, di ruang akademik, universitas seperti UGM dan ITB mulai meneliti tanaman obat dengan pendekatan ilmiah berbasis data RISTOJA. Upaya ini membuka kemungkinan bahwa ramuan yang diwariskan turun-temurun bisa mendapatkan legitimasi baru di mata sains modern, tanpa kehilangan konteks kearifan lokalnya.
 
@@ -94,9 +90,8 @@ Lalu ada *hattra* dari Madura, tradisi perawatan pasca melahirkan yang menyatu
 
 <figure>
   <img src="/images/migrated/inline/jahmu-sumber-the-busy-woman-project-247768.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption><strong>Produk Jamu Modern</strong>. Di Barat, jamu dikemas ulang menjadi minuman trendi dengan label organik dan harga premium. Sebuah ironi: apa yang dulu dianggap kuno di sini, menjadi gaya hidup modern di sana. (Sumber: The Busy Woman Project)</figcaption>
 </figure>
-
-**Produk Jamu Modern**. Di Barat, jamu dikemas ulang menjadi minuman trendi dengan label organik dan harga premium. Sebuah ironi: apa yang dulu dianggap kuno di sini, menjadi gaya hidup modern di sana. (Sumber: The Busy Woman Project)
 
 Modernisasi, dalam konteks ini, seharusnya bukan berarti menghapus akar budaya. Ia justru bisa menjadi cara untuk meracik ulang pengetahuan lama agar relevan di masa kini—tetap menghormati akarnya, sambil membuka ruang baru untuk berkembang.
 
@@ -110,9 +105,8 @@ Lebih jauh lagi, penyembuhan tradisional bisa menjadi instrumen diplomasi budaya
 
 <figure>
   <img src="/images/migrated/inline/dapur---sumber-dekorasi-dapur-minimalis-via-pinterest-fb1c44.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption><strong>Dapur Tradisional</strong>. Di dapur sederhana seperti ini, ramuan jamu lahir. Pengetahuan turun-temurun tentang kunyit, jahe, temulawak, dan puluhan rempah lain diwariskan tanpa buku teks, hanya lewat ingatan dan rasa. (Sumber: Pinterest)</figcaption>
 </figure>
-
-**Dapur Tradisional**. Di dapur sederhana seperti ini, ramuan jamu lahir. Pengetahuan turun-temurun tentang kunyit, jahe, temulawak, dan puluhan rempah lain diwariskan tanpa buku teks, hanya lewat ingatan dan rasa. (Sumber: Pinterest)
 
 Sementara dunia sibuk menawarkan retret mewah, spa berharga fantastis, atau jus detoks dalam botol elegan, penyembuhan Nusantara tetap sederhana. Ia hadir di dapur sehari-hari, di kebun belakang rumah, dalam ritual harian, dan dalam hubungan kita dengan alam sekitar.
 
@@ -136,9 +130,8 @@ Seluruh data RISTOJA dapat diakses secara terbuka melalui [dashboard resmi Kemen
 
 <figure>
   <img src="/images/migrated/inline/data-2-sumber-kemenkes-3-8b5c7e.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption><strong>Grafik Khasiat dan Informan</strong>. Data RISTOJA juga memetakan ribuan ramuan untuk berbagai penyakit: dari batuk hingga kanker. Pengetahuan ini dihimpun dari ratusan etnis, menjadikannya mosaik kesehatan Nusantara. (Sumber: Kemenkes)</figcaption>
 </figure>
-
-**Grafik Khasiat dan Informan**. Data RISTOJA juga memetakan ribuan ramuan untuk berbagai penyakit: dari batuk hingga kanker. Pengetahuan ini dihimpun dari ratusan etnis, menjadikannya mosaik kesehatan Nusantara. (Sumber: Kemenkes)
 
 ### Jalan Menuju Optimisme
 

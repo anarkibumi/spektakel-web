@@ -18,9 +18,8 @@ Dua pendapat umum seputar kerahasiaan identitas Ki Banokeling. Pertama, kerahasi
 
 <figure>
   <img src="/images/migrated/inline/bano-15-e698c5.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Para keturunan Banokeling mempercayai bila berinteraksi dengan sesama manusia serta alam, adalah wujud dari interaksi dengan Tuhan itu sendiri. Dok: Kukuh Sukmana.</figcaption>
 </figure>
-
-Para keturunan Banokeling mempercayai bila berinteraksi dengan sesama manusia serta alam, adalah wujud dari interaksi dengan Tuhan itu sendiri. Dok: Kukuh Sukmana.
 
 Kyai Banokeling mengajarkan lima hal tentang kehidupan bagi pengikutnya. Ajaran yang pertama adalah *monembah* yang berarti manusia dianjurkan beribadah dan menyembah kepada Tuhan sesuai keyakinan masing-masing.
 
@@ -32,13 +31,12 @@ Dalam keyakinan Banokeling, setiap orang yang lahir di muka bumi adalah titipan 
 
 <figure>
   <img src="/images/migrated/inline/bano-11-503920.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Dalam ritualnya, trah Banokeling mengutamakan kerja kolektif. Dok: Kukuh Sukamana.</figcaption>
 </figure>
-
-Dalam ritualnya, trah Banokeling mengutamakan kerja kolektif. Dok: Kukuh Sukamana.
 
 Bagi para penganut kepercayaan Banokeling, perilaku sehari-hari seperti berinteraksi dengan sesama manusia dan bercocok tanam sudah merupakan wujud interaksi pada Tuhan, karena hal tersebut dianggap sebagai [proses mengisi kehidupan dengan kehidupan pula.](https://spektakel.id/sorotan/melepas-tubuh-ke-tanah-bonokeling)
 
-Desa Pekuncen punya desa saudara di Cilacap, Desa Adiraja - sesama keturunan sekaligus penganut ajaran Ki Banokeling. Warga Banokeling melaksanakan berbagai  ritual yang  berkaitan  dengan  tahap  daur  kehidupan  seperti  kelahiran, pernikahan, [kematian](https://spektakel.id/sorotan/melepas-tubuh-ke-tanah-bonokeling) dan ritual berhubungan dengan hari-hari tertentu dalam sistem kalender Jawa serta ritual yang berkaitan dengan lingkungan sosial dan alam seperti ritual bersih desa serta penggarapan lahan pertanian. 
+Desa Pekuncen punya desa saudara di Cilacap, Desa Adiraja - sesama keturunan sekaligus penganut ajaran Ki Banokeling. Warga Banokeling melaksanakan berbagai  ritual yang  berkaitan  dengan  tahap  daur  kehidupan  seperti  kelahiran, pernikahan, [kematian](https://spektakel.id/sorotan/melepas-tubuh-ke-tanah-bonokeling) dan ritual berhubungan dengan hari-hari tertentu dalam sistem kalender Jawa serta ritual yang berkaitan dengan lingkungan sosial dan alam seperti ritual bersih desa serta penggarapan lahan pertanian.
 
 Salah satu ritual yang mereka lakukan adalah Perlon Unggahan yang dilaksanakan seminggu sebelum masuk bulan Ramadhan. Ritual ini biasanya dilakukan pada pagi hari saat matahari baru muncul, dengan memulai dengan melakukan caos bekti yang berarti salam penghormatan pada para tokoh pemangku yang paling dihormati dalam rumah adat pasemuan.
 
@@ -50,9 +48,8 @@ Kemudian dilanjutkan dengan berjalan kaki dari Desa Adiraja, Cilacap menuju Desa
 
 <figure>
   <img src="/images/migrated/inline/bano-12-7c51bb.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Berjalan puluhan kilometer sambil membawa uba rampe yang berisikan hasil bumi. Dok: Kukuh Sukmana.</figcaption>
 </figure>
-
-Berjalan puluhan kilometer sambil membawa uba rampe yang berisikan hasil bumi. Dok: Kukuh Sukmana.
 
 Pada siang harinya, kaum pria Banokeling berbondong-bondong menyembelih dan memasak kambing bersama-sama. Disaat para pria sibuk menyembelih dan memasak, ratusan perempuan memasuki makam Kyai Banokeling satu persatu dengan khidmat. Para perempuan membasuh anggota badan satu persatu, mulai dari kaki, tangan, hingga wajah sambil mengucap doa atau mantra yang dipercaya akan membawa keberkahan.
 
@@ -62,13 +59,12 @@ Pada siang harinya, kaum pria Banokeling berbondong-bondong menyembelih dan mema
 
 <figure>
   <img src="/images/migrated/inline/bano-14-72340e.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Para perempuan trah Bonokeling ketika mengikuti prosesi. Dok: Kukuh Sukmana.</figcaption>
 </figure>
-
-Para perempuan trah Bonokeling ketika mengikuti prosesi. Dok: Kukuh Sukmana.
 
 Seluruh ritual tersebut diikuti hingga ribuan orang, dari warga desa, keturunan trah Banokeling yang tinggal di luar kota - khusus pulang untuk mengikuti seluruh prosesi, hingga masyarakat umum yang datang untuk menyaksikan. Bila tetua adat mengizinkan, maka orang yang bukan keturunan langsung trah Banokeling dapat mengikuti prosesi Perlon Unggahan dengan mengikuti aturan yang berlaku. Misalnya, kaum pria wajib mengenakan pakaian adat Jawa dengan ikat kepala, dan kaum wanita hanya memakai kemben (kain jarit) dengan selendang berwarna putih.
 
-Suasana Berbeda
+### Suasana Berbeda
 
 Tahun ini suasana Perlon Unggahan sangat berbeda. Desa Pekuncen tak luput dari kewaspadaan akan pagebluk Covid-19 yang sedang melanda. Sumitro, juru kunci Banokeling menjelaskan bila ia harus menjelaskan kepada seluruh sesepuh Banokeling tentang kondisi pagebluk yang sedang terjadi.
 
@@ -76,15 +72,13 @@ Dikutip dari Gatra.com, Sumitro menerangkan bila tahun ini keseluruhan prosesi h
 
 <figure>
   <img src="/images/migrated/inline/bano-4-f2bd81.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Warga Banokeling memutuskan untuk mengikuti anjuran pemerintah untuk menghindari keramaian. Dok: Setyo Nurdiono.</figcaption>
 </figure>
-
-Warga Banokeling memutuskan untuk mengikuti anjuran pemerintah untuk menghindari keramaian. Dok: Setyo Nurdiono.
 
 <figure>
   <img src="/images/migrated/inline/bano-5-788260.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Walaupun sepi, warga Banokeling tetap menerima kenyataan bila ritual Perlon Unggahan tahun ini dijalankan seadanya. Dok: Setyo Nurdiono.</figcaption>
 </figure>
-
-Walaupun sepi, warga Banokeling tetap menerima kenyataan bila ritual Perlon Unggahan tahun ini dijalankan seadanya. Dok: Setyo Nurdiono.
 
 Spektakel menghubungi Setyo Nurdiono selaku asisten pribadi Juru Kunci Kasepuhan Banokeling. Ia menjelaskan bila ritual tahun ini dilaksanakan setelah berdialog dengan pihak pemerintah kabupaten dan kecamatan.
 
@@ -92,29 +86,25 @@ Spektakel menghubungi Setyo Nurdiono selaku asisten pribadi Juru Kunci Kasepuhan
 
 <figure>
   <img src="/images/migrated/inline/bano-3-91d547.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Perempuan Banokeling biasanya mengenakan jarit dengan selendang putih selama prosesi ritual Perlon Unggahan, tahun ini tidak mengenakannya. Dok: Setyo Nurdiono.</figcaption>
 </figure>
-
-Perempuan Banokeling biasanya mengenakan jarit dengan selendang putih selama prosesi ritual Perlon Unggahan, tahun ini tidak mengenakannya. Dok: Setyo Nurdiono.
 
 <figure>
   <img src="/images/migrated/inline/bano-7-f44bd5.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Suasana khidmat tetap terasa, malah bisa dibilang lebih khusyuk. Dok: Setyo Nurdiono.</figcaption>
 </figure>
-
-Suasana khidmat tetap terasa, malah bisa dibilang lebih khusyuk. Dok: Setyo Nurdiono.
 
 Para sesepuh desa mengaku sedih dengan kondisi ini. Bagaimanapun, ritual ini merupakan pengejawantahan dari identitas mereka. Warga Bonokeling dipersatukan dalam kekerabatan yang kuat, dan Perlon Unggahan adalah salah satu simbol utama dari kekerabatan tersebut.
 
 <figure>
   <img src="/images/migrated/inline/bano-8-00d339.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Warga Banokeling turut waspada selama masa pandemi ini. Dok: Setyo Nurdiono.</figcaption>
 </figure>
-
-Warga Banokeling turut waspada selama masa pandemi ini. Dok: Setyo Nurdiono.
 
 <figure>
   <img src="/images/migrated/inline/bano-6-eb7143.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Berdoa kepada Gusti Allah untuk keselamatan bersama. Dok: Setyo Nurdiono.</figcaption>
 </figure>
-
-Berdoa kepada Gusti Allah untuk keselamatan bersama. Dok: Setyo Nurdiono.
 
 Walau pun demikian, Setyo menjelaskan bila warga Bonokeling dapat memahami kondisi sulit ini. Mereka tetap patuh pada anjuran pemerintah, terlebih untuk kebaikan bersama.
 

@@ -26,9 +26,8 @@ Unexpectedly, Mbah Dali happened to drop by Sanggar Rojolele, a local collective
 
 <figure>
   <img src="/images/migrated/inline/mbah-dali-di-pintu-air-yang-mengatur-aliran-air-ke-desanya-d-899961.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Mbah Dali at the sluice gate that regulates the flow of water into his village. As Mbah tells it, this sluice gate was built thanks to Pak Mantri. (Photo: Spektakel/Risna Anggaresa)</figcaption>
 </figure>
-
-Mbah Dali at the sluice gate that regulates the flow of water into his village. As Mbah tells it, this sluice gate was built thanks to Pak Mantri. (Photo: Spektakel/Risna Anggaresa)
 
 In Mbah Dali’s childhood memories, farming is an inheritance from his parents—one he still holds close today. His lifelong path as a farmer began in his teens. Mbah Dali never finished primary school, then still known as *Sekolah Rakyat* (the People’s School). What he remembers is his father bringing him out to the paddies and teaching him the craft of cultivation, starting with *nutu padi*—husking harvested paddy into rice by pounding it in a mortar. Today, at eighty-four, Mbah Dali still spends his mornings and late afternoons in the fields, tending to what he considers his parents’ most precious legacy.
 
@@ -42,9 +41,8 @@ The town has weathered sweeping transformations and shifting fortunes. In its he
 
 <figure>
   <img src="/images/migrated/inline/foto-foto-keluarga-mbah-dali-yang-dipajang-di-atas-pintu-kam-ceee01.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Family photographs displayed above the bedroom door in Mbah Dali’s home. (Photo: Spektakel/Risna Anggaresa)</figcaption>
 </figure>
-
-Family photographs displayed above the bedroom door in Mbah Dali’s home. (Photo: Spektakel/Risna Anggaresa)
 
 A *Sociëteit*—a colonial social club—was once built in Delanggu too, though no physical trace of the building has yet been found. When the global economic crisis of the 1920s struck, it rippled into the Dutch colonial economy. The sugar mill shut down and was eventually converted into a jute-sack factory—one of the largest of its kind in Indonesia in its time—before it, too, eventually closed. In the end, Delanggu returned to what it remains today: one of Central Java’s vital rice bowls.
 
@@ -60,9 +58,8 @@ Mbah Dali never actually calls what he lived through the *Kentong Gobyok* traged
 
 <figure>
   <img src="/images/migrated/inline/iki-ki-lawas-ning-landep-yo-mas_-ini-sudah-lama-tapi-tajam-y-36adf9.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption><em>&quot;Iki ki lawas ning landep yo mas_&quot;</em> (“It’s old, but still sharp, eh, <em>Mas</em>”), says Mbah Dali as he shows off his farming tools. (Photo: Spektakel/Risna Anggaresa)</figcaption>
 </figure>
-
-*"Iki ki lawas ning landep yo mas_"* (“It’s old, but still sharp, eh, *Mas*”), says Mbah Dali as he shows off his farming tools. (Photo: Spektakel/Risna Anggaresa)
 
 The violence was part of the wave of killings following the 1965 *Gestapu* affair in Klaten. The *Kentong Gobyok* tragedy unfolded across Klaten and Delanggu in late October 1965. It took its name from the *kentongan*—traditional bamboo slit drums—beaten incessantly as an alarm of danger and upheaval, echoing all along the Yogyakarta–Solo highway from western Klaten in Prambanan to eastern Klaten in Delanggu. At its root were the post-*Gestapu* political tensions that drove the rivalry between the Indonesian Communist Party (PKI) and the Indonesian National Party (PNI) to a boiling point across Klaten and its surroundings.
 
@@ -74,9 +71,8 @@ The Pak Mantri in Mbah Dali’s stories wasn’t a medical orderly, as the title
 
 <figure>
   <img src="/images/migrated/inline/mbah-dali-menunjukkan-foto-beliau-dan-rekannya-bersama-anggo-231c1b.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Mbah Dali shows a photograph of himself and a colleague alongside a member of parliament. (Photo: Spektakel/Risna Anggaresa)</figcaption>
 </figure>
-
-Mbah Dali shows a photograph of himself and a colleague alongside a member of parliament. (Photo: Spektakel/Risna Anggaresa)
 
 “*Daerah mriki pengairane sae sedoyo. Lajengan niku alur pengairan saking inggil niku sekeco, sakniki sampun kangge bangunan. Nanging nggih tau pengairan e kurang.*” (“The irrigation around here has always been good. The channels coming down from uphill used to flow freely, though much of that land has been built over now. Still, there were times when the water ran short.”)
 
@@ -94,9 +90,8 @@ Mbah Dali was born in Delanggu and has never lived anywhere else. The house he l
 
 <figure>
   <img src="/images/migrated/inline/mbah-dali-di-ruang-tamu-rumahnya-2ac29d.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Mbah Dali in the living room of his home. (Photo: Spektakel/Risna Anggaresa)</figcaption>
 </figure>
-
-Mbah Dali in the living room of his home. (Photo: Spektakel/Risna Anggaresa)
 
 “*Rumiyin ting ler, nggene tiyang sepuh kulo. Terus kulo sampun rabi, terus bapak kulo ken milih ning kene opo lor, Man, kidul no pak, pinggir dalan.*” (“We used to live to the north, at my parents’ place. Once I got married, my father asked me to choose: stay here or go north, Man? South, of course, Father—right by the roadside.”)
 
@@ -108,9 +103,8 @@ Once his time at the jute factory ended, Mbah Dali turned his hand to all kinds 
 
 <figure>
   <img src="/images/migrated/inline/motor-supra-lama-dan-sabit-yang-terawat-pusaka-yang-selalu-m-b16fe7.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>A well-kept old Honda Supra motorbike and a sickle—the trusty heirlooms Mbah Dali always brings along to tend the fields. (Photo: Spektakel/Risna Anggaresa)</figcaption>
 </figure>
-
-A well-kept old Honda Supra motorbike and a sickle—the trusty heirlooms Mbah Dali always brings along to tend the fields. (Photo: Spektakel/Risna Anggaresa)
 
 ### Witnessing the Ebb and Flow of Rojolele Rice
 
@@ -124,9 +118,8 @@ The outbreak of *Gestapu* brought an abrupt end to the folk performances Mbah Da
 
 <figure>
   <img src="/images/migrated/inline/salah-satu-bangunan-bekas-peninggalan-pabrik-karung-goni-yan-e0191b.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>One of the iconic surviving buildings of Delanggu’s former jute-sack factory. (Photo: Spektakel/Risna Anggaresa)</figcaption>
 </figure>
-
-One of the iconic surviving buildings of Delanggu’s former jute-sack factory. (Photo: Spektakel/Risna Anggaresa)
 
 History, of course, rarely moves in a straight line. In 2019, Mbah Dali joined forces with the young people of Sanggar Rojolele in an effort to revive Delanggu’s fragrant white grain. After sustained organizing and enlisting the support of local government agencies, *Rojolele* was finally planted in Delanggu’s paddies once more. For me, the return of this rice felt like coming face to face with a character stepped straight out of folklore. For Mbah Dali, it meant far more: bringing back *Rojolele* was like reclaiming something precious that had once been stolen—an inheritance returned at last to its rightful home.
 

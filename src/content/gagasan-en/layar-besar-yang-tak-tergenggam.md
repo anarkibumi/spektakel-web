@@ -29,9 +29,8 @@ The smartphone—now our most ubiquitous device—has reshaped humanity’s rela
 
 <figure>
   <img src="/images/migrated/inline/foto-pelatihan-produksi-oleh-komunitas-film-33d031.jpeg" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Production is no longer exclusive. Cameras and stories now lie in the hands of the public—turning audiences into producers, and reducing the traditional industry to just one player within a far broader ecosystem. (Photo: Arsip Sangkanparan)</figcaption>
 </figure>
-
-Production is no longer exclusive. Cameras and stories now lie in the hands of the public—turning audiences into producers, and reducing the traditional industry to just one player within a far broader ecosystem. (Photo: Arsip Sangkanparan)
 
 Nearly everyone carries a camera in their pocket, complete with editing software and direct access to distribution channels via social media. This phenomenon has given rise to what is widely known as the *creator economy*: an ecosystem in which individuals can produce, distribute, and monetize content directly.
 
@@ -47,9 +46,8 @@ One of the most tangible manifestations of "acculturated technology" is *vertica
 
 <figure>
   <img src="/images/migrated/inline/foto-produksi-vertical-cinema-di-china-9cb8ba.jpeg" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Formats evolve alongside habits of seeing. Vertical cinema is not an aberration, but proof that when technology becomes embedded in culture, it reshapes the language of cinema itself. (Photo: The World of Chinese)</figcaption>
 </figure>
-
-Formats evolve alongside habits of seeing. Vertical cinema is not an aberration, but proof that when technology becomes embedded in culture, it reshapes the language of cinema itself. (Photo: The World of Chinese)
 
 To some, this may look like a degradation of cinema; yet we can just as readily see it as an adaptation in how human beings perceive. Here, Umar Kayam’s argument regains its urgency: the question is not which format is "correct," but whether the format of cinema’s growth aligns with the format of lived social experience.
 
@@ -65,9 +63,8 @@ Algorithm-driven platforms reward rapid, repetitive, and addictive consumption. 
 
 <figure>
   <img src="/images/migrated/inline/foto-menonton-film-di-handphone-728d9e.jpeg" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Today, the screen has moved into the palm of the hand. Watching is no longer a collective occasion, but a solitary activity vying against notifications, endless scrolling, and relentless distraction. (Photo: Shutterstock)</figcaption>
 </figure>
-
-Today, the screen has moved into the palm of the hand. Watching is no longer a collective occasion, but a solitary activity vying against notifications, endless scrolling, and relentless distraction. (Photo: Shutterstock)
 
 In other words, cinema now inhabits an ecosystem infinitely more competitive than the one Umar Kayam knew.
 
@@ -87,9 +84,8 @@ Whereas in Umar Kayam’s day cinema could still imagine a "general audience," t
 
 <figure>
   <img src="/images/migrated/inline/foto-bioskop-lama-1-7c8e1b.jpeg" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>The cinema once stood at the center of collective experience—a space where stories were shared in common rather than curated individually. Here, film grew in step with the social rhythms of society. (Photo: Puskom Unsoed)</figcaption>
 </figure>
-
-The cinema once stood at the center of collective experience—a space where stories were shared in common rather than curated individually. Here, film grew in step with the social rhythms of society. (Photo: Puskom Unsoed)
 
 This fragmentation has been amplified—if not outright engineered—by digital platforms pushing hyper-personalized content algorithms. The result is an audience that no longer shares a common set of cultural references.
 
@@ -107,9 +103,8 @@ Yet this is precisely where the classic dilemma resurfaces. Following Umar Kayam
 
 <figure>
   <img src="/images/migrated/inline/foto-pemutaran-film-di-kampung-4c7501.jpeg" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Outside commercial theaters, film continues to thrive as a social space. Community screenings remind us that cinema’s value lies not only on the screen, but in the shared experience around it. (Photo: Arsip Spektakel)</figcaption>
 </figure>
-
-Outside commercial theaters, film continues to thrive as a social space. Community screenings remind us that cinema’s value lies not only on the screen, but in the shared experience around it. (Photo: Arsip Spektakel)
 
 Today, we see film production volumes climbing steadily at the exact moment consumption technologies are shifting dramatically, yielding fragmented viewing habits alongside a seemingly limitless supply of free content on digital platforms.
 

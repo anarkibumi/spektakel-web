@@ -24,9 +24,8 @@ Pelan tapi pasti, dunia dirundung kelangkaan akut. Tanah dan air kian tergerus. 
 
 <figure>
   <img src="/images/migrated/inline/1-9febd0.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Salah satu pedagang buah di Pasar Induk Kramat Jati. Sampai hari ini Pasar Induk Kramat Jati memasok bahan pangan ke industri-industri pengolahan berbagai skala. Mulai dari warung makan, hingga pabrik.</figcaption>
 </figure>
-
-Salah satu pedagang buah di Pasar Induk Kramat Jati. Sampai hari ini Pasar Induk Kramat Jati memasok bahan pangan ke industri-industri pengolahan berbagai skala. Mulai dari warung makan, hingga pabrik. 
 
 Sejak krisis pangan global 2008, harga- harga masih melambung. Badan PBB FAO dan WFP memprediksi, krisis pangan yang telah menciptakan instabilitas politik di berbagai belahan dunia bakal terulang. Terbukti, krisis pangan 2011 telah menciptakan kerusuhan diikuti revolusi politik di jazirah Arab. Tumbangnya rezim Ben Ali di Tunisia, Hosni Mubarak di Mesir, dan Khadafy di Libya adalah penggalan kisah dari negara yang menggantungkan 90 persen pangan dari impor.
 
@@ -52,9 +51,8 @@ Seperti kaset rusak diputar kembali, Indonesia merupakan negeri kaya yang rawan 
 
 <figure>
   <img src="/images/migrated/inline/4-d377cc.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Puluhan Warga Lumbung tengah mengantri giliran mengambil bahan pangan gratis lewat inisiatif Lumbung Pangan. Selama setahun lebih penyelenggaraannya, Lumbung Pangan menyediakan akses gratis bahan pangan serta bumbu rempah yang untuk kebutuhan memasak warga, entah yang tinggal di sekitar lokasi pembagian ataupun dari area yang lebih jauh.</figcaption>
 </figure>
-
-Puluhan Warga Lumbung tengah mengantri giliran mengambil bahan pangan gratis lewat inisiatif Lumbung Pangan. Selama setahun lebih penyelenggaraannya, Lumbung Pangan menyediakan akses gratis bahan pangan serta bumbu rempah yang untuk kebutuhan memasak warga, entah yang tinggal di sekitar lokasi pembagian ataupun dari area yang lebih jauh.
 
 Sebaliknya, kebijakan pemerintah yang amat dibanggakan seperti Program Food Estate dalam Masterplan Percepatan dan Perluasan Pembangunan Ekonomi Indonesia secara kasatmata memihak korporasi besar. Investor lebih diprioritaskan pemerintah ketimbang petani.
 

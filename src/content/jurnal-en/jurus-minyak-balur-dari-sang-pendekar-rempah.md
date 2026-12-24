@@ -28,9 +28,8 @@ The Zhafer oil label is just the latest mooring in Pak Nizar’s long career. Si
 
 <figure>
   <img src="/images/migrated/inline/2-4-3cc5d6.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Nizar Liza shares his experience turning an array of spices into <em>minyak balur</em> and various other health products. (Photo: SPEKTAKEL/Dzakwan Edza.)</figcaption>
 </figure>
-
-Nizar Liza shares his experience turning an array of spices into *minyak balur* and various other health products. (Photo: SPEKTAKEL/Dzakwan Edza.)
 
 The base oil he uses today for his *minyak balur* is coconut oil (*Cocos nucifera*), a distant cousin of palm oil (*Elaeis guineensis*). Beyond offering an alternative to the vast monocultures of oil palm cultivation, coconut oil also carries real therapeutic value, Pak Nizar notes. “The cooking method (extraction, *ed.*) is still traditional. The shift from coconut oil to palm oil happened back in the ’80s, ostensibly because palm oil was cheaper to produce.” Coconut oil, moreover, has long been a familiar foundation for traditional Indonesian remedies—among them *minyak cem-ceman* (literally, “steeped oil”) from Central Java, a preparation in which herbs are mixed and soaked in oil to nourish hair growth.
 
@@ -44,9 +43,8 @@ On the spice front, he says he has received guidance from BPOM (the Indonesian F
 
 <figure>
   <img src="/images/migrated/inline/3-8-7c7f3b.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Children’s <em>minyak balur</em>, one of the spice-derived products crafted by Nizar Liza. (Photo: SPEKTAKEL/Dzakwan Edza.)</figcaption>
 </figure>
-
-Children’s *minyak balur*, one of the spice-derived products crafted by Nizar Liza. (Photo: SPEKTAKEL/Dzakwan Edza.)
 
 His formulas were tested in the everyday mishaps of Pak Nizar’s own household and neighborhood. During the pandemic, his parents contracted COVID-19, and he massaged them regularly with his *minyak balur*. “*Alhamdulillah*, they recovered,” he says. His children, too, often put their father’s concoctions to the test. “At first my eldest didn’t believe in the benefits of *minyak balur* at all. You know how science-minded kids are—very rational. I just took it easy and understood where he was coming from. Then one afternoon he came home from fishing with hives—huge welts. Turns out he quietly dabbed my *minyak balur* on one side and tested *minyak kayu putih* [cajuput oil] on the other. Later that evening he came downstairs and told me, ‘Yeah, you were right—the cajuput oil side still has welts, while yours went down by ten o’clock.’”
 
@@ -56,9 +54,8 @@ Diving into the world of spices and oils has come to feel like a calling for Pak
 
 <figure>
   <img src="/images/migrated/inline/12-f606e0.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>The “kitchen” where Nizar Liza processes diverse spices into health products such as <em>minyak balur</em> and soap. (Photo: SPEKTAKEL/Dzakwan Edza.)</figcaption>
 </figure>
-
-The “kitchen” where Nizar Liza processes diverse spices into health products such as *minyak balur* and soap. (Photo: SPEKTAKEL/Dzakwan Edza.)
 
 ### Untapped potential in raw ingredients
 
@@ -70,9 +67,8 @@ Currently, Pak Nizar is developing a new line of soap designed to put the leftov
 
 <figure>
   <img src="/images/migrated/inline/15-3c21ed.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Dried spices, the raw ingredients for Nizar Liza’s infused oils. (Photo: SPEKTAKEL/Shuliya Ratanavara)</figcaption>
 </figure>
-
-Dried spices, the raw ingredients for Nizar Liza’s infused oils. (Photo: SPEKTAKEL/Shuliya Ratanavara)
 
 ### Working out the kinks for micro-enterprises
 

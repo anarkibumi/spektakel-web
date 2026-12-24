@@ -20,9 +20,8 @@ Cemilan bercita rasa gurih ini katanya berasal dari Banjaran. Kawasan ini dapat 
 
 <figure>
   <img src="/images/migrated/inline/tahu-aci-2-193596.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Bu Waslah adalah salah satu penjual tahu aci di Tegal. Warungnya yang sederhana sudah menjajakan tahu aci dan melayani pelanggan selama lebih dari empat dekade.</figcaption>
 </figure>
-
-Bu Waslah adalah salah satu penjual tahu aci di Tegal. Warungnya yang sederhana sudah menjajakan tahu aci dan melayani pelanggan selama lebih dari empat dekade. 
 
 Kiosnya terlihat sederhana dibandingkan dengan Nata Jaya di Kejambon, dan toko Hj. Rochmah yang memang sudah punya nama dan menjadi destinasi utama wisatawan. Tak banyak yang ditampilkan di etalasenya selain tahu aci, aneka rokok, dan juga ragam gorengan seperti pisang kipas, tempe goreng, dan combro.
 
@@ -30,9 +29,8 @@ Saat saya tiba, terlihat seorang wanita tengah menggoreng tahu aci. Namanya Bu W
 
 <figure>
   <img src="/images/migrated/inline/tahu-aci-4-72759f.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Selama empat dekade beroperasi, Bu Waslah dan suami hanya menjajakan dua menu utama di warung sederhana mereka: tahu aci dan ragam jenis gorengan.</figcaption>
 </figure>
-
-Selama empat dekade beroperasi, Bu Waslah dan suami hanya menjajakan dua menu utama di warung sederhana mereka: tahu aci dan ragam jenis gorengan.
 
 Saya pun akhirnya mencoba tahu aci buatan Bu Waslah. Saat dicicip, rasanya tak kalah dengan dua nama yang tadi sudah disebut. Kulit tahunya matang dan renyah, dengan tetap menyisakan kelembutan di bagian dalam. Kenyal dan gurihnya aci membuatnya kian sempurna. Aroma khas dari kucai yang dicampur dalam adonan aci menguarkan aroma yang sukses menggoda hidung. Sepotong tahunya dihargai cukup murah, sekitar seribu rupiah di saat rerata harga gorengan sudah mencapai Rp2.000/biji. Wajar kalau gorengannya masih jadi primadona dan bisnis mereka tak goyah hingga kini.
 
@@ -40,31 +38,28 @@ Setelah puas memanjakan lidah dengan tahu aci buatan Bu Waslah, saya pun pamit, 
 
 <figure>
   <img src="/images/migrated/inline/tahu-aci-5-97f324.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Suami Bu Waslah yang setia dan kompak dan setia mendampingi sang ibu. Pekerjaan-pekerjaan untuk mempersiapkan warung dibagi berdua. Keduanya sama-sama mengolah bahan baku tahu aci dan menggorengnya hingga siap disajikan kepada para pengunjung.</figcaption>
 </figure>
-
-Suami Bu Waslah yang setia dan kompak dan setia mendampingi sang ibu. Pekerjaan-pekerjaan untuk mempersiapkan warung dibagi berdua. Keduanya sama-sama mengolah bahan baku tahu aci dan menggorengnya hingga siap disajikan kepada para pengunjung.
 
 **Perjumpaan dengan Saefudin si Penjahit Keliling**
 
 Rute pulang saya melewati Pasar Banjaran, yang terlihat padat sore itu. Keramaiannya sampai membuat jalan raya di depan pasar menjadi cukup semrawut. Daerah yang menjadi lokasi berdirinya pabrik teh Dua Tang ini sudah lama memang menjadi salah satu titik macet di Tegal.
 
-Sembari berkendara santai, saya melihat-lihat suasana di sana. Mata saya seketika tertuju pada lelaki paruh baya di sisi jalan dengan mesin jahitnya. Saya mengerem motor tepat di samping lapak, sembari izin memotret. Ia menanggapi dengan ramah. "Ora papa Mas, sing moto-moto kaya sampeyan nang kene juga akeh," katanya sambil tertawa. Rupanya banyak yang datang ke daerah sini untuk memotret seperti saya. 
+Sembari berkendara santai, saya melihat-lihat suasana di sana. Mata saya seketika tertuju pada lelaki paruh baya di sisi jalan dengan mesin jahitnya. Saya mengerem motor tepat di samping lapak, sembari izin memotret. Ia menanggapi dengan ramah. "Ora papa Mas, sing moto-moto kaya sampeyan nang kene juga akeh," katanya sambil tertawa. Rupanya banyak yang datang ke daerah sini untuk memotret seperti saya.
 
 <figure>
   <img src="/images/migrated/inline/tukang-jahit-banjaran-2-067c72.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Saefudin adalah satu dari banyak tukang jahit keliling di sepanjang jalan Banjaran. Sudah sejak muda ia menjadi penjahit di tempat konveksi sampai akhirnya ia memilih menjalankan usaha sendiri di usia tuanya.</figcaption>
 </figure>
-
-Saefudin adalah satu dari banyak tukang jahit keliling di sepanjang jalan Banjaran. Sudah sejak muda ia menjadi penjahit di tempat konveksi sampai akhirnya ia memilih menjalankan usaha sendiri di usia tuanya.
 
 Namanya Saefudin. Setiap hari, pria berumur 55 tahun ini mengayuh sepeda jengkinya dari rumahnya di Pegirikan untuk menggelar lapak jahitan dan permaknya di sisi jalan raya Pasar Banjaran. Rutinitas ini telah ia jalani sejak berumur 20 tahun. "Aku *mbiyen* pernah *melu* konveksi, tapi *saiki wis mlaku dewek ben luwih* santai," ceritanya.
 
-Kawasan Banjaran memang juga terkenal sebagai area industri konveksi di Tegal. Hasil konveksi di area ini bisa menjangkau hingga daerah Cirebon, Jakarta, bahkan hingga ke luar pulau Jawa.  
+Kawasan Banjaran memang juga terkenal sebagai area industri konveksi di Tegal. Hasil konveksi di area ini bisa menjangkau hingga daerah Cirebon, Jakarta, bahkan hingga ke luar pulau Jawa.
 
 <figure>
   <img src="/images/migrated/inline/tukang-jahit-banjaran-3-e18bc1.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Perangkat sederhana yang jadi senjata utama Saefudin dalam menjalankan usahanya sehari-hari. Toh keterampilannya menjahit tetap membuatnya menjadi salah satu tukang jahit pilihan pelanggan.</figcaption>
 </figure>
-
-Perangkat sederhana yang jadi senjata utama Saefudin dalam menjalankan usahanya sehari-hari. Toh keterampilannya menjahit tetap membuatnya menjadi salah satu tukang jahit pilihan pelanggan. 
 
 Alat yang digunakan Saefudin hanya seperangkat mesin jahit tua beserta dudukan kayu yang mulai melapuk, toples kue yang diisi beberapa jarum, gulungan benang dengan ragam warna, gunting, dan sehelai meteran kain. Ini saja cukup baginya untuk melayani ragam permintaan pelanggannya.
 

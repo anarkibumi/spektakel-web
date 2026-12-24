@@ -20,9 +20,8 @@ Naskah Nagarakretagama abad ke-14 yang ditulis pada masa puncak kerajaan Majapah
 
 <figure>
   <img src="/images/migrated/inline/tagalog-naskah-ngara-c885e7.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Naskah Nagarakretagama. Foto: cagarbudaya.kemdikbud.go.id.</figcaption>
 </figure>
-
-Naskah Nagarakretagama. Foto: cagarbudaya.kemdikbud.go.id.
 
 Berbagai legenda Filipina juga menyebut Indonesia sebagai tempat asal leluhur. Menurut cerita rakyat Visayan, selama pendudukan Dinasti Chola di Sumatera, seorang pangeran bernama Rajamuda Lumaya dikirim untuk mendirikan negara pengikut dan membangun sebuah pangkalan. Dikenal dengan nama Sri Lumay, ia mencapai tempat yang sekarang bernama Cebu, mendirikan Rajahnate Cebu dan memerintah bersama putra-putranya, Sri Alho dan Sri Bantug.
 
@@ -30,9 +29,8 @@ Kedatuan Madja-as, sebuah konfederasi kuno di wilayah yang sekarang bernama wila
 
 <figure>
   <img src="/images/migrated/inline/tagalog-plat-laguna-a83930.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Plat Laguna. Sumber: Wikipedia.com</figcaption>
 </figure>
-
-Plat Laguna. Sumber: Wikipedia.com
 
 Bahasa Indonesia dan Filipina merupakan anak kandung bahasa Austronesia – yang digunakan sebagai *lingua franca*, atau bahasa pergaulan, selama berabad-abad. Keluarga bahasa Austronesia adalah salah satu keluarga bahasa terbesar di dunia. Menurut klasifikasi bahasa Austronesia yang paling diterima secara luas, bahasa Indonesia adalah milik cabang barat keluarga Melayu-Polinesia dari keluarga Austronesia.
 
@@ -42,9 +40,8 @@ Sebagian besar orang Indonesia, selain berbicara bahasa nasional, fasih dalam le
 
 <figure>
   <img src="/images/migrated/inline/tagalog-sriwijaya-684083.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Ilustrasi masa kerajaan Sriwijaya. Sumber: bebaspedia.com</figcaption>
 </figure>
-
-Ilustrasi masa kerajaan Sriwijaya. Sumber: bebaspedia.com
 
 Tagalog adalah bahasa Austronesia yang digunakan sebagai bahasa pertama oleh seperempat populasi negara dan sebagai bahasa kedua oleh mayoritas di Filipina. Secara resmi bernama Filipino, bahasa nasional Filipina yang merupakan salah satu dari dua bahasa resmi bersama dengan bahasa Inggris.
 
@@ -54,9 +51,8 @@ Bukti linguistik menghubungkan Tagalog dengan Bahasa Indonesia sebagai memiliki 
 
 <figure>
   <img src="/images/migrated/inline/tagalog-visayas-f2c7f7.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Orang Visayas. Foto oleh Alden March, 1899. Sumber: Wikimedia.org</figcaption>
 </figure>
-
-Orang Visayas. Foto oleh Alden March, 1899. Sumber: Wikimedia.org
 
 Karena 300 tahun pemerintahan kolonial Spanyol, Tagalog memiliki sejumlah besar kosakata Spanyol. Namun sebelum kedatangan orang Spanyol, Tagalog memiliki kosa kata dari bahasa lain seperti bahasa Cina, Sanskerta dan, tentu saja, Melayu. Menurut ahli sejarah dan bahasa, Malaysia, Brunei dan Indonesia tidak hanya berbagi ikatan budaya, genetik, geografis, ekonomi dan sejarah dengan Filipina - tetapi juga dalam bahasa. Utamanya karena bahasa mereka merupakan keluarga Austronesia.
 
@@ -66,9 +62,8 @@ Berikut adalah beberapa kata yang keduanya ditemukan dalam Bahasa Tagalog dan Me
 
 <figure>
   <img src="/images/migrated/inline/tagalogdaftar1-86d4a0.jpeg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Kemudian, dalam bahasa Melayu/Indonesia ada kata menggunakan ~u, dalam bahasa Tagalog diganti menjadi ~o:</figcaption>
 </figure>
-
-Kemudian, dalam bahasa Melayu/Indonesia ada kata menggunakan ~u, dalam bahasa Tagalog diganti menjadi ~o:
 
 <figure>
   <img src="/images/migrated/inline/tagalogdaftar2-b228cc.jpeg" alt="Dokumentasi Spektakel" loading="lazy" />
@@ -83,8 +78,6 @@ Dan berikut contoh lain kata-kata dalam Tagalog yang mirip dengan bahasa Melayu/
 Dalam perjalanannya hingga hari ini, kedua bahasa tersebut tentunya berevolusi. Arus pertukaran informasi serta referensi literatur yang terbuka, memberikan kedua bahasa kesempatan untuk berkembang dengan menyerap lebih banyak bahasa dan melakukan pembaharuan.
 
 Bahasa Malaysia/Indonesia dengan Tagalog mungkin sama dan berbeda disaat bersamaan, namun jelas keunikan ini menjadi identitas serta bukti kuat keterkaitan satu dengan lainnya. Memahami hal ini, juga membuka peluang pengertian dan pemahaman tentang keragaman budaya dan sejarah – dimana hari ini hal tersebut teramat kita butuhkan kala terjadi usaha penyeragaman secara global yang bisa menghilangkan kedirian kita.
-
- 
 
 **Referensi:**
 

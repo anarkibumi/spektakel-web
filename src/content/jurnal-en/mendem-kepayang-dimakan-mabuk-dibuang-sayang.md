@@ -25,9 +25,8 @@ Out of the collective memory of peoples across the Archipelago, long familiar wi
 
 <figure>
   <img src="/images/migrated/inline/2-3-d280be.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Processed <em>kepayang</em>, one of the key spices behind the distinctive flavors of Torajan cuisine. (Photo: Steffi Stephanie.)</figcaption>
 </figure>
-
-Processed *kepayang*, one of the key spices behind the distinctive flavors of Torajan cuisine. (Photo: Steffi Stephanie.)
 
 ### Tracing the trail of *kepayang*
 
@@ -39,9 +38,8 @@ Because the fruit fell in such abundance, passersby were tempted to taste it. Ye
 
 <figure>
   <img src="/images/migrated/inline/artikel-mendem-kepayang-b5eb4c.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption><em>Kepayang</em> fruit, which grows widely across Indonesia. Different cultures throughout the archipelago have developed their own ways to put this toxic fruit to use. (Photo: Institut Pertanian Bogor Archive.)</figcaption>
 </figure>
-
-*Kepayang* fruit, which grows widely across Indonesia. Different cultures throughout the archipelago have developed their own ways to put this toxic fruit to use. (Photo: Institut Pertanian Bogor Archive.)
 
 Still within the Kepahiang region, the phrase *mabuk kepayang* is also used to describe the queasy sensation of motion sickness. To reach Kepahiang, travelers must navigate the Liku Sembilan pass, a steep, undulating road of sharp switchbacks. After enduring the grueling terrain, many drivers pull over at a roadside *warung* to settle their stomachs on the way into town. Half-jokingly, they call that woozy feeling *mabuk kepayang*.
 
@@ -53,9 +51,8 @@ In Java, the *kepayang* tree is known as *picung* or *pucung*, while its seed is
 
 <figure>
   <img src="/images/migrated/inline/4-8-f98c08.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>One way <em>kepayang</em> is prepared is as a spice paste. In Toraja in particular, a dish cooked with this preparation is known as <em>pantollo pamarrasan</em>. (Photo: Steffie Stephanie.)</figcaption>
 </figure>
-
-One way *kepayang* is prepared is as a spice paste. In Toraja in particular, a dish cooked with this preparation is known as *pantollo pamarrasan*. (Photo: Steffie Stephanie.)
 
 Rather than being discarded or ignored, this intoxicating fruit was far more often put to use for survival—testament to *ilmu titen*, to borrow a Javanese term for keen empirical observation, and to the ingenuity of the Archipelago’s ancestors, who never let nature go to waste. The Dayak coated the tips of hunting arrows and spears with *kepayang* toxin. Meanwhile, Malay and Bantenese fishers carried *kepayang* leaves and chopped *kluwek* seeds out to sea to preserve their catch.
 
@@ -69,9 +66,8 @@ Remarkably, Torajans eat more than just the flesh. They also put the inner *kluw
 
 <figure>
   <img src="/images/migrated/inline/3-7-c9ae43.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>An array of traditional Torajan dishes prepared with <em>kepayang</em>. (Photo: Steffie Stephanie.)</figcaption>
 </figure>
-
-An array of traditional Torajan dishes prepared with *kepayang*. (Photo: Steffie Stephanie.)
 
 Most often, *pamarrasan* becomes *pantollo pamarrasan*, a signature Torajan stew akin to Javanese *rawon*, though with an even darker, inkier broth. The flavor profile is somewhat similar too: deeply savory, lifted by the fragrance of kaffir lime leaves and lemongrass. Common proteins include pork, paddy-field eel, milkfish (*ikan bolu* or *bandeng*), carp, and water buffalo (reserved for special ceremonies). *Pangi* can also be added to the pot, though usually only for celebratory occasions rather than everyday meals. *Pangi* itself has a mild, nearly neutral taste, and once cooked takes on a texture reminiscent of bamboo shoots.
 
@@ -81,9 +77,8 @@ Cooking with *pucung* was immensely popular among the Betawi at the time. In his
 
 <figure>
   <img src="/images/migrated/inline/5-7-5dab61.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>A plate of <em>pentollo pamarrasan</em>. (Photo: SPEKTAKEL/Steffi Stephanie.)</figcaption>
 </figure>
-
-A plate of *pentollo pamarrasan*. (Photo: SPEKTAKEL/Steffi Stephanie.)
 
 There is at least one other wildly popular dish built on *kluwek*: *rawon*. Who hasn’t heard of it? This East Javanese classic brings together tender beef, bean sprouts, salted duck egg, shrimp crackers (*kerupuk udang*), and a scattering of crisp fried shallots in a jet-black broth tinted by *kluwek*. Known since the Old Javanese era, *rawon* is thought to have once been courtly fare, since it relied on beef—an expensive ingredient generally reserved for the nobility. Its name appears in the *Kakawin Bhomokaya*, composed by Mpu Panuluh of the Kediri Kingdom (1041–1222), as *rarawwan*. The earliest recorded recipe, meanwhile, appears in *Serat Wulangan Olah-Olah Warna-Warni*, a compilation of recipes from the Mangkunegaran Court of Surakarta printed in 1926.
 

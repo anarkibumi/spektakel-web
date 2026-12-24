@@ -23,9 +23,8 @@ At the outset, Ibu Joyce Heryanto, one of YMMI’s co-founders, told me that sch
 
 <figure>
   <img src="/images/migrated/inline/anak-menulis-laporan-36fff3.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Children writing their local food documentation reports. (Photo: Maria Stephanie.)</figcaption>
 </figure>
-
-Children writing their local food documentation reports. (Photo: Maria Stephanie.)
 
 Since I have a background in Food Science and love to write, I pitched an idea: “What if we create a local food documentation program?” The idea grew out of my admiration for the sheer abundance of food resources in NTT, something I had witnessed firsthand during my very first visit there in early 2020. Ironically, people in NTT have long internalized a stigma handed down from the center—that their province is a marginal region of parched soil, starved of nutritious food. In reality, a remarkable variety of wild plants and cultivated crops have sustained communities across NTT for generations, including the Atoin Meto, one of the major ethnic groups on Timor Island. Sadly, much of this knowledge about local foods was never passed down to younger generations in the wake of the Green Revolution, which swept the country from the 1960s through the 1980s.
 
@@ -35,9 +34,8 @@ I envisioned the facilitators and their tutoring students gathering information 
 
 <figure>
   <img src="/images/migrated/inline/joyce-hartanto-neno-dan-siska-kilala-4f1200.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>(Left to right) Joyce Hartanto, initiator of YMMI. Neno and Siska Kilala, two facilitators from YMMI-O’of Tilun. (Photo: Maria Stephanie.)</figcaption>
 </figure>
-
-(Left to right) Joyce Hartanto, initiator of YMMI. Neno and Siska Kilala, two facilitators from YMMI-O’of Tilun. (Photo: Maria Stephanie.)
 
 In my mind, executing the program seemed straightforward enough. How hard could it be to describe a plant—from the color of its leaves and its height to the shape of its fruit and the type of its roots? I had even prepared a template that the facilitators and children could follow to organize their writing systematically. As it turned out, following the *template* I had provided was not nearly as easy for them as I had assumed. For the facilitators, it only took a few practice rounds before they could write fairly fluently. With the children, however, it was a different story: even their grasp of proper, standard Indonesian was still limited. Naturally, their progress was quite slow during the first few months.
 
@@ -47,9 +45,8 @@ Did Neno and his fellow facilitators at O’of Tilun have a special method for h
 
 <figure>
   <img src="/images/migrated/inline/buku-em-he-tah-dan-laporan-anak-anak-598171.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>The book <em>Em He Tah!</em>, featuring written local food documentation reports by the children mentored by YMMI-O’of Tilun. (Photo: Maria Stephanie.)</figcaption>
 </figure>
-
-The book *Em He Tah!*, featuring written local food documentation reports by the children mentored by YMMI-O’of Tilun. (Photo: Maria Stephanie.)
 
 This approach made the children eager and happy to read, without needing to be prodded by the facilitators. In formal schools, reading was rarely enjoyable; some students even felt intimidated. “When a child seems lazy, the teacher threatens to hit them—and sometimes actually does,” Neno added. By cultivating a joyful, low-stress learning environment, the children attending the *bimbel* sessions at O’of Tilun gradually began reading books more fluently, carrying that confidence back into their formal classrooms.
 
@@ -57,9 +54,8 @@ Siska Kilala, another YMMI-O’of Tilun facilitator, took a different tack when 
 
 <figure>
   <img src="/images/migrated/inline/neno-dan-anak-anak-69bc18.png" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Neno and the children mentored by YMMI-O’of Tilun. (Photo: Maria Stephanie.)</figcaption>
 </figure>
-
-Neno and the children mentored by YMMI-O’of Tilun. (Photo: Maria Stephanie.)
 
 ### One Stroke of the Oar, Two or Three Islands Crossed
 

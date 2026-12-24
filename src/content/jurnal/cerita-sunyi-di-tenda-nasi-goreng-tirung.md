@@ -14,29 +14,27 @@ rubrik: "ini-indonesia"
 
 Belakangan Prima sedang getol menonton serial Netflix tentang seorang pria yang memanfaatkan akhir pekannya untuk berkendara ke penjuru Jepang sembari mengunjungi warung-warung makan atau restoran enak, tapi “terancam tutup” karena bermacam alasan, *The Road of Red Restaurant List* judulnya.
 
-Agaknya, Prima melihat hobi yang sama dengan karakter dalam serial itu. Ia juga senang berkeliling kota mencari cerita. Mampir ke tempat-tempat baru. Maka, tontonan ia ini memberinya misi baru untuk berkendara berkeliling kotanya, Pemalang. untuk sekedar mencicipi warung-warung makan kelas wahid yang tak banyak mendapat eksposur dan belum jelas kelanjutannya nanti. 
+Agaknya, Prima melihat hobi yang sama dengan karakter dalam serial itu. Ia juga senang berkeliling kota mencari cerita. Mampir ke tempat-tempat baru. Maka, tontonan ia ini memberinya misi baru untuk berkendara berkeliling kotanya, Pemalang. untuk sekedar mencicipi warung-warung makan kelas wahid yang tak banyak mendapat eksposur dan belum jelas kelanjutannya nanti.
 
-Perjalanannya dimulai tak jauh dari rumah, tepatnya di Komplek Stadion Mochtar Pemalang. Ada satu tenda nasi goreng yang sudah lebih dua dekade silam konsisten mangkal di sana. Tenda itu milik Pak Tirung, laki-laki paruh baya yang sudah melakoni pekerjaan ini sejak masa remaja.  
+Perjalanannya dimulai tak jauh dari rumah, tepatnya di Komplek Stadion Mochtar Pemalang. Ada satu tenda nasi goreng yang sudah lebih dua dekade silam konsisten mangkal di sana. Tenda itu milik Pak Tirung, laki-laki paruh baya yang sudah melakoni pekerjaan ini sejak masa remaja.
 
 <figure>
   <img src="/images/migrated/inline/nasi-goreng-tirung-2-e47ef7.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Tenda nasi goreng sederhana Pak Tirung yang ia buka sejak 20 tahun silam di Komplek Stadion Mekar.</figcaption>
 </figure>
 
-Tenda nasi goreng sederhana Pak Tirung yang ia buka sejak 20 tahun silam di Komplek Stadion Mekar.
-
-Malam itu Prima mampir ke tenda gerobak Pak Tirung. Jika biasanya pelanggan Pak Tirung yang datang dengan cerita-cerita mereka sembari menutup hari. Kali ini, justru Prima datang untuk mendengar cerita sunyi Pak Tirung. 
+Malam itu Prima mampir ke tenda gerobak Pak Tirung. Jika biasanya pelanggan Pak Tirung yang datang dengan cerita-cerita mereka sembari menutup hari. Kali ini, justru Prima datang untuk mendengar cerita sunyi Pak Tirung.
 
 ***
 
-Ketika orang-orang memanfaatkan malamnya untuk bersantai setelah pulang kerja, lain hal dengan Pak Tirung. Bersama adik iparnya, hari mereka baru dimulai saat senja menjelang. Sore hari, duo penjual nasi goreng ini mulai mendorong gerobaknya sore hari hingga 10 kilometer dari kediaman mereka. Biasanya saat bada Maghrib berkumandang, barulah Pak Tirung dan adik iparnya tiba di titik pangkalan. 
+Ketika orang-orang memanfaatkan malamnya untuk bersantai setelah pulang kerja, lain hal dengan Pak Tirung. Bersama adik iparnya, hari mereka baru dimulai saat senja menjelang. Sore hari, duo penjual nasi goreng ini mulai mendorong gerobaknya sore hari hingga 10 kilometer dari kediaman mereka. Biasanya saat bada Maghrib berkumandang, barulah Pak Tirung dan adik iparnya tiba di titik pangkalan.
 
 Sepanjang malam, keduanya dengan sabar akan menanti dan melayani pelanggan. Baik itu sekadar orang yang kebetulan lewat, atau warga sekitar yang sudah jadi langganan tetapnya. Baru saat subuh menjelang, keduanya pulang untuk beristirahat.
 
 <figure>
   <img src="/images/migrated/inline/nasi-goreng-tirung-9-c8fc09.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Radio klasik yang menjadi salah satu andalan Pak Tirung dan adik iparnya menghibur diri di malam-malam sepi.</figcaption>
 </figure>
-
-Radio klasik yang menjadi salah satu andalan Pak Tirung dan adik iparnya menghibur diri di malam-malam sepi.
 
 Usianya kini sudah menginjak 63 tahun. Sebelum akhirnya memutuskan buka usaha nasi goreng sendiri. Pak Tirung di usia remaja sudah sering mengikuti rutinitas yang sama dengan mengikuti sanak saudaranya yang berjualan di sekitar kota.
 
@@ -46,11 +44,10 @@ Sepanjang jalan menuju titik pangkalan, biasanya Tirung mengetuk kentungan denga
 
 <figure>
   <img src="/images/migrated/inline/nasi-goreng-tirung-4-370969.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Jaket tebal, cidung kepala, dan rokok kretek menjadi sahabatnya melawan dingin malam.</figcaption>
 </figure>
 
-Jaket tebal, cidung kepala, dan rokok kretek menjadi sahabatnya melawan dingin malam.
-
-Sekian menit berlalu, denting spatula dengan wajan seraya harum aroma khas tumisan bawang, telur, dan bumbu lainnya pun terdengar. Suaranya menyatu menghambur ke udara dan menggelitik lidah. 
+Sekian menit berlalu, denting spatula dengan wajan seraya harum aroma khas tumisan bawang, telur, dan bumbu lainnya pun terdengar. Suaranya menyatu menghambur ke udara dan menggelitik lidah.
 
 Menu yang ditawarkan Pak Tirung tidak neko-neko: nasi goreng, mie rebus, dan mie goreng. Ia bisa saja menambah menunya seperti banyak kedai nasi goreng lain yang awam menawarkan capcay, kwetiau, nasi gila, atau lainnya, tapi ia memilih untuk tidak melakukannya. "Saya nggak mau mereka yang sudah lapar disuruh nunggu lebih lama karena pesanannya beda-beda," jawabnya santai.
 
@@ -60,22 +57,20 @@ Saat disantap, rasa pedas-manis langsung membungkus lidah. Acarnya yang cenderun
 
 <figure>
   <img src="/images/migrated/inline/nasi-goreng-tirung-7-67356e.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Sepiring mie goreng bikinan Pak Tirung. Resepnya mirip dengan sajian nasi gorengnya, dengan tambahan taburan ebi yang membuat rasanya semakin istimewa.</figcaption>
 </figure>
-
-Sepiring mie goreng bikinan Pak Tirung. Resepnya mirip dengan sajian nasi gorengnya, dengan tambahan taburan ebi yang membuat rasanya semakin istimewa.
 
 Di Pemalang sendiri ada dua mazhab nasi goreng. Ada nasi goreng Pemalang yang hanya sedikit menggunakan sedikit kecap. Ada pula nasi goreng Jrakah, diambil dari nama desa yang melahirkan banyak pembuat nasi goreng khas itu. Nasi goreng Jrakah punya sentuhan kecap nan kuat. Saking tersohornya nasi goreng ini, desa yang terletak 15 km dari rumah Prima itu pun mendapat cap sebagai desa penghasil tukang nasi goreng kelas wahid di Pemalang. Bahkan sampai didirikan patung nasi goreng beserta gerobaknya di depan gapura desa.
 
-Namun, apapun nasi goreng yang Anda santap di Pemalang, kedua mazhab ini punya ciri khas yang sama: nasi pera sebagai bahan wajib. Sama halnya dengana nasi goreng dari Tegal yang rasanya mungkin lebih familiar bagi banyak warga Ibukota (red: kebanyakan penjual nasi goreng di Jakarta berasal dari berbagai penjuru Tegal), dengan sentuhan kecap manis yang kuat. Nasi pera yang keras membuat nasi goreng yang disajikan tidak menggumpal dan membuat pengalaman makannya menjadi lebih nikmat. 
+Namun, apapun nasi goreng yang Anda santap di Pemalang, kedua mazhab ini punya ciri khas yang sama: nasi pera sebagai bahan wajib. Sama halnya dengana nasi goreng dari Tegal yang rasanya mungkin lebih familiar bagi banyak warga Ibukota (red: kebanyakan penjual nasi goreng di Jakarta berasal dari berbagai penjuru Tegal), dengan sentuhan kecap manis yang kuat. Nasi pera yang keras membuat nasi goreng yang disajikan tidak menggumpal dan membuat pengalaman makannya menjadi lebih nikmat.
 
 Di sektiar tempat mangkalnya, nama Tirung sudah cukup dikenal. Bagaimana lagi, sudah dua dekade ia setia, siap, sedia memadamkan rasa lapar warga di Komplek Stadion Mochtar kala tengah malam. Campuran ebi dalam resep Pak Tirung memang sering membuat banyak yang rindu untuk mencobanya lagi dan lagi.
 
 <figure>
   <img src="/images/migrated/inline/nasi-goreng-tirung-10-6d13d8.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Tangan Pak Tirung masih begitu lincah mengolah menu-menu sederhana yang sudah ia sajikan dan sempurnakan selama 20 tahun lebih perjalanannya menjadi tukang nasi goreng.</figcaption>
 </figure>
 
-Tangan Pak Tirung masih begitu lincah mengolah menu-menu sederhana yang sudah ia sajikan dan sempurnakan selama 20 tahun lebih perjalanannya menjadi tukang nasi goreng.
-
-Namun, entah sampai berapa lama lagi Pak Tirung akan berjualan dan mengisi malam di Komplek Stadion Mochtar. Ia masih belum tahu apakah bisnisnya ini akan terus berlanjut saat ia sudah tak kuat lagi berjualan. 
+Namun, entah sampai berapa lama lagi Pak Tirung akan berjualan dan mengisi malam di Komplek Stadion Mochtar. Ia masih belum tahu apakah bisnisnya ini akan terus berlanjut saat ia sudah tak kuat lagi berjualan.
 
 Hampir semua anaknya sudah bekerja dan berkeluarga, bahkan hingga jauh ke Jakarta. Termasuk juga anak bungsunya yang masih ragu untuk melanjutkan. Ia juga tak tahu apakah iparnya bisa dan mampu meneruskan usaha sederhananya ini. Lantas prima kembali menginat serial Netflix yang menjadi alasan ia menulis cerita Pak Tirung seraya membatin, “Semoga kelak ia tahu bagaimana Bapaknya memanusiakan pelanggannya dengan kesederhanaan dan konsistensi rasa makanannya.”

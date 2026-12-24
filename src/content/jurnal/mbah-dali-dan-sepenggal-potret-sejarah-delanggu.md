@@ -20,9 +20,8 @@ Tidak disangka Mbah Dali justru turut berkunjung ke Sanggar Rojolele, sebuah ent
 
 <figure>
   <img src="/images/migrated/inline/mbah-dali-di-pintu-air-yang-mengatur-aliran-air-ke-desanya-d-899961.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Mbah Dali di pintu air yang mengatur aliran air ke desanya. Dari cerita Mbah, pintu air ini dibuat atas jasa Pak Mantri. (Foto: Spektakel/Risna Anggaresa)</figcaption>
 </figure>
-
-Mbah Dali di pintu air yang mengatur aliran air ke desanya. Dari cerita Mbah, pintu air ini dibuat atas jasa Pak Mantri. (Foto: Spektakel/Risna Anggaresa)
 
 Dalam ingatan masa kecil Mbah Dali, bertani adalah sebuah warisan orang tua yang masih beliau pegang hingga kini. Perjalanan beliau menjadi petani hingga saat ini dimulai ketika remaja. Mbah Dali tidak tamat sekolah dasar yang pada waktu itu masih disebut Sekolah Rakyat. Yang beliau ingat, beliau diajak ayahnya ke sawah dan diajari teknik-teknik bertani dimulai dari nutu padi; sebuah proses pengolahan gabah menjadi beras dengan cara ditumbuk. Saat ini, di usia beliau sudah 84 tahun, Mbah Dali masih menghabiskan pagi dan petangnya di sawah untuk merawat apa yang beliau anggap warisan paling berharga dari orang tuanya.
 
@@ -36,15 +35,14 @@ Kota ini begitu banyak mengalami perubahan beserta dinamikanya. Pada eranya, ada
 
 <figure>
   <img src="/images/migrated/inline/foto-foto-keluarga-mbah-dali-yang-dipajang-di-atas-pintu-kam-ceee01.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Foto-foto keluarga Mbah Dali yang dipajang di atas pintu kamar. (Foto: Spektakel/Risna Anggaresa)</figcaption>
 </figure>
 
-Foto-foto keluarga Mbah Dali yang dipajang di atas pintu kamar. (Foto: Spektakel/Risna Anggaresa)
+Gedung Societet pernah dibangun di Delanggu, meskipun peninggalan sisa gedung tersebut masih belum ditemukan bekasnya. Hanya saja, krisis yang dialami dunia pada era 1920-an turut mempengaruhi perekonomian Belanda pada masa itu. Pabrik gula ditutup, dan akhirnya diganti menjadi pabrik goni yang menjadi salah satu pabrik goni yang memproduksi goni terbesar di Indonesia pada masa itu — yang pada akhirnya tutup juga. Akhirnya Delanggu hingga kini kembali menjadi salah satu lumbung padi di area Jawa Tengah.
 
-Gedung Societet pernah dibangun di Delanggu, meskipun peninggalan sisa gedung tersebut masih belum ditemukan bekasnya. Hanya saja, krisis yang dialami dunia pada era 1920-an turut mempengaruhi perekonomian Belanda pada masa itu. Pabrik gula ditutup, dan akhirnya diganti menjadi pabrik goni yang menjadi salah satu pabrik goni yang memproduksi goni terbesar di Indonesia pada masa itu — yang pada akhirnya tutup juga. Akhirnya Delanggu hingga kini kembali menjadi salah satu lumbung padi di area Jawa Tengah. 
+Mbah Dali adalah salah satu dari sedikit sepuh yang menjadi bagian dari hampir setiap fase-fase Delanggu. Menyaksikan perubahan wajah Delanggu yang ceritanya juga tersimpan dalam kerut-kerut wajah si mbah yang lincah ini.
 
-Mbah Dali adalah salah satu dari sedikit sepuh yang menjadi bagian dari hampir setiap fase-fase Delanggu. Menyaksikan perubahan wajah Delanggu yang ceritanya juga tersimpan dalam kerut-kerut wajah si mbah yang lincah ini. 
-
-Salah satu babak dalam cerita Delanggu  yang dituturkan oleh Mbah Dali (yang diceritakan cukup berulang oleh beliau), ialah Tragedi Kentong Gobyok—babak yang cukup mencekam dalam sejarah Delanggu. 
+Salah satu babak dalam cerita Delanggu  yang dituturkan oleh Mbah Dali (yang diceritakan cukup berulang oleh beliau), ialah Tragedi Kentong Gobyok—babak yang cukup mencekam dalam sejarah Delanggu.
 
 “*Lanang-lanang niku do dibedhili, ono sing dibeleh nggih-an.*” (para laki-laki ditembak, ada yang digorok)
 
@@ -54,23 +52,21 @@ Mbah Dali tidak secara eksplisit menyebutkan tragedi yang beliau rasakan pada wa
 
 <figure>
   <img src="/images/migrated/inline/iki-ki-lawas-ning-landep-yo-mas_-ini-sudah-lama-tapi-tajam-y-36adf9.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption><em>&quot;Iki ki lawas ning landep yo mas_&quot;</em> (Ini sudah lama, tapi tajam ya, Mas), ujar Mbah Dali ketika menunjukkan perkakasnya. (Foto: Spektakel/Risna Anggaresa)</figcaption>
 </figure>
-
-*"Iki ki lawas ning landep yo mas_"* (Ini sudah lama, tapi tajam ya, Mas), ujar Mbah Dali ketika menunjukkan perkakasnya. (Foto: Spektakel/Risna Anggaresa)
 
 Tragedi ini merupakan salah satu rangkaian peristiwa Gestapu, yang terjadi di wilayah Klaten. Tragedi Kentong Gobyok adalah sebuah tragedi kekerasan yang terjadi di wilayah Klaten dan Delanggu pada akhir Oktober 1965. Peristiwa ini dinamai demikian lantaran bunyi kentongan yang dipukul terus-menerus sebagai tanda adanya kegemparan atau bahaya berkumandang di sepanjang jalan Jogja-Solo, mulai dari wilayah barat Klaten (Prambanan) hingga wilayah timur Klaten (Delanggu). Salah satu penyebab utamanya adalah ketegangan politik pasca Gestapu yang menjadikan rivalitas PKI dan PNI memuncak di Klaten dan sekitarnya.
 
-Pada waktu itu, Mbah Dali masih tergabung dalam Sarbupri (Sarekat Buruh Perkebunan Republik Indonesia yang merupakan salah satu organisasi bentukan PKI) memiliki risiko tinggi untuk menjadi korban penculikan. Untung saja beliau bersama mayoritas laki-laki di desanya mencari aman di rumah Pak Mantri — orang yang pada waktu itu memiliki pengaruh sehingga tentara dan orang-orang yang anti dengan PKI menyeganinya. Setiap malam selama tragedi ini, laki-laki di desanya bersuaka di rumah Pak Mantri. Mereka datang membawa makanan ringan dan minuman, berjaga-jaga ataupun merehatkan diri, dan baru kembali ke rumah masing-masing ketika fajar sudah tiba. 
+Pada waktu itu, Mbah Dali masih tergabung dalam Sarbupri (Sarekat Buruh Perkebunan Republik Indonesia yang merupakan salah satu organisasi bentukan PKI) memiliki risiko tinggi untuk menjadi korban penculikan. Untung saja beliau bersama mayoritas laki-laki di desanya mencari aman di rumah Pak Mantri — orang yang pada waktu itu memiliki pengaruh sehingga tentara dan orang-orang yang anti dengan PKI menyeganinya. Setiap malam selama tragedi ini, laki-laki di desanya bersuaka di rumah Pak Mantri. Mereka datang membawa makanan ringan dan minuman, berjaga-jaga ataupun merehatkan diri, dan baru kembali ke rumah masing-masing ketika fajar sudah tiba.
 
 “*Setunggal RW niku nglindunge ting mas kulo. Maghrib niku ngumpul. Coro dene ndelikke nyowo, wonten tiyang ngarah badhe mundhut sinten, adepan kalih mas kulo.*” (satu RW berlindung di Pak Mantri, maghrib berkumpul. Begitulah caranya menyelamatkan nyawa, ada yang mau mencari - untuk diculik - orang, harus berhadapan dengan Pak Mantri)
 
-Pak Mantri yang Mbah Dali ceritakan bukanlah mantri dalam artian dokter, namun Pak Mantri ini adalah pekerja di dinas pengairan yang bertugas menjaga keberlangsungan aliran air di kawasan Delanggu. Mbah Dali lebih sering memanggilnya “mas kulo”. Kehadiran peran Pak Mantri yang masih bisa dirasakan masyarakat hingga saat ini adalah beberapa gejlig atau pintu air yang berfungsi mengalirkan air dari sungai-sungai utama di Delanggu ke persawahan melalui parit-parit berukuran lebih kecil. 
+Pak Mantri yang Mbah Dali ceritakan bukanlah mantri dalam artian dokter, namun Pak Mantri ini adalah pekerja di dinas pengairan yang bertugas menjaga keberlangsungan aliran air di kawasan Delanggu. Mbah Dali lebih sering memanggilnya “mas kulo”. Kehadiran peran Pak Mantri yang masih bisa dirasakan masyarakat hingga saat ini adalah beberapa gejlig atau pintu air yang berfungsi mengalirkan air dari sungai-sungai utama di Delanggu ke persawahan melalui parit-parit berukuran lebih kecil.
 
 <figure>
   <img src="/images/migrated/inline/mbah-dali-menunjukkan-foto-beliau-dan-rekannya-bersama-anggo-231c1b.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Mbah Dali menunjukkan foto beliau dan rekannya, bersama anggota DPR. (Foto: Spektakel/Risna Anggaresa)</figcaption>
 </figure>
-
-Mbah Dali menunjukkan foto beliau dan rekannya, bersama anggota DPR. (Foto: Spektakel/Risna Anggaresa)
 
 “*Daerah mriki pengairane sae sedoyo. Lajengan niku alur pengairan saking inggil niku sekeco, sakniki sampun kangge bangunan. Nanging nggih tau pengairan e kurang.*”(Daerah ini pengairannya bagus semua. Alur pengairan dari atas bagus, (meskipun) sekarang sudah jadi bangunan. Tetapi juga pernah (kejadian) alirannya kurang)
 
@@ -84,13 +80,12 @@ Diberkahinya usia panjang kepada sesepuh desa saat ini adalah berkat perlindunga
 
 ### Babak-babak Kehidupan Mbah Dali
 
-Mbah Dali lahir dan hidup hanya di Delanggu. Rumah yang Mbah Dali tempati saat ini adalah rumah yang beliau bangun dengan tangannya sendiri dengan bantuan istrinya. Mbah Dali menikah dengan gadis desa tempat beliau tinggal di usia 25 tahun, beberapa bulan sebelum peristiwa Gestapu. 
+Mbah Dali lahir dan hidup hanya di Delanggu. Rumah yang Mbah Dali tempati saat ini adalah rumah yang beliau bangun dengan tangannya sendiri dengan bantuan istrinya. Mbah Dali menikah dengan gadis desa tempat beliau tinggal di usia 25 tahun, beberapa bulan sebelum peristiwa Gestapu.
 
 <figure>
   <img src="/images/migrated/inline/mbah-dali-di-ruang-tamu-rumahnya-2ac29d.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Mbah Dali di ruang tamu rumahnya. (Foto: Spektakel/Risna Anggaresa)</figcaption>
 </figure>
-
-Mbah Dali di ruang tamu rumahnya. (Foto: Spektakel/Risna Anggaresa)
 
 “*Rumiyin ting ler, nggene tiyang sepuh kulo. Terus kulo sampun rabi, terus bapak kulo ken milih ning kene opo lor, Man, kidul no pak, pinggir dalan.*” (Dulu di sebelah utara, di rumah orang tua. Lalu setelah menikah, bapak saya menawarkan mau di sini atau di utara, Man (Mbah Dali). Selatan dong pak, di pinggir jalan)
 
@@ -102,9 +97,8 @@ Setelah berakhir karirnya di pabrik goni, Mbah Dali menjalani beragam profesi se
 
 <figure>
   <img src="/images/migrated/inline/motor-supra-lama-dan-sabit-yang-terawat-pusaka-yang-selalu-m-b16fe7.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Motor Supra lama dan sabit yang terawat. Pusaka yang selalu Mbah Dali bawa ketika mengurus sawah. (Foto: Spektakel/Risna Anggaresa)</figcaption>
 </figure>
-
-Motor Supra lama dan sabit yang terawat. Pusaka yang selalu Mbah Dali bawa ketika mengurus sawah. (Foto: Spektakel/Risna Anggaresa)
 
 ### Menyaksikan Pasang-Surut Beras Rojolele
 
@@ -118,9 +112,8 @@ Pecahnya Gestapu adalah akhir cerita dari hiburan rakyat yang dinikmati Mbah Dal
 
 <figure>
   <img src="/images/migrated/inline/salah-satu-bangunan-bekas-peninggalan-pabrik-karung-goni-yan-e0191b.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Salah satu bangunan bekas peninggalan pabrik karung goni yang ikonik di Delanggu. (Foto: Spektakel/Risna Anggaresa)</figcaption>
 </figure>
-
-Salah satu bangunan bekas peninggalan pabrik karung goni yang ikonik di Delanggu. (Foto: Spektakel/Risna Anggaresa)
 
 Memang, sejarah tak selalu bergerak linier. Di 2019, Mbah Dali bersama anak-anak muda dari Sanggar Rojolele berinisiasi untuk membangkitkan kembali si putih harum kebanggaan Delanggu itu. Melalui banyak cara yang melibatkan banyak hal termasuk menarik peran pemerintah terkait, akhirnya Rojolele kembali ditanam di sawah-sawah Delanggu. Bagi saya sendiri, kembalinya beras ini sama artinya dengan mendekatkan diri ke perjumpaan dengan tokoh dalam cerita rakyat. Bagi Mbah Dali tentu lebih dari itu, kembalinya beras Rojolele sama saja dengan mengembalikan barang berharga yang dulu sempat dirampas. Sebuah warisan yang kini kembali ke pangkuan.
 

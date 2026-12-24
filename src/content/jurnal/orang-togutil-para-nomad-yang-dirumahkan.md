@@ -18,9 +18,8 @@ Pemburu yang ulung, serta peramu yang handal. Untuk memenuhi kebutuhan hidup lai
 
 <figure>
   <img src="/images/migrated/inline/togutil-5-22af5c.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Perkampungan Pemerintah</figcaption>
 </figure>
-
-Perkampungan Pemerintah
 
 Semenjak era 1990-an banyak orang Togutil yang telah menukar gaya hidup nomaden mereka dengan tinggal di rumah-rumah dalam perkampungan buatan Pemerintah atau sekadar tinggal berdekatan dengan kampung modern itu. Namun, mereka masih mengandalkan hutan untuk memenuhi kebutuhan hidup mereka. Hampir setiap hari mereka pergi ke dalam hutan.
 
@@ -32,9 +31,8 @@ Berbagai komoditas tadi jika telah dipanen akan dibawa ke perkampungan transmigr
 
 <figure>
   <img src="/images/migrated/inline/togutil-3-3fc3fb.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Pemenuhan Kebutuhan</figcaption>
 </figure>
-
-Pemenuhan Kebutuhan
 
 Sagu dan singkong memang sengaja ditanam oleh orang Togutil untuk makanan pokok mereka. Kebun sagu banyak terdapat di pinggiran kampung, sebelum memasuki kawasan hutan primer. Singkong dibudidayakan di ladang atau halaman rumah. Pemenuhan kebutuhan hidup selain karbohidrat didapatkan masyarakat Togutil di hutan Halmahera.
 
@@ -58,9 +56,8 @@ Selain menerima hasil bumi masyarakat Togutil, para transmigran mengajarkan tekn
 
 <figure>
   <img src="/images/migrated/inline/togutil-2-b2e7a9.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Masyarakat merdeka?</figcaption>
 </figure>
-
-Masyarakat merdeka?
 
 Maklum jika kita kemudian mengira bahwa segala hal “baik” yang dibawa orang luar tadi akan membuat kehidupan masyarakat Togutil berkembang positif. Namun ternyata tidak. Hal-hal asing tadi mereka kunyah sungguh perlahan. Tidak memberi banyak arti bagi kesentosaan yang diinginkan.
 

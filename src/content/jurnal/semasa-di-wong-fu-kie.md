@@ -18,21 +18,18 @@ Kali ini, kami mengunjungi Pecinan untuk mencoba masakan Tionghoa khas Hakka yan
 
 <figure>
   <img src="/images/migrated/inline/image7-e1515609076285-d88f87.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Salah satu juru masak sedang mempersiapkan bahan masakan di dapur Wong Fu Kie.</figcaption>
 </figure>
-
-Salah satu juru masak sedang mempersiapkan bahan masakan di dapur Wong Fu Kie.
 
 <figure>
   <img src="/images/migrated/inline/image6-e1515609042573-49fe09.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Dapur Wong Fu Kie berada di bagian depan, baru kemudian pelanggan akan masuk ke ruang makan.</figcaption>
 </figure>
-
-Dapur Wong Fu Kie berada di bagian depan, baru kemudian pelanggan akan masuk ke ruang makan.
 
 <figure>
   <img src="/images/migrated/inline/image2-e1515609061184-287979.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Kalender-kalender Tionghoa yang menghiasi ruang makan Wong Fu Kie.</figcaption>
 </figure>
-
-Kalender-kalender Tionghoa yang menghiasi ruang makan Wong Fu Kie.
 
 Ruang makan ini belum dipenuhi pelanggan, tetapi menu-menu yang hanya berisi jenis makanan tanpa daftar harga telah bertebaran di atas meja. Dinding sebelah kanan dan kiri dihiasi dengan kalender-kalender Tionghoa, tak lupa ada patung kucing pembawa keberuntungan yang ditaruh di salah satu rak.
 
@@ -58,15 +55,13 @@ Pernyataan tersebut menjelaskan mengapa wong san fumak memiliki cita rasa bawang
 
 <figure>
   <img src="/images/migrated/inline/image4-e1515609140698-2d46a8.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Beberapa wadah aluminium berjejer rapi untuk menaruh bumbu-bumbu masakan.</figcaption>
 </figure>
-
-Beberapa wadah aluminium berjejer rapi untuk menaruh bumbu-bumbu masakan.
 
 <figure>
   <img src="/images/migrated/inline/image3-e1515609154606-8417c6.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Bagian depan rumah makan Wong Fu Kie.</figcaption>
 </figure>
-
-Bagian depan rumah makan Wong Fu Kie.
 
 Rumah makan Wong Fu Kie tidak mengenal hari libur alias buka setiap hari, kecuali Imlek dan Idul Fitri. Jadi, pelanggan setia dan pembeli baru memiliki banyak waktu untuk menelusuri gang-gang di Pecinan (banyak pintu masuk menuju rumah makan ini, salah satunya gang Jalan Petak Baru di depan Pasar Asemka) dan menemukan rumah makan yang hanya ditandai angka 22 sebagai nomor rumah ini.
 

@@ -18,9 +18,8 @@ Tumbuh dalam keluarga berlatar belakang campuran Jawa dan Bali, saya selalu mera
 
 <figure>
   <img src="/images/migrated/inline/nostalgia-pasar---mencari-rupa-rupa-cf46de.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Suasana Pasar Kliwonan di Delanggu, rupa-rupa barang dagangan dijajakan di pinggir jalan sembari calon pembeli lalu-lalang, baik itu yang berjalan kaki maupun berkendara. (Foto: Spektakel/Anung Pamadya)</figcaption>
 </figure>
-
-Suasana Pasar Kliwonan di Delanggu, rupa-rupa barang dagangan dijajakan di pinggir jalan sembari calon pembeli lalu-lalang, baik itu yang berjalan kaki maupun berkendara. (Foto: Spektakel/Anung Pamadya) 
 
 Di pasar tradisional, interaksi antarmanusia menjadi awal dari setiap pertukaran. Saya mulai mengenal para pedagang dengan baik. Saya tahu di mana setiap lapak terletak, apa yang dijual, dan siapa yang selalu siap dengan lelucon atau cerita. Salah satu kenangan yang paling saya ingat adalah Pak Eli, seorang pedagang dari Lombok yang menjual tipat tahu dan janur (daun kelapa muda). Percakapan santai kami berlanjut menjadi persahabatan yang langgeng. Suatu hari, Pak Eli bahkan mengundang saya ke rumahnya di Lombok, di mana saya bertemu dengan keluarganya dan mendengar cerita tentang kehidupan di Pulau Lombok dan Gunung Rinjani. Keterhubungan seperti ini, di mana transaksi sederhana dapat membuka pintu menuju persahabatan sejati, adalah sesuatu yang hanya bisa ditemukan di pasar tradisional.
 
@@ -32,9 +31,8 @@ Pengalaman pribadi saya dengan pergeseran ini semakin terasa selama pandemi COVI
 
 <figure>
   <img src="/images/migrated/inline/nostalgia-pasar-3---suasana-pasar-yang-ramai-dan-hangat-0ee718.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Suasana ramai di Pasar Sobayan, Pedan. Para penjual, pembeli, dan mereka yang sekadar lalu-lalang mengisi waktu berkumpul di pasar. (Foto: Spektakel/Anung Pamadya)</figcaption>
 </figure>
-
-Suasana ramai di Pasar Sobayan, Pedan. Para penjual, pembeli, dan mereka yang sekadar lalu-lalang mengisi waktu berkumpul di pasar. (Foto: Spektakel/Anung Pamadya)
 
 ### Pasar tradisional yang selalu menemukan jalannya
 
@@ -44,9 +42,8 @@ Saya ingat ketika mengunjungi Pasar Legen di Bonyokan, Jatinom. Pasar yang luas 
 
 <figure>
   <img src="/images/migrated/inline/nostalgia-pasar---suasana-lapak-2-bd24f8.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Salah satu lapak penjual pakaian di Pasar Legen di Bonyokan, Jatinom yang ramai pengunjung. (Foto: Spektakel/Anung Pamadya)</figcaption>
 </figure>
-
-Salah satu lapak penjual pakaian di Pasar Legen di Bonyokan, Jatinom yang ramai pengunjung. (Foto: Spektakel/Anung Pamadya)
 
 Pasar Pahingan di Juwiring juga tetap ramai, meskipun ritel modern kian marak. Saya mendapati diri saya berjalan di antara deretan pedagang tembakau lokal; pedagang ayam, bebek, entok, dan burung hidup; bahkan layanan unik seperti perbaikan payung dan isi ulang gas. Suasana pasar ini penuh dengan energi, di mana pedagang dan pembeli terlibat dalam tawar-menawar yang bersemangat, bahkan sampai membuat jalanan macet. Yang menarik adalah pasar ini tidak hanya tentang perdagangan. Lebih dari itu, pasar ini adalah tempat untuk membangun hubungan dan merayakan budaya yang masih hidup.
 
@@ -56,9 +53,8 @@ Di perjalanan saya ke Pasar Sobayan di Pedan, Klaten, saya juga menemukan contoh
 
 <figure>
   <img src="/images/migrated/inline/nostalgia-pasar-2---para-ahli-besi-di-pasar-kliwon-delanggu-d53fb9.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Para pandai besi di Pasar Kliwonan di Delanggu yang siap menggarap pesanan ragam alat tani. (Foto: Spektakel/Anung Pamadya)</figcaption>
 </figure>
-
-Para pandai besi di Pasar Kliwonan di Delanggu yang siap menggarap pesanan ragam alat tani. (Foto: Spektakel/Anung Pamadya)
 
 Saya juga mengingat ketika mengunjungi Pasar Kliwonan di Delanggu yang hanya hidup pada hari Kliwon dalam kalender Jawa. Pasar ini mengisi jalan-jalan tidak jauh dari Stasiun Delanggu dengan pedagang makanan, burung, ikan hias, dan berbagai komoditas lainnya. Yang paling khas adalah los-los para pandai besi. Berjalan di pasar ini memberi saya sensasi waktu yang lebih lambat, seolah saya melangkah ke dunia lain yang menggabungkan elemen kuno dan modern. Pasar ini membuktikan bahwa pasar tradisional bukan hanya tentang bertahan hidup, tetapi juga alternatif gaya hidup yang penuh dengan kejutan dan kehangatan.
 
@@ -68,9 +64,8 @@ Yang membedakan pasar tradisional bukan hanya barang yang dijual, tetapi hubunga
 
 <figure>
   <img src="/images/migrated/inline/nostalgia-pasar---penjual-ternak-b8a895.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Suasana jual-beli ternak di Pasar Legen di Bonyokan. (Foto: Spektakel/Anung Pamadya)</figcaption>
 </figure>
-
-Suasana jual-beli ternak di Pasar Legen di Bonyokan. (Foto: Spektakel/Anung Pamadya)
 
 Di pasar-pasar ini, nilai sejati tidak hanya terletak pada barang yang dijual, tetapi pada hubungan yang terjalin, cerita yang dibagikan, dan tradisi budaya yang terus dipertahankan. Pasar tradisional mengingatkan kita bahwa nilai tidak selalu bisa diukur dengan label harga atau efisiensi. Nilai sesungguhnya terletak pada koneksi manusia, pada kisah yang dibagikan, dan pada budaya yang tetap hidup.
 
@@ -80,9 +75,8 @@ Saat kita terus bergegas menuju masa depan yang serba otomatis dan digital, mung
 
 <figure>
   <img src="/images/migrated/inline/nostalgia-pasar---rupa-rupa-harta-karun-14d202.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Lapak penjual di Pasar Legen di Bonyokan yang menjajakan berbagai jenis sepatu bekas.</figcaption>
 </figure>
-
-Lapak penjual di Pasar Legen di Bonyokan yang menjajakan berbagai jenis sepatu bekas.
 
 Saya percaya kita perlu kembali ke pasar-pasar ini, untuk menghubungkan kembali diri kita dengan elemen manusiawi dalam berbelanja, dan untuk menemukan kembali nilai sejati dari koneksi manusia. Pasar-pasar tradisional menawarkan kita gambaran tentang cara hidup yang lebih lambat, lebih bermakna—di mana hubungan dibangun seiring waktu, di mana tradisi budaya dipertahankan, dan di mana rasa kebersamaan masih hidup.
 

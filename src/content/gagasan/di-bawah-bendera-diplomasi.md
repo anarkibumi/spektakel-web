@@ -30,9 +30,8 @@ Mari kita kembali ke definisi dasar. Diplomasi budaya adalah seni memperkuat pen
 
 <figure>
   <img src="/images/migrated/inline/1-3-8044c8.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Penampilan wayang orang dari Padepokan Tjipta Boedaja dari dusun Tutup Ngisor, Desa Sumber, Magelang. (Foto: Dok. Padepokan Tjipta Boedaja)</figcaption>
 </figure>
-
-Penampilan wayang orang dari Padepokan Tjipta Boedaja dari dusun Tutup Ngisor, Desa Sumber, Magelang. (Foto: Dok. Padepokan Tjipta Boedaja)
 
 Fungsi utama diplomasi budaya adalah:
 
@@ -54,9 +53,8 @@ Negara-negara seperti Korea Selatan, dengan gelombang Hallyu-nya, atau Jepang de
 
 <figure>
   <img src="/images/migrated/inline/6-5-e99c37.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Mendoan, penganan khas Banyumas yang layak dijadikan alat diplomasi budaya Indonesia ke ranah internasional. (Foto: Spektakel/Asep Triyatno)</figcaption>
 </figure>
-
-Mendoan, penganan khas Banyumas yang layak dijadikan alat diplomasi budaya Indonesia ke ranah internasional. (Foto: Spektakel/Asep Triyatno)
 
 Lalu, bagaimana dengan Indonesia?
 
@@ -96,9 +94,8 @@ Ironisnya, saat para seniman muda Indonesia berjuang dengan dana crowdfunding un
 
 <figure>
   <img src="/images/migrated/inline/5-6-439437.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Festival Mbok Sri Mulih dari Delanggu yang secara konsisten diselenggarakan oleh warga desa dan kini kian berkembang, menjadi salah satu simbol identitas masyarakat di Delanggu. (Foto: Dok. Sanggar Rojolele)</figcaption>
 </figure>
-
-Festival Mbok Sri Mulih dari Delanggu yang secara konsisten diselenggarakan oleh warga desa dan kini kian berkembang, menjadi salah satu simbol identitas masyarakat di Delanggu. (Foto: Dok. Sanggar Rojolele)
 
 Sementara negara lain mengekspor budaya mereka sebagai identitas nasional, kita justru mengekspor rasa malu lewat postingan Instagram dan surat tugas 'segera'.
 

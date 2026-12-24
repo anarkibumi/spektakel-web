@@ -26,9 +26,8 @@ It is therefore evident that the *keris* presented as belonging to Prince Dipone
 
 <figure>
   <img src="/images/migrated/inline/pengembalian-keris-kumparan-0e575b.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>President Jokowi appears in conversation with King Willem-Alexander regarding the returned <em>keris</em>. Photo credit: kumparan.com.</figcaption>
 </figure>
-
-President Jokowi appears in conversation with King Willem-Alexander regarding the returned *keris*. Photo credit: kumparan.com.
 
 Bestowing a name or title upon a *keris* is entirely customary. Such naming is deeply tied to the spiritual potency (*kesaktian*) and animating spirit (*sukma*) the blade imparts to its bearer. It may well have been that the *keris* infused Prince Diponegoro with strategic insight during his war against the Dutch—rendering the prince extraordinarily difficult to defeat.
 
@@ -38,9 +37,8 @@ In historical Javanese society, the *keris* also served as a marker of social ra
 
 <figure>
   <img src="/images/migrated/inline/keris-diponegoro-9ba011.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>A close view of the returned <em>keris</em> attributed to Prince Diponegoro. Photo credit: Personal archive of Sri Margana.</figcaption>
 </figure>
-
-A close view of the returned *keris* attributed to Prince Diponegoro. Photo credit: Personal archive of Sri Margana.
 
 Nogo Sosro is no ordinary *dhapur* to be worn by just anyone; even kings, royal siblings, and royal offspring were bound by the overarching code governing *keris* usage. Under heirloom (*pusaka*) protocol, a Nogo Sosro blade could only be owned and worn by a reigning monarch. It would be passed down to the king's successor upon *lengser keprabon* (royal abdication), signifying the formal transfer of sovereignty.
 
@@ -50,9 +48,8 @@ Prince Diponegoro was indeed the son of a king (HB III), yet he was not the heir
 
 <figure>
   <img src="/images/migrated/inline/nogo-sosro-871ef9.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>A <em>naga</em> relief featuring both body and tail—the defining trait marking this <em>keris</em> as <em>dhapur</em> Nogo Sosro. Photo credit: Meiriko Nazamudin.</figcaption>
 </figure>
-
-A *naga* relief featuring both body and tail—the defining trait marking this *keris* as *dhapur* Nogo Sosro. Photo credit: Meiriko Nazamudin.
 
 Patih Danurejo III leaned toward loyalty to the Dutch and abused his authority. He handed over the *pengarem-arem* tax revenues to the Dutch colonial government, even though those levies were tributes offered by the populace to the Yogyakarta Sultanate. He also expanded the number of tollgates (*tolpoorten*) leased out to Chinese tax farmers. These maneuvers provoked Prince Diponegoro's fury and became one of the catalysts for the outbreak of the Java War (1825–1830).
 
@@ -64,9 +61,8 @@ This aligns with the diary of Major Edouard Errembault de Dudzeele, who recorded
 
 <figure>
   <img src="/images/migrated/inline/nogo-siluman-71cb86.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>This <em>keris</em> exemplifies the <em>dhapur</em> Nogo Siluman typology, featuring only a carved head relief. Photo credit: Meiriko Nazamudin.</figcaption>
 </figure>
-
-This *keris* exemplifies the *dhapur* Nogo Siluman typology, featuring only a carved head relief. Photo credit: Meiriko Nazamudin.
 
 In my personal view, then, the returned blade is neither the Nogo Siluman *keris* nor, in all likelihood, a possession of Prince Diponegoro. At the same time, I would stop short of asserting definitively that it belonged to Hamengkubuwono III, as that claim requires much deeper scholarly investigation.
 

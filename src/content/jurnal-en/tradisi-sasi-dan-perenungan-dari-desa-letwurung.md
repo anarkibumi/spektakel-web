@@ -25,9 +25,8 @@ From the moment we arrived, however, one thing caught our eye: an old well that 
 
 <figure>
   <img src="/images/migrated/inline/keberadaaan-sumur-tua-4e0c32.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>An old well that has long served as a lifeline for the people of Letwurung Village. To this day, this historic well—alongside private wells dug by residents—remains the community&#x27;s primary source of water. (Photo: Spektakel/Adipatra Kenaro Wicaksana)</figcaption>
 </figure>
-
-An old well that has long served as a lifeline for the people of Letwurung Village. To this day, this historic well—alongside private wells dug by residents—remains the community's primary source of water. (Photo: Spektakel/Adipatra Kenaro Wicaksana)
 
 During the trip, I naturally met with local officials, among them Pak Selkius Lakburlawal, who was serving as the village head of Letwurung at the time. As it happened, he soon began telling me about that ancestral well. “In the old days, this was the only source of water for our forebears. Even now, the water is still safe to drink,” Pak Selkius said.
 
@@ -39,9 +38,8 @@ Hearing that piqued my curiosity, especially since I had noticed several pipes f
 
 <figure>
   <img src="/images/migrated/inline/project-pipa-pansimas-a63d61.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Pipes from the government’s <em>Pansimas</em> program that failed to deliver clean water to the people of Letwurung due to poor site calculations. (Photo: Spektakel/Adipatra Kenaro Wicaksana)</figcaption>
 </figure>
-
-Pipes from the government’s *Pansimas* program that failed to deliver clean water to the people of Letwurung due to poor site calculations. (Photo: Spektakel/Adipatra Kenaro Wicaksana)
 
 And so it went: despite development initiatives sent down from the capital, the people of Letwurung ultimately sustained their lives by leaning on their own local wisdom. “Yes—this well, and the private ones residents dug themselves,” he added.
 
@@ -57,9 +55,8 @@ For the communities that observe it, *sasi* is more than a mere prohibition; it 
 
 <figure>
   <img src="/images/migrated/inline/kampung-lama-desa-letwurung-kepulauan-babar-1-355fb0.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Markers indicating that <em>sasi</em> is in effect in <em>Kampung Lama</em> (the Old Village) of Letwurung.</figcaption>
 </figure>
-
-Markers indicating that *sasi* is in effect in *Kampung Lama* (the Old Village) of Letwurung.
 
 In practice, as the harvest season approaches, the people of Letwurung are in no rush to gather the earth’s yield. Instead, they mark off the areas placed under *sasi* with wooden boards and stretched fronds of coconut leaves. They exercise restraint. Coconut palms, bamboo groves, and fruit trees are left undisturbed to grow. Nature is granted the space and time to take its course.
 
@@ -73,9 +70,8 @@ While the *sasi* closure is in force, no one is permitted to pick coconuts or ga
 
 <figure>
   <img src="/images/migrated/inline/penanda-pembangunan-dari-tahun-1906-596b93.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>A traditional <em>adat</em> house in Letwurung Village preserved as a historical monument, built in 1906.</figcaption>
 </figure>
-
-A traditional *adat* house in Letwurung Village preserved as a historical monument, built in 1906.
 
 When *sasi* is lifted, however, the atmosphere transforms. The community holds a customary ceremony to mark that the harvest is officially open under *adat*. “We give thanks, and then we harvest—not the other way around,” Pak Selkius said.
 
@@ -91,9 +87,8 @@ In the local language, the name Letwurung comes from *Lehwor*—*Leh* meaning vi
 
 <figure>
   <img src="/images/migrated/inline/daerah-kampung-lama-di-desa-letwurung-1-aa4ae9.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>The <em>Kampung Lama</em> area in Letwurung Village.</figcaption>
 </figure>
-
-The *Kampung Lama* area in Letwurung Village.
 
 From those seven *datuk* emerged seven *soa*—clans that form the backbone of community life and identity. Their traces remain deeply rooted in *Kampung Lama*, the Old Village where we had encountered the old well. Traditional *adat* houses face the forest, ringing the ancient well at the heart of the settlement. It was here that the seven *datuk* first made their home, passing it down to their descendants.
 
@@ -105,9 +100,8 @@ To this day, this customary order and the specific duties of each *soa* remain d
 
 <figure>
   <img src="/images/migrated/inline/pertenakan-babi-yang-berlokasi-di-kampung-lama-desa-letwurun-e368f0.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>A resident’s pigsty in <em>Kampung Lama</em>, Letwurung Village. Even for villagers who have moved to newer settlements, <em>Kampung Lama</em> is still used for farming and raising livestock. (Photo: Spektakel/Adipatra Kenaro Wicaksana)</figcaption>
 </figure>
-
-A resident’s pigsty in *Kampung Lama*, Letwurung Village. Even for villagers who have moved to newer settlements, *Kampung Lama* is still used for farming and raising livestock. (Photo: Spektakel/Adipatra Kenaro Wicaksana)
 
 For the people of Letwurung, *Kampung Lama* is not merely a historical site, but the first ground where everything began. And as it turns out, Letwurung is not unique in this. Across Southwest Maluku, nearly every village has its own *Kampung Lama*, also referred to as a *dusun* or *kampung adat* (customary hamlet).
 
@@ -125,9 +119,8 @@ Its people live somewhere between scarcity and resilience. Yet they endure with 
 
 <figure>
   <img src="/images/migrated/inline/rumah-adat-desa-letwurung-kepulauan-babar-1-e7e8ed.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>The old well, <em>Kampung Lama</em>, and Letwurung’s traditional values stand as pillars of identity for its people.</figcaption>
 </figure>
-
-The old well, *Kampung Lama*, and Letwurung’s traditional values stand as pillars of identity for its people.
 
 The *adat* and traditions they live by also invited me to rethink the meaning of modernity. Here, tradition is a practical instrument of survival—through *sasi*, through the old well in *Kampung Lama*—not state-built pipelines or studies drafted by city researchers like me.
 

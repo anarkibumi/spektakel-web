@@ -18,9 +18,8 @@ Pak Marsam Mulyo Atmojo (70 tahun), ketua Paguyuban Wayang Orang Bharata (PWOB) 
 
 <figure>
   <img src="/images/migrated/inline/pak-marsam-c7072b.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Bapak Marsam Mulyo Atmojo, ketua Paguyuban Wayang Orang Bharata.</figcaption>
 </figure>
-
-Bapak Marsam Mulyo Atmojo, ketua Paguyuban Wayang Orang Bharata.
 
 Berdiri pada 1963 PWOB bermula dengan nama Wayang Wong Panca Murti—berpusat di gedung Rialto Theater (sekarang menjadi Gedung Wayang Orang Bharata), kawasan Senen, Jakarta Pusat. Pada tahun 1972 kelompok Wayang Wong Panca Murti harus meninggalkan gedung tersebut, karena suatu sebab. Namun beberapa anggota memilih tetap tinggal dan membangun ulang kelompok wayang orang.
 
@@ -30,9 +29,8 @@ Pada 5 Juli 1972, resmi berdiri Wayang Orang Bharata hingga kini dalam bentuk pa
 
 <figure>
   <img src="/images/migrated/inline/facade-wob-b7edb0.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Penampakan Gedung Wayang Orang Bharata, Senen - Jakarta.</figcaption>
 </figure>
-
-Penampakan Gedung Wayang Orang Bharata, Senen - Jakarta.
 
 ### Bertarung Dengan Zaman
 
@@ -42,9 +40,8 @@ Lebih lanjut beliau menambahkan, bila ajakannya ini tidak ditanggapi, maka di m
 
 <figure>
   <img src="/images/migrated/inline/aktor-cilik-7fe0b1.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Seorang aktor cilik tengah bersiap pentas.</figcaption>
 </figure>
-
-Seorang aktor cilik tengah bersiap pentas.
 
 Sejak awal PWOB tidak menjanjikan adanya honor, semua dijalankan secara sukarela. "Kami jual tiket yang hasilnya kami bagikan ke para anggota paguyuban, ditambah subsidi dari pemerintah (DKI) dengan jumlah seadanya". Pak Marsam bersama wakilnya, Pak Kenthus, selalu memutar otak agar para anggota Paguyuban bisa mendapatkan pemasukan walau seadanya.
 
@@ -56,9 +53,8 @@ Bantuan dalam berbagai rupa selalu datang, berasal dari orang-orang yang peduli 
 
 <figure>
   <img src="/images/migrated/inline/belakang-panggung-2-d5e403.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Suasana belakang panggung.</figcaption>
 </figure>
-
-Suasana belakang panggung.
 
 Promosi jadwal pertunjukan memang jadi kendala tersendiri. PWOB punya jaringan penonton setianya, diberitakan via SMS atau WhatsApp*.*Namun untuk menyentuh publik lebih luas, mereka kewalahan. Para pengurus sudah sepuh dan jauh dari teknologi kekinian, tidak paham bagaimana mengelola website dan sejenisnya.
 
@@ -80,9 +76,8 @@ Harga tiketnya 60 ribu Rupiah untuk kelas VIP, 50 ribu Rupiah untuk Kelas 1, dan
 
 <figure>
   <img src="/images/migrated/inline/loket-621661.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Menurut Pak Marsam, kaum muda-mudi Jakarta kini mulai datang menonton pertunjukan.</figcaption>
 </figure>
-
-Menurut Pak Marsam, kaum muda-mudi Jakarta kini mulai datang menonton pertunjukan.
 
 Paguyuban pernah diundang ke Jerman, Turki, serta Belanda untuk pementasan—juga sering diundang untuk mengisi hajat-hajat di luar pertunjukan rutin mereka. "Prinsip kami, siapapun yang pernah membantu paguyuban harus bisa dilibatkan dalam kegiatan kami baik di panggung rutin maupun di luar. Inilah yang menjadi ikatan kami".
 
@@ -90,8 +85,7 @@ PWOB juga sering kedatangan aktor tamu, dari pejabat hingga masyarakat biasa yan
 
 <figure>
   <img src="/images/migrated/inline/pedagang-9773d2.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Pedagang di depan Gedung Wayang Orang Bharata. Penonton boleh bersantap di dalam gedung pertunjukan.</figcaption>
 </figure>
-
-Pedagang di depan Gedung Wayang Orang Bharata. Penonton boleh bersantap di dalam gedung pertunjukan.
 
 Menonton pertunjukan di gedung ini memberikan sensasi tersendiri. Selama pertunjukan berlangsung, pedagang sate dan ketoprak lalu lalang membawa nampan berisikan makanan serta minuman pesanan penonton. Ya, kita diperbolehkan makan serta minum selama pertunjukan berlangsung. "Ya inilah uniknya kami mas. Walaupun pertunjukannya di dalam gedung, tetapi rasa guyub komunitas tetap ada seperti kalau kami pentas di desa", ucap Pak Marsam menutup obrolan kami.

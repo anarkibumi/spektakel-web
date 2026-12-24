@@ -20,11 +20,10 @@ Mereka dibantu Peladen yang berperan mengambilkan daun tembakau untuk disortir. 
 
 <figure>
   <img src="/images/migrated/inline/pekerja-pulang-5b4ae1.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Kepadatan di jalan pada waktu-waktu kepulangan para kuli <em>mbako</em>PT. GMIT.</figcaption>
 </figure>
 
-Kepadatan di jalan pada waktu-waktu kepulangan para kuli *mbako*PT. GMIT.
-
-Keberadaan Peladen anak-anak sudah menjadi tradisi di dunia pertembakauan tanah air. Jurnal yang ditulis H. van Kol berjudul "Uit Onze Kolonien" di tahun 1903 bahkan menyebutkan "banyak anak-anak di Deli yang hidup terlantar." Anak-anak dikisahkan juga oleh Jan Breman dalam tulisan "Menjinakkan Sang Kulu: Politik Kolonial" yang ditulis pada awal abad ke-20. Ia menyebutkan banyak pekerja anak-anak yang mulai bekerja pada usia 7 tahun. Selain di pabrik, di perkebunan tembakau anak-anak terbiasa membantu perempuan menyiram, memetik, hingga menyiangi tanaman tembakau dari hama.  
+Keberadaan Peladen anak-anak sudah menjadi tradisi di dunia pertembakauan tanah air. Jurnal yang ditulis H. van Kol berjudul "Uit Onze Kolonien" di tahun 1903 bahkan menyebutkan "banyak anak-anak di Deli yang hidup terlantar." Anak-anak dikisahkan juga oleh Jan Breman dalam tulisan "Menjinakkan Sang Kulu: Politik Kolonial" yang ditulis pada awal abad ke-20. Ia menyebutkan banyak pekerja anak-anak yang mulai bekerja pada usia 7 tahun. Selain di pabrik, di perkebunan tembakau anak-anak terbiasa membantu perempuan menyiram, memetik, hingga menyiangi tanaman tembakau dari hama.
 
 **Ritual Tradisi untuk Tembakau Kelas Dunia**
 
@@ -34,15 +33,14 @@ Gunung Beser bertempat di deretan pegunungan sebelah Utara Kabupaten Purbalingga
 
 **Baca juga: [Masa Keemasan Tembakau di Purbalingga (Bagian I)](https://spektakel.id/sorotan/masa-keemasan-tembakau-di-purbalingga-bagian-i)**
 
-Pamor Gunung Beser sebagai wilayah yang kaya sumber air memang diyakini sebagian besar penduduk di wilayah pegunungan utara Purbalingga. Tak heran jika kemudian GMIT pun mengunjungi sebuah petilasan di lereng bukit ini untuk melaksanakan ritual meminta hujan. Setelah sebelumnya perjalanan mereka tempuh dengan jalan kaki dari arah Bojongsari-Bobotsari-Karanganyar-Kertanegara-Karangjambu. Rute jalan kaki ini berlaku pulang pergi sebagai bagian dari persyaratannya. 
+Pamor Gunung Beser sebagai wilayah yang kaya sumber air memang diyakini sebagian besar penduduk di wilayah pegunungan utara Purbalingga. Tak heran jika kemudian GMIT pun mengunjungi sebuah petilasan di lereng bukit ini untuk melaksanakan ritual meminta hujan. Setelah sebelumnya perjalanan mereka tempuh dengan jalan kaki dari arah Bojongsari-Bobotsari-Karanganyar-Kertanegara-Karangjambu. Rute jalan kaki ini berlaku pulang pergi sebagai bagian dari persyaratannya.
 
-Tradisi lain yang cukup lazim ditemukan sehubungan dengan tembakau adalah sesaji. Ini hampir dilakukan merata. Baik petani yang bekerja untuk pabrik atau pun pribadi. Usai panen, terutama jika hasil melimpah ruah maka tradisi pesta panen akan diisi dengan kehadiran ronggeng. Kehadiran ronggeng atau tayub dipercaya sama tuanya dengan kehidupan agraris. Ronggeng bukan semata hiburan pelepas penat setelah berjuang berbulan-bulan agar panennya berhasil. Namun semua kesenian rakyat ini merupakan perwujudan ungkapan rasa syukur kepada Dewi Sri (pemberi kesuburan) sekaligus tolak bala. 
+Tradisi lain yang cukup lazim ditemukan sehubungan dengan tembakau adalah sesaji. Ini hampir dilakukan merata. Baik petani yang bekerja untuk pabrik atau pun pribadi. Usai panen, terutama jika hasil melimpah ruah maka tradisi pesta panen akan diisi dengan kehadiran ronggeng. Kehadiran ronggeng atau tayub dipercaya sama tuanya dengan kehidupan agraris. Ronggeng bukan semata hiburan pelepas penat setelah berjuang berbulan-bulan agar panennya berhasil. Namun semua kesenian rakyat ini merupakan perwujudan ungkapan rasa syukur kepada Dewi Sri (pemberi kesuburan) sekaligus tolak bala.
 
 <figure>
   <img src="/images/migrated/inline/gunung-beser-1-efedf6.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Gunung Beser merupakan salah satu lokasi sumber air di bagian Utara Kabupaten Purbalingga, sekira 37 km dari Kandang Gampang. Untuk menjamin kelangsungan hujan di bulan Agustus, biasanya para pegawai PT. GMIT melakukan petilasan di lereng gunung ini.</figcaption>
 </figure>
-
-Gunung Beser merupakan salah satu lokasi sumber air di bagian Utara Kabupaten Purbalingga, sekira 37 km dari Kandang Gampang. Untuk menjamin kelangsungan hujan di bulan Agustus, biasanya para pegawai PT. GMIT melakukan petilasan di lereng gunung ini.
 
 Selain ronggeng, GMIT mengundang beragam kesenian untuk meramaikan pesta panennya. Termasuk komedian kenamaan saat itu, D2S (Djunaedi, Djadi dan Sardju) pun datang ke GMIT. Panen raya dialami GMIT pada tahun 1975. Pada saat itulah harga 1 bal setara mobil Mercedez Benz terbaru.
 
@@ -54,14 +52,11 @@ Pasca kemerdekaan, Pemerintah RI mengambil alih perkebunan dari tangan Belanda. 
 
 <figure>
   <img src="/images/migrated/inline/pt-gmit-kini-b38721.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Seiring meredupnya bisnis PT. GMIT, kini gedungnya digunakan oleh pabrik rambut palsu PT Indokores Sahabat.</figcaption>
 </figure>
-
-Seiring meredupnya bisnis PT. GMIT, kini gedungnya digunakan oleh pabrik rambut palsu PT Indokores Sahabat.
 
 Awalnya proses ekspor berjalan lancar. Bahkan pada 1975, GMIT untung besar dengan panen raya tembakau H8 yang melimpah ruah. Namun dengan mulai berlakunya aturan pembatasan tenaga asing menjadikan kegiatan tersendat. Belum mampunya SDM pengganti melakukan pekerjaan dengan kualitas yang mumpuni, menjadikan perusahaan semakin terseok. Terhitung 1977, ekspor mulai berkurang sementara hasil panen masih tetap banyak. Tumpukan keranjang gerot di gudang afpak mulai terlihat menumpuk seiring waktu.
 
 Gerot adalah standar penghitungan jumlah produksi daun tembakau atau krisok yang hendak diekspor. Keranjang gerot ini mampu memuat 80 kilogram tembakau siap eskpor per satuannya. Bayangkan jika 10 keranjang gerot ini tersisa di gudang afpak. Artinya 800 kilogram daun tembakau ini tak laku dan akan turun kelas. Menjelang akhir beroperasinya, tumpukan keranjang gerot memenuhi gudang. Mau tidak mau, produk kelas ekspor itupun dijual sebagai barang afkir pada salah satu perusahaan rokok besar di tanah air. Karyawan GMIT mulai dibebastugaskan pada kisaran 1979 dengan tetap menerima gaji. Beberapa memilih mendaftar menjadi Pegawai Negeri Sipil. Sementara lainnya memilih jalan sendiri sampai perusahaan resmi ditutup pada 1981. Cerita GMIT berakhir, namun semua kisah harum kejayaan tembakau di tanah perwira ini masih terendus hidung.
-
- 
 
 Tulisan ini adalah cukilan dari buku *Tembakau di Purbalingga*yang diterbitkan penulis bekerja sama dengan Sekretariat Dana Bagi Hasil Cukai Hasil Tembakau (DBHCHT) Bagian Perekonomian Sekretariat Daerah Kabupaten Purbalingga Tahun 2019.

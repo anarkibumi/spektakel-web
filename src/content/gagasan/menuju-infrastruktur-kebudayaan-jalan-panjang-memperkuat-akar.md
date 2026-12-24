@@ -22,9 +22,8 @@ Prinsip dasarnya harus diubah: pembiayaan mengikuti kapasitas, bukan mendahuluin
 
 <figure>
   <img src="/images/migrated/inline/community-film-screening-e63e60.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Diskusi di ruang-ruang seni independen: Bukti nyata bahwa denyut kebudayaan terus berdetak melalui inisiatif komunitas yang menjaga ruang belajar tetap terbuka bagi masyarakatnya. (Foto: Arsip Spektakel)</figcaption>
 </figure>
-
-Diskusi di ruang-ruang seni independen: Bukti nyata bahwa denyut kebudayaan terus berdetak melalui inisiatif komunitas yang menjaga ruang belajar tetap terbuka bagi masyarakatnya. (Foto: Arsip Spektakel)
 
 Rancang bangun ini bisa kita bayangkan dalam tiga fase pertumbuhan dalam rentang tiga hingga lima tahun:
 
@@ -42,9 +41,8 @@ Di tahap ini, dukungan dana bisa meningkat. Namun, ada syarat yang mengikat: org
 
 <figure>
   <img src="/images/migrated/inline/parara-209cb3.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Panggung festival yang menyala berkat keringat kolektif komunitas. Namun untuk menjaga agar ekspresi budaya ini tidak mudah tumbang, kemegahan festival harus ditopang oleh fundamental institusi dan tata kelola organisasi yang kuat.</figcaption>
 </figure>
-
-Panggung festival yang menyala berkat keringat kolektif komunitas. Namun untuk menjaga agar ekspresi budaya ini tidak mudah tumbang, kemegahan festival harus ditopang oleh fundamental institusi dan tata kelola organisasi yang kuat.
 
 **Fase Ketiga: Keberlanjutan - Membentuk Kemandirian**
 
@@ -60,9 +58,8 @@ Model ini memang menuntut kesabaran yang luar biasa. Hasilnya tidak seinstan gun
 
 <figure>
   <img src="/images/migrated/inline/pembatik-66f503.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Ketekunan pelaku budaya merawat tradisi dengan sumber daya terbatas. Kebijakan yang memperkuat kelembagaan diharapkan dapat membantu komunitas bersentuhan dengan pelaku ekonomi lokal tanpa memaksakan standar yang membunuh keunikan dan keragaman lokal.</figcaption>
 </figure>
-
-Ketekunan pelaku budaya merawat tradisi dengan sumber daya terbatas. Kebijakan yang memperkuat kelembagaan diharapkan dapat membantu komunitas bersentuhan dengan pelaku ekonomi lokal tanpa memaksakan standar yang membunuh keunikan dan keragaman lokal.
 
 ### Berbagi Kuasa: Implikasi Politik dari Penguatan Kelembagaan
 
@@ -78,9 +75,8 @@ Jika negara serius ingin membangun kelembagaan komunitas, maka negara juga harus
 
 <figure>
   <img src="/images/migrated/inline/tari-topeng-27aa68.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Penari topeng tradisional bersiap tampil agar produksi karya tetap relevan. Agar ekspresi semacam ini terus berkelanjutan, dukungan negara harus bergeser dari kucuran dana instan bergaya &quot;pemadam kebakaran&quot; menuju penguatan kapasitas agar institusi budaya menjadi tangguh dan otonom.</figcaption>
 </figure>
-
-Penari topeng tradisional bersiap tampil agar produksi karya tetap relevan. Agar ekspresi semacam ini terus berkelanjutan, dukungan negara harus bergeser dari kucuran dana instan bergaya "pemadam kebakaran" menuju penguatan kapasitas agar institusi budaya menjadi tangguh dan otonom.
 
 Tentu saja, berbagi kuasa bukanlah hal yang nyaman bagi birokrasi yang terbiasa dengan logika kontrol dan kepastian. Ini menuntut perubahan paradigma besar: dari logika "pengawasan" menuju logika "kepercayaan yang terukur". Negara tetap memegang tanggung jawab publik, tapi tidak lagi memonopoli kebenaran tentang apa yang disebut "berkualitas" atau "berhasil".
 

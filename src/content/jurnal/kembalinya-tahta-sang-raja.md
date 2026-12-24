@@ -20,9 +20,8 @@ Ketika berkunjung ke Sanggar Rojolele, saya berjumpa dengan Mas Eksan, seorang p
 
 <figure>
   <img src="/images/migrated/inline/beras-rojolele-yang-siap-didistribusikan-14729f.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Beras Rojolele yang siap didistribusikan. (Foto: SPEKTAKEL/Risna Anggaresa.)</figcaption>
 </figure>
-
-Beras Rojolele yang siap didistribusikan. (Foto: SPEKTAKEL/Risna Anggaresa.)
 
 Volume produksi beras dari varietas padi Rojolele dianggap kurang mampu memenuhi kuantitas yang diperlukan pemerintah era Orde Baru untuk memenuhi program swasembada beras. Dalam satu tahun, padi varietas Rojolele hanya bisa panen sebanyak dua kali. Jika dibandingkan dengan varietas lain seperti varietas IR64 dan Hibrida yang bisa hingga empat kali panen dalam satu tahun, tentu saja Rojolele tidak lagi diunggulkan. Selain itu, Rojolele juga memiliki tinggi tangkai yang mencapai 180 cm. Hal ini menyebabkan Rojolele tidak tahan roboh akibat angin, yang menjadi salah satu penyebab seringnya gagal panen—selain hama.
 
@@ -34,9 +33,8 @@ Di usianya yang masih tergolong muda, saat ini Mas Eksan adalah mantan buruh di 
 
 <figure>
   <img src="/images/migrated/inline/suasana-delanggu-dengan-pertanian-dan-industrinya-1-011f7c.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Suasana Delanggu dengan pertanian dan industrinya. (Foto: SPEKTAKEL/Risna Anggaresa.)</figcaption>
 </figure>
-
-Suasana Delanggu dengan pertanian dan industrinya. (Foto: SPEKTAKEL/Risna Anggaresa.)
 
 Menurut Mas Eksan, kondisi pertanian di Delanggu tidak sebanding dengan moncernya nama besar Delanggu. Kondisi petani dan ekosistem pertanian di Delanggu memiliki permasalahan yang lebih kompleks dari sekadar jual putus dan harga hasil panen. Hal itu Mas Eksan sadari ketika dia terjun secara langsung menjadi petani.
 
@@ -46,9 +44,8 @@ Sanggar Rojolele muncul dari niat Mas Eksan dan petani-petani di Delanggu untuk 
 
 <figure>
   <img src="/images/migrated/inline/piranti-tani-yang-disimpan-dalam-museum-sanggar-rojolele-ala-ab648f.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Piranti tani yang disimpan dalam museum Sanggar Rojolele. Alat-alat ini adalah alat-alat yang masih digunakan masyarakat tani di Delanggu. (Foto: SPEKTAKEL/Risna Anggaresa.)</figcaption>
 </figure>
-
-Piranti tani yang disimpan dalam museum Sanggar Rojolele. Alat-alat ini adalah alat-alat yang masih digunakan masyarakat tani di Delanggu. (Foto: SPEKTAKEL/Risna Anggaresa.)
 
 “Tatanan birokrasi dari yang terkecil hingga atas itu rancu, ada tapi kayak vakum. Suatu daerah yang kelompok taninya mati itu tandanya (pertanian) di sana ngga maju-maju. Harus ada yang dibenahi.”
 
@@ -56,9 +53,8 @@ Menghidupkan kembali kejayaan beras Rojolele adalah salah satu agenda besar yang
 
 <figure>
   <img src="/images/migrated/inline/tangkai-pada-rojolele-srinuk-yang-disimpan-di-museum-sanggar-1bbafc.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Tangkai pada Rojolele Srinuk yang disimpan di museum Sanggar Rojolele. (Foto: SPEKTAKEL/Risna Anggaresa.)</figcaption>
 </figure>
-
-Tangkai pada Rojolele Srinuk yang disimpan di museum Sanggar Rojolele. (Foto: SPEKTAKEL/Risna Anggaresa.)
 
 ### Festival Mbok Sri dan Usaha-usaha Merawat Ingatan
 
@@ -68,9 +64,8 @@ Dengan kembalinya Rojolele melalui varietas turunannya, bukan berarti Sanggar Ro
 
 <figure>
   <img src="/images/migrated/inline/mas-eksan-di-halaman-depan-sanggar-rojolele-883ec6.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Mas Eksan di halaman depan Sanggar Rojolele. (Foto: SPEKTAKEL/Risna Anggaresa.)</figcaption>
 </figure>
-
-Mas Eksan di halaman depan Sanggar Rojolele. (Foto: SPEKTAKEL/Risna Anggaresa.)
 
 Usaha merawat ingatan tertuang dalam bentuk syukur. Para sesepuh tani di Sanggar Rojolele berusaha mewariskan pengetahuan dan muatan lokal yang mereka miliki kepada generasi yang lebih muda, mengembangkan minat generasi selanjutnya kepada pertanian agar tidak tercerabut dari akar budaya setempat. Sanggar juga menjadi episentrum pembelajaran dan kolaborasi, dengan harapan bisa menjadi ruang diskusi lintas generasi, profesi, dan komunitas.
 
@@ -80,9 +75,8 @@ Salah satunya adalah dalam bentuk kegiatan seni budaya yang diadakan secara ruti
 
 <figure>
   <img src="/images/migrated/inline/markas-sanggar-rojolele-di-delanggu-267ad8.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Markas Sanggar Rojolele di Delanggu. (Foto: SPEKTAKEL/Risa Anggaresa.)</figcaption>
 </figure>
-
-Markas Sanggar Rojolele di Delanggu. (Foto: SPEKTAKEL/Risa Anggaresa.)
 
 Menukil nama dewi kesuburan dalam mitologi Jawa, Dewi Sri, Festival Mbok Sri mengambil peran ganda sebagai sarana hiburan masyarakat, juga sebagai tonggak ingatan agar Rojolele tidak hanya tertancap di petak-petak sawah namun juga di dalam sanubari masyarakat luas. Melalui tampah berisikan ayam ingkung, sayur lodeh, nasi sambal gereh, dan srundeng, Festival Mbok Sri menjadi ritual kolektif untuk berdoa agar segala kegiatan bertani yang akan dilakukan memperoleh hasil yang diberkahi, juga menjadi wujud syukur atas panen yang sudah dilakoni. Saking berartinya festival syukuran ini, kegagalan panen diasumsikan disebabkan tidak diadakannya syukuran dan doa.
 
@@ -90,9 +84,8 @@ Festival ini nyaris sempat gagal dilangsungkan karena keterbatasan dana. Menolak
 
 <figure>
   <img src="/images/migrated/inline/lukisan-diorama-tentang-interaksi-raja-kasunanan-solo-dan-pe-13099c.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Lukisan diorama tentang interaksi raja Kasunanan Solo dan petani Delanggu. (Foto: SPEKTAKEL/Risna Anggaresa.)</figcaption>
 </figure>
-
-Lukisan diorama tentang interaksi raja Kasunanan Solo dan petani Delanggu. (Foto: SPEKTAKEL/Risna Anggaresa.)
 
 “Mbok Sri ini bagi para sesepuh desa jadi semacam nostalgia, dulu ada yang dirasa memupuk kerukunan dan guyub antar petani benar-benar hadir kembali, yang hari-hari ini dirasa mulai luntur.”, terang Mas Eksan.
 
@@ -102,9 +95,8 @@ Rojolele kini tidak hanya menjadi sekadar varietas beras yang lewat hanya sekele
 
 <figure>
   <img src="/images/migrated/inline/di-sela-sela-pekerjaannya-sebagai-petani-eksan-juga-aktif-me-a18df3.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Di sela-sela pekerjaannya sebagai petani, Eksan juga aktif mengelola dan menggerakkan Festival Mbok Sri. (Foto: SPEKTAKEL/Risna Anggaresa.)</figcaption>
 </figure>
-
-Di sela-sela pekerjaannya sebagai petani, Eksan juga aktif mengelola dan menggerakkan Festival Mbok Sri. (Foto: SPEKTAKEL/Risna Anggaresa.)
 
 Penelitian dan pengembangan Rojolele pun tidak berhenti ketika Rojolele Srinuk mengakar di sawah Delanggu. Saat ini, sedang diadakan pengembangan varietas Rojolele baru yang dinamakan Rojolele 104, versi pengembangan yang lebih sempurna. Proyek pengembangan varietas ini adalah proyek mandiri dari Nursanto Herlambang, salah satu aktivis yang dulu mengumpulkan benih-benih Rojolele yang masih disimpan petani. Varietas ini adalah inovasi lanjutan yang bertujuan untuk membuat varietas baru yang menghasilkan hasil panen yang lebih baik. Selain itu juga sebagai bentuk kritik atas mandegnya roadmap pengembangan benih Rojolele, agar pengembangan Rojolele tidak terhenti hanya sebatas kembali ditanam. Topik tentang pengembangan Rojolele juga akan menjadi salah satu perbincangan di Festival Mbok Sri tahun ini.
 

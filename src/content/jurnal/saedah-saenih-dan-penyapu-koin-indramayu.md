@@ -18,9 +18,8 @@ Seperti pada umumnya cerita tentang ibu tiri di dongeng-dongeng nusantara, Maimu
 
 <figure>
   <img src="/images/migrated/inline/agung-pambudhy-detik3-0e6ef7.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Para penyapu koin yang siap sedia di sepanjang jalur Jembatan Sewo, keberadaan mereka tak lepas dari mitos setempat tentang Saedah dan Saeni serta petaka yang menimpa keluarga mereka.</figcaption>
 </figure>
-
-Para penyapu koin yang siap sedia di sepanjang jalur Jembatan Sewo, keberadaan mereka tak lepas dari mitos setempat tentang Saedah dan Saeni serta petaka yang menimpa keluarga mereka. 
 
 Ki Sarkawi yang sering pergi ke hutan mencari kayu bakar dalam waktu lama, kemudian menyadari hal tersebut dan berniat menceraikan Maimunah. Maimunah kemudian menemui dukun untuk meneluh sang suami agar berbalik membenci anak-anaknya. Demi cinta, semua dilakukan oleh Maimunah.
 
@@ -30,9 +29,8 @@ Yang pembaca budiman tidak sangka adalah perjanjian kakak-beradik ini dengan san
 
 <figure>
   <img src="/images/migrated/inline/agung-pambudhy-detik-11964d.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Profesi penyapu koin dilakoni banyak masyarakat sekitar tanpa pandang gender dan juga usia. Laki-laki maupun perempuan, pemuda hingga orangtua, turut serta mencoba peruntungan mereka mencari rezeki di sepanjang jalur Jembatan Sewo.</figcaption>
 </figure>
-
-Profesi penyapu koin dilakoni banyak masyarakat sekitar tanpa pandang gender dan juga usia. Laki-laki maupun perempuan, pemuda hingga orangtua, turut serta mencoba peruntungan mereka mencari rezeki di sepanjang jalur Jembatan Sewo.
 
 Karena *mental health* Sarkawi terganggu sebab putrinya menjadi buaya putih, Ia menceburkan diri ke sungai Sewo dan berubah wujud menjadi *bale kambang* (balai yang mengambang). Begitu pula Maimunah turut terjun ke sungai sebagai bentuk solidaritas, kemudian menjadi *pring ori*(batang bambu). Kejadian tersebut disaksikan oleh Saedah dan ia pun trauma. Badan Saedah terasa lemas, Saedah menangis sejadi-jadinya dan berubah wujud menjadi sebuah pohon.
 
@@ -40,21 +38,19 @@ Keberadaan jelmaan Saenih - Saedah dan keluarganya sampai sekarang dipercaya ol
 
 <figure>
   <img src="/images/migrated/inline/agung-pambudhy-detik1-c8d114.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Tugu Transmigran di Indramayu dibangun sebagai peringatan atas malapetaka yang menimpa rombongan transmigran dari Boyolali menuju Sumatera pada 1974. Sekitar 67 orang meninggal dunia. Rombongan ini adalah salah satu kelompok transmigran pertama yang hendak dikirim ke Sumatera, salah satu program andalan Pemerintah Orde Baru. Oleh karena itu, situs ini juga dikenal sebagai Makam Pionir Pembangunan Transmigrasi.</figcaption>
 </figure>
-
-Tugu Transmigran di Indramayu dibangun sebagai peringatan atas malapetaka yang menimpa rombongan transmigran dari Boyolali menuju Sumatera pada 1974. Sekitar 67 orang meninggal dunia. Rombongan ini adalah salah satu kelompok transmigran pertama yang hendak dikirim ke Sumatera, salah satu program andalan Pemerintah Orde Baru. Oleh karena itu, situs ini juga dikenal sebagai Makam Pionir Pembangunan Transmigrasi.
 
 Dulu pernah rombongan sebuah bus Dwi Warna dari Boyolali yang mengangkut transmigran ke Sumatera mengalami kecelakaan dan semua penumpangnya sejumlah 67 orang, meninggal. Peristiwanya terjadi tanggal 11 Maret 1974. Di dekat situ, dibangun Tugu Transmigran untuk mengenang petaka tersebut.
 
 Terik panas matahari tidak pernah menyurutkan niat para penyapu koin berjejer di Jembatan Sewo Kabupaten Indramayu. Mereka sigap menyapu koin demi koin yang dilemparkan pengendara yang melintasi di jembatan yang berbatasan langsung antara Kabupaten Indramayu dan Kabupaten Subang, Jawa Barat.
 
-Khususnya saat Hari Raya atau libur besar, jumlah penyapu koin berlipat ganda. Konon penghasilan mereka dari “menyapu koin” bisa ratusan ribu Rupiah per harinya. Mitos *ngalap* berkah di Jembatan Sewo ini sudah jadi informasi umum bagi para pengelana yang sering melintasinya. Ada yang memang berharap mendapatkan kelancaran rejeki, ada yang berharap dihindarkan dari marabahaya.  
+Khususnya saat Hari Raya atau libur besar, jumlah penyapu koin berlipat ganda. Konon penghasilan mereka dari “menyapu koin” bisa ratusan ribu Rupiah per harinya. Mitos *ngalap* berkah di Jembatan Sewo ini sudah jadi informasi umum bagi para pengelana yang sering melintasinya. Ada yang memang berharap mendapatkan kelancaran rejeki, ada yang berharap dihindarkan dari marabahaya.
 
 <figure>
   <img src="/images/migrated/inline/agung-pambudhy-detik4-0db5c4.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Meski penuh risiko, para penyapu koin tetap melakoni pekerjaannya. Terutama pada masa-masa <em>high season</em>, seperti Hari Raya Idul Fitri atau hari-hari libur besar lainnya.</figcaption>
 </figure>
-
-Meski penuh risiko, para penyapu koin tetap melakoni pekerjaannya. Terutama pada masa-masa *high season*, seperti Hari Raya Idul Fitri atau hari-hari libur besar lainnya. 
 
 Banyak warga sekitar Jembatan Sewo menjadikan penyapu koin sebagai profesi utama. Segala resiko marabahaya yang mengintai pun tak digubris. Di saat bersamaan, kendaraan yang melintas pun secara otomatis melamban lajunya, karena ramainya penyapu koin yang menghambat laju lalu lintas.
 

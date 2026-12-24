@@ -26,9 +26,8 @@ Itu pula alasan utama mengapa Presiden Jokowi terlihat gamang. Di satu sisi pres
 
 <figure>
   <img src="/images/migrated/inline/sawah-1-66848f.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Dokumentasi oleh Sanggar Rojolele.</figcaption>
 </figure>
-
-Dokumentasi oleh Sanggar Rojolele.
 
 Doni Monardo terlalu jujur mengungkapkan cara berpikir pemerintah yang egoistik dan urban-sentris: mencegah potensi kerusuhan sosial di kota dengan mengirim masalah ke desa. Pemerintah, menurut Doni, tidak egois. Pemerintah akan memberi pemudik pekerjaan di sektor pertanian, untuk menjamin lancarnya pasokan pangan di musim wabah ini.
 
@@ -44,9 +43,8 @@ Pertanian menjadi sektor yang tidak menarik karenanya, dan desa-desa menjadi kan
 
 <figure>
   <img src="/images/migrated/inline/kampung-nelayan-2-57124c.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Dokumentasi oleh Sangkanparan.</figcaption>
 </figure>
-
-Dokumentasi oleh Sangkanparan.
 
 Virus corona membuka kedok betapa rapuh sektor industri/jasa serta betapa kejam kehidupan sosial di perkotaan. Dan betapa maya impian urbanisasi serta hal-hal keren yang disematkan padanya. Itulah yang seharusnya membuat kita berpikir ketika menetapkan arah pembangunan: mencegah orang pergi ke kota sejak dari awal. Yakni dengan benar-benar serius memperkuat desa dan sektor pertanian. Serta menjadikan hidup di desa tak kurang keren dibanding hidup di kota.
 
@@ -62,9 +60,8 @@ Revolusi itu telah memicu kerusakan alam lingkungan pedesaan. Tapi, lebih dari i
 
 <figure>
   <img src="/images/migrated/inline/pedagang-sayur-ef3d49.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Dokumentasi oleh Sanggar Rojolele.</figcaption>
 </figure>
-
-Dokumentasi oleh Sanggar Rojolele.
 
 Ahli sejarah ekonomi Karl Polanyi menyebut hilangnya konsep *Commons* di pedesaan Eropa pada abad 17-18 sebagai “transformasi besar” yang melahirkan kapitalisme. Privatisasi adalah pilar kapitalisme.
 
@@ -90,9 +87,8 @@ Wabah corona kini memaksa kita untuk menengok kembali pikiran sederhana mereka t
 
 <figure>
   <img src="/images/migrated/inline/kampung-nelayan-1-76fb1b.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Dokumentasi oleh Sangkanparan.</figcaption>
 </figure>
-
-Dokumentasi oleh Sangkanparan.
 
 Gandhi dikenal sebagapi promotor swadeshi atau kemandirian ekonomi. Kemandirian ekonomi nasional dicerminkan oleh kemandirian desa-desa.
 

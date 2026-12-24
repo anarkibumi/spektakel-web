@@ -24,9 +24,8 @@ Jika pada masa Umar Kayam masyarakat utamanya berperan sebagai penonton, maka ha
 
 <figure>
   <img src="/images/migrated/inline/foto-pelatihan-produksi-oleh-komunitas-film-33d031.jpeg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Produksi tidak lagi eksklusif. Kamera dan cerita kini berada di tangan masyarakat—mengubah penonton menjadi produsen, dan industri menjadi hanya salah satu pemain dalam ekosistem yang lebih luas. (Foto: Arsip Sangkanparan)</figcaption>
 </figure>
-
-Produksi tidak lagi eksklusif. Kamera dan cerita kini berada di tangan masyarakat—mengubah penonton menjadi produsen, dan industri menjadi hanya salah satu pemain dalam ekosistem yang lebih luas. (Foto: Arsip Sangkanparan)
 
 Hampir setiap orang memiliki kamera di sakunya, lengkap dengan *editing software* serta akses ke kanal distribusi melalui media sosial. Fenomena ini melahirkan apa yang sering disebut sebagai *creator economy*; sebuah ekosistem di mana individu dapat memproduksi, mendistribusikan, dan memonetisasi konten secara langsung.
 
@@ -42,9 +41,8 @@ Salah satu manifestasi paling konkret dari “teknologi yang membudaya” adalah
 
 <figure>
   <img src="/images/migrated/inline/foto-produksi-vertical-cinema-di-china-9cb8ba.jpeg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Format berubah mengikuti kebiasaan melihat. Vertical cinema bukan penyimpangan, melainkan bukti bahwa teknologi yang membudaya membentuk ulang bahasa sinema itu sendiri. (Foto: The World of Chinese)</figcaption>
 </figure>
-
-Format berubah mengikuti kebiasaan melihat. Vertical cinema bukan penyimpangan, melainkan bukti bahwa teknologi yang membudaya membentuk ulang bahasa sinema itu sendiri. (Foto: The World of Chinese)
 
 Bagi sebagian, mungkin ini dianggap sebagai degradasi sinema, tetapi kita juga bisa melihatnya sebagai sebuah adaptasi cara manusia melihat. Dan di sinilah argumen Umar Kayam menjadi relevan kembali: bukan soal format mana yang “benar”, tetapi apakah format pertumbuhan film selaras dengan format pengalaman masyarakat.
 
@@ -60,9 +58,8 @@ Platform berbasis algoritma mendorong konsumsi konten yang cepat, repetitif, dan
 
 <figure>
   <img src="/images/migrated/inline/foto-menonton-film-di-handphone-728d9e.jpeg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Hari ini, layar berpindah ke genggaman. Menonton bukan lagi peristiwa kolektif, melainkan aktivitas individual yang bersaing dengan notifikasi, scroll, dan distraksi tanpa henti. (Foto: Shutterstock)</figcaption>
 </figure>
-
-Hari ini, layar berpindah ke genggaman. Menonton bukan lagi peristiwa kolektif, melainkan aktivitas individual yang bersaing dengan notifikasi, scroll, dan distraksi tanpa henti. (Foto: Shutterstock)
 
 Dengan kata lain, film kini berada dalam ekosistem yang jauh lebih kompetitif daripada era Umar Kayam.
 
@@ -72,19 +69,18 @@ Menariknya, di tengah perubahan ini, data menunjukkan bahwa bioskop di Indonesia
 
 Ini membantah asumsi bahwa teknologi digital “membunuh” bioskop. Namun, data yang sama juga menunjukkan sesuatu yang lain.
 
-Data 2024-2025 menunjukan rata-rata 205 film dirilis dalam satu tahun, namun hanya sebagian kecil yang mencapai performa tinggi dan mayoritas berada di ekor distribusi (*long tail*). 
+Data 2024-2025 menunjukan rata-rata 205 film dirilis dalam satu tahun, namun hanya sebagian kecil yang mencapai performa tinggi dan mayoritas berada di ekor distribusi (*long tail*).
 
 Artinya masyarakat masih menonton, tetapi tidak banyak varian film ditonton. Ini bukanlah kontradiksi, tetapi indikasi fragmentasi.
 
 ### Fragmentasi Selera dan Kematian “Film untuk Semua”
 
-Jika pada masa Umar Kayam film masih bisa membayangkan “penonton umum”, hari ini kategori itu hampir tidak ada. Selera telah terfragmentasi menjadi komunitas yang *niche*, dari genre yang spesifik (horor, misalnya), dengan preferensi algoritmik dan lahir dari *micro-culture*digital. 
+Jika pada masa Umar Kayam film masih bisa membayangkan “penonton umum”, hari ini kategori itu hampir tidak ada. Selera telah terfragmentasi menjadi komunitas yang *niche*, dari genre yang spesifik (horor, misalnya), dengan preferensi algoritmik dan lahir dari *micro-culture*digital.
 
 <figure>
   <img src="/images/migrated/inline/foto-bioskop-lama-1-7c8e1b.jpeg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Bioskop pernah menjadi pusat pengalaman kolektif, ruang di mana cerita dibagikan, bukan dipilih secara personal. Di sini, film tumbuh bersama ritme sosial masyarakat. (Foto: Puskom Unsoed)</figcaption>
 </figure>
-
-Bioskop pernah menjadi pusat pengalaman kolektif, ruang di mana cerita dibagikan, bukan dipilih secara personal. Di sini, film tumbuh bersama ritme sosial masyarakat. (Foto: Puskom Unsoed)
 
 Fragmentasi ini diperkuat (kalau tidak bisa dibilang dilahirkan oleh) platform digital, dengan merangsekkan algoritma konten yang semakin personal. Fragmentasi ini membentuk penonton yang tak lagi berbagi referensi yang sama.
 
@@ -102,11 +98,10 @@ Namun di sinilah masalah klasik muncul kembali. Jika mengikuti perspektif Umar K
 
 <figure>
   <img src="/images/migrated/inline/foto-pemutaran-film-di-kampung-4c7501.jpeg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Di luar bioskop, film tetap hidup sebagai ruang sosial. Pemutaran komunitas mengingatkan bahwa nilai sinema bukan hanya pada layar, tetapi pada pengalaman bersama. (Foto: Arsip Spektakel)</figcaption>
 </figure>
 
-Di luar bioskop, film tetap hidup sebagai ruang sosial. Pemutaran komunitas mengingatkan bahwa nilai sinema bukan hanya pada layar, tetapi pada pengalaman bersama. (Foto: Arsip Spektakel)
-
-Hari ini kita melihat jumlah produksi film terus meningkat, di saat teknologi konsumsi berubah drastis yang menghasilkan perilaku penonton terfragmentasi. Sumber tontonan yang terasa tanpa batas pilihannya dari platform digital tak berbayar. 
+Hari ini kita melihat jumlah produksi film terus meningkat, di saat teknologi konsumsi berubah drastis yang menghasilkan perilaku penonton terfragmentasi. Sumber tontonan yang terasa tanpa batas pilihannya dari platform digital tak berbayar.
 
 Tetapi disaat bersamaan, sistem distribusi bioskop masih terbatas, banyak film diproduksi tanpa mempertimbangkan konteks konsumsi, diiringi strategi rilis tidak selalu selaras dengan perilaku penonton. Akibatnya banyak film hadir, tetapi tidak menemukan audiensnya.
 
@@ -132,6 +127,6 @@ Yang belum selesai adalah pertanyaan apakah perfilman Indonesia tumbuh bersama m
 
 Jika jawabannya yang kedua, maka masalahnya bukan pada penonton, pun bukan pada kualitas semata, tetapi pada kegagalan membaca zaman.
 
-Sumber:
+### Sumber:
 
 - Umar Kayam, *Film Sebagai Sarana Hiburan Dan Ekspresi Dramatik* - *Prasaran* untuk Seminar Kode Etik Produksi Film Nasional yang diselenggarakan oleh Dewan Film Nasional 4-8 Mei 1981, Hotel Sahid Jaya, Jakarta.

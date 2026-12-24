@@ -22,9 +22,8 @@ Tak berhenti pada diri sendiri, saya pun mulai menanyakan konstelasi bintang tem
 
 <figure>
   <img src="/images/migrated/inline/simbol-astrologi-1-d16b7f.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Pembacaan bintang kiwari ini melibatkan elemen-elemen yang lebih detail untuk memperkirakan pribadi dan peruntungan seseorang secara utuh.</figcaption>
 </figure>
-
-Pembacaan bintang kiwari ini melibatkan elemen-elemen yang lebih detail untuk memperkirakan pribadi dan peruntungan seseorang secara utuh.
 
 Sebegitu fasihnya teman-teman saya bicara bahasa bintang, kerap kali terselip kalimat-kalimat, “*Scorpio season is real,*” ketika salah satu sahabat saya merasa *mood*-nya tak keru-keruan sepanjang akhir Oktober dan sepanjang November alias musimnya Scorpio. Pun saya merasa sangat mudah frustasi sepanjang Maret hingga April, alias musimnya Aries. Seolah radiasi dari rasi-rasi bintang di semesta punya pengaruh langsung atas keseimbangan energi dan suasana hati kita saat ini.
 
@@ -58,9 +57,8 @@ Yang pertama adalah takdir yang tidak dapat diubah atau dipilih manusia. Misalny
 
 <figure>
   <img src="/images/migrated/inline/simbol-pranata-mangsa-1-7e297a.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Ilmu nujum lain yang juga dianut oleh orang Jawa adalah Pranata Wangsa yang memperhitungkan peruntungan berdasarkan kalender khusus.</figcaption>
 </figure>
-
-Ilmu nujum lain yang juga dianut oleh orang Jawa adalah Pranata Wangsa yang memperhitungkan peruntungan berdasarkan kalender khusus.
 
 Dalam melakukan usaha itu, manusia lantas membuat rambu-rambu atau pemandu, yaitu Primbon. Perhitungan dalam primbon menggunakan kalender Jawa di mana setiap hari, hari pasaran, bulan, dan tahun memiliki maknanya sendiri-sendiri untuk memprediksi baik-buruknya satu hal.
 
@@ -78,9 +76,8 @@ Namun, apa makna dari kian populernya ilmu nujum sekarang, terutama di kalangan 
 
 <figure>
   <img src="/images/migrated/inline/kalender-pranata-mangsa-web-213197.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Pranata Wangsa membantu masyarakat tani di Jawa untuk memperhitungkan musim tanam hingga hari baik untuk pernikahan. Tak ketinggalan larangan-larangan yang dianggap perlu.</figcaption>
 </figure>
-
-Pranata Wangsa membantu masyarakat tani di Jawa untuk memperhitungkan musim tanam hingga hari baik untuk pernikahan. Tak ketinggalan larangan-larangan yang dianggap perlu.
 
 Astrologi lalu menjadi jawaban atas stres mereka, cara mereka mencari afirmasi akan sesuatu yang lebih baik. Bahwa semua krisis akan berlalu dan dunia akan menjadi lebih positif.
 

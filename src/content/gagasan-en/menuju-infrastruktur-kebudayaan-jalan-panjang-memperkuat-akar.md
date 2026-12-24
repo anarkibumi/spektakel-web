@@ -27,9 +27,8 @@ The underlying principle must be inverted: funding follows capacity, rather than
 
 <figure>
   <img src="/images/migrated/inline/community-film-screening-e63e60.jpg" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Discussions in independent art spaces: tangible proof that the pulse of culture keeps beating through community initiatives that keep learning spaces open to their publics. (Photo: Arsip Spektakel)</figcaption>
 </figure>
-
-Discussions in independent art spaces: tangible proof that the pulse of culture keeps beating through community initiatives that keep learning spaces open to their publics. (Photo: Arsip Spektakel)
 
 We can envision this architecture unfolding across three phases of growth over a three- to five-year horizon:
 
@@ -47,9 +46,8 @@ At this stage, financial support can grow. Yet it comes with binding conditions:
 
 <figure>
   <img src="/images/migrated/inline/parara-209cb3.jpg" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>A festival stage lit by the collective sweat of the community. Yet to ensure such cultural expression does not easily collapse, the grandeur of a festival must be underpinned by strong institutional fundamentals and sound organizational governance.</figcaption>
 </figure>
-
-A festival stage lit by the collective sweat of the community. Yet to ensure such cultural expression does not easily collapse, the grandeur of a festival must be underpinned by strong institutional fundamentals and sound organizational governance.
 
 **Phase Three: Sustainability – Cultivating Autonomy**
 
@@ -65,9 +63,8 @@ This model undeniably demands extraordinary patience. Its payoffs are not as ins
 
 <figure>
   <img src="/images/migrated/inline/pembatik-66f503.jpg" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>The quiet persistence of cultural practitioners tending tradition with limited resources. Policies that strengthen institutions should help communities connect with local economic actors without imposing standards that extinguish local distinctiveness and diversity.</figcaption>
 </figure>
-
-The quiet persistence of cultural practitioners tending tradition with limited resources. Policies that strengthen institutions should help communities connect with local economic actors without imposing standards that extinguish local distinctiveness and diversity.
 
 ### Sharing Power: The Political Stakes of Institutional Strengthening
 
@@ -83,9 +80,8 @@ If the state is serious about building community institutions, it must also be p
 
 <figure>
   <img src="/images/migrated/inline/tari-topeng-27aa68.jpg" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>A traditional <em>tari topeng</em> mask dancer prepares to perform, keeping artistic production alive and relevant. For expressions like this to endure, state support must shift from instant, &quot;fire-brigade&quot; cash drops toward capacity building so that cultural institutions grow resilient and autonomous.</figcaption>
 </figure>
-
-A traditional *tari topeng* mask dancer prepares to perform, keeping artistic production alive and relevant. For expressions like this to endure, state support must shift from instant, "fire-brigade" cash drops toward capacity building so that cultural institutions grow resilient and autonomous.
 
 Sharing power is, of course, uncomfortable for a bureaucracy accustomed to the logic of control and certainty. It demands a major paradigm shift: from a logic of "surveillance" to one of "calibrated trust." The state retains public accountability, yet no longer monopolizes the truth over what counts as "quality" or "success."
 

@@ -23,9 +23,8 @@ A week ago, my uncle, a farmer, began complaining that the price of his rice har
 
 <figure>
   <img src="/images/migrated/inline/delanggu-insta-1585638059815_1-1a4a0a.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Farmers in Delanggu continue working as usual. Photo: <a href="https://www.instagram.com/delanggu.insta/" target="_blank" rel="noopener noreferrer">delanggu.insta</a>.</figcaption>
 </figure>
-
-Farmers in Delanggu continue working as usual. Photo: [delanggu.insta](https://www.instagram.com/delanggu.insta/).
 
 For now, farming itself continues as normal; farmers like me remain largely insulated in our daily routines from the spread of the coronavirus. Morning and late afternoon, we still head out to the fields as usual. Among the village’s housewives, however, complaints are already mounting. Restrictions on public spaces have begun to disrupt the supply of spices and staples in their respective *pawon* (kitchens—Ed.).
 
@@ -33,9 +32,8 @@ In my village, a thriving cottage industry has sprung up in recent years: crafti
 
 <figure>
   <img src="/images/migrated/inline/delanggu-insta-1585637923762_1-2d259b.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>A scene from Delanggu Village, Klaten, Central Java. Photo: <a href="http://delanggu.insta." target="_blank" rel="noopener noreferrer">delanggu.insta</a>.</figcaption>
 </figure>
-
-A scene from Delanggu Village, Klaten, Central Java. Photo: [delanggu.insta](http://delanggu.insta.).
 
 Over the past five years, this micro-enterprise sector has seen a surge in market demand. In my *dukuh* (hamlet), three small *juragan* have even expanded into online storefronts. There is no denying that this trade has become vital extra fuel for keeping residents’ kitchens running.
 
@@ -43,9 +41,8 @@ A few days ago, I visited a cousin who runs one of these businesses. She lamente
 
 <figure>
   <img src="/images/migrated/inline/delanggu-insta-1585638020655_1-fd20e1.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>The Solo–Jogja Highway, a major artery that is usually bustling, now lies deserted. Photo: <a href="http://delanggu.insta." target="_blank" rel="noopener noreferrer">delanggu.insta</a>.</figcaption>
 </figure>
-
-The Solo–Jogja Highway, a major artery that is usually bustling, now lies deserted. Photo: [delanggu.insta](http://delanggu.insta.).
 
 My aunt, who runs a roadside *mi ayam* (chicken noodle) stall, is feeling the same pinch. Over the past week, she has been forced to cut back her daily stock as the main highway grows quieter, emptied of the heavy freight trucks that make up her core clientele.
 

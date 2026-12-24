@@ -18,9 +18,8 @@ Tempat ghibah dan alkohol yang bersifat komunal, di kota seperti Jakarta sudah d
 
 <figure>
   <img src="/images/migrated/inline/sync-7-d6ddc2.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Teriakan penonton ke penampil pujaan hati. Synchronize Festival menyatukan beragam jenis penonton. Foto oleh Alfi Prakoso.</figcaption>
 </figure>
-
-Teriakan penonton ke penampil pujaan hati. Synchronize Festival menyatukan beragam jenis penonton. Foto oleh Alfi Prakoso.
 
 Dengan kata lain, tidak lagi secair dan sesantai ngumpul di sembarang tempat yang memungkinkan ritual buka–tuang–tenggak, berjalan dengan khidmat. Pun kalau itu bisa terjadi, maka ruang-ruang semi-privat seperti kos-kosan yang menjadi pilihannya.
 
@@ -30,9 +29,8 @@ Festival musik yang satu ini spesialis merayakan musisi-musisi lokal. Mulai yan
 
 <figure>
   <img src="/images/migrated/inline/sync-2-2a3c74.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Dari metal sampai pop melayu, semua hadir di sini. Demokrasi selera. Foto oleh Alfi Prakoso.</figcaption>
 </figure>
-
-Dari metal sampai pop melayu, semua hadir di sini. Demokrasi selera. Foto oleh Alfi Prakoso.
 
 Beragamnya konten yang ditawarkan boleh jadi salah satu alasan popularitasnya. Tapi toh bukan satu-satunya.
 
@@ -40,9 +38,8 @@ Synchro, demikian sebutan kerennya, bukan cuma soal musik. Tiket *early bird* 
 
 <figure>
   <img src="/images/migrated/inline/sync-6-0d688d.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Didi Kempot memandu koor para sobat ambyar. Lord Didi, begitu panggilan resminya, adalah salah satu bintang yang paling ditunggu di Synchronize Festival tahun ini. Foto oleh Alfi Prakoso.</figcaption>
 </figure>
-
-Didi Kempot memandu koor para sobat ambyar. Lord Didi, begitu panggilan resminya, adalah salah satu bintang yang paling ditunggu di Synchronize Festival tahun ini. Foto oleh Alfi Prakoso.
 
 Mengapa bisa ludes seketika? Alasannya dua: kami semua begitu percaya dengan konten yang ditawarkan penyelenggara atau kami hanya mencari wadah transaksi sosial yang tak bisa didapat dalam keseharian.
 
@@ -52,9 +49,8 @@ Synchro memang menjelma jadi tempat reuni, nongkrong, dan mabuk sampai hilang ke
 
 <figure>
   <img src="/images/migrated/inline/sync-4-d23455.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Muda dan digdaya. Festival ini merayakan musisi-musisi Indonesia dari lintas genre dan generasi. Foto oleh Alfi Prakoso.</figcaption>
 </figure>
-
-Muda dan digdaya. Festival ini merayakan musisi-musisi Indonesia dari lintas genre dan generasi. Foto oleh Alfi Prakoso.
 
 Saya cukup tergelitik melihat fenomena bagaimana AO dan Intisari kini jadi hal lumrah, bahkan primadona, di kalangan anak muda Ibu Kota. Kedua minuman ini sebelumnya beredar di kalangan nir-finansial, seperti anak rantau yang uang bulanannya pas-pasan. Kasta agak di atas sedikit adalah Vodka Tangerang, vodka lokal yang sulit dipertanggungjawabkan kadar keselamatan liver bila meminumnya.
 
@@ -66,13 +62,10 @@ Mabuk menjadi norma baru di Synchro. Pertanyaan “Gimana, aman?” menjadi kata
 
 Peduli setan apakah mereka paham lirik-lirik lirih Didi Kempot. Aliran alkohol dalam darah membuat mereka semua siap bergoyang dengan iringan musik apa saja yang ada. Begitu pula darah yang kian hangat dan melambat justru membuat lebih lepas mengeluarkan hasrat kealayan saat berkaraoke bersama Radja, Kangan Band, Setia Band, dan Wali.
 
- 
-
 <figure>
   <img src="/images/migrated/inline/sync-5-6fb000.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Lord Didi, simbol persatuan selera. Foto oleh Alfi Prakoso.</figcaption>
 </figure>
-
-Lord Didi, simbol persatuan selera. Foto oleh Alfi Prakoso.
 
 Begitulah daya tarik Synchro memang tak cuma pada konten musik yang mereka tawarkan. Di tengah situasi di Jakarta yang semakin religius-normatif, Synchro jadi semacam oase selama tiga hari di mana mereka yang datang bisa memuaskan hasrat untuk berpesta. Dengan menyempitkan akses-akses hiburan untuk kaum-kaum muda dari kelas menengah bawah, Syncro menawarkan kegembiraan bagi sobat *misqueen*.
 

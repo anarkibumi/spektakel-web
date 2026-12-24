@@ -25,9 +25,8 @@ A genuine turning point only emerged over the past two decades, culminating in t
 
 <figure>
   <img src="/images/migrated/inline/delanggu-526e8a.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption><em>Bakdo Kupat</em> — Capturing artists who <em>nguri-uri kebudayaan</em>: keeping the <em>gamelan</em> tradition alive on stage rather than merely guarding lifeless artifacts. (Photo: Courtesy of Sanggar Rojolele)</figcaption>
 </figure>
-
-*Bakdo Kupat* — Capturing artists who *nguri-uri kebudayaan*: keeping the *gamelan* tradition alive on stage rather than merely guarding lifeless artifacts. (Photo: Courtesy of Sanggar Rojolele)
 
 Its legal foundation is Law No. 5 of 2017. The statute executed a radical shift: the state was explicitly recast not as the "creator" or sole arbiter of culture, but solely as a facilitator. The bureaucracy was suddenly compelled to learn how to govern culture through more measurable mechanisms, from Regional Cultural Policy Briefs (*Pokok Pikiran Kebudayaan Daerah*, or PPKD) to the Master Plan for the Advancement of Culture (*Rencana Induk Pemajuan Kebudayaan*).
 
@@ -41,9 +40,8 @@ Yet the simplicity of this logic bred structural tension. Normatively, the state
 
 <figure>
   <img src="/images/migrated/inline/fest-kp-muka-f36d6a.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Atmosphere at the <em>Kampung Muka</em> Festival in Pademangan, North Jakarta: a concrete example of a community stage serving as a grassroots catalyst for the local cultural ecosystem. (Photo: Spektakel Archive)</figcaption>
 </figure>
-
-Atmosphere at the *Kampung Muka* Festival in Pademangan, North Jakarta: a concrete example of a community stage serving as a grassroots catalyst for the local cultural ecosystem. (Photo: Spektakel Archive)
 
 Platform Indonesiana is often understood in overly simplistic terms—as little more than a funding program for cultural festivals. That view is far too narrow. Rather than a mere grant-making scheme, the platform represents part of a broader transformation in Indonesia's cultural governance, born out of a long history of identity debates, legal reform, and a shifting state paradigm toward culture.
 
@@ -53,9 +51,8 @@ Here, a significant paradigm shift is unmistakable: culture is no longer framed 
 
 <figure>
   <img src="/images/migrated/inline/kebaya-week-dbb0fc.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Kebaya Week — Tradition that remains alive and relevant: a <em>kebaya</em> and <em>batik</em> fashion showcase accompanied by live music in a public space, reflecting the shift toward viewing culture as a living system with social and economic dimensions. (Photo: Spektakel Archive)</figcaption>
 </figure>
-
-Kebaya Week — Tradition that remains alive and relevant: a *kebaya* and *batik* fashion showcase accompanied by live music in a public space, reflecting the shift toward viewing culture as a living system with social and economic dimensions. (Photo: Spektakel Archive)
 
 In Indonesia's contemporary social landscape, this approach carries real urgency. The country confronts identity fragmentation, political polarization, technological disruption, and asymmetrical global cultural exchange. Many regional cultural communities struggle with weak institutional governance and scarce resources. Platform Indonesiana sought to address these vulnerabilities by strengthening local nodes through festival-ecosystem support.
 
@@ -65,9 +62,8 @@ The economic dimension sharpens this dilemma. The proposal for a Cultural Trust 
 
 <figure>
   <img src="/images/migrated/inline/ozma-panggung-543c4a.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>A cross-cultural bridge on an open stage: a collaboration between jazz musicians and traditional Banyumasan <em>calung</em> artists, embodying the effort to spark &quot;cross-group interaction&quot; and articulate a dynamic national identity. (Photo: Spektakel Archive)</figcaption>
 </figure>
-
-A cross-cultural bridge on an open stage: a collaboration between jazz musicians and traditional Banyumasan *calung* artists, embodying the effort to spark "cross-group interaction" and articulate a dynamic national identity. (Photo: Spektakel Archive)
 
 ### Infrastructure, or Just Another Project?
 
@@ -79,9 +75,8 @@ The platform reflects a clear paradigm shift: from culture as symbolic heritage 
 
 <figure>
   <img src="/images/migrated/inline/pawai-jakarta-eed3ea.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption><em>Betawi</em> cultural parade — The vibrancy of traditional dancers parading along a city street: an example of a cultural festival that mobilizes communities, yet also raises questions about the risk of &quot;festivalization&quot;—reducing culture to a mere annual event. (Photo: Spektakel Archive)</figcaption>
 </figure>
-
-*Betawi* cultural parade — The vibrancy of traditional dancers parading along a city street: an example of a cultural festival that mobilizes communities, yet also raises questions about the risk of "festivalization"—reducing culture to a mere annual event. (Photo: Spektakel Archive)
 
 Whether Platform Indonesiana proves to be a milestone in Indonesia's cultural policy reform or merely an administrative phase within the budget cycle depends entirely on its capacity to transcend project logic. If it succeeds in fortifying local institutions, fostering cultural economic self-reliance, and building cross-sector networks that endure without constant state intervention, it will deserve to be called cultural infrastructure. If not, it will amount to little more than a series of administratively managed festivals.
 

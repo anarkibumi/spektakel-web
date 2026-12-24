@@ -22,9 +22,8 @@ Kehadiran pejabat dalam kegiatan budaya bukan persoalan baru. Tapi yang patut di
 
 <figure>
   <img src="/images/migrated/inline/image-1-article-ari-c81624.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Sinjang Krui. (Foto: Elly Dharmawanti)</figcaption>
 </figure>
-
-Sinjang Krui. (Foto: Elly Dharmawanti)
 
 Dalam ruang sosial-budaya, ini menimbulkan gesekan halus yang sering tak diucapkan. Seolah-olah jabatan memiliki bobot spiritual lebih tinggi daripada waktu adat itu sendiri. Dalam banyak kasus, tokoh adat harus menunggu di pinggir panggung, sembari menahan rasa tidak enak karena acara molor akibat “agenda mendadak” dari atas.
 
@@ -38,9 +37,8 @@ Pierre Bourdieu menyebut situasi seperti ini sebagai wujud kekuasaan simbolik. Y
 
 <figure>
   <img src="/images/migrated/inline/image-2-article-ari-c5e71e.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Penampilan tari Sumbuk Heling. (Foto: Dwi Rino)</figcaption>
 </figure>
-
-Penampilan tari Sumbuk Heling. (Foto: Dwi Rino)
 
 Kita mulai terbiasa dengan pemandangan di mana wajah-wajah pejabat menghiasi spanduk lebih besar dari elemen seni pertunjukan. Nama mereka disebut lebih dahulu ketimbang seniman, tokoh adat, atau penyelenggara komunitas. Bahkan dokumentasi resmi kegiatan budaya pun sering kali lebih menekankan pada “hadirnya Bupati/Walikota” ketimbang isi dan nilai dari acara itu sendiri.
 
@@ -54,9 +52,8 @@ Di tengah masyarakat yang semakin visual, kedatangan pejabat tidak lagi sekadar 
 
 <figure>
   <img src="/images/migrated/inline/image-3-article-ari-8961b6.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Pengunjung kegiatan budaya menari bersama pengisi acara. (Foto: Dwi Rino)</figcaption>
 </figure>
-
-Pengunjung kegiatan budaya menari bersama pengisi acara. (Foto: Dwi Rino)
 
 Simbol-simbol itu memang punya fungsi. Diantaranya menunjukkan bahwa negara hadir, memberi legitimasi, menarik dukungan. Namun ketika simbol mulai mengalahkan isi, yang terjadi adalah pelapukan makna. Ruang budaya tidak lagi bicara tentang siapa yang diwakili, tapi siapa yang ditampilkan. Apresiasi bergeser dari karya ke kamera, dari proses ke potret, dari kesaksian batin ke statistik unduhan.
 
@@ -72,9 +69,8 @@ Kita perlu membayangkan ulang cara pejabat hadir di ruang budaya rakyat. Bukan d
 
 <figure>
   <img src="/images/migrated/inline/image-4-artcile-ari-ff5441.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Perayaan Satu Suro di Gunung Kawi.</figcaption>
 </figure>
-
-Perayaan Satu Suro di Gunung Kawi.
 
 Bayangkan prosesi adat yang dimulai tepat waktu karena semua yang terlibat menghormati ritme lokal. Bayangkan seorang wali kota yang hadir lebih awal, duduk di deret belakang, menyimak hingga akhir, lalu pulang tanpa perlu disebut dalam sambutan. Bayangkan ruang budaya yang dokumentasinya berisi senyum warga, tarian anak-anak, dan pesan-pesan tradisi—bukan hanya kolase foto protokoler.
 
@@ -90,9 +86,8 @@ Sebagai bangsa, kita memiliki kekayaan tradisi yang tak terhitung—dari ritual 
 
 <figure>
   <img src="/images/migrated/inline/image-5-artcile-ari-9eb5eb.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Tradisi Malamang di Sumatera Barat.</figcaption>
 </figure>
-
-Tradisi Malamang di Sumatera Barat.
 
 Semoga esai ini bukan sekadar keluhan, tapi ajakan untuk membayangkan peradaban yang lebih beradab. Peradaban di mana pemimpin dikenal bukan dari baliho, tapi dari kepekaan. Di mana acara budaya tak ditunda karena pejabat, tapi dijaga waktunya karena semua saling menghormati.
 

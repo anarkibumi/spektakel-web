@@ -24,9 +24,8 @@ Toko itu, seperti dulu, masih tetap menjual hasil bumi. Pala, cengkeh, kayu mani
 
 <figure>
   <img src="/images/migrated/inline/ko-rumen-saat-sedang-memilah-cengkih-6b0f22.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>(Kiri) Rumen The di tengah kesibukannya mengelola Toko Harapan Karya. (Kanan) Pegawai Toko Harapan Karya yang sedang memilah biji Pala secara manual, menurut Ko Rumen metode ini jauh lebih efektif ketimbang menggunakan mesin yang berisiko merusak kualitas biji Pala. (Foto: Spektakel/Fadriah Syuaib).</figcaption>
 </figure>
-
-(Kiri) Rumen The di tengah kesibukannya mengelola Toko Harapan Karya. (Kanan) Pegawai Toko Harapan Karya yang sedang memilah biji Pala secara manual, menurut Ko Rumen metode ini jauh lebih efektif ketimbang menggunakan mesin yang berisiko merusak kualitas biji Pala. (Foto: Spektakel/Fadriah Syuaib). 
 
 Lalu, kami mendekat dan menyapa seorang laki-laki berusia hampir paruh baya, berperawakan sederhana dalam balutan kaos oblong dan celana pendek selutut. Ia mengenakan sandal jepit tua; langkah kakinya terlihat gesit. Sesekali melayani para petani yang datang menawarkan rempah, sesekali menyempatkan diri mengobrol santai dengan pengunjung lainnya, termasuk kami. Rumen The, orang Cina-Ternate itu, merupakan generasi kedua yang mewarisi toko mendiang ayahnya sejak 2015.
 
@@ -34,13 +33,12 @@ Lalu, kami mendekat dan menyapa seorang laki-laki berusia hampir paruh baya, ber
 
 Sebagaimana galeri seni memiliki kurator, Rumen The adalah kurator rempah di Toko Harapan Karya. Betapa tidak, penataan rempah disajikan begitu memikat, seperti karya seni instalasi di sebuah galeri. Saya memperhatikannya dengan seksama. Di jajaran karung-karung goni itu ia menata cengkeh sesuai warna-warnanya. Ada cokelat kehitaman dan cokelat muda.
 
-“Kalau yang cokelat kehitaman ini bibitnya dari sini (Ternate). Kalau sudah dijemur, dia jadi lebih gelap dan kering. Ini biasa dikenal dengan cengkeh Zanzibar. Kalau yang cokelat muda ini cengkeh dari hasil budidaya campuran. Kadang juga karena pengaruh tanah. Mirip dengan cengkeh Bogor,” jelasnya. Kemudian, Rumen menegaskan, cengkeh Zanzibar itu berasal dari Ternate. “Bisa jadi cengkeh Zanzibar itu bibitnya dari sini karena sama rupa,” ucapnya yakin. 
+“Kalau yang cokelat kehitaman ini bibitnya dari sini (Ternate). Kalau sudah dijemur, dia jadi lebih gelap dan kering. Ini biasa dikenal dengan cengkeh Zanzibar. Kalau yang cokelat muda ini cengkeh dari hasil budidaya campuran. Kadang juga karena pengaruh tanah. Mirip dengan cengkeh Bogor,” jelasnya. Kemudian, Rumen menegaskan, cengkeh Zanzibar itu berasal dari Ternate. “Bisa jadi cengkeh Zanzibar itu bibitnya dari sini karena sama rupa,” ucapnya yakin.
 
 <figure>
   <img src="/images/migrated/inline/pegawai-ko-rumen-yang-tengah-bekerja-c6605b.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Perbedaan warna cengkeh menjadi salah satu indikator asal muasal bibit serta kualitas penanaman. (Foto: Spektakel/Fadriah Syuaib)</figcaption>
 </figure>
-
-Perbedaan warna cengkeh menjadi salah satu indikator asal muasal bibit serta kualitas penanaman. (Foto: Spektakel/Fadriah Syuaib)
 
 Sementara karung-karung berisi pala ditata berdasarkan tekstur yang berbeda. Sambil menggenggam di tangan kanannya, Rumen bercerita, “Nah ini, kalau dalam istilah lokal disebut biji botak licin. Artinya, buah dengan hasil penjemurannya yang mulus dan tidak ada bekas kerut dan pecah.” Lalu, pada kepal tangan kirinya, “Sedangkan yang ini biji botak pecah, yaitu kondisi biji yang mengalami penyusutan pada permukaan sehingga saat kering mengalami pecah dan keriput.”
 
@@ -60,9 +58,8 @@ Rumen juga bilang, cengkeh di Ternate dan Tidore itu sangat bagus karena kondisi
 
 <figure>
   <img src="/images/migrated/inline/7-3-e70007.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Tumpukan biji pala di Toko Harapan Karya. (Foto: Spektakel/Fadriah Syuaib)</figcaption>
 </figure>
-
-Tumpukan biji pala di Toko Harapan Karya. (Foto: Spektakel/Fadriah Syuaib)
 
 Rata-rata hasil panen para petani yang dijual ke toko rempah di Ternate sudah dikeringkan. Cara pengeringannya melalui penjemuran yang memakan waktu berhari-hari hingga benar-benar kering. “Nah, untuk mengetahui pala ini sudah bagus proses pengeringannya, harus diketuk dengan cara begini,” jelas Rumen sambil mengetukkan dua biji pala yang dijepitnya dengan jari–antara telunjuk dan ibu jari kedua tangannya. Sebuah bunyi nyaring yang solid terdengar. “Ini sudah bagus. Dalamnya padat dan tidak berongga. Kalau berongga itu akibat bijinya kebanyakan jamur dan air. Seperti ini, mudah pecah dan bunyinya seperti kosong di dalam,” sambung Rumen sambil mencontohkan dengan biji pala yang lain. Menurutnya pula, biji pala akan tetap berharga meskipun hasilnya kurang bagus secara fisik. “Semua rempah dengan berbagai kondisi bisa terpakai dan terjual kalau di sini (tokonya),” imbuhnya.
 
@@ -70,13 +67,12 @@ Dulu, biji pala dijual dengan kondisi yang masih ada cangkangnya meskipun sudah 
 
 <figure>
   <img src="/images/migrated/inline/proses-pemilahan-cengkih-di-toko-ko-rumen-3c1446.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Warga yang tengah melepaskan buah cengkeh dari batangnya. Dalam bahasa setempat kegiatan ini dikenal sebagai &#x27;<em>cude</em> cengkeh&#x27;. (Foto: Andri Saputra)</figcaption>
 </figure>
-
-Warga yang tengah melepaskan buah cengkeh dari batangnya. Dalam bahasa setempat kegiatan ini dikenal sebagai '*cude* cengkeh'. (Foto: Andri Saputra)
 
 Buah pala dan cengkeh punya cara berbeda dalam mengimbangi cuaca. Pohon pala mengalami pembuahan dua sampai tiga kali dalam setahun. Sementara pohon cengkeh tidak demikian. Ia memiliki sensitivitas yang jauh lebih tinggi. “Cengkeh itu, kan, pohonnya sangat sensitif ya. Kadang kalau terlalu panas atau terlalu dingin, tidak mau mengeluarkan buah. Apalagi saat perubahan cuaca yang menyebabkan ada banyak virus. Seperti kemarin itu saat Covid. Nah, cengkeh itu mengalami perlambatan pembuahan. Hampir tujuh tahun, sejak 2017, baru mengeluarkan buah lagi tahun 2023,” ungkap Rumen. Dan harga cengkeh akan menurun kalau buahnya berlimpah saat panen. “Bisa sekilo itu hanya Rp54.000,” ujarnya.
 
-Saat musim cengkeh, semua pekebun cengkeh akan mengalami keberlimpahan buah. Sebaliknya, hasil penjualannya sangat defisit. Rumen cukup prihatin dengan kondisi tersebut sebab jika terlambat dipetik, cengkeh akan mengalami pemasakan atau dalam istilah lokal disebut “*polong*”. “Kalau sudah jadi *polong*, tidak bisa dijual lagi. Petani rugi,” ucapnya. 
+Saat musim cengkeh, semua pekebun cengkeh akan mengalami keberlimpahan buah. Sebaliknya, hasil penjualannya sangat defisit. Rumen cukup prihatin dengan kondisi tersebut sebab jika terlambat dipetik, cengkeh akan mengalami pemasakan atau dalam istilah lokal disebut “*polong*”. “Kalau sudah jadi *polong*, tidak bisa dijual lagi. Petani rugi,” ucapnya.
 
 Kerugian petani tidak saja dialami karena gagalnya panen. Sebagian besar petani cengkeh juga harus membayar sewa pemanjat cengkeh yang upah minimumnya antara 500-600 ribu per pohon. “Kasihan, kan, kalau petani itu sudah tua, lalu harga cengkehnya turun, tapi dia harus sewa orang untuk naik,” ujar Rumen penuh prihatin.
 
@@ -92,9 +88,8 @@ Melewati hampir satu jam, saya mulai mengamati bagaimana Rumen memperlakukan mer
 
 <figure>
   <img src="/images/migrated/inline/gudang-penyimpanan-ko-rumen-414318.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Pegawai Toko Harapan Karya di tengah gundukan fuli. (Foto: Andri Saputra)</figcaption>
 </figure>
-
-Pegawai Toko Harapan Karya di tengah gundukan fuli. (Foto: Andri Saputra)
 
 Biasanya para petani akan menjual hasil bumi mereka kepada tengkulak-tengkulak yang sudah biasa mereka datangi. Seperti seorang perempuan yang diam menunggu di depan toko. Di tangannya, sebuah tas kresek berwarna merah. Tampak bulatan-bulatan biji pala timbul di permukaannya. “Ini mau jual, Ci?” tanya saya padanya. Lewat pertanyaan sederhana itu akhirnya saya berkenalan dengannya dan tahu bahwa namanya Munira.
 
@@ -118,9 +113,8 @@ Ungkapan Rumen menjadi pukulan bagi saya sebagai orang Ternate. Kenyataannya mem
 
 <figure>
   <img src="/images/migrated/inline/bunga-cengkih-ko-rumen-cdae41.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Fuli yang diambil dari tanaman Pala, biasanya digunakan sebagai bahan baku kosmetik atau campuran minuman soda. (Foto: Andri Saputra)</figcaption>
 </figure>
-
-Fuli yang diambil dari tanaman Pala, biasanya digunakan sebagai bahan baku kosmetik atau campuran minuman soda. (Foto: Andri Saputra)
 
 Ketika ia menyinggung soal tambang, hati saya begitu tergugah. Saya jadi ingin menerjemahkan pemikiran Rumen dari sisi yang berbeda; mengapa pertanian masih menjadi fokus pikirnya saat ini? Apakah karena Rumen The seorang tengkulak? Ataukah karena ia sedang mengajak kita untuk memikirkan nasib perkebunan untuk waktu yang panjang?
 

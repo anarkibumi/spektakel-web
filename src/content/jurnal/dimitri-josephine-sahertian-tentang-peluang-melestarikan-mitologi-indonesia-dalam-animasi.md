@@ -22,13 +22,12 @@ Pertemuan Dimitri dengan bidang kreatif sebetulnya sudah dimulai sejak ia berada
 
 <figure>
   <img src="/images/migrated/inline/dimitri-1-1-2b968c.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Potret Dimitri di dalam ruang kerjanya. (Foto: Spektakel/Primagung Dary Rilianda)</figcaption>
 </figure>
-
-Potret Dimitri di dalam ruang kerjanya. (Foto: Spektakel/Primagung Dary Rilianda)
 
 Angan itu mulai menemukan polanya saat Dimitri menyelesaikan studinya di Australia sekitar pertengahan 2016. Ia memutuskan untuk kembali ke Indonesia dan menyibukkan diri sebagai creative planner selama beberapa tahun sebelum pandemi melanda. Wanita keturunan Maluku dan Belanda ini kemudian melihat industri yang disenanginya tidak dapat bergerak leluasa karena aturan lockdown yang diterapkan. “Semua hal serba terbatas pada saat itu, banyak event yang terpaksa dibatalkan karena tidak boleh mengumpulkan kerumunan, beberapa produksi iklan dan film juga dibatalkan,” kenangnya.
 
-Merasa belum selesai dengan rencana awalnya, ia kemudian melakukan riset di tahun yang sama bersama Arie Patih, sosok yang kemudian menjadi suaminya. Setelah menelusuri, mereka menemukan peluang baru dalam bidang Virtual Production (VP) menggunakan Unreal Engine, perangkat lunak yang biasanya digunakan untuk membuat gim. Dirinya tertarik begitu melihat cuplikan film Mandalorian yang tayang pada 2019, dan belakangan mengetahui jika animasi tiga dimensi itu dibuat menggunakan Unreal Engine. 
+Merasa belum selesai dengan rencana awalnya, ia kemudian melakukan riset di tahun yang sama bersama Arie Patih, sosok yang kemudian menjadi suaminya. Setelah menelusuri, mereka menemukan peluang baru dalam bidang Virtual Production (VP) menggunakan Unreal Engine, perangkat lunak yang biasanya digunakan untuk membuat gim. Dirinya tertarik begitu melihat cuplikan film Mandalorian yang tayang pada 2019, dan belakangan mengetahui jika animasi tiga dimensi itu dibuat menggunakan Unreal Engine.
 
 Sejak itu, Dimitri sadar jika perangkat ini dapat dipakai untuk industri lain diluar pembuatan gim seperti Virtual Production, pembuatan animasi, bahkan di industri seperti fashion, edukasi, produk, iklan atau campaign, bahkan virtual fashion show. “Sebenarnya, peluang ini sudah bermunculan di luar negeri, namun belum banyak digunakan dan dilirik oleh para pelaku kreatif di Indonesia karena beberapa alasan teknis dan nonteknis,” kata Dimitri. Ia akhirnya mempelajari Unreal Engine dan menerapkan perangkat ini dalam beberapa proyeknya.
 
@@ -36,11 +35,10 @@ Di sisi lain, Mandalorian juga menjadi katalis bagi Unreal Engine untuk melihat 
 
 <figure>
   <img src="/images/migrated/inline/dimitri-2-1-506a7d.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Potret Dimitri tengah fokus mengerjakan salah satu proyeknya. (Foto: Spektakel/Primagung Dary Rilianda)</figcaption>
 </figure>
 
-Potret Dimitri tengah fokus mengerjakan salah satu proyeknya. (Foto: Spektakel/Primagung Dary Rilianda)
-
-Dimitri merasa, baik dia maupun Unreal Engine memiliki kesamaan: mereka tengah merangkak untuk mengenali potensi maksimal perangkat dan juga pasar yang ada. Mereka meraba-raba setiap kemungkinan, apalagi kondisinya saat itu belum banyak yang melihat Unreal Engine sebagai terobosan baru. Menurutnya, para pengembang bahkan bisa jadi juga tidak menyangka kalau Unreal Engine juga dapat dipakai dalam produksi di industri kreatif. 
+Dimitri merasa, baik dia maupun Unreal Engine memiliki kesamaan: mereka tengah merangkak untuk mengenali potensi maksimal perangkat dan juga pasar yang ada. Mereka meraba-raba setiap kemungkinan, apalagi kondisinya saat itu belum banyak yang melihat Unreal Engine sebagai terobosan baru. Menurutnya, para pengembang bahkan bisa jadi juga tidak menyangka kalau Unreal Engine juga dapat dipakai dalam produksi di industri kreatif.
 
 Peran sang suami juga tak dapat dipisahkan dari perkembangan Dimitri di saat ini. Berlatar belakang pekerjaan di bidang industri film, televisi, dan event, Arie secara tidak langsung mengenalkan Dimitri pada industri ini melalui proyek-proyek yang sebelumnya telah dikerjakan. Arie juga yang mengajak Dimitri mengulik Unreal Engine bersama-sama untuk mengetahui potensi maksimal perangkat tersebut dari satu proyek ke proyek lainnya. “Waktu itu, cara kami belajar hanya melalui menggunakan proyek-proyek yang sedang dikerjakan. Pengetahuan yang dapat diakses saat itu masih sangat terbatas,” ungkap Dimitri.
 
@@ -64,9 +62,8 @@ Hingga saat ini, bukan perkara mudah untuk mengenalkan dan meyakinkan penggunaan
 
 <figure>
   <img src="/images/migrated/inline/dimitri-3-1-bc2522.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Dimitri sedang berdiskusi dengan rekan-rekan kerjanya sembari membahas proyek yang tengah mereka kerjakan.</figcaption>
 </figure>
-
-Dimitri sedang berdiskusi dengan rekan-rekan kerjanya sembari membahas proyek yang tengah mereka kerjakan.
 
 Ia dan suaminya tetap beranggapan, adaptasi pada akhirnya menjadi kunci bagi seluruh pelaku kreatif agar dapat bertahan di dunia yang kini melaju semakin cepat. Apalagi, kenyataan bahwa penggunaan teknologi yang lebih baik sudah menjadi hal yang lumrah di negara-negara lainnya membuat mereka tetap percaya pada hal yang sebelumnya sudah dipelajari selama bertahun-tahun. “Namanya juga industri kreatif, seharusnya semua lini dapat merespons perkembangan apapun dengan kreasi baru,” katanya.
 

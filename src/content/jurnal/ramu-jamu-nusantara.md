@@ -26,17 +26,16 @@ Kisah rekaan ini terasa apik dan meyakinkan berkat Rahartati Hardjasoebrata yang
 
 Bicara soal jamu ajaib yang bisa bikin kuat, di Nusantara ini punya kepercayaan akan ramuan-ramuan jamu yang dapat meningkatkan kesehatan serta vitalitas. Jamu-jamu ini terasosiasikan dengan urusan seks kaum pria, walau sesungguhnya bahan-bahannya juga berguna untuk perihal-perihal lain.
 
-Sebut saja pasak bumi, nama latinnya *Eurycoma longifolia*, banyak tumbuh di pulau Kalimantan dan Sumatera. Sejak lama tumbuhan ini dimanfaatkan penduduk setempat sebagai pengobatan alami untuk berbagai penyakit, seperti sebagai antimalaria, antipiretik (mengurangi demam), dan tentu saja afrodisiak. 
+Sebut saja pasak bumi, nama latinnya *Eurycoma longifolia*, banyak tumbuh di pulau Kalimantan dan Sumatera. Sejak lama tumbuhan ini dimanfaatkan penduduk setempat sebagai pengobatan alami untuk berbagai penyakit, seperti sebagai antimalaria, antipiretik (mengurangi demam), dan tentu saja afrodisiak.
 
 <figure>
   <img src="/images/migrated/inline/pasak-bumi-e1242a.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Penelitian <em>Journal of the International Society of Sports and Nutrition</em> menyatakan tanaman ini bisa meningkatkan testoteron dalam tubuh hingga 37%.</figcaption>
 </figure>
-
-Penelitian *Journal of the International Society of Sports and Nutrition* menyatakan tanaman ini bisa meningkatkan testoteron dalam tubuh hingga 37%.
 
 Kemudian ada purwaceng, tumbuhan yang subur kembang biak di Dieng ini sudah berabad lampau dipercaya sebagai Viagra-nya orang Jawa. Tempat lain yang dilaporkan purwaceng juga tumbuh adalah Pegunungan Hyang (dikenal juga sebagai suripandak abang) dan Pegunungan Tengger (dikenal sebagai gebangan dhepok). Usaha-usaha untuk memperbanyak dan budidaya mengalami kesulitan karena tumbuhan ini sulit menghasilkan biji.
 
-Tumbuhan ini terkenal di kalangan ningrat kerajaan. Konon, para raja Jawa rajin minum jamu olahan purwaceng ini agar dapat meladeni selir-selir mereka yang jumlahnya tak terhitung jari. 
+Tumbuhan ini terkenal di kalangan ningrat kerajaan. Konon, para raja Jawa rajin minum jamu olahan purwaceng ini agar dapat meladeni selir-selir mereka yang jumlahnya tak terhitung jari.
 
 Pastinya urusan jamu bukan melulu soal keperkasaan di atas ranjang. Nusantara kita punya sejarah panjang dan dalam soal ramu-meramu bahan-bahan alami untuk dijadikan obat dengan berbagai guna. Dari pencegahan hingga pengobatan, dari keperkasaan hingga kecantikan. Tanah subur Nusantara, seperti yang dinyanyikan Koes Ploes, di mana tongkat kayu jadi tanaman, menyediakan bahan alami yang melimpah ruah.
 
@@ -44,13 +43,12 @@ Pastinya urusan jamu bukan melulu soal keperkasaan di atas ranjang. Nusantara ki
 
 “Nggak, ribet soalnya”, begitu jawaban singkat yang diberikan ketika saya bertanya ke beberapa orang, apakah mereka menjadikan jamu sebagai pilihan utama, baik sebagai obat maupun suplemen penambah daya tahan tubuh. Sulit dipungkiri, di zaman yang membutuhkan segala sesuatu cepat saji, jamu seolah menjadi hal yang tak diinginkan.
 
-Kecenderungan tersebut dibenarkan oleh dr. Astrid Tilaar, MSi., dalam obrolan kami. dr. Astrid sebagai pakar jamu untuk estetika membenarkan bahwa masyarakat masih mempersepsikan jamu sebagai sesuatu yang “ribet” serta terkesan kuno, sehingga mereka lebih memilih sesuatu yang siap saji dan terkesan modern. 
+Kecenderungan tersebut dibenarkan oleh dr. Astrid Tilaar, MSi., dalam obrolan kami. dr. Astrid sebagai pakar jamu untuk estetika membenarkan bahwa masyarakat masih mempersepsikan jamu sebagai sesuatu yang “ribet” serta terkesan kuno, sehingga mereka lebih memilih sesuatu yang siap saji dan terkesan modern.
 
 <figure>
   <img src="/images/migrated/inline/dr-astrid-cdaf87.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Astrid Tilaar, keponakan dari pengusaha kosmetik Martha Tilaar yang bergerak di bidang jamu dan estetika penampilan.</figcaption>
 </figure>
-
-Astrid Tilaar, keponakan dari pengusaha kosmetik Martha Tilaar yang bergerak di bidang jamu dan estetika penampilan.
 
 “Kalau kita mau melihat lebih jeli, banyak bahan-bahan obat alami yang bisa kita olah sendiri dan sudah ada di dapur kita. Jamu memang tidak bekerja seperti obat kimia modern, lebih ke pencegahan serta penyembuhan bertahap. Namun bila kita telateni, dampaknya bagus untuk kesehatan kita jangka panjang”, tutur dr. Astrid.
 
@@ -60,15 +58,14 @@ Indonesia merupakan salah satu negara dengan keanekaragaman hayati terbesar di d
 
 <figure>
   <img src="/images/migrated/inline/bahan-jamu-1-f9cb82.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Indonesia punya sekitar 30 ribu tanaman dan hewan yang berpotensi untuk dijadikan obat.</figcaption>
 </figure>
-
-Indonesia punya sekitar 30 ribu tanaman dan hewan yang berpotensi untuk dijadikan obat.
 
 ## Perkara istilah Vs Pemasaran
 
 Tetapi, apa sesungguhnya jamu itu? Apakah definisinya sesederhana ramuan kesehatan yang dibuat dari bahan-bahan alami? Bila iya, apakah kita bisa kategorikan *infuse water* ke dalam kategori jamu? Atau jangan-jangan, *infuse water* memang jamu dan kita sudah mengkonsumsinya sejak dulu?
 
-Dokter Astrid menuturkan, bahwa jamu bukan hanya dari bahan nabati, tetapi juga hewani. Kemudian, jamu bukan hanya disajikan dalam bentuk minum, tetapi juga oles dan hirup. Oleh karena itu, terapi aroma juga bisa dikategorikan sebagai jamu. Menurut dr. Astrid, di beberapa rumah sakit jiwa di Amerika, mereka sudah menggunakan terapi aroma alami bagi pasien-pasien mereka. 
+Dokter Astrid menuturkan, bahwa jamu bukan hanya dari bahan nabati, tetapi juga hewani. Kemudian, jamu bukan hanya disajikan dalam bentuk minum, tetapi juga oles dan hirup. Oleh karena itu, terapi aroma juga bisa dikategorikan sebagai jamu. Menurut dr. Astrid, di beberapa rumah sakit jiwa di Amerika, mereka sudah menggunakan terapi aroma alami bagi pasien-pasien mereka.
 
 Pengertian jamu dalam Permenkes No. 003/Menkes/Per/I/2010 adalah bahan atau ramuan bahan yang berupa tumbuhan, bahan hewan, bahan mineral, sediaan serian (generik), atau campuran dari bahan tersebut yang secara turun-temurun telah digunakan untuk pengobatan berdasarkan pengalaman dan dapat diterapkan sesuai dengan norma yang berlaku di masyarakat (Biofarmaka IPB, 2013). Dalam kata lain, jamu adalah bahan obat alam yang sediannya masih berupa simplesia sederhana, seperti irisan rimpang, akar, kulit dan daun kering. Bisa dikatakan sebagai jamu bila telah digunakan oleh lebih dari tiga generasi.
 
@@ -76,15 +73,14 @@ Pada tingkat selanjutnya ada yang disebut sebagai Obat Herbal Terstandar (OHT) -
 
 Kemudian di kelas tertinggi, disebut sebagai Fitofarmaka - obat tradisional yang telah teruji khasiatnya melalui uji pra-klinis (pada hewan percobaan) dan uji klinis (pada manusia), serta terbukti aman melalui uji toksisitas, bahan baku terstandar, serta diproduksi secara higienis, bermutu, sesuai dengan standar yang ditetapkan.
 
-Istilah-istilah ini mungkin perlu diketahui walau pada realitanya, konsumen tidak akan menaruh perhatian lebih. Pertarungan kita akan produk-produk berbahan alami dari Indonesia adalah soal kemasan dan pemasaran. Hal itu diungkapkan oleh dr. Astrid. 
+Istilah-istilah ini mungkin perlu diketahui walau pada realitanya, konsumen tidak akan menaruh perhatian lebih. Pertarungan kita akan produk-produk berbahan alami dari Indonesia adalah soal kemasan dan pemasaran. Hal itu diungkapkan oleh dr. Astrid.
 
 <figure>
   <img src="/images/migrated/inline/simbol-jamu-6071f6.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Simbol-simbol yang menyatakan kualitas pengujian dan produksi obat-obatan tradisional.</figcaption>
 </figure>
 
-Simbol-simbol yang menyatakan kualitas pengujian dan produksi obat-obatan tradisional.
-
-Bicara kualitas, hasil olah produk Indonesia tentu dapat bersaing di kancah dunia, namun perkara branding serta prestise masih jadi persoalan mendasar. Hal ini juga yang berpengaruh pada persepsi masyarakat akan produk-produk berbahan alamidari Indonesia yang masih dikesampingkan, dibanding, sebut saja merk semacam Body Shop. 
+Bicara kualitas, hasil olah produk Indonesia tentu dapat bersaing di kancah dunia, namun perkara branding serta prestise masih jadi persoalan mendasar. Hal ini juga yang berpengaruh pada persepsi masyarakat akan produk-produk berbahan alamidari Indonesia yang masih dikesampingkan, dibanding, sebut saja merk semacam Body Shop.
 
 “Kita lumayan tertinggal di penelitian serta pengembangan untuk melahirkan inovasi-inovasi yang dapat mengangkat produk kita menjadi pilihan utama konsumen. Tak bisa dipungkiri, derasnya produk luar negeri, utama Korea di beberapa tahun terakhir ini, cukup menggoyahkan pasar domestik”, ungkap dr. Astrid.
 

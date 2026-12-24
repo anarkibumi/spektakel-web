@@ -22,9 +22,8 @@ Sebagai etnomusikolog terkemuka, Margaret telah mendedikasikan hampir lima dekad
 
 <figure>
   <img src="/images/migrated/inline/3-9-1a619e.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Rapai Dabôh, seni pertunjukan yang juga merupakan ekspresi spiritualitas dan daya tahan kolektif masyarakat Aceh. (Foto: hdrjournal.com)</figcaption>
 </figure>
-
-Rapai Dabôh, seni pertunjukan yang juga merupakan ekspresi spiritualitas dan daya tahan kolektif masyarakat Aceh. (Foto: hdrjournal.com)
 
 ### Menyunting Adalah Menyusun Ulang Cara Pandang
 
@@ -36,9 +35,8 @@ Namun pertanyaan kuncinya tetap mengemuka: apakah masyarakat Aceh hari ini benar
 
 <figure>
   <img src="/images/migrated/inline/4-9-79e7de.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Didong, seni pertunjukan khas Gayo yang memadukan unsur sastra, vokal, dan gerakan tubuh yang ritmis. (Foto: ReadersID)</figcaption>
 </figure>
-
-Didong, seni pertunjukan khas Gayo yang memadukan unsur sastra, vokal, dan gerakan tubuh yang ritmis. (Foto: ReadersID)
 
 ### Dari Seremonial ke Ekosistem
 
@@ -52,9 +50,8 @@ Ekosistem ini memerlukan dokumentasi berbasis komunitas, pendidikan seni yang ko
 
 <figure>
   <img src="/images/migrated/inline/1-4-a4840b.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Pertunjukan tari Meusare-Sare. Dalam Bahasa Aceh, &#x27;<em>meusare-sare</em>&#x27; berarti bersama-sama. Seperti namanya, tarian ini merefleksikan semangat gotong royong masyarakat dalam mata pencarian, seperti petani dan nelayan. (Foto: YouTube)</figcaption>
 </figure>
-
-Pertunjukan tari Meusare-Sare. Dalam Bahasa Aceh, '*meusare-sare*' berarti bersama-sama. Seperti namanya, tarian ini merefleksikan semangat gotong royong masyarakat dalam mata pencarian, seperti petani dan nelayan. (Foto: YouTube)
 
 ### Etika Representasi dan Regenerasi Narasi
 
@@ -66,9 +63,8 @@ Dalam banyak kesempatan saya mengatakan: jadilah duta budaya, bukan sekadar pena
 
 <figure>
   <img src="/images/migrated/inline/2-5-a52849.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Seni pertunjukan khas Gayo yang merupakan paduan dari sastra, musik, dan seni olah tubuh sebagai apresiasi terhadap wujud alam. (Foto: Merdeka &amp; Info Publik.)</figcaption>
 </figure>
-
-Seni pertunjukan khas Gayo yang merupakan paduan dari sastra, musik, dan seni olah tubuh sebagai apresiasi terhadap wujud alam. (Foto: Merdeka & Info Publik.)
 
 ### Menulis Ulang, Menumbuhkan Kembali
 

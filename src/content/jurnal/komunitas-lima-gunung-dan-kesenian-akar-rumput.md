@@ -12,7 +12,7 @@ status: "published"
 rubrik: "sorotan"
 ---
 
-Setahun lebih dunia bergulir tanpa pentas. Festival-festival besar ditunda, sementara hajatan-hajatan warga kebanyakan dibubarkan aparat. Hingar-bingar dan gemerlap dunia pertunjukan berbagai skala mendadak redup—kalau tidak padam. 
+Setahun lebih dunia bergulir tanpa pentas. Festival-festival besar ditunda, sementara hajatan-hajatan warga kebanyakan dibubarkan aparat. Hingar-bingar dan gemerlap dunia pertunjukan berbagai skala mendadak redup—kalau tidak padam.
 
 Di berbagai tempat, para pelakunya lantas mencari alternatif untuk terus bergerak di situasi serba terjepit seperti sekarang. Mereka yang di perkotaan merasa menemukan jawabannya lewat teknologi. Lain lagi dengan para seniman desa yang mencoba bersiasat dengan menggali lagi filosofi lama mereka tentang hidup.
 
@@ -20,9 +20,8 @@ Para petani Jawa punya cara untuk menghindarkan diri dari kelaparan—bahkan saa
 
 <figure>
   <img src="/images/migrated/inline/flg-4-cf9f39.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Ritual di Mata Air Tlompak yang membuka pagelaran Festival Lima Gunung XX. Seperti edisi-edisi sebelumnya, Festival Lima Gunung selalu dibuka dengan ritual spiritual yang kemudian dilanjutkan pertunjukan dari kelompok seni tradisional.</figcaption>
 </figure>
-
-Ritual di Mata Air Tlompak yang membuka pagelaran Festival Lima Gunung XX. Seperti edisi-edisi sebelumnya, Festival Lima Gunung selalu dibuka dengan ritual spiritual yang kemudian dilanjutkan pertunjukan dari kelompok seni tradisional.
 
 Mereka biasa menanam berbagai jenis tanaman pangan, terutama umbi-umbian. Ketela, *pohong*, kentang, uwi, dan sebagainya adalah beberapa tanaman pangan pokok yang kerap ditanam. Cara ini terbukti efektif menjamin cadangan makanan mereka di masa paceklik.
 
@@ -36,9 +35,8 @@ Dalam pidatonya pada pembukaan Festival Lima Gunung XX di mata air Tlompak, Dusu
 
 <figure>
   <img src="/images/migrated/inline/flg-6-8a48f7.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Ritual dipimpin oleh tetua-tetua kelompok seniman tradisi yang ikut serta dalam rangkaian Festival Lima Gunung XX.</figcaption>
 </figure>
-
-Ritual dipimpin oleh tetua-tetua kelompok seniman tradisi yang ikut serta dalam rangkaian Festival Lima Gunung XX.
 
 Perspektif ini menantang arus pemikiran “Jakarta”, yang menempatkan angka dan uang sebagai modal utama kemajuan. Sementara manusia hanya baut dan sekrup yang digerakan oleh uang.
 
@@ -48,9 +46,8 @@ Sebagai antitesisnya itu, Tanto dan teman-teman seniman desa di kawasan Merapi, 
 
 <figure>
   <img src="/images/migrated/inline/flg-2-9a0852.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Dengan bertelanjang kaki, Tanto Mendut, seniman senior sekaligus mantan Presiden Komunitas Lima Gunung, memberikan orasi pembuka Festival Lima Gunung XX.</figcaption>
 </figure>
-
-Dengan bertelanjang kaki, Tanto Mendut, seniman senior sekaligus mantan Presiden Komunitas Lima Gunung, memberikan orasi pembuka Festival Lima Gunung XX.
 
 Mereka punya sikap, justru dana sponsor, donatur, atau investor sering malah menggerogoti festival. Kembali ke filosofi ‘*pala kependhem*’, suntikan dana tanpa kreativitas dan kematangan intelektual seperti tanaman yang diberi karbit tanpa pupuk yang cukup untuk menjamin pertumbuhan akarnya: percuma. Kalaupun berbuah, rasanya akan artifisial dan tidak akan berumur panjang.
 
@@ -66,15 +63,14 @@ Keterbatasan uang juga dipandang Komunitas Lima Gunung sebagai berkah tersendiri
 
 **Baca Juga: [Tafsir Spiritual Festival Lima Gunung di Masa Pandemi](https://spektakel.id/sorotan/tafsir-spiritual-festival-lima-gunung-di-masa-pandemi)**
 
-Ketika ada kebutuhan dana penyelenggaraan acara, penyelenggara biasanya bermusyawarah dengan anggota komunitas dan menarik iuran yang jumlahnya tak seberapa. Sebanyak yang diberikan anggota, maka sebanyak itulah *budget* penyelenggaraan festival. 
+Ketika ada kebutuhan dana penyelenggaraan acara, penyelenggara biasanya bermusyawarah dengan anggota komunitas dan menarik iuran yang jumlahnya tak seberapa. Sebanyak yang diberikan anggota, maka sebanyak itulah *budget* penyelenggaraan festival.
 
 Sponsor tidak menjadi pilihan mereka sebab menurut Supadi sponsor dalam acara kegiatan seni ibarat anak kecil *ngemut* permen. “Hausnya nggak hilang. Enggak bikin kenyang, tapi pasti ketagihan. Cuma manis, tok. Malah tambah haus,” kata Supadi yang juga Ketua Padepokan Seni Wargo Budoyo di kaki Gunung Andong.
 
 <figure>
   <img src="/images/migrated/inline/flg-1-41c784.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Tarian Tlompak melanjutkan ritual pembuka Festival Lima Gunung XX. Seperti tahun lalu, festival kali ini dilakukan secara spontan. Tanpa jadwal pasti rangkaian. Namun, tahun ini Komunitas Lima Gunung juga akan mencoba menyelenggarakan festival dengan memanfaatkan teknologi.</figcaption>
 </figure>
-
-Tarian Tlompak melanjutkan ritual pembuka Festival Lima Gunung XX. Seperti tahun lalu, festival kali ini dilakukan secara spontan. Tanpa jadwal pasti rangkaian. Namun, tahun ini Komunitas Lima Gunung juga akan mencoba menyelenggarakan festival dengan memanfaatkan teknologi.
 
 Pembukaan Festival Lima Gunung XX di mata air Tlompak juga diadakan nyaris tanpa rencana dan persiapan dana. Semua tampil spontan sesuai dengan kebisaan masing-masing.
 
@@ -82,15 +78,14 @@ Dalam menyelenggarakan festival, tugas pokok panitia lokal hanyalah menyediakan 
 
 **Baca Juga: [Wayang Orang Padepokan Tjipta Boedaja, Sepenggal Doa dari Tutup Ngisor](https://spektakel.id/ini-indonesia/wayang-orang-padepokan-tjipta-boedaja-sepenggal-doa-dari-tutup-ngisor)**
 
-Pada gelaran Festival Lima Gunung tahun 2019, di Dusun Tutup Ngisor, Desa Sumber, Kecamatan Dukun, Magelang misalnya, ada 77 agenda pementasan kesenian. Selain grup kesenian dari komunitas di desa lereng Gunung Merapi, Merbabu, Andong, Sumbing, dan Menoreh, tampil juga kelompok kesenian dalam jejaring Komunitas Lima Gunung. Mereka datang dari berbagai kota, terutama kota-kota di Pulau Jawa. 
+Pada gelaran Festival Lima Gunung tahun 2019, di Dusun Tutup Ngisor, Desa Sumber, Kecamatan Dukun, Magelang misalnya, ada 77 agenda pementasan kesenian. Selain grup kesenian dari komunitas di desa lereng Gunung Merapi, Merbabu, Andong, Sumbing, dan Menoreh, tampil juga kelompok kesenian dalam jejaring Komunitas Lima Gunung. Mereka datang dari berbagai kota, terutama kota-kota di Pulau Jawa.
 
 Adapun dari luar Jawa, hadir kelompok seniman asal Bulu Kumba dan Toraja, Sulawesi Selatan. Ada pula penampil dari luar negeri, yakni Australia dan penari dari Jepang.
 
 <figure>
   <img src="/images/migrated/inline/flg-8-0a1a1d.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Iring-iringan penampil pembuka Festival Lima Gunung XX. Spiritualitas adalah salah satu mitos yang mengitari kelompok seniman tradisi serta festival independen yang telah mereka jalani sejak 2010 silam.</figcaption>
 </figure>
-
-Iring-iringan penampil pembuka Festival Lima Gunung XX. Spiritualitas adalah salah satu mitos yang mengitari kelompok seniman tradisi serta festival independen yang telah mereka jalani sejak 2010 silam.
 
 Untuk memenuhi akomodasi puluhan penampil dari berbagai kota itu panitia lantas mendirikan tenda-tenda untuk tamu menginap. Supadi memperkirakan, semangat independen nan guyub seperti itulah yang menarik kelompok seni dari luar kota atau luar negeri untuk terlibat Festival Lima Gunung.
 
@@ -100,7 +95,7 @@ Untuk memenuhi akomodasi puluhan penampil dari berbagai kota itu panitia lantas 
 
 “Di sini Lima Gunung itu, Pak Sih *yo* *koyok* tai. Pak Riyadi *ora iso nabuh*, *koyok mbelek lencong*. Acara hari ini juga *koyok* WC! *Telek mbenjret*! Kualitas internasional, nasional enggak. Lokal saja enggak.”
 
-Tapi Sutanto yakin semangat berkesenian para pegiat Komunitas Lima Gunung tumbuh dari bawah. Dari akar masyarakat.  
+Tapi Sutanto yakin semangat berkesenian para pegiat Komunitas Lima Gunung tumbuh dari bawah. Dari akar masyarakat.
 
 “Apakah ada pembicaraan dananya hari ini bahkan seribu rupiah saja?”
 

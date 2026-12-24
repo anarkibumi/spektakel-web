@@ -18,9 +18,8 @@ Penasaran, saya lantas jadi memerhatikan. Berdasarkan riset kecil-kecilan, akhir
 
 <figure>
   <img src="/images/migrated/inline/konser-dangdut-ricuh-2-b8566b.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Kerusuhan saat konser dangdut tak pandang bulu. Tidak jarang, si empunya hajatan jadi ikut terseret dalam ribut-ribut yang sering tak jelas juntrungannya. (Sumber: <a href="https://youtu.be/jAJpsUAxZfo" target="_blank" rel="noopener noreferrer">https://youtu.be/jAJpsUAxZfo</a>)</figcaption>
 </figure>
-
-Kerusuhan saat konser dangdut tak pandang bulu. Tidak jarang, si empunya hajatan jadi ikut terseret dalam ribut-ribut yang sering tak jelas juntrungannya. (Sumber: [https://youtu.be/jAJpsUAxZfo](https://youtu.be/jAJpsUAxZfo))
 
 Di gambar ini contohnya. Meski terlihat agak menjauh dari kerumunan. Namun pakde yang satu ini tetap awas matanya ketika mengincar biang keributan. Langsung pegang, langsung amankan. Yang bersangkutan jeli memecah kerumunan, baru kemudian dibantu oleh aparat. Andai dia tidak datang, besar kemungkinan insiden in akan membesar karena dari kedua pihak tidak ada inisiatif melerai.
 
@@ -28,19 +27,17 @@ Sementara itu di konser yang lain, sosok pakde-pakde ngemut rokok kembali melera
 
 <figure>
   <img src="/images/migrated/inline/konser-dangdut-ricuh-3-0a25e6.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Penyebab keributan bisa bermacam-macam. Entah itu mabuk, salah senggol, hingga perkara berebut biduan bisa jadi pemicu huru-hara dalam konser-konser dangdut. (Sumber: <a href="https://youtu.be/v0wljaNsv4A" target="_blank" rel="noopener noreferrer">https://youtu.be/v0wljaNsv4A</a>)</figcaption>
 </figure>
-
-Penyebab keributan bisa bermacam-macam. Entah itu mabuk, salah senggol, hingga perkara berebut biduan bisa jadi pemicu huru-hara dalam konser-konser dangdut. (Sumber: [https://youtu.be/v0wljaNsv4A](https://youtu.be/v0wljaNsv4A))
 
 Biarpun goyangan pakde-pakde ngemut rokok ini sering kalah lentur dibanding tentara poco-poco atau goyang maumere saat HUT TNI, tapi kapasitas beliau-beliau dalam hal kejelian membaca situasi dan ketegasan mengambil tindakan jangan diragukan lagi. Mereka biasanya dengan tenang dan kalem mengamati lalu menindak tegas di momen yang tepat. Prinsipnya:*mendhem keno, sing penting ojo do jotos-jotosan yo mas yo*.
 
-Setelan dan potongan mereka sering nampak santai. Hanya berbalut kemeja dan celana panjang. Tapi respons sigap, layaknya jendral bintang tiga. Tidak perlu grasa-grusu, cukup tangkap dan pegang. Para pakde ngemut rokok di konser dangdut ini berjasa untuk tidak membuat kericuhan anak-anak muda di konser dangdut tak semakin meluas. Meski demikian, jarang sekali pakde-pakde ini melakukan tindak represif. Tapi rokok tak lupa tetap diemut sebagai penanda situasi tetap aman terkendali. *All clear, all safe*. 
+Setelan dan potongan mereka sering nampak santai. Hanya berbalut kemeja dan celana panjang. Tapi respons sigap, layaknya jendral bintang tiga. Tidak perlu grasa-grusu, cukup tangkap dan pegang. Para pakde ngemut rokok di konser dangdut ini berjasa untuk tidak membuat kericuhan anak-anak muda di konser dangdut tak semakin meluas. Meski demikian, jarang sekali pakde-pakde ini melakukan tindak represif. Tapi rokok tak lupa tetap diemut sebagai penanda situasi tetap aman terkendali. *All clear, all safe*.
 
 <figure>
   <img src="/images/migrated/inline/konser-dangdut-ricuh-9-96ecbe.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Jika ribut-ribut mulai terjadi, sosok-sosok pakde <em>ngemut</em> rokok ini dengan sigap dan tenang menandai si biang rusuh dan langsung memisahkan kubu yang berseteru. (Sumber: <a href="https://youtu.be/zQ9EzIQhFP0" target="_blank" rel="noopener noreferrer">https://youtu.be/zQ9EzIQhFP0</a>)</figcaption>
 </figure>
-
-Jika ribut-ribut mulai terjadi, sosok-sosok pakde *ngemut* rokok ini dengan sigap dan tenang menandai si biang rusuh dan langsung memisahkan kubu yang berseteru. (Sumber: [https://youtu.be/zQ9EzIQhFP0](https://youtu.be/zQ9EzIQhFP0))
 
 Sebab-musabab kericuhan kadang tidak jelas. Kubu yang bersiteru juga sering abu-abu. Yang pasti, di momen seperti ini cuma satu: Pakde-pakde ngemut rokok sigap menetralisir suasana. Semua mesti kondusif!
 

@@ -27,9 +27,8 @@ Even for Koripan residents who do not work the forge themselves, the area’s bl
 
 <figure>
   <img src="/images/migrated/inline/3_plat-besi-sebelum-dibentuk-menjadi-pisau-4965e9.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Iron plates before being shaped into knives. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)</figcaption>
 </figure>
-
-Iron plates before being shaped into knives. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)
 
 On another occasion, a blacksmithing couple, Mbah Slamet and Mbah Sri, recalled, “*Kala mben nuthuk nggih kados menika mas, paling mboten tiyang tiga. Sakniki golek bawu angel, mas. Dadi kula sak tekane, nek damel sing atos terutama.* (Back then, the hammering was just like that, *mas*—at least three people. Now it’s hard to find hired hands, *mas*. So I just work with whoever shows up, especially when forging sickles out of hard iron.)” Mbah Sri also observed that lately, the middlemen who collect blacksmiths’ wares have been coming around less and less. Sometimes they buy, sometimes they don’t, making the trade increasingly unreliable. “*Dadose nggih angel nek duwe bawu. Nek pajeng terus nggih pande terus, nek mboten enten tanggapan nggih mboten.* (So it’s hard to keep hired hands. If things keep selling, we keep smithing; if there’s no demand, we stop.)”
 
@@ -41,9 +40,8 @@ This imaginary village has not remained in a constant golden age. Its heyday, on
 
 <figure>
   <img src="/images/migrated/inline/6_sisa-sisa-potongan-pisau-di-bengkel-kerja-mbah-slamet-dan--b5fd63.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Scrap offcuts from knife-making at the workshop of Mbah Slamet and Mbah Sri. (Photo: Ignasius Satrio Krissuseno.)</figcaption>
 </figure>
-
-Scrap offcuts from knife-making at the workshop of Mbah Slamet and Mbah Sri. (Photo: Ignasius Satrio Krissuseno.)
 
 In my own experience, traditional markets are a linchpin in the ecosystem of blacksmithing goods, because they are where forged wares from many different places are laid out for sale. A market need not specialize in a single trade; often all kinds of products and merchandise mingle together under one roof, from upstream to downstream, serving producers and consumers alike. Even the market back home where I live in Jogja still receives consignments from Klaten, Wonosobo, and Bantul. On *hari pasaran*—traditional market days—it isn’t only finished tools on offer; many blacksmiths also set up stalls for repair services. The bustle of the market helps keep forged tools accessible and in circulation. Perhaps that was how Pasar Koripan looked every *Legi* market day.
 
@@ -53,9 +51,8 @@ In my own experience, traditional markets are a linchpin in the ecosystem of bla
 
 <figure>
   <img src="/images/migrated/inline/7_mbah-slamet-dan-mbah-sri-d2a60d.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Mbah Slamet and Mbah Sri. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)</figcaption>
 </figure>
-
-Mbah Slamet and Mbah Sri. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)
 
 Since the passing of Pasar Koripan, the life of the blacksmiths has carried on. Koripan—the name that binds this imaginary village together—still smolders softly, sustaining a handful of households across its territory, even if it now breathes through small blowers and smaller *besalen* to keep operations lighter. Still, there is no denying that its network of artisan smiths has begun to thin out.
 
@@ -67,9 +64,8 @@ Even though the fires are receding, Kranggan Village does in fact have a young b
 
 <figure>
   <img src="/images/migrated/inline/10_pisau-di-antara-nota-nota-penjualan-di-meja-kerja-pak-tri-ea63ae.png" alt="Spektakel documentation" loading="lazy" />
+  <figcaption>Knives resting among sales receipts on Pak Tri’s workbench. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)</figcaption>
 </figure>
-
-Knives resting among sales receipts on Pak Tri’s workbench. (Photo: SPEKTAKEL/Ignasius Satrio Krissuseno.)
 
 As his grandparents put it, “Learning *pande* is hard, exhausting work. If the teacher isn’t patient, it just won’t do.” The craft of blacksmithing demands just as much patience from those who wish to learn it. “*Putu kula nek sanes putu kula yo wegah* (If it weren’t my own grandchild, I wouldn’t want to teach them either),” added Mbah Sri, his grandmother. In her view, learning to forge takes quite a long time—more than a year, depending on the apprentice, on whether they pay close attention and bring the drive. “*Niku manut atine kiyambak. Kula kudu saget, kudu iso.* (It depends on each person’s heart. They have to tell themselves: I must be able to do it, I must be capable.)”
 

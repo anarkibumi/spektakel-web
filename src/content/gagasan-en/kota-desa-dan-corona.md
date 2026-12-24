@@ -32,9 +32,8 @@ That is also the underlying reason behind President Jokowi’s visible hesitatio
 
 <figure>
   <img src="/images/migrated/inline/sawah-1-66848f.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Documented by Sanggar Rojolele.</figcaption>
 </figure>
-
-Documented by Sanggar Rojolele.
 
 Doni Monardo was all too candid in revealing the government’s self-serving, urban-centric mindset: averting potential social unrest in the cities by exporting the problem to the villages. According to Doni, the government is not being selfish; it plans to offer returning migrants work in the agricultural sector to safeguard the food supply during the outbreak.
 
@@ -50,9 +49,8 @@ Farming has consequently become an unattractive livelihood, turning villages int
 
 <figure>
   <img src="/images/migrated/inline/kampung-nelayan-2-57124c.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Documented by Sangkanparan.</figcaption>
 </figure>
-
-Documented by Sangkanparan.
 
 The coronavirus has unmasked just how fragile the industrial and service sectors truly are, and how unforgiving urban social life can be—revealing the illusion of urbanization and all the glamour attached to it. This ought to give us pause as we chart our development course: we must keep people from leaving for the cities in the first place, by genuinely committing to strengthening villages and agriculture, and making rural life no less desirable than life in the city.
 
@@ -68,9 +66,8 @@ That revolution wrought environmental devastation across the countryside. More p
 
 <figure>
   <img src="/images/migrated/inline/pedagang-sayur-ef3d49.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Documented by Sanggar Rojolele.</figcaption>
 </figure>
-
-Documented by Sanggar Rojolele.
 
 The economic historian Karl Polanyi described the disappearance of the *Commons* in seventeenth- and eighteenth-century rural Europe as the “Great Transformation” that gave birth to capitalism. Privatization is capitalism’s cornerstone.
 
@@ -96,9 +93,8 @@ The coronavirus outbreak now compels us to revisit their deceptively simple idea
 
 <figure>
   <img src="/images/migrated/inline/kampung-nelayan-1-76fb1b.jpg" alt="Spektakel Documentation" loading="lazy" />
+  <figcaption>Documented by Sangkanparan.</figcaption>
 </figure>
-
-Documented by Sangkanparan.
 
 Gandhi was renowned as an advocate of *swadeshi*, or economic self-reliance—a vision in which national economic independence is mirrored in the self-reliance of its villages.
 

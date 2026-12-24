@@ -18,9 +18,8 @@ Seminggu yang lalu paman saya seorang petani mulai mengeluh karena harga panen p
 
 <figure>
   <img src="/images/migrated/inline/delanggu-insta-1585638059815_1-1a4a0a.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Para petani di Delanggu tetap bekerja seperti biasa. Dok: <a href="https://www.instagram.com/delanggu.insta/" target="_blank" rel="noopener noreferrer">delanggu.insta</a>.</figcaption>
 </figure>
-
-Para petani di Delanggu tetap bekerja seperti biasa. Dok: [delanggu.insta](https://www.instagram.com/delanggu.insta/).
 
 Kondisi aktivitas pertanian sejauh ini masih berjalan normal, petani seperti saya tidak terpengaruh penyebaran pandemik virus corona ini. Pagi dan sore masih rutin ke ladang untuk melakukan kegiatan bertani. Namun di kalangan ibu-ibu rumah tangga mereka sudah mulai mengeluh. Pembatasan kegiatan di tempat umum sudah berdampak pada ketersediaan pasokan bumbu dan pangan di pawon (dapur - Red.) masing-masing.
 
@@ -28,9 +27,8 @@ Di desa saya, ada industri rumahan yang sedang ramai peminatnya; produksi dompet
 
 <figure>
   <img src="/images/migrated/inline/delanggu-insta-1585637923762_1-2d259b.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Suasana Desa Delanggu, Klaten - Jawa Tengah. Dok: <a href="http://delanggu.insta." target="_blank" rel="noopener noreferrer">delanggu.insta</a>.</figcaption>
 </figure>
-
-Suasana Desa Delanggu, Klaten - Jawa Tengah. Dok: [delanggu.insta](http://delanggu.insta.).
 
 Lima tahun terakhir industri UKM ini mengalami permintaan pasar yang signifikan. Di dukuh saya, ada 3 juragan kecil yang mampu merambah toko daring. Tidak dipungkiri, usaha ini menjadi tambahan bahan bakar dapur pangan warga.
 
@@ -38,9 +36,8 @@ Beberapa hari yang lalu saya mengunjungi rumah sepupu yang memiliki usaha ini. I
 
 <figure>
   <img src="/images/migrated/inline/delanggu-insta-1585638020655_1-fd20e1.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Jl. Raya Solo - Jogja adalah satu jalan utama yang biasanya terlihat ramai, kini terlihat sepi. Dok: <a href="http://delanggu.insta." target="_blank" rel="noopener noreferrer">delanggu.insta</a>.</figcaption>
 </figure>
-
-Jl. Raya Solo - Jogja adalah satu jalan utama yang biasanya terlihat ramai, kini terlihat sepi. Dok: [delanggu.insta](http://delanggu.insta.).
 
 Kondisi yang sama juga dirasakan bibi saya sebagai penjual mi ayam di pinggir jalan. Sudah seminggu terakhir mulai mengurangi kuotanya karena jalan raya mulai sepi dari arus lalu lintas transportasi kendaraan berat, yang notabene adalah target konsumennya.
 

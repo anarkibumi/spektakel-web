@@ -20,9 +20,8 @@ Sebagai salah satu pasar di jantung Kota Blitar, Pasar Templek menyediakan semua
 
 <figure>
   <img src="/images/migrated/inline/ahli-kunci-1-ec36d8.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Penampakan kios Sugianto, tempatnya mereparasi dan membuat duplikat ragam jenis kunci di Pasar Templek.</figcaption>
 </figure>
-
-Penampakan kios Sugianto, tempatnya mereparasi dan membuat duplikat ragam jenis kunci di Pasar Templek.
 
 Rupanya, hari itu memang sudah menjadi takdir saya untuk bertemu dengan Sugianto, sang empunya kios. Jangan salah, juru kunci yang satu ini tidak ada hubungannya dengan klenik. Ia adalah pemilik kios duplikat kunci yang kepiawaiannya sudah tersohor di seantero kota. Setidaknya hal itu baru saya ketahui setelah hampir dua jam berada di sana.
 
@@ -34,11 +33,10 @@ Di bilik kerjanya, Sugianto biasa menggarap, memperbaiki, membongkar, atau mendu
 
 <figure>
   <img src="/images/migrated/inline/ahli-kunci-2-e20789.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Pajangan ragam model kunci yang siap diasah menjawab persoalan pelanggan akan kunci yang hilang ataupun rusak.</figcaption>
 </figure>
 
-Pajangan ragam model kunci yang siap diasah menjawab persoalan pelanggan akan kunci yang hilang ataupun rusak. 
-
-Kepiawaian Sugianto dengan berbagai jenis kunci adalah buah dari kecintaannya pada benda tersebut. Ia menjadi generasi kedua ahli kunci di keluarganya. Usahanya di kios ini pun menjadi wujud upaya untuk meneruskan ilmu yang diperoleh dari sang bapak. 
+Kepiawaian Sugianto dengan berbagai jenis kunci adalah buah dari kecintaannya pada benda tersebut. Ia menjadi generasi kedua ahli kunci di keluarganya. Usahanya di kios ini pun menjadi wujud upaya untuk meneruskan ilmu yang diperoleh dari sang bapak.
 
 Sedari kecil, ia sering memerhatikan bapaknya bekerja. Entah itu mengutak-atik kode brankas hingga menduplikat kunci. Ilmu ini lah yang tanpa sadar ia serap selama bertahun-tahun dan kemudian ia sempurnakan sendiri.
 
@@ -48,22 +46,20 @@ Selain ilmu yang matang di dunia perkuncian, Sugianto juga menyenangi barang-bar
 
 <figure>
   <img src="/images/migrated/inline/ahli-kunci-3-1855b5.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Brangkas tua hitam kesayangan sekaligus aset koleksi Sugianto yang paling berharga. Sudah banyak yang menawar, tapi tak satu pun yang diloloskan oleh ahli kunci kita ini.</figcaption>
 </figure>
-
-Brangkas tua hitam kesayangan sekaligus aset koleksi Sugianto yang paling berharga. Sudah banyak yang menawar, tapi tak satu pun yang diloloskan oleh ahli kunci kita ini. 
 
 Salah satunya brankas tua warna hitam yang berdiri dengan gagah. “Brankas hitam tua itu berasal dari Inggris, keluaran tahun 1890an,” ucapnya. Beratnya lebih dari satu kuintal. Sudah tentu, brankas itu adalag barang langka dan punya harga tinggi. Sistemnya yang rumit serta keautentikan kondisinya menjadi salah satu alasan Sugianto menjadikan brankas ini sebagai salah satu koleksi kesayangannya. Maka tak heran, meski banyak yang sudah menawar, brankas itu masih saja betah ngendon di kiosnya yang mungil.
 
-Toh, bukan cuma lapak unik Sugianto yang membuatnya mencolok di Pasar Templek. Kerjanya pun tidak main-main. Layaknya juru kunci yang memegang rahasia dan mampu membuka tabir tempat-tempat keramat, begitu pula Sugianto. Keahliannya membongkar berbagai jenis kunci menjadikannya salah satu sensei kelas wahid. 
+Toh, bukan cuma lapak unik Sugianto yang membuatnya mencolok di Pasar Templek. Kerjanya pun tidak main-main. Layaknya juru kunci yang memegang rahasia dan mampu membuka tabir tempat-tempat keramat, begitu pula Sugianto. Keahliannya membongkar berbagai jenis kunci menjadikannya salah satu sensei kelas wahid.
 
 Salah satu puncaknya terjadi empat tahun lalu, saat Komisi Pemberantasan Korupsi (KPK) Blitar turut meminta bantuannya untuk membantu penyelidikan korupsi mantan Walikota Blitar, Samanhudi Anwar. Saat itu, para polisi dan penyidik KPK kesulitan membuka brankas di rumah dinas sang mantan walikota itu. Brankas itu menyimpan hampir semua barang bukti uang, tetapi tak ada yang mampu membongkarnya.
 
 <figure>
   <img src="/images/migrated/inline/ahli-kunci-4-333fe1.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Berbagai koleksi gembok antik Sugianto yang turut dipajang di kiosnya. Baginya, mengoleksi gembok-gembok ini merupakan sebuah kesenangan. Baginya yang menarik dari gembok-gembok jadul ini bukan hanya bentuknya yang unik, melainkan juga sistem kunciannya yang menantang untuk dipelajari.</figcaption>
 </figure>
 
-Berbagai koleksi gembok antik Sugianto yang turut dipajang di kiosnya. Baginya, mengoleksi gembok-gembok ini merupakan sebuah kesenangan. Baginya yang menarik dari gembok-gembok jadul ini bukan hanya bentuknya yang unik, melainkan juga sistem kunciannya yang menantang untuk dipelajari. 
-
-Di tengah situasi pelik, akhirnya tiba lah para penyidik ke Pasar Templek untuk meminta bantuan Sugianto. Ia dan Agus, putranya berhasil membongkar brankas dan membantu para penyidik mendapatkan barang bukti yang cukup untuk menjebloskan sang Walikota ke dalam sel bui. Sejak saat itu namanya memang sudah dikenal dan kerap jadi langganan berbagai instansi untuk urusan kunci, gembok, brankas. Baik manual dengan hingga pin digital. 
+Di tengah situasi pelik, akhirnya tiba lah para penyidik ke Pasar Templek untuk meminta bantuan Sugianto. Ia dan Agus, putranya berhasil membongkar brankas dan membantu para penyidik mendapatkan barang bukti yang cukup untuk menjebloskan sang Walikota ke dalam sel bui. Sejak saat itu namanya memang sudah dikenal dan kerap jadi langganan berbagai instansi untuk urusan kunci, gembok, brankas. Baik manual dengan hingga pin digital.
 
 Tak terasa, sudah lebih dari 20 tahun Sugianto meneruskan ilmu bapaknya sebagai ahli kunci. Pekerjaannya sementara ini juga dibantu putranya. Entah apakah sang anak punya kemauan dan kecintaan yang sama untuk memajukan lapaknya. Walau begitu, ia senang karena Agus bisa turut membantu di kios. Toh, di usianya yang sudah mulai menua ini dirinya cuma fokus bersyukur bisa mengerjakan hal yang ia begitu cintai: mengutak-atik kunci.

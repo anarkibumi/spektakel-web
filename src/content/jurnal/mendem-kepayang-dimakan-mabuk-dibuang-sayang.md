@@ -20,9 +20,8 @@ Dalam ingatan kolektif masyarakat Nusantara yang akrab dengan efek buah kepayang
 
 <figure>
   <img src="/images/migrated/inline/2-3-d280be.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Hasil olahan kepayang yang menjadi salah satu bumbu rempah yang memberikan cita rasa khas kuliner Toraja. (Foto: Steffi Stephanie.)</figcaption>
 </figure>
-
-Hasil olahan kepayang yang menjadi salah satu bumbu rempah yang memberikan cita rasa khas kuliner Toraja. (Foto: Steffi Stephanie.)
 
 ### Telusur jejak kepayang
 
@@ -34,9 +33,8 @@ Karena banyak dan berjatuhan, orang tergiur untuk mencicip buah tersebut. Namun,
 
 <figure>
   <img src="/images/migrated/inline/artikel-mendem-kepayang-b5eb4c.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Buah kepayang yang banyak tumuh dan tersebar di Indonesia. Berbagai budaya di Indonesia punya caranya sendiri untuk memanfaatkan buah beracun ini. (Foto: Arsip Institusi Pertanian Bogor.)</figcaption>
 </figure>
-
-Buah kepayang yang banyak tumuh dan tersebar di Indonesia. Berbagai budaya di Indonesia punya caranya sendiri untuk memanfaatkan buah beracun ini. (Foto: Arsip Institusi Pertanian Bogor.)
 
 Masih di kawasan Kepahiang, istilah mabuk kepayang juga dipakai untuk menggambarkan sensasi tubuh akibat mabuk perjalanan. Pasalnya, untuk menuju Kepahiang, orang-orang harus melalui jalur Liku Sembilan. Jalanannya mendaki dan menurun dengan belokan-belokannya yang tajam. Selepas beratnya medan, banyak pengendara menepi di warung pinggir jalan untuk meredakan mabuk perjalanan mereka menuju ke Kepahiang. Sensasi mabuk itu dalam candaan mereka dilekatkan dengan istilah mabuk kepayang.
 
@@ -48,9 +46,8 @@ Di Jawa, pohon kepayang dikenal dengan sebutan *picung* atau pucung (biji buahny
 
 <figure>
   <img src="/images/migrated/inline/4-8-f98c08.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Salah satu pengolahan kepayang adalah sebagai bumbu rempah. Di Toraja khususnya, olahan ini disebut dengan <em>pantollo pamarrasan</em>. (Foto: Steffie Stephanie.)</figcaption>
 </figure>
-
-Salah satu pengolahan kepayang adalah sebagai bumbu rempah. Di Toraja khususnya, olahan ini disebut dengan *pantollo pamarrasan*. (Foto: Steffie Stephanie.)
 
 Alih-alih dibuang atau tidak diacuhkan, buah memabukkan ini lebih sering digunakan untuk berbagai keperluan menyintas. Bukti ilmu *titen*–meminjam terma Jawa–dan inovasi leluhur Nusantara yang tidak pandai menyia-nyiakan alam. Oleh suku Dayak, racun buah kepayang dioleskan pada mata panah atau tombak untuk berburu. Sementara oleh nelayan Melayu dan Banten, daun dan cacahan biji kluwek dibawa melaut untuk mengawetkan ikan-ikan hasil tangkapan mereka.
 
@@ -64,9 +61,8 @@ Uniknya, tidak hanya daging buahnya saja yang dikonsumsi di Toraja. Daging biji 
 
 <figure>
   <img src="/images/migrated/inline/3-7-c9ae43.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Ragam kuliner khas Toraja yang diolah dari kepayang. (Foto: Steffie Stephanie.)</figcaption>
 </figure>
-
-Ragam kuliner khas Toraja yang diolah dari kepayang. (Foto: Steffie Stephanie.)
 
 Biasanya, *pamarrasan* diolah menjadi *pantollo pamarrasan*, hidangan khas Toraja yang mirip rawon, tapi kuahnya lebih legam. Rasanya juga lumayan mirip: gurih, ada aroma daun jeruk dan serainya. Jenis protein yang lazim digunakan adalah daging babi, belut sawah, ikan bolu/bandeng, ikan mas, dan kerbau (untuk hajat-hajat tertentu). *Pangi* juga bisa ditambahkan ke dalam masakan ini, tapi biasanya hanya di acara tertentu, bukan untuk makanan sehari-hari. *Pangi* sendiri memiliki rasa yang cenderung tawar, dan teksturnya mirip rebung ketika sudah matang.
 
@@ -76,9 +72,8 @@ Penggunaan pucung oleh masyarakat Betawi sebagai bumbu masak pada saat itu juga 
 
 <figure>
   <img src="/images/migrated/inline/5-7-5dab61.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Sepiring <em>pentollo pamarrasan.</em>(Foto: SPEKTAKEL/Steffi Stephanie.)</figcaption>
 </figure>
-
-Sepiring *pentollo pamarrasan.*(Foto: SPEKTAKEL/Steffi Stephanie.)
 
 Ada lagi paling tidak satu hidangan lain yang berbumbu dasar kluwek dan sangat populer, yaitu rawon. Siapa yang tidak kenal? Olahan dapur khas Jawa Timur ini menghadirkan daging sapi, tauge, telur asin, kerupuk udang, dan taburan bawang goreng dalam kuah berwarna hitam yang berasal dari kluwek. Hidangan yang sudah dikenal sejak zaman Jawa Kuno ini disinyalir merupakan santapan kalangan istana sebab menggunakan daging, bahan makanan mahal yang umumnya hanya bisa dibeli oleh para bangsawan. Namanya tercatat dalam kitab Kakawin Bhomokaya yang ditulis oleh Mpu Panuluh dari Kerajaan Kediri (1041-1222) sebagai rarawwan. Sementara resep rawon pertama yang tercatat ditemukan dalam Serat Wulangan Olah-Olah Warna-Warni, kumpulan resep Keraton Mangkunegaran Surakarta yang dicetak pada tahun 1926.
 

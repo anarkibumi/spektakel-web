@@ -20,9 +20,8 @@ Namun, yang tak kalah memikat adalah kehidupan yang berlangsung di sekitar situs
 
 <figure>
   <img src="/images/migrated/inline/1-2-7e7d56.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Daun padan dan rumbai yang banyak tumbuh di sekitar wilayah Candi Muara Jambi digunakan oleh masyarakat setempat sebagai bahan baku anyaman tradisional dari masa ke masa. (Foto: Spektakel/Surini Widyawati)</figcaption>
 </figure>
-
-Daun padan dan rumbai yang banyak tumbuh di sekitar wilayah Candi Muara Jambi digunakan oleh masyarakat setempat sebagai bahan baku anyaman tradisional dari masa ke masa. (Foto: Spektakel/Surini Widyawati)
 
 Rasa ingin tahu saya makin kuat. Siapa yang masih bisa menganyam daun-daun ini? Apakah masih ada yang menyimpan pengetahuan tentangnya? Maka saya mulai menelusuri desa demi desa, ditemani seorang pemuda lokal yang mengenal banyak orang tua di kawasan ini. Ia lalu membawa saya ke rumah panggung sederhana yang asri. Di halaman rumah itu tumbuh rimbun tanaman toga, menandakan bahwa penghuni rumah ini tak sekadar hidup dari alam, tapi juga merawatnya.
 
@@ -36,9 +35,8 @@ Rumah itu lebih dari sekadar tempat tinggal. Ia adalah studio, ruang kerja, seka
 
 <figure>
   <img src="/images/migrated/inline/4-7-e6e0a7.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Nyai Hawo, satu dari sedikit sekali pengrajin anyaman pandan dan rumbai yang tersisa di desa sekitar Candi Muara Jambi. (Foto: Spektakel/Surini Widyawati)</figcaption>
 </figure>
-
-Nyai Hawo, satu dari sedikit sekali pengrajin anyaman pandan dan rumbai yang tersisa di desa sekitar Candi Muara Jambi. (Foto: Spektakel/Surini Widyawati)
 
 Nyai mulai menganyam sejak kecil. Ia belajar dengan cara memperhatikan ibunya. Dalam keluarganya, menganyam bukan sekadar keterampilan, tapi warisan. Ia kini menjadi generasi kedua, dan barangkali satu-satunya yang masih menekuni kerajinan ini sebagai mata pencaharian.
 
@@ -56,9 +54,8 @@ Jenis anyaman Nyai beragam: dari tikar *lapik*, tudung saji, hingga *kembut* (te
 
 <figure>
   <img src="/images/migrated/inline/7-4-c54ac9.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Daun pandan dan rumbai yang sudah dikeringkan, siap untuk diolah menjadi ragam bentuk anyaman. (Foto: Spektakel/Surini Widyawati)</figcaption>
 </figure>
-
-Daun pandan dan rumbai yang sudah dikeringkan, siap untuk diolah menjadi ragam bentuk anyaman. (Foto: Spektakel/Surini Widyawati)
 
 *Lapik* juga digunakan sebagai alas duduk akad nikah (disebut lapik bontak), serta sebagai alas jenazah dalam upacara kematian. Dengan kata lain, dari lahir hingga wafat, masyarakat Muaro Jambi dulu hidup bersama lapik. Tapi sekarang, penggunaannya semakin langka.
 
@@ -70,9 +67,8 @@ Permintaan pun semakin jarang. Harga jual anyaman yang tinggi tidak sebanding de
 
 <figure>
   <img src="/images/migrated/inline/6-4-1e180f.png" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Salah satu tikar <em>lapik</em>hasil anyaman Nyai Hawo. (Foto: Spektakel/Surini Widyawati)</figcaption>
 </figure>
-
-Salah satu tikar *lapik*hasil anyaman Nyai Hawo. (Foto: Spektakel/Surini Widyawati)
 
 Sore itu, saat kami pamit, Nyai mengambil sebuah *terendak* (tudung kepala) hasil anyamannya dan memakainya. Ia lalu menyanyikan lagu lama berjudul Terendak, suaranya pelan tapi mantap, mengalun seperti mantra yang mengikat kenangan. Di mataku, Nyai bukan sekadar pengrajin. Ia adalah penjaga ingatan, pengikat zaman.
 

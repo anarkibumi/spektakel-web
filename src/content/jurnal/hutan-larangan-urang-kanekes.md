@@ -24,9 +24,8 @@ Ada pula beberapa kampung Panamping yang berada di luar wilayah adat, kampung-ka
 
 <figure>
   <img src="/images/migrated/inline/kanekes-4-9dd878.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Jalan-jalan di kampung Urang Kanekes</figcaption>
 </figure>
-
-Jalan-jalan di kampung Urang Kanekes
 
 Orang Kanekes memberlakukan banyak pantangan bagi diri mereka sendiri, terutama pada hal-hal yang berbau modernitas. Ialah laku puasa mereka, membatasi diri, tahu diri.
 
@@ -38,9 +37,8 @@ Sebagai petani, sebisa mungkin mereka menyimpan hasil panen padi mereka dan jika
 
 <figure>
   <img src="/images/migrated/inline/kanekes-2-10432f.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Perempuan-perempuan Kanekes sedang bertani</figcaption>
 </figure>
-
-Perempuan-perempuan Kanekes sedang bertani
 
 Sepertiga dari luas wilayah Kanekes adalah Hutan Larangan. Hutan yang dititipkan oleh leluhur mereka untuk dijaga dengan sebaiknya. Jika hutan ini rusak, maka semesta akan terguncang. Kehidupan seluruh umat manusia terancam. Akibatnya, hasil hutan diambil sangat sedikit saja, pun dengan syarat-syarat tertentu.
 
@@ -54,9 +52,8 @@ Di pusat Hutan Larangan berdiri tempat tersuci bagi orang Kanekes, lazimnya dise
 
 <figure>
   <img src="/images/migrated/inline/kanekes-3-3a98b0.jpg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <figcaption>Orang Baduy Dalam</figcaption>
 </figure>
-
-Orang Baduy Dalam
 
 Tak setiap manusia di Kanekes dapat berpartisipasi dalam Muja. Para pemimpin adat tentu wajib, tetapi rakyat biasa harus merasa “terpanggil” untuk melakukannya atau hanya jika mereka ingin melakukan suatu “penebusan”. Belum semua Urang Kanekes melakukannya. Ritual ini tertutup bagi yang tidak berkepentingan, terutama orang dari luar masyarakat Kanekes.
 
