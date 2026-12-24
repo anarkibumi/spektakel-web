@@ -3,6 +3,9 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SectionHeading from '../components/SectionHeading.astro';
 import timAhliData from '../data/tim-ahli.json';
+import siteCopy from '../data/site-copy.json';
+
+const tk = siteCopy.tentang_kami;
 
 interface TimAhliMember {
   name: string;
@@ -28,10 +31,10 @@ const featuredProjects = (await getCollection('rekam-jejak', ({ data }) => data.
   <section class="border-b border-border-subtle bg-bg-subtle">
     <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-10 md:py-14">
       <p class="text-xs font-semibold uppercase tracking-wider text-brand-primary mb-2">
-        Spektakel — Studio Riset & Tata Kelola
+        {tk.eyebrow}
       </p>
       <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-ink-primary max-w-3xl leading-[1.08]">
-        Mitra berpikir bagi ekosistem seni, budaya, dan komunitas kreatif Indonesia.
+        {tk.headline}
       </h1>
     </div>
   </section>
@@ -42,38 +45,28 @@ const featuredProjects = (await getCollection('rekam-jejak', ({ data }) => data.
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
         <div class="lg:col-span-7 space-y-5 text-sm md:text-base leading-relaxed text-ink-primary">
           <p class="text-base md:text-lg font-medium leading-relaxed">
-            Spektakel adalah studio riset dan tata kelola yang mendampingi komunitas, inisiatif budaya, dan lembaga di Indonesia untuk merancang arsitektur program serta sistem organisasi yang berkelanjutan.
+            {tk.lead_paragraph}
           </p>
           <p class="text-ink-muted">
-            Berangkat dari kerja lapangan dan jejaring lintas disiplin sejak 2017—mulai dari pendataan agenda seni budaya daerah, penerbitan jurnal humaniora, hingga pendampingan langsung komunitas desa dan kampung kota—Spektakel bekerja sebagai mitra berpikir (<em>thinking partner</em>): mengubah pembacaan konteks budaya menjadi fondasi kerja yang mandiri, bukan sekadar perayaan sesaat.
+            {tk.paragraph_2}
           </p>
           <p class="text-ink-muted">
-            Pada fase kerjanya saat ini, Spektakel beroperasi secara ramping dengan prinsip <em>slow publishing</em>. Website ini berfungsi sebagai perpustakaan hidup, ruang resonansi gagasan, dan rujukan terbuka ekosistem budaya Indonesia.
+            {tk.paragraph_3}
           </p>
 
           <!-- Ruang Lingkup Kerja Studio -->
           <div class="pt-4">
             <div class="rounded-xl border border-border-subtle bg-bg-subtle p-6">
               <h2 class="text-xs font-bold uppercase tracking-wider text-brand-primary mb-3">
-                Ruang Lingkup Kerja
+                {tk.scope_title}
               </h2>
               <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2.5 text-sm text-ink-primary">
-                <li class="flex gap-2">
-                  <span class="text-brand-primary font-bold">·</span>
-                  <span>Riset konteks lokal &amp; pemetaan ekosistem seni budaya</span>
-                </li>
-                <li class="flex gap-2">
-                  <span class="text-brand-primary font-bold">·</span>
-                  <span>Perancangan arsitektur program &amp; arah kurasi</span>
-                </li>
-                <li class="flex gap-2">
-                  <span class="text-brand-primary font-bold">·</span>
-                  <span>Penyusunan kerangka tata kelola organisasi, pendanaan, &amp; regenerasi</span>
-                </li>
-                <li class="flex gap-2">
-                  <span class="text-brand-primary font-bold">·</span>
-                  <span>Pendampingan berkala (<em>advisory / mentoring</em>) bagi penggerak lokal</span>
-                </li>
+                {tk.scope_items.map((item) => (
+                  <li class="flex gap-2">
+                    <span class="text-brand-primary font-bold">·</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
               </ul>
             </div>
           </div>
@@ -91,19 +84,19 @@ const featuredProjects = (await getCollection('rekam-jejak', ({ data }) => data.
 
           <div class="rounded-xl border border-border-subtle bg-brand-tint/60 p-6">
             <p class="text-xs font-semibold uppercase tracking-wider text-brand-primary mb-2">
-              Kontak &amp; Dialog
+              {tk.contact_eyebrow}
             </p>
             <p class="text-sm text-ink-primary leading-relaxed mb-4">
-              Untuk menjajaki dialog riset, pendampingan tata kelola, atau berbagi informasi untuk direktori, silakan hubungi kami melalui surat elektronik.
+              {tk.contact_description}
             </p>
             <div class="space-y-1.5 text-sm">
               <p>
                 <span class="text-ink-muted">Email:</span>{' '}
-                <a href="mailto:kontak@spektakel.id" class="font-semibold text-brand-primary hover:underline">
-                  kontak@spektakel.id
+                <a href={`mailto:${tk.contact_email}`} class="font-semibold text-brand-primary hover:underline">
+                  {tk.contact_email}
                 </a>
               </p>
-              <p><span class="text-ink-muted">Domisili Kerja:</span> Jakarta, Indonesia (jangkauan kerja lapangan nasional)</p>
+              <p><span class="text-ink-muted">Domisili Kerja:</span> {tk.contact_location}</p>
             </div>
           </div>
         </div>
@@ -114,51 +107,38 @@ const featuredProjects = (await getCollection('rekam-jejak', ({ data }) => data.
   <!-- Kerabat Kerja: Co-founders & Tim Ahli -->
   <section class="border-t border-border-subtle bg-bg-subtle">
     <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
-      <SectionHeading eyebrow="Kerabat Kerja" title="Co-founders" />
+      <SectionHeading eyebrow={tk.cofounders_eyebrow} title={tk.cofounders_title} />
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <div class="bg-white rounded-xl border border-border-subtle p-6 flex flex-col sm:flex-row gap-5 items-start">
-          <img
-            src="/images/design-2025/dimas-jayasrana.jpg"
-            alt="Dimas Jayasrana"
-            class="w-20 h-20 rounded-full object-cover border-2 border-brand-primary shrink-0"
-          />
-          <div>
-            <h3 class="text-base font-bold text-ink-primary">Dimas Jayasrana</h3>
-            <p class="text-xs font-semibold text-brand-primary mb-2">Co-founder · Strategi, Riset &amp; Tata Kelola</p>
-            <p class="text-xs text-ink-muted leading-relaxed">
-              Mendalami teater, film, dan manajemen kebudayaan—termasuk pernah bertugas sebagai Wakil Atase Kebudayaan di Institut Prancis di Jakarta (2012) sebelum mendirikan Spektakel pada 2017 untuk memperkuat kemandirian organisasi seni dan komunitas daerah.
-            </p>
+        {tk.cofounders.map((cf) => (
+          <div class="bg-white rounded-xl border border-border-subtle p-6 flex flex-col sm:flex-row gap-5 items-start">
+            <img
+              src={cf.photo}
+              alt={cf.name}
+              class="w-20 h-20 rounded-full object-cover border-2 border-brand-primary shrink-0"
+            />
+            <div>
+              <h3 class="text-base font-bold text-ink-primary">{cf.name}</h3>
+              <p class="text-xs font-semibold text-brand-primary mb-2">{cf.role}</p>
+              <p class="text-xs text-ink-muted leading-relaxed">
+                {cf.bio}
+              </p>
+            </div>
           </div>
-        </div>
-
-        <div class="bg-white rounded-xl border border-border-subtle p-6 flex flex-col sm:flex-row gap-5 items-start">
-          <img
-            src="/images/design-2025/shuliya-ratanavara.jpg"
-            alt="Shuliya Ratanavara"
-            class="w-20 h-20 rounded-full object-cover border-2 border-brand-primary shrink-0"
-          />
-          <div>
-            <h3 class="text-base font-bold text-ink-primary">Shuliya Ratanavara</h3>
-            <p class="text-xs font-semibold text-brand-primary mb-2">Co-founder · Editorial, Narasi &amp; Jejaring Komunitas</p>
-            <p class="text-xs text-ink-muted leading-relaxed">
-              Berlatar belakang jurnalisme dan penerbitan (Kepustakaan Populer Gramedia, Dewi Magazine, LaSalle College Indonesia), berperan membangun fondasi penceritaan, fotografi analog, serta penguatan jejaring komunitas lintas subkultur sejak pendirian Spektakel.
-            </p>
-          </div>
-        </div>
+        ))}
       </div>
 
       <!-- Tim Ahli (Non Co-founders resmi Spektakel) -->
       <div class="mt-12 pt-10 border-t border-border-subtle">
         <div class="mb-6">
           <p class="text-xs font-semibold uppercase tracking-wider text-brand-primary mb-1.5">
-            Kerabat Kerja
+            {tk.tim_ahli_eyebrow}
           </p>
           <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-ink-primary">
-            Tim Ahli
+            {tk.tim_ahli_title}
           </h2>
           <p class="text-sm text-ink-muted mt-2 max-w-2xl leading-relaxed">
-            Individu lintas disiplin non-co-founders yang berperan sebagai tim ahli khusus resmi Spektakel dalam riset kontekstual, kurasi, dan pendampingan tata kelola ekosistem seni budaya.
+            {tk.tim_ahli_description}
           </p>
         </div>
 
@@ -193,13 +173,13 @@ const featuredProjects = (await getCollection('rekam-jejak', ({ data }) => data.
         ) : (
           <div class="rounded-xl border border-dashed border-border-subtle bg-white/80 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
             <div>
-              <h3 class="text-sm font-bold text-ink-primary mb-1">Daftar Profil Tim Ahli Sedang Disusun</h3>
+              <h3 class="text-sm font-bold text-ink-primary mb-1">{tk.tim_ahli_empty_title}</h3>
               <p class="text-xs text-ink-muted leading-relaxed max-w-xl">
-                Profil para praktisi, peneliti, dan kurator yang tergabung dalam Tim Ahli khusus Spektakel akan segera ditampilkan di bagian ini.
+                {tk.tim_ahli_empty_description}
               </p>
             </div>
             <a
-              href="mailto:kontak@spektakel.id"
+              href={`mailto:${tk.contact_email}`}
               class="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-primary hover:underline shrink-0"
             >
               <span>Hubungi Studio</span>

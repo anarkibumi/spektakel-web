@@ -186,7 +186,72 @@ export default function spektakelStudioPlugin() {
               // ignore if git not ready
             }
 
-            return sendJson(res, 200, { counts, drafts, reminders, inboxCounts, git: { dirty: gitDirtyCount, ahead: gitAhead } });
+            // Tim Ahli count
+            let timAhliCount = 0;
+            const timAhliPath = path.join(root, 'src', 'data', 'tim-ahli.json');
+            if (fs.existsSync(timAhliPath)) {
+              try {
+                const arr = JSON.parse(fs.readFileSync(timAhliPath, 'utf-8'));
+                if (Array.isArray(arr)) timAhliCount = arr.length;
+              } catch {
+                // ignore malformed json
+              }
+            }
+
+            return sendJson(res, 200, { counts, drafts, reminders, inboxCounts, timAhliCount, git: { dirty: gitDirtyCount, ahead: gitAhead } });
+          }
+
+          // 1b. Get / Save Site Copy (Static Pages Text)
+          if (pathname === '/site-copy') {
+            const copyPath = path.join(root, 'src', 'data', 'site-copy.json');
+            if (req.method === 'GET') {
+              if (!fs.existsSync(copyPath)) return sendJson(res, 404, { error: 'Berkas site-copy.json tidak ditemukan.' });
+              const data = JSON.parse(fs.readFileSync(copyPath, 'utf-8'));
+              return sendJson(res, 200, { data });
+            }
+            if (req.method === 'POST') {
+              const payload = await readJsonBody(req);
+              const nextData = payload.data;
+              if (!nextData || typeof nextData !== 'object' || !nextData.hero || !nextData.tentang_kami || !nextData.footer) {
+                return sendJson(res, 400, { error: 'Struktur data teks website tidak lengkap.' });
+              }
+              fs.mkdirSync(path.dirname(copyPath), { recursive: true });
+              fs.writeFileSync(copyPath, JSON.stringify(nextData, null, 2) + '\n', 'utf-8');
+              return sendJson(res, 200, { ok: true });
+            }
+          }
+
+          // 1c. Get / Save Tim Ahli (Kerabat Kerja non-Co-founders)
+          if (pathname === '/tim-ahli') {
+            const timPath = path.join(root, 'src', 'data', 'tim-ahli.json');
+            if (req.method === 'GET') {
+              const members = fs.existsSync(timPath) ? JSON.parse(fs.readFileSync(timPath, 'utf-8')) : [];
+              return sendJson(res, 200, { members: Array.isArray(members) ? members : [] });
+            }
+            if (req.method === 'POST') {
+              const payload = await readJsonBody(req);
+              if (!Array.isArray(payload.members)) {
+                return sendJson(res, 400, { error: 'Format daftar Tim Ahli harus berupa array.' });
+              }
+              const cleaned = [];
+              for (const m of payload.members) {
+                const name = String(m?.name || '').trim();
+                const role = String(m?.role || '').trim();
+                if (!name || !role) {
+                  return sendJson(res, 400, { error: 'Setiap anggota Tim Ahli wajib memiliki Nama dan Peran.' });
+                }
+                cleaned.push({
+                  name,
+                  role,
+                  expertise: String(m?.expertise || '').trim(),
+                  bio: String(m?.bio || '').trim(),
+                  photo: String(m?.photo || '').trim(),
+                });
+              }
+              fs.mkdirSync(path.dirname(timPath), { recursive: true });
+              fs.writeFileSync(timPath, JSON.stringify(cleaned, null, 2) + '\n', 'utf-8');
+              return sendJson(res, 200, { ok: true, count: cleaned.length });
+            }
           }
 
           // 2. List Collection Items

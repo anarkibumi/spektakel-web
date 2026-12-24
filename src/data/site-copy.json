@@ -1,0 +1,99 @@
+{
+  "hero": {
+    "title_line_1": "Merajut",
+    "title_line_2": "Budaya",
+    "intro": "Spektakel adalah studio riset dan tata kelola seni, budaya, dan ekosistem kreatif di Indonesia. Sejak 2017, kami bekerja sebagai mitra berpikir untuk mengubah pembacaan konteks lokal menjadi arsitektur program dan sistem organisasi yang mandiri.",
+    "cta_label": "Tentang Kami",
+    "image": "/images/design-2025/hero-bonokeling.jpg",
+    "image_alt": "Dokumentasi komunitas tradisi Unggah-unggahan Bonokeling, Banyumas — Spektakel"
+  },
+  "home_intro": {
+    "statement": "Spektakel adalah studio riset dan tata kelola yang mendampingi komunitas, inisiatif budaya, dan lembaga di Indonesia untuk merancang arsitektur program serta sistem organisasi yang berkelanjutan. Berangkat dari kerja lapangan sejak 2017, kami mengubah pembacaan konteks budaya menjadi fondasi kerja yang mandiri, bukan sekadar perayaan sesaat.",
+    "cta_label": "Rekam Jejak"
+  },
+  "home_sections": {
+    "gagasan": {
+      "eyebrow": "Esai Kritis & Politik Kebudayaan",
+      "title": "Gagasan",
+      "description": "Telaah mendalam berbasis data dan pengalaman lapangan mengenai regulasi, infrastruktur kebudayaan, ruang solidaritas warga, serta tata kelola ekosistem."
+    },
+    "publikasi": {
+      "eyebrow": "Terbitan Spektakel",
+      "title": "Publikasi",
+      "description": "Katalog dokumen PDF terbitan Spektakel—mulai dari e-zine Tukak Lambung, laporan riset tematik, hingga kerangka tata kelola."
+    },
+    "jurnal": {
+      "eyebrow": "Sorotan · Ini Indonesia! · Eksplorasi",
+      "title": "Artikel: Jurnal Budaya"
+    },
+    "kegiatan": {
+      "eyebrow": "Kalender Seni Budaya",
+      "title": "Direktori Kegiatan"
+    },
+    "dukungan": {
+      "badge": "Direktori Dukungan",
+      "title": "Informasi hibah, residensi, kompetisi, dan lokakarya seni budaya",
+      "description": "Dikurasi berkala dengan validasi sumber resmi serta indikator status aktif otomatis berdasarkan tenggat waktu.",
+      "cta_label": "Eksplor Direktori Dukungan"
+    },
+    "arsip": {
+      "eyebrow": "Perpustakaan Rujukan Terbuka",
+      "title": "Arsip",
+      "description": "Dokumen rujukan kebijakan dan ekosistem seni budaya dari dalam dan luar negeri yang berstatus public domain atau lisensi terbuka."
+    }
+  },
+  "home_cta": {
+    "eyebrow": "Mitra Berpikir & Pendampingan",
+    "title": "Sedang merancang arah program atau membenahi tata kelola inisiatif budaya?",
+    "description": "Spektakel terbuka untuk berdialog mengenai riset konteks lokal, arsitektur program, kerangka regenerasi, maupun pendampingan organisasi budaya.",
+    "primary_label": "Hubungi Kami · kontak@spektakel.id",
+    "secondary_label": "Tentang Studio & Ruang Lingkup"
+  },
+  "tentang_kami": {
+    "eyebrow": "Spektakel — Studio Riset & Tata Kelola",
+    "headline": "Mitra berpikir bagi ekosistem seni, budaya, dan komunitas kreatif Indonesia.",
+    "lead_paragraph": "Spektakel adalah studio riset dan tata kelola yang mendampingi komunitas, inisiatif budaya, dan lembaga di Indonesia untuk merancang arsitektur program serta sistem organisasi yang berkelanjutan.",
+    "paragraph_2": "Berangkat dari kerja lapangan dan jejaring lintas disiplin sejak 2017—mulai dari pendataan agenda seni budaya daerah, penerbitan jurnal humaniora, hingga pendampingan langsung komunitas desa dan kampung kota—Spektakel bekerja sebagai mitra berpikir (thinking partner): mengubah pembacaan konteks budaya menjadi fondasi kerja yang mandiri, bukan sekadar perayaan sesaat.",
+    "paragraph_3": "Pada fase kerjanya saat ini, Spektakel beroperasi secara ramping dengan prinsip slow publishing. Website ini berfungsi sebagai perpustakaan hidup, ruang resonansi gagasan, dan rujukan terbuka ekosistem budaya Indonesia.",
+    "scope_title": "Ruang Lingkup Kerja",
+    "scope_items": [
+      "Riset konteks lokal & pemetaan ekosistem seni budaya",
+      "Perancangan arsitektur program & arah kurasi",
+      "Penyusunan kerangka tata kelola organisasi, pendanaan, & regenerasi",
+      "Pendampingan berkala (advisory / mentoring) bagi penggerak lokal"
+    ],
+    "contact_eyebrow": "Kontak & Dialog",
+    "contact_description": "Untuk menjajaki dialog riset, pendampingan tata kelola, atau berbagi informasi untuk direktori, silakan hubungi kami melalui surat elektronik.",
+    "contact_email": "kontak@spektakel.id",
+    "contact_location": "Jakarta, Indonesia (jangkauan kerja lapangan nasional)",
+    "cofounders_eyebrow": "Kerabat Kerja",
+    "cofounders_title": "Co-founders",
+    "cofounders": [
+      {
+        "name": "Dimas Jayasrana",
+        "role": "Co-founder · Strategi, Riset & Tata Kelola",
+        "bio": "Mendalami teater, film, dan manajemen kebudayaan—termasuk pernah bertugas sebagai Wakil Atase Kebudayaan di Institut Prancis di Jakarta (2012) sebelum mendirikan Spektakel pada 2017 untuk memperkuat kemandirian organisasi seni dan komunitas daerah.",
+        "photo": "/images/design-2025/dimas-jayasrana.jpg"
+      },
+      {
+        "name": "Shuliya Ratanavara",
+        "role": "Co-founder · Editorial, Narasi & Jejaring Komunitas",
+        "bio": "Berlatar belakang jurnalisme dan penerbitan (Kepustakaan Populer Gramedia, Dewi Magazine, LaSalle College Indonesia), berperan membangun fondasi penceritaan, fotografi analog, serta penguatan jejaring komunitas lintas subkultur sejak pendirian Spektakel.",
+        "photo": "/images/design-2025/shuliya-ratanavara.jpg"
+      }
+    ],
+    "tim_ahli_eyebrow": "Kerabat Kerja",
+    "tim_ahli_title": "Tim Ahli",
+    "tim_ahli_description": "Individu lintas disiplin non-co-founders yang berperan sebagai tim ahli khusus resmi Spektakel dalam riset kontekstual, kurasi, dan pendampingan tata kelola ekosistem seni budaya.",
+    "tim_ahli_empty_title": "Daftar Profil Tim Ahli Sedang Disusun",
+    "tim_ahli_empty_description": "Profil para praktisi, peneliti, dan kurator yang tergabung dalam Tim Ahli khusus Spektakel akan segera ditampilkan di bagian ini."
+  },
+  "footer": {
+    "tagline": "Studio riset dan tata kelola yang mendampingi komunitas, inisiatif budaya, dan lembaga di Indonesia sejak 2017.",
+    "email": "kontak@spektakel.id",
+    "location": "Jakarta, Indonesia",
+    "copyright_entity": "Spektakel",
+    "instagram_url": "https://www.instagram.com/spektakel.id",
+    "instagram_label": "Instagram (@spektakel.id)"
+  }
+}

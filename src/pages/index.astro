@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SectionHeading from '../components/SectionHeading.astro';
 import { formatTanggalID, formatRentangTanggalID, RUBRIK_LABELS } from '../utils/format';
+import siteCopy from '../data/site-copy.json';
 
 const gagasanList = (await getCollection('gagasan', ({ data }) => data.status === 'published'))
   .sort((a, b) => b.data.published_at.getTime() - a.data.published_at.getTime())
@@ -44,18 +45,18 @@ const arsipList = (await getCollection('arsip', ({ data }) => data.status === 'p
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
         <div class="lg:col-span-7">
           <h1 class="text-5xl sm:text-6xl md:text-[4.5rem] font-extrabold tracking-tight leading-[0.94] uppercase">
-            Merajut<br />Budaya
+            {siteCopy.hero.title_line_1}<br />{siteCopy.hero.title_line_2}
           </h1>
         </div>
         <div class="lg:col-span-5 pt-1">
           <p class="text-sm md:text-[15px] leading-relaxed text-white/95 mb-5">
-            <strong>Spektakel</strong> adalah studio riset dan tata kelola seni, budaya, dan ekosistem kreatif di Indonesia. Sejak 2017, kami bekerja sebagai mitra berpikir untuk mengubah pembacaan konteks lokal menjadi arsitektur program dan sistem organisasi yang mandiri.
+            {siteCopy.hero.intro}
           </p>
           <a
             href="/tentang-kami"
             class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-brand-hover hover:bg-ink-primary text-white text-xs font-semibold transition"
           >
-            <span>Tentang Kami</span>
+            <span>{siteCopy.hero.cta_label}</span>
             <span aria-hidden="true">→</span>
           </a>
         </div>
@@ -67,8 +68,8 @@ const arsipList = (await getCollection('arsip', ({ data }) => data.status === 'p
   <section class="relative bg-bg-page">
     <div class="w-full h-64 sm:h-80 md:h-[460px] overflow-hidden bg-ink-primary relative">
       <img
-        src="/images/design-2025/hero-bonokeling.jpg"
-        alt="Dokumentasi komunitas tradisi Unggah-unggahan Bonokeling, Banyumas — Spektakel"
+        src={siteCopy.hero.image}
+        alt={siteCopy.hero.image_alt}
         class="w-full h-full object-cover object-[center_35%]"
       />
       <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/25 to-transparent pointer-events-none"></div>
@@ -77,14 +78,14 @@ const arsipList = (await getCollection('arsip', ({ data }) => data.status === 'p
     <div class="max-w-[1280px] mx-auto px-5 md:px-10 -mt-12 md:-mt-16 pb-12 md:pb-14 relative z-10">
       <div class="max-w-3xl mx-auto rounded-xl bg-brand-tint border border-brand-primary/15 px-6 py-7 md:px-10 md:py-9 text-center shadow-sm">
         <p class="text-sm md:text-base leading-relaxed font-medium text-ink-primary">
-          Spektakel adalah studio riset dan tata kelola yang mendampingi komunitas, inisiatif budaya, dan lembaga di Indonesia untuk merancang arsitektur program serta sistem organisasi yang berkelanjutan. Berangkat dari kerja lapangan sejak 2017, kami mengubah pembacaan konteks budaya menjadi fondasi kerja yang mandiri, bukan sekadar perayaan sesaat.
+          {siteCopy.home_intro.statement}
         </p>
         <div class="mt-5">
           <a
             href="/rekam-jejak"
             class="inline-flex items-center gap-2 px-5 py-2 rounded-md bg-white border border-border-subtle text-xs font-semibold text-ink-primary hover:border-brand-primary hover:text-brand-primary transition"
           >
-            <span>Rekam Jejak</span>
+            <span>{siteCopy.home_intro.cta_label}</span>
             <span aria-hidden="true">→</span>
           </a>
         </div>
@@ -96,13 +97,13 @@ const arsipList = (await getCollection('arsip', ({ data }) => data.status === 'p
   <section class="border-t border-border-subtle bg-bg-page">
     <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
       <SectionHeading
-        eyebrow="Esai Kritis & Politik Kebudayaan"
-        title="Gagasan"
+        eyebrow={siteCopy.home_sections.gagasan.eyebrow}
+        title={siteCopy.home_sections.gagasan.title}
         ctaLabel="Lihat Semua"
         ctaHref="/gagasan"
       />
       <p class="text-sm text-ink-muted max-w-2xl -mt-3 mb-8">
-        Telaah mendalam berbasis data dan pengalaman lapangan mengenai regulasi, infrastruktur kebudayaan, ruang solidaritas warga, serta tata kelola ekosistem.
+        {siteCopy.home_sections.gagasan.description}
       </p>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
@@ -142,13 +143,13 @@ const arsipList = (await getCollection('arsip', ({ data }) => data.status === 'p
   <section class="border-t border-border-subtle bg-bg-subtle">
     <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
       <SectionHeading
-        eyebrow="Terbitan Spektakel"
-        title="Publikasi"
+        eyebrow={siteCopy.home_sections.publikasi.eyebrow}
+        title={siteCopy.home_sections.publikasi.title}
         ctaLabel="Lihat Semua"
         ctaHref="/publikasi"
       />
       <p class="text-sm text-ink-muted max-w-2xl -mt-3 mb-8">
-        Katalog dokumen PDF terbitan Spektakel—mulai dari e-zine <em>Tukak Lambung</em>, laporan riset tematik, hingga kerangka tata kelola.
+        {siteCopy.home_sections.publikasi.description}
       </p>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -191,8 +192,8 @@ const arsipList = (await getCollection('arsip', ({ data }) => data.status === 'p
   <section class="border-t border-border-subtle bg-bg-page">
     <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
       <SectionHeading
-        eyebrow="Sorotan · Ini Indonesia! · Eksplorasi"
-        title="Artikel: Jurnal Budaya"
+        eyebrow={siteCopy.home_sections.jurnal.eyebrow}
+        title={siteCopy.home_sections.jurnal.title}
         ctaLabel="Lihat Semua"
         ctaHref="/jurnal-budaya"
       />
@@ -264,8 +265,8 @@ const arsipList = (await getCollection('arsip', ({ data }) => data.status === 'p
   <section class="border-t border-border-subtle bg-bg-page">
     <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
       <SectionHeading
-        eyebrow="Kalender Seni Budaya"
-        title="Direktori Kegiatan"
+        eyebrow={siteCopy.home_sections.kegiatan.eyebrow}
+        title={siteCopy.home_sections.kegiatan.title}
         ctaLabel="Lihat Semua"
         ctaHref="/direktori-kegiatan"
       />
@@ -301,19 +302,19 @@ const arsipList = (await getCollection('arsip', ({ data }) => data.status === 'p
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div class="lg:col-span-5">
             <span class="inline-block px-3 py-1 rounded bg-white text-brand-primary text-xs font-bold mb-3">
-              Direktori Dukungan
+              {siteCopy.home_sections.dukungan.badge}
             </span>
             <h2 class="text-2xl md:text-3xl font-bold leading-tight mb-3">
-              Informasi hibah, residensi, kompetisi, dan lokakarya seni budaya
+              {siteCopy.home_sections.dukungan.title}
             </h2>
             <p class="text-xs sm:text-sm text-white/90 leading-relaxed mb-5">
-              Dikurasi berkala dengan validasi sumber resmi serta indikator status aktif otomatis berdasarkan tenggat waktu.
+              {siteCopy.home_sections.dukungan.description}
             </p>
             <a
               href="/direktori-dukungan"
               class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-brand-hover hover:bg-ink-primary text-white text-xs font-semibold transition"
             >
-              <span>Eksplor Direktori Dukungan</span>
+              <span>{siteCopy.home_sections.dukungan.cta_label}</span>
               <span aria-hidden="true">→</span>
             </a>
           </div>
@@ -360,13 +361,13 @@ const arsipList = (await getCollection('arsip', ({ data }) => data.status === 'p
   <section class="border-t border-border-subtle bg-bg-page">
     <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
       <SectionHeading
-        eyebrow="Perpustakaan Rujukan Terbuka"
-        title="Arsip"
+        eyebrow={siteCopy.home_sections.arsip.eyebrow}
+        title={siteCopy.home_sections.arsip.title}
         ctaLabel="Buka Semua Arsip"
         ctaHref="/arsip"
       />
       <p class="text-sm text-ink-muted max-w-2xl -mt-3 mb-7">
-        Dokumen rujukan kebijakan dan ekosistem seni budaya dari dalam dan luar negeri yang berstatus <em>public domain</em> atau lisensi terbuka.
+        {siteCopy.home_sections.arsip.description}
       </p>
 
       <div class="overflow-x-auto border border-border-subtle rounded-lg">
@@ -424,27 +425,27 @@ const arsipList = (await getCollection('arsip', ({ data }) => data.status === 'p
         </div>
         <div class="lg:col-span-7 bg-brand-primary text-white p-7 sm:p-10 md:p-12 flex flex-col justify-center">
           <p class="text-xs font-semibold uppercase tracking-wider text-white/80 mb-2">
-            Mitra Berpikir & Pendampingan
+            {siteCopy.home_cta.eyebrow}
           </p>
           <h2 class="text-2xl sm:text-3xl font-bold leading-snug mb-3">
-            Sedang merancang arah program atau membenahi tata kelola inisiatif budaya?
+            {siteCopy.home_cta.title}
           </h2>
           <p class="text-sm text-white/90 leading-relaxed mb-6 max-w-xl">
-            Spektakel terbuka untuk berdialog mengenai riset konteks lokal, arsitektur program, kerangka regenerasi, maupun pendampingan organisasi budaya.
+            {siteCopy.home_cta.description}
           </p>
           <div class="flex flex-wrap items-center gap-3">
             <a
-              href="mailto:kontak@spektakel.id"
+              href={`mailto:${siteCopy.footer.email}`}
               class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-white text-ink-primary hover:bg-brand-tint text-xs font-bold transition"
             >
-              <span>Hubungi Kami · kontak@spektakel.id</span>
+              <span>{siteCopy.home_cta.primary_label}</span>
               <span aria-hidden="true">→</span>
             </a>
             <a
               href="/tentang-kami"
               class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md border border-white/40 text-white hover:bg-white/10 text-xs font-semibold transition"
             >
-              <span>Tentang Studio &amp; Ruang Lingkup</span>
+              <span>{siteCopy.home_cta.secondary_label}</span>
             </a>
           </div>
         </div>

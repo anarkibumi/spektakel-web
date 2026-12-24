@@ -1,5 +1,8 @@
 ---
+import siteCopy from '../data/site-copy.json';
+
 const year = new Date().getFullYear();
+const ft = siteCopy.footer;
 ---
 
 <footer class="bg-bg-subtle border-t border-border-subtle text-ink-primary">
@@ -15,13 +18,13 @@ const year = new Date().getFullYear();
           <span>spektakel</span>
         </a>
         <p class="text-sm text-ink-muted leading-relaxed max-w-sm">
-          Studio riset dan tata kelola yang mendampingi komunitas, inisiatif budaya, dan lembaga di Indonesia sejak 2017.
+          {ft.tagline}
         </p>
         <div class="mt-4 space-y-1 text-xs text-ink-muted">
           <p class="font-medium text-ink-primary">
-            <a href="mailto:kontak@spektakel.id" class="hover:text-brand-primary transition">kontak@spektakel.id</a>
+            <a href={`mailto:${ft.email}`} class="hover:text-brand-primary transition">{ft.email}</a>
           </p>
-          <p>Jakarta, Indonesia</p>
+          <p>{ft.location}</p>
         </div>
       </div>
 
@@ -51,22 +54,22 @@ const year = new Date().getFullYear();
             <li><a href="/tentang-kami" class="hover:text-brand-primary transition">Tentang Kami</a></li>
             <li><a href="/rekam-jejak" class="hover:text-brand-primary transition">Rekam Jejak</a></li>
             <li><a href="/kontributor" class="hover:text-brand-primary transition">Kontributor</a></li>
-            <li><a href="mailto:kontak@spektakel.id" class="hover:text-brand-primary transition">Hubungi Kami</a></li>
+            <li><a href={`mailto:${ft.email}`} class="hover:text-brand-primary transition">Hubungi Kami</a></li>
           </ul>
         </div>
       </div>
     </div>
 
     <div class="mt-10 pt-6 border-t border-border-subtle flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-xs text-ink-muted">
-      <p>© {year} Spektakel. Hak cipta dilindungi.</p>
+      <p>© {year} {ft.copyright_entity}. Hak cipta dilindungi.</p>
       <div class="flex items-center gap-5">
-        <a href="https://www.instagram.com/spektakel.id" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-brand-primary transition">
+        <a href={ft.instagram_url} target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-brand-primary transition">
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
             <circle cx="12" cy="12" r="4.5" />
             <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
           </svg>
-          <span>Instagram (@spektakel.id)</span>
+          <span>{ft.instagram_label}</span>
         </a>
       </div>
     </div>

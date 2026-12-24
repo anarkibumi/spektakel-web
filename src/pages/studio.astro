@@ -10,6 +10,109 @@ import '../styles/global.css';
     <meta name="robots" content="noindex, nofollow" />
     <title>Spektakel Studio — Dashboard Redaksi &amp; Tata Kelola</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style is:global>
+      .studio-wysiwyg {
+        min-height: 300px;
+        max-height: 460px;
+        overflow-y: auto;
+        padding: 1rem 1.15rem;
+        line-height: 1.75;
+        font-size: 0.925rem;
+        color: #171614;
+        outline: none;
+      }
+      .studio-wysiwyg p { margin: 0 0 0.85rem; }
+      .studio-wysiwyg p:last-child { margin-bottom: 0; }
+      .studio-wysiwyg h2 { font-size: 1.25rem; font-weight: 800; margin: 1.4rem 0 0.6rem; line-height: 1.3; color: #171614; }
+      .studio-wysiwyg h3 { font-size: 1.05rem; font-weight: 700; margin: 1.1rem 0 0.45rem; line-height: 1.35; color: #171614; }
+      .studio-wysiwyg blockquote {
+        border-left: 3px solid #EB4F27;
+        background: #FAFAF9;
+        padding: 0.65rem 1rem;
+        margin: 1rem 0;
+        color: #4A4946;
+        font-style: italic;
+        border-radius: 0 0.5rem 0.5rem 0;
+      }
+      .studio-wysiwyg ul { list-style: disc; padding-left: 1.4rem; margin: 0.6rem 0 0.95rem; }
+      .studio-wysiwyg ol { list-style: decimal; padding-left: 1.4rem; margin: 0.6rem 0 0.95rem; }
+      .studio-wysiwyg li { margin-bottom: 0.3rem; }
+      .studio-wysiwyg a { color: #EB4F27; text-decoration: underline; }
+      .studio-wysiwyg figure {
+        position: relative;
+        margin: 1.1rem 0;
+        padding: 0.65rem;
+        border: 1px solid #E5E4E2;
+        border-radius: 0.75rem;
+        background: #FAFAF9;
+      }
+      .studio-wysiwyg figure img {
+        display: block;
+        max-height: 240px;
+        width: auto;
+        max-width: 100%;
+        border-radius: 0.5rem;
+        margin: 0 auto;
+      }
+      .studio-wysiwyg figure figcaption {
+        margin-top: 0.5rem;
+        font-size: 0.78rem;
+        color: #657790;
+        text-align: center;
+        padding: 0.25rem 0.5rem;
+        border-radius: 0.375rem;
+        background: #FFFFFF;
+        border: 1px dashed #E5E4E2;
+      }
+      .studio-wysiwyg aside.baca-juga {
+        position: relative;
+        margin: 1.1rem 0;
+        padding: 0.75rem 1rem;
+        border-left: 4px solid #EB4F27;
+        border-radius: 0 0.65rem 0.65rem 0;
+        background: #FBE6DC;
+      }
+      .studio-wysiwyg aside.baca-juga .baca-juga-label {
+        display: block;
+        font-size: 0.68rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: #EB4F27;
+        margin-bottom: 0.2rem;
+      }
+      .studio-wysiwyg aside.baca-juga a {
+        font-weight: 700;
+        color: #171614;
+        text-decoration: none;
+      }
+      .studio-block-del {
+        position: absolute;
+        top: 0.45rem;
+        right: 0.45rem;
+        font-size: 0.7rem;
+        font-weight: 700;
+        padding: 0.2rem 0.5rem;
+        border-radius: 0.375rem;
+        background: #FFFFFF;
+        color: #B91C1C;
+        border: 1px solid #FECACA;
+        cursor: pointer;
+      }
+      .studio-block-del:hover { background: #FEF2F2; }
+      .rte-btn {
+        padding: 0.32rem 0.55rem;
+        border-radius: 0.4rem;
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: #171614;
+        background: #FFFFFF;
+        border: 1px solid #E5E4E2;
+        cursor: pointer;
+        transition: border-color 0.15s, background-color 0.15s;
+      }
+      .rte-btn:hover { border-color: #EB4F27; color: #EB4F27; }
+    </style>
   </head>
   <body class="bg-[#FAFAF9] text-[#171614] antialiased m-0 min-h-screen">
     <div id="studio-app" class="min-h-screen flex flex-col lg:flex-row">
@@ -70,6 +173,18 @@ import '../styles/global.css';
             <button data-view="rekam-jejak" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
               <span>Rekam Jejak</span>
               <span data-badge="rekam-jejak" class="font-mono text-[11px] text-[#657790]">-</span>
+            </button>
+
+            <div class="pt-3 pb-1 px-3 text-[10px] font-bold uppercase tracking-wider text-[#657790]">
+              Pengaturan Halaman
+            </div>
+            <button data-view="site-copy" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
+              <span>Teks Website</span>
+              <span class="text-[10px] px-1.5 py-0.5 rounded bg-[#F2F2F1] text-[#657790] font-semibold">Edit</span>
+            </button>
+            <button data-view="tim-ahli" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
+              <span>Tim Ahli</span>
+              <span data-badge="tim-ahli" class="font-mono text-[11px] text-[#657790]">-</span>
             </button>
           </nav>
         </div>
@@ -353,6 +468,10 @@ import '../styles/global.css';
             const b = document.querySelector(`[data-badge="${col}"]`);
             if (b) b.textContent = st.total;
           }
+          const timBadge = document.querySelector('[data-badge="tim-ahli"]');
+          if (timBadge && typeof summaryData.timAhliCount === 'number') {
+            timBadge.textContent = String(summaryData.timAhliCount);
+          }
           const pill = document.getElementById('git-status-pill');
           if (pill) {
             const { dirty, ahead } = summaryData.git;
@@ -491,6 +610,8 @@ import '../styles/global.css';
               <button onclick="openNew('publikasi')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">+ Tambah Publikasi PDF</button>
               <button onclick="openNew('kegiatan')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">+ Tambah Agenda Kegiatan</button>
               <button onclick="openNew('dukungan')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">+ Tambah Info Dukungan</button>
+              <button onclick="switchView('site-copy')" class="px-4 py-2 rounded-lg bg-[#FBE6DC]/60 border border-[#EB4F27]/30 hover:border-[#EB4F27] text-[#EB4F27] text-xs font-semibold cursor-pointer">✎ Edit Teks Beranda &amp; Tentang Kami</button>
+              <button onclick="switchView('tim-ahli')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">★ Kelola Profil Tim Ahli</button>
             </div>
           </section>
         `;
@@ -591,6 +712,16 @@ import '../styles/global.css';
           newBtn?.classList.add('hidden');
           await loadSummary();
           renderDashboard();
+        } else if (view === 'site-copy') {
+          document.getElementById('topbar-title').textContent = 'Teks Website';
+          document.getElementById('topbar-subtitle').textContent = 'Ubah teks Beranda, halaman Tentang Kami, profil Co-founders, dan Footer tanpa menyentuh kode.';
+          newBtn?.classList.add('hidden');
+          await renderSiteCopyEditor();
+        } else if (view === 'tim-ahli') {
+          document.getElementById('topbar-title').textContent = 'Tim Ahli (Kerabat Kerja)';
+          document.getElementById('topbar-subtitle').textContent = 'Kelola profil praktisi, peneliti, dan kurator non-co-founders yang tampil di halaman Tentang Kami.';
+          newBtn?.classList.add('hidden');
+          await renderTimAhliManager();
         } else {
           const meta = COLLECTION_META[view];
           document.getElementById('topbar-title').textContent = meta.title;
@@ -693,19 +824,45 @@ import '../styles/global.css';
         html += '</div>';
 
         if (meta.hasBody) {
+          const allowBacaJuga = col === 'jurnal' || col === 'gagasan';
           html += `
             <div class="space-y-2.5">
               <div class="flex flex-wrap items-center justify-between gap-2">
-                <label class="block text-xs font-semibold text-[#171614]">Isi Tulisan Lengkap (Markdown)</label>
-                <div class="flex flex-wrap items-center gap-2">
-                  <button type="button" id="btn-toggle-inline-photo" class="px-3 py-1.5 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] hover:border-[#EB4F27] text-xs font-semibold text-[#171614] cursor-pointer">
-                    + Sisipkan Foto &amp; Caption
+                <label class="block text-xs font-semibold text-[#171614]">Isi Tulisan Lengkap</label>
+                <div class="inline-flex rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] p-0.5 text-[11px] font-semibold">
+                  <button type="button" id="btn-mode-visual" class="px-2.5 py-1 rounded-md bg-white text-[#EB4F27] shadow-2xs cursor-pointer">
+                    Mode Visual
                   </button>
-                  <button type="button" id="btn-toggle-baca-juga" class="px-3 py-1.5 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] hover:border-[#EB4F27] text-xs font-semibold text-[#171614] cursor-pointer">
-                    + Sisipkan Baca Juga
+                  <button type="button" id="btn-mode-markdown" class="px-2.5 py-1 rounded-md text-[#657790] hover:text-[#171614] cursor-pointer">
+                    Mode Markdown
                   </button>
-                  <span class="text-[11px] text-[#657790] hidden sm:inline">## subjudul · &gt; kutipan</span>
                 </div>
+              </div>
+
+              <!-- Toolbar Rich Text Editor -->
+              <div id="rte-toolbar" class="flex flex-wrap items-center gap-1.5 p-2 rounded-xl border border-[#E5E4E2] bg-[#FAFAF9]">
+                <button type="button" data-rte-cmd="bold" title="Tebal (Bold)" class="rte-btn font-extrabold">B</button>
+                <button type="button" data-rte-cmd="italic" title="Miring (Italic)" class="rte-btn italic">I</button>
+                <span class="w-px h-5 bg-[#E5E4E2] mx-0.5"></span>
+                <button type="button" data-rte-block="H2" title="Subjudul Besar" class="rte-btn">H2</button>
+                <button type="button" data-rte-block="H3" title="Subjudul Kecil" class="rte-btn">H3</button>
+                <button type="button" data-rte-block="P" title="Paragraf Normal" class="rte-btn">P</button>
+                <button type="button" data-rte-block="BLOCKQUOTE" title="Kutipan" class="rte-btn">&ldquo;Kutipan&rdquo;</button>
+                <span class="w-px h-5 bg-[#E5E4E2] mx-0.5"></span>
+                <button type="button" data-rte-cmd="insertUnorderedList" title="Daftar Poin" class="rte-btn">&bull; Daftar</button>
+                <button type="button" data-rte-cmd="insertOrderedList" title="Daftar Nomor" class="rte-btn">1. Daftar</button>
+                <button type="button" id="btn-rte-link" title="Sisipkan Tautan" class="rte-btn">Tautan</button>
+                <span class="w-px h-5 bg-[#E5E4E2] mx-0.5"></span>
+                <button type="button" id="btn-toggle-inline-photo" class="rte-btn !border-[#EB4F27]/40 !bg-[#FBE6DC]/60 !text-[#EB4F27]">
+                  + Foto &amp; Caption
+                </button>
+                ${
+                  allowBacaJuga
+                    ? `<button type="button" id="btn-toggle-baca-juga" class="rte-btn !border-[#EB4F27]/40 !bg-[#FBE6DC]/60 !text-[#EB4F27]">
+                        + Baca Juga
+                      </button>`
+                    : ''
+                }
               </div>
 
               <!-- Panel Sisipkan Foto + Caption -->
@@ -749,7 +906,17 @@ import '../styles/global.css';
                 <div id="baca-juga-results" class="max-h-44 overflow-y-auto rounded-lg border border-[#E5E4E2] bg-white divide-y divide-[#E5E4E2]"></div>
               </div>
 
-              <textarea id="editor-body-textarea" name="__body" rows="12" class="w-full px-3.5 py-3 rounded-lg border border-[#E5E4E2] text-xs sm:text-sm leading-relaxed font-sans">${esc(bodyText || '')}</textarea>
+              <!-- Area Editor Visual (WYSIWYG) -->
+              <div id="editor-wysiwyg-wrap" class="rounded-xl border border-[#E5E4E2] bg-white focus-within:border-[#EB4F27] transition overflow-hidden">
+                <div id="editor-wysiwyg" contenteditable="true" class="studio-wysiwyg" spellcheck="false"></div>
+                <div class="px-3.5 py-2 border-t border-[#E5E4E2] bg-[#FAFAF9] text-[11px] text-[#657790] flex flex-wrap items-center justify-between gap-2">
+                  <span>Ketik atau tempel naskah seperti di Google Docs. Caption foto dapat diklik dan diedit langsung.</span>
+                  <span id="rte-word-count" class="font-mono">0 kata</span>
+                </div>
+              </div>
+
+              <!-- Area Markdown (disembunyikan saat Mode Visual aktif) -->
+              <textarea id="editor-body-textarea" name="__body" rows="14" class="hidden w-full px-3.5 py-3 rounded-xl border border-[#E5E4E2] text-xs sm:text-sm leading-relaxed font-mono bg-[#FAFAF9]">${esc(bodyText || '')}</textarea>
             </div>`;
         }
 
@@ -864,16 +1031,390 @@ import '../styles/global.css';
         textarea.setSelectionRange(nextPos, nextPos);
       }
 
-      function setupArticleEditorHelpers(form, col) {
-        if (col !== 'jurnal' && col !== 'gagasan') return;
+      let activeEditorMode = 'visual';
+      let savedWysiwygRange = null;
 
-        // 1. Setup Related Articles picker
+      function inlineMdToHtml(text) {
+        let s = String(text || '');
+        const tokens = [];
+        s = s.replace(/<\/?(?:strong|b|em|i|u|code|br)\s*\/?>|<a\s+[^>]*>|<\/a>/gi, (m) => {
+          const idx = tokens.push(m) - 1;
+          return `\u0000TAG${idx}\u0000`;
+        });
+        s = esc(s);
+        s = s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, label, url) => `<a href="${url}" target="_blank" rel="noopener noreferrer">${label}</a>`);
+        s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+        s = s.replace(/(^|[^*])\*([^*\n]+)\*/g, '$1<em>$2</em>');
+        s = s.replace(/\u0000TAG(\d+)\u0000/g, (_, i) => tokens[Number(i)] || '');
+        return s;
+      }
+
+      function decorateAtomicHtml(rawHtml) {
+        const tmp = document.createElement('div');
+        tmp.innerHTML = rawHtml.trim();
+        const el = tmp.firstElementChild;
+        if (!el) return '';
+        el.setAttribute('contenteditable', 'false');
+        const figcap = el.querySelector('figcaption');
+        if (figcap) {
+          figcap.setAttribute('contenteditable', 'true');
+        }
+        const delBtn = document.createElement('button');
+        delBtn.type = 'button';
+        delBtn.className = 'studio-block-del';
+        delBtn.setAttribute('data-studio-ui', '1');
+        delBtn.textContent = '✕ Hapus';
+        el.appendChild(delBtn);
+        return el.outerHTML;
+      }
+
+      function markdownToWysiwygHtml(md) {
+        let src = String(md || '').replace(/\r\n/g, '\n').trim();
+        if (!src) return '<p><br></p>';
+
+        const atomicBlocks = [];
+        src = src.replace(/<figure[\s\S]*?<\/figure>|<aside\s+class="baca-juga"[\s\S]*?<\/aside>/gi, (match) => {
+          const idx = atomicBlocks.push(match) - 1;
+          return `\n\n__STUDIO_ATOMIC_${idx}__\n\n`;
+        });
+
+        const chunks = src.split(/\n{2,}/).map((c) => c.trim()).filter(Boolean);
+        const out = chunks.map((chunk) => {
+          const mAtomic = chunk.match(/^__STUDIO_ATOMIC_(\d+)__$/);
+          if (mAtomic) {
+            return decorateAtomicHtml(atomicBlocks[Number(mAtomic[1])] || '');
+          }
+          if (/^###\s+/.test(chunk)) {
+            return `<h3>${inlineMdToHtml(chunk.replace(/^###\s+/, ''))}</h3>`;
+          }
+          if (/^##?\s+/.test(chunk)) {
+            return `<h2>${inlineMdToHtml(chunk.replace(/^##?\s+/, ''))}</h2>`;
+          }
+          const mdImg = chunk.match(/^!\[([^\]]*)\]\(([^)\s]+)\)$/);
+          if (mdImg) {
+            const alt = esc(mdImg[1] || 'Dokumentasi artikel Spektakel');
+            const url = esc(mdImg[2]);
+            const rawFig = mdImg[1]
+              ? `<figure><img src="${url}" alt="${alt}" /><figcaption>${alt}</figcaption></figure>`
+              : `<figure><img src="${url}" alt="${alt}" /></figure>`;
+            return decorateAtomicHtml(rawFig);
+          }
+          const lines = chunk.split('\n');
+          if (lines.every((l) => /^>\s?/.test(l))) {
+            return `<blockquote><p>${lines.map((l) => inlineMdToHtml(l.replace(/^>\s?/, ''))).join('<br>')}</p></blockquote>`;
+          }
+          if (lines.every((l) => /^[-*]\s+/.test(l))) {
+            return `<ul>${lines.map((l) => `<li>${inlineMdToHtml(l.replace(/^[-*]\s+/, ''))}</li>`).join('')}</ul>`;
+          }
+          if (lines.every((l) => /^\d+\.\s+/.test(l))) {
+            return `<ol>${lines.map((l) => `<li>${inlineMdToHtml(l.replace(/^\d+\.\s+/, ''))}</li>`).join('')}</ol>`;
+          }
+          return `<p>${lines.map(inlineMdToHtml).join('<br>')}</p>`;
+        });
+
+        return out.join('') || '<p><br></p>';
+      }
+
+      function inlineNodeToMd(node) {
+        if (node.nodeType === Node.TEXT_NODE) {
+          return node.nodeValue || '';
+        }
+        if (node.nodeType !== Node.ELEMENT_NODE) return '';
+        if (node.hasAttribute('data-studio-ui')) return '';
+        const tag = node.tagName.toUpperCase();
+        if (tag === 'BR') return '\n';
+        const inner = Array.from(node.childNodes).map(inlineNodeToMd).join('');
+        if (tag === 'STRONG' || tag === 'B') {
+          return inner.trim() ? `**${inner.trim()}**` : '';
+        }
+        if (tag === 'EM' || tag === 'I') {
+          return inner.trim() ? `*${inner.trim()}*` : '';
+        }
+        if (tag === 'A') {
+          const href = node.getAttribute('href') || '#';
+          return inner.trim() ? `[${inner.trim()}](${href})` : '';
+        }
+        return inner;
+      }
+
+      function wysiwygHtmlToMarkdown(rootEl) {
+        const out = [];
+        const processBlock = (node) => {
+          if (node.nodeType === Node.TEXT_NODE) {
+            const t = (node.nodeValue || '').replace(/\u00A0/g, ' ').trim();
+            if (t) out.push(t);
+            return;
+          }
+          if (node.nodeType !== Node.ELEMENT_NODE) return;
+          if (node.hasAttribute('data-studio-ui')) return;
+          const tag = node.tagName.toUpperCase();
+
+          if (tag === 'FIGURE') {
+            const img = node.querySelector('img');
+            if (!img) return;
+            const src = img.getAttribute('src') || '';
+            const alt = img.getAttribute('alt') || 'Dokumentasi artikel Spektakel';
+            const capEl = node.querySelector('figcaption');
+            const cap = capEl ? capEl.textContent.trim() : '';
+            if (cap) {
+              out.push(`<figure>\n  <img src="${esc(src)}" alt="${esc(alt)}" />\n  <figcaption>${esc(cap)}</figcaption>\n</figure>`);
+            } else {
+              out.push(`<figure>\n  <img src="${esc(src)}" alt="${esc(alt)}" />\n</figure>`);
+            }
+            return;
+          }
+
+          if (tag === 'ASIDE' && node.classList.contains('baca-juga')) {
+            const a = node.querySelector('a');
+            if (!a) return;
+            const href = a.getAttribute('href') || '#';
+            const title = a.textContent.trim();
+            out.push(`<aside class="baca-juga">\n  <span class="baca-juga-label">Baca Juga</span>\n  <a href="${esc(href)}">${esc(title)}</a>\n</aside>`);
+            return;
+          }
+
+          if (tag === 'H1' || tag === 'H2') {
+            const txt = inlineNodeToMd(node).replace(/\n+/g, ' ').trim();
+            if (txt) out.push(`## ${txt}`);
+            return;
+          }
+
+          if (tag === 'H3' || tag === 'H4') {
+            const txt = inlineNodeToMd(node).replace(/\n+/g, ' ').trim();
+            if (txt) out.push(`### ${txt}`);
+            return;
+          }
+
+          if (tag === 'BLOCKQUOTE') {
+            const txt = inlineNodeToMd(node).replace(/\u00A0/g, ' ').trim();
+            if (txt) {
+              out.push(
+                txt
+                  .split('\n')
+                  .map((line) => `> ${line.trim()}`)
+                  .join('\n')
+              );
+            }
+            return;
+          }
+
+          if (tag === 'UL') {
+            const items = Array.from(node.querySelectorAll(':scope > li'))
+              .map((li) => `- ${inlineNodeToMd(li).replace(/\n+/g, ' ').trim()}`)
+              .filter((x) => x.length > 2);
+            if (items.length) out.push(items.join('\n'));
+            return;
+          }
+
+          if (tag === 'OL') {
+            const items = Array.from(node.querySelectorAll(':scope > li'))
+              .map((li, i) => `${i + 1}. ${inlineNodeToMd(li).replace(/\n+/g, ' ').trim()}`)
+              .filter((x) => !/^\d+\.\s*$/.test(x));
+            if (items.length) out.push(items.join('\n'));
+            return;
+          }
+
+          if (tag === 'P' || tag === 'DIV') {
+            const hasBlockChild = Array.from(node.children).some((ch) =>
+              ['P', 'DIV', 'H1', 'H2', 'H3', 'H4', 'UL', 'OL', 'BLOCKQUOTE', 'FIGURE', 'ASIDE'].includes(ch.tagName.toUpperCase())
+            );
+            if (hasBlockChild) {
+              Array.from(node.childNodes).forEach(processBlock);
+              return;
+            }
+            const txt = inlineNodeToMd(node).replace(/\u00A0/g, ' ').trim();
+            if (txt) out.push(txt);
+            return;
+          }
+
+          const txt = inlineNodeToMd(node).replace(/\u00A0/g, ' ').trim();
+          if (txt) out.push(txt);
+        };
+
+        Array.from(rootEl.childNodes).forEach(processBlock);
+        return out.join('\n\n').trim();
+      }
+
+      function syncVisualToMarkdown() {
+        const wysiwyg = document.getElementById('editor-wysiwyg');
+        const bodyTa = document.getElementById('editor-body-textarea');
+        if (wysiwyg && bodyTa && activeEditorMode === 'visual') {
+          bodyTa.value = wysiwygHtmlToMarkdown(wysiwyg);
+        }
+      }
+
+      function insertBlockIntoWysiwyg(rawBlockHtml) {
+        const wysiwyg = document.getElementById('editor-wysiwyg');
+        if (!wysiwyg) return;
+        const decorated = decorateAtomicHtml(rawBlockHtml);
+        const wrapper = document.createElement('div');
+        wrapper.innerHTML = decorated;
+        const blockEl = wrapper.firstElementChild;
+        if (!blockEl) return;
+
+        const spacer = document.createElement('p');
+        spacer.innerHTML = '<br>';
+
+        let inserted = false;
+        if (savedWysiwygRange && wysiwyg.contains(savedWysiwygRange.commonAncestorContainer)) {
+          let anchor = savedWysiwygRange.commonAncestorContainer;
+          while (anchor && anchor.parentNode !== wysiwyg) {
+            anchor = anchor.parentNode;
+          }
+          if (anchor && anchor.parentNode === wysiwyg) {
+            anchor.after(blockEl, spacer);
+            inserted = true;
+          }
+        }
+        if (!inserted) {
+          wysiwyg.appendChild(blockEl);
+          wysiwyg.appendChild(spacer);
+        }
+        blockEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+
+      function setupArticleEditorHelpers(form, col) {
+        const meta = COLLECTION_META[col];
+        if (!meta?.hasBody) return;
+
+        const bodyTa = document.getElementById('editor-body-textarea');
+        const wysiwyg = document.getElementById('editor-wysiwyg');
+        const wysiwygWrap = document.getElementById('editor-wysiwyg-wrap');
+        const rteToolbar = document.getElementById('rte-toolbar');
+        const btnVisual = document.getElementById('btn-mode-visual');
+        const btnMarkdown = document.getElementById('btn-mode-markdown');
+        const wordCountEl = document.getElementById('rte-word-count');
+
+        activeEditorMode = 'visual';
+        savedWysiwygRange = null;
+
+        const updateWordCount = () => {
+          if (!wordCountEl) return;
+          const text = activeEditorMode === 'visual' ? (wysiwyg?.innerText || '') : (bodyTa?.value || '');
+          const count = text.trim().split(/\s+/).filter(Boolean).length;
+          wordCountEl.textContent = `${count} kata`;
+        };
+
+        if (wysiwyg && bodyTa) {
+          wysiwyg.innerHTML = markdownToWysiwygHtml(bodyTa.value);
+          updateWordCount();
+
+          const captureSelection = () => {
+            const sel = window.getSelection();
+            if (sel && sel.rangeCount > 0 && wysiwyg.contains(sel.anchorNode)) {
+              savedWysiwygRange = sel.getRangeAt(0).cloneRange();
+            }
+          };
+
+          wysiwyg.addEventListener('keyup', () => {
+            captureSelection();
+            updateWordCount();
+          });
+          wysiwyg.addEventListener('mouseup', captureSelection);
+          wysiwyg.addEventListener('input', updateWordCount);
+
+          // Delete atomic figure / baca-juga blocks via their X button
+          wysiwyg.addEventListener('click', (ev) => {
+            const delBtn = ev.target.closest('.studio-block-del');
+            if (delBtn) {
+              const parentBlock = delBtn.closest('figure, aside.baca-juga');
+              if (parentBlock) {
+                parentBlock.remove();
+                updateWordCount();
+                showToast('Blok dihapus dari naskah.');
+              }
+            }
+          });
+
+          // Clean paste (strip messy styles from Word/Google Docs)
+          wysiwyg.addEventListener('paste', (ev) => {
+            ev.preventDefault();
+            const plain = (ev.clipboardData || window.clipboardData)?.getData('text/plain') || '';
+            if (!plain) return;
+            const paragraphs = plain
+              .replace(/\r\n/g, '\n')
+              .split(/\n{2,}/)
+              .map((p) => p.trim())
+              .filter(Boolean);
+            if (paragraphs.length <= 1) {
+              document.execCommand('insertText', false, plain);
+            } else {
+              const htmlPaste = paragraphs.map((p) => `<p>${esc(p).replace(/\n/g, '<br>')}</p>`).join('');
+              document.execCommand('insertHTML', false, htmlPaste);
+            }
+            updateWordCount();
+          });
+
+          // Toolbar formatting buttons
+          rteToolbar?.querySelectorAll('[data-rte-cmd]').forEach((btn) => {
+            btn.addEventListener('mousedown', (ev) => ev.preventDefault());
+            btn.addEventListener('click', () => {
+              if (activeEditorMode !== 'visual') return;
+              wysiwyg.focus();
+              document.execCommand(btn.getAttribute('data-rte-cmd'), false, null);
+              updateWordCount();
+            });
+          });
+
+          rteToolbar?.querySelectorAll('[data-rte-block]').forEach((btn) => {
+            btn.addEventListener('mousedown', (ev) => ev.preventDefault());
+            btn.addEventListener('click', () => {
+              if (activeEditorMode !== 'visual') return;
+              wysiwyg.focus();
+              document.execCommand('formatBlock', false, btn.getAttribute('data-rte-block'));
+              updateWordCount();
+            });
+          });
+
+          document.getElementById('btn-rte-link')?.addEventListener('mousedown', (ev) => ev.preventDefault());
+          document.getElementById('btn-rte-link')?.addEventListener('click', () => {
+            if (activeEditorMode !== 'visual') return;
+            const url = prompt('Masukkan alamat tautan (contoh: https://spektakel.id/...):', 'https://');
+            if (!url || url === 'https://') return;
+            wysiwyg.focus();
+            document.execCommand('createLink', false, url.trim());
+          });
+
+          // Visual <-> Markdown toggle
+          const setMode = (mode) => {
+            if (mode === activeEditorMode) return;
+            if (mode === 'markdown') {
+              bodyTa.value = wysiwygHtmlToMarkdown(wysiwyg);
+              activeEditorMode = 'markdown';
+              wysiwygWrap?.classList.add('hidden');
+              bodyTa.classList.remove('hidden');
+              btnMarkdown.className = 'px-2.5 py-1 rounded-md bg-white text-[#EB4F27] shadow-2xs cursor-pointer';
+              btnVisual.className = 'px-2.5 py-1 rounded-md text-[#657790] hover:text-[#171614] cursor-pointer';
+              rteToolbar?.querySelectorAll('[data-rte-cmd], [data-rte-block], #btn-rte-link').forEach((b) => {
+                b.setAttribute('disabled', 'true');
+                b.classList.add('opacity-40');
+              });
+            } else {
+              wysiwyg.innerHTML = markdownToWysiwygHtml(bodyTa.value);
+              activeEditorMode = 'visual';
+              bodyTa.classList.add('hidden');
+              wysiwygWrap?.classList.remove('hidden');
+              btnVisual.className = 'px-2.5 py-1 rounded-md bg-white text-[#EB4F27] shadow-2xs cursor-pointer';
+              btnMarkdown.className = 'px-2.5 py-1 rounded-md text-[#657790] hover:text-[#171614] cursor-pointer';
+              rteToolbar?.querySelectorAll('[data-rte-cmd], [data-rte-block], #btn-rte-link').forEach((b) => {
+                b.removeAttribute('disabled');
+                b.classList.remove('opacity-40');
+              });
+              updateWordCount();
+            }
+          };
+
+          btnVisual?.addEventListener('click', () => setMode('visual'));
+          btnMarkdown?.addEventListener('click', () => setMode('markdown'));
+        }
+
+        // 1. Setup Related Articles picker (jurnal & gagasan)
         const hiddenRelated = document.getElementById('fld-related-related_slugs');
         const chipsBox = document.getElementById('related-chips-related_slugs');
         const relatedSearch = document.getElementById('related-search-related_slugs');
         const relatedResults = document.getElementById('related-results-related_slugs');
 
-        if (hiddenRelated && chipsBox && relatedSearch && relatedResults) {
+        if ((col === 'jurnal' || col === 'gagasan') && hiddenRelated && chipsBox && relatedSearch && relatedResults) {
           let selectedSlugs = hiddenRelated.value
             .split(',')
             .map((s) => s.trim())
@@ -959,7 +1500,6 @@ import '../styles/global.css';
         }
 
         // 2. Setup Inline Photo + Caption drawer
-        const bodyTa = document.getElementById('editor-body-textarea');
         const photoPanel = document.getElementById('panel-inline-photo');
         const bacaPanel = document.getElementById('panel-baca-juga');
 
@@ -1024,7 +1564,11 @@ import '../styles/global.css';
             ? `<figure>\n  <img src="${esc(url)}" alt="${alt}" />\n  <figcaption>${captionText}</figcaption>\n</figure>`
             : `<figure>\n  <img src="${esc(url)}" alt="${alt}" />\n</figure>`;
 
-          insertAtCursor(bodyTa, figureHtml);
+          if (activeEditorMode === 'visual') {
+            insertBlockIntoWysiwyg(figureHtml);
+          } else {
+            insertAtCursor(bodyTa, figureHtml);
+          }
           if (inlinePhotoUrl) inlinePhotoUrl.value = '';
           if (inlinePhotoCaption) inlinePhotoCaption.value = '';
           if (inlinePhotoCredit) inlinePhotoCredit.value = '';
@@ -1033,7 +1577,7 @@ import '../styles/global.css';
           showToast('Foto & caption disisipkan ke dalam naskah!');
         });
 
-        // 3. Setup Inline "Baca Juga" drawer
+        // 3. Setup Inline "Baca Juga" drawer (jurnal & gagasan)
         const bacaSearch = document.getElementById('baca-juga-search');
         const bacaResults = document.getElementById('baca-juga-results');
 
@@ -1065,7 +1609,11 @@ import '../styles/global.css';
               const href = btn.getAttribute('data-bj-href');
               const title = btn.getAttribute('data-bj-title');
               const asideHtml = `<aside class="baca-juga">\n  <span class="baca-juga-label">Baca Juga</span>\n  <a href="${esc(href)}">${esc(title)}</a>\n</aside>`;
-              insertAtCursor(bodyTa, asideHtml);
+              if (activeEditorMode === 'visual') {
+                insertBlockIntoWysiwyg(asideHtml);
+              } else {
+                insertAtCursor(bodyTa, asideHtml);
+              }
               bacaPanel?.classList.add('hidden');
               showToast('Kotak Baca Juga disisipkan ke dalam naskah!');
             });
@@ -1154,6 +1702,7 @@ import '../styles/global.css';
             data[f.name] = el.value.trim() || (f.name === 'deadline_date' ? null : '');
           }
         }
+        syncVisualToMarkdown();
         const bodyEl = form.querySelector('[name="__body"]');
         const body = bodyEl ? bodyEl.value : '';
 
@@ -1220,6 +1769,669 @@ import '../styles/global.css';
 
       // Expose helpers for inline handlers
       Object.assign(window, { switchView, openEditor, openNew, approveDraft });
+
+      // ================================================================
+      // VIEW: TEKS WEBSITE (site-copy.json)
+      // ================================================================
+      async function renderSiteCopyEditor() {
+        const container = document.getElementById('studio-body');
+        try {
+          const { data } = await api('/site-copy');
+          const d = data;
+          const tk = d.tentang_kami;
+          const hs = d.home_sections;
+
+          container.innerHTML = `
+            <form id="site-copy-form" class="space-y-6 max-w-4xl">
+              <div class="bg-[#FBE6DC]/55 border border-[#EB4F27]/25 rounded-xl p-4 flex flex-wrap items-center justify-between gap-3">
+                <p class="text-xs text-[#171614] leading-relaxed max-w-2xl">
+                  Semua perubahan teks di halaman ini langsung memperbarui <strong>Beranda</strong>, <strong>Tentang Kami</strong>, dan <strong>Footer</strong> di pratinjau lokal. Setelah puas, tekan <strong>Simpan &amp; Tayangkan</strong> di kanan atas untuk mengirim ke GitHub.
+                </p>
+                <button type="submit" class="px-5 py-2.5 rounded-lg bg-[#EB4F27] hover:bg-[#C84520] text-white text-xs font-bold cursor-pointer shrink-0">
+                  Simpan Teks Website
+                </button>
+              </div>
+
+              <!-- 1. Hero Banner & Pengantar Beranda -->
+              <section class="bg-white rounded-xl border border-[#E5E4E2] p-6 space-y-4">
+                <div>
+                  <h2 class="text-sm font-extrabold text-[#171614]">1. Beranda — Hero Banner &amp; Pengantar Studio</h2>
+                  <p class="text-xs text-[#657790]">Judul besar berwarna oranye di puncak Beranda dan kotak pernyataan identitas di bawah foto utama.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                  <div>
+                    <label class="block font-semibold mb-1">Judul Hero (Baris 1)</label>
+                    <input type="text" name="hero.title_line_1" value="${esc(d.hero.title_line_1)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" required />
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Judul Hero (Baris 2)</label>
+                    <input type="text" name="hero.title_line_2" value="${esc(d.hero.title_line_2)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" required />
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold mb-1">Teks Pengantar Hero (Sisi Kanan)</label>
+                    <textarea name="hero.intro" rows="3" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" required>${esc(d.hero.intro)}</textarea>
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Label Tombol Hero</label>
+                    <input type="text" name="hero.cta_label" value="${esc(d.hero.cta_label)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Keterangan Foto Hero (Alt Text)</label>
+                    <input type="text" name="hero.image_alt" value="${esc(d.hero.image_alt)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold mb-1">Foto Utama Hero</label>
+                    <div class="flex flex-wrap items-center gap-3">
+                      <img id="sc-hero-preview" src="${esc(d.hero.image)}" alt="Hero" class="w-20 h-12 rounded-lg object-cover border border-[#E5E4E2] shrink-0" />
+                      <input id="sc-hero-img" type="text" name="hero.image" value="${esc(d.hero.image)}" class="flex-1 min-w-[200px] px-3 py-2 rounded-lg border border-[#E5E4E2] font-mono" />
+                      <label class="px-3 py-2 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] hover:border-[#EB4F27] font-semibold cursor-pointer">
+                        Ganti Foto
+                        <input type="file" accept="image/*" class="hidden sc-img-upload" data-target="sc-hero-img" data-preview="sc-hero-preview" />
+                      </label>
+                    </div>
+                  </div>
+                  <div class="sm:col-span-2 pt-2 border-t border-[#E5E4E2]">
+                    <label class="block font-semibold mb-1">Kotak Pernyataan Identitas (Bawah Foto Hero)</label>
+                    <textarea name="home_intro.statement" rows="3" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" required>${esc(d.home_intro.statement)}</textarea>
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Label Tombol di Kotak Identitas</label>
+                    <input type="text" name="home_intro.cta_label" value="${esc(d.home_intro.cta_label)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                </div>
+              </section>
+
+              <!-- 2. Judul Seksi & Ajakan Dialog Beranda -->
+              <section class="bg-white rounded-xl border border-[#E5E4E2] p-6 space-y-4">
+                <div>
+                  <h2 class="text-sm font-extrabold text-[#171614]">2. Beranda — Judul Seksi &amp; Ajakan Dialog</h2>
+                  <p class="text-xs text-[#657790]">Label kecil, judul blok, serta teks pengantar untuk setiap seksi di halaman Beranda.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                  <div>
+                    <label class="block font-semibold mb-1">Gagasan · Label Atas</label>
+                    <input type="text" name="home_sections.gagasan.eyebrow" value="${esc(hs.gagasan.eyebrow)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Gagasan · Judul</label>
+                    <input type="text" name="home_sections.gagasan.title" value="${esc(hs.gagasan.title)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold mb-1">Gagasan · Deskripsi</label>
+                    <textarea name="home_sections.gagasan.description" rows="2" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc(hs.gagasan.description)}</textarea>
+                  </div>
+
+                  <div>
+                    <label class="block font-semibold mb-1">Publikasi · Label Atas</label>
+                    <input type="text" name="home_sections.publikasi.eyebrow" value="${esc(hs.publikasi.eyebrow)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Publikasi · Judul</label>
+                    <input type="text" name="home_sections.publikasi.title" value="${esc(hs.publikasi.title)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold mb-1">Publikasi · Deskripsi</label>
+                    <textarea name="home_sections.publikasi.description" rows="2" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc(hs.publikasi.description)}</textarea>
+                  </div>
+
+                  <div>
+                    <label class="block font-semibold mb-1">Jurnal Budaya · Label Atas</label>
+                    <input type="text" name="home_sections.jurnal.eyebrow" value="${esc(hs.jurnal.eyebrow)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Jurnal Budaya · Judul</label>
+                    <input type="text" name="home_sections.jurnal.title" value="${esc(hs.jurnal.title)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+
+                  <div>
+                    <label class="block font-semibold mb-1">Kegiatan · Label Atas</label>
+                    <input type="text" name="home_sections.kegiatan.eyebrow" value="${esc(hs.kegiatan.eyebrow)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Kegiatan · Judul</label>
+                    <input type="text" name="home_sections.kegiatan.title" value="${esc(hs.kegiatan.title)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+
+                  <div>
+                    <label class="block font-semibold mb-1">Panel Dukungan · Badge</label>
+                    <input type="text" name="home_sections.dukungan.badge" value="${esc(hs.dukungan.badge)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Panel Dukungan · Tombol</label>
+                    <input type="text" name="home_sections.dukungan.cta_label" value="${esc(hs.dukungan.cta_label)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold mb-1">Panel Dukungan · Judul</label>
+                    <input type="text" name="home_sections.dukungan.title" value="${esc(hs.dukungan.title)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold mb-1">Panel Dukungan · Deskripsi</label>
+                    <textarea name="home_sections.dukungan.description" rows="2" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc(hs.dukungan.description)}</textarea>
+                  </div>
+
+                  <div>
+                    <label class="block font-semibold mb-1">Arsip · Label Atas</label>
+                    <input type="text" name="home_sections.arsip.eyebrow" value="${esc(hs.arsip.eyebrow)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Arsip · Judul</label>
+                    <input type="text" name="home_sections.arsip.title" value="${esc(hs.arsip.title)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold mb-1">Arsip · Deskripsi</label>
+                    <textarea name="home_sections.arsip.description" rows="2" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc(hs.arsip.description)}</textarea>
+                  </div>
+
+                  <div class="sm:col-span-2 pt-3 border-t border-[#E5E4E2]">
+                    <div class="font-bold text-[#EB4F27] mb-2">Ajakan Dialog Penutup Beranda</div>
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Label Atas</label>
+                    <input type="text" name="home_cta.eyebrow" value="${esc(d.home_cta.eyebrow)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Label Tombol Utama</label>
+                    <input type="text" name="home_cta.primary_label" value="${esc(d.home_cta.primary_label)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold mb-1">Judul Ajakan</label>
+                    <input type="text" name="home_cta.title" value="${esc(d.home_cta.title)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold mb-1">Deskripsi Ajakan</label>
+                    <textarea name="home_cta.description" rows="2" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc(d.home_cta.description)}</textarea>
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Label Tombol Sekunder</label>
+                    <input type="text" name="home_cta.secondary_label" value="${esc(d.home_cta.secondary_label)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                </div>
+              </section>
+
+              <!-- 3. Halaman Tentang Kami & Ruang Lingkup -->
+              <section class="bg-white rounded-xl border border-[#E5E4E2] p-6 space-y-4">
+                <div>
+                  <h2 class="text-sm font-extrabold text-[#171614]">3. Halaman Tentang Kami &amp; Ruang Lingkup Kerja</h2>
+                  <p class="text-xs text-[#657790]">Narasi identitas studio, sejarah singkat, daftar ruang lingkup kerja, dan kontak studio.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                  <div>
+                    <label class="block font-semibold mb-1">Label Atas Halaman</label>
+                    <input type="text" name="tentang_kami.eyebrow" value="${esc(tk.eyebrow)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Judul Kotak Ruang Lingkup</label>
+                    <input type="text" name="tentang_kami.scope_title" value="${esc(tk.scope_title)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold mb-1">Judul Besar (Headline)</label>
+                    <input type="text" name="tentang_kami.headline" value="${esc(tk.headline)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" required />
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold mb-1">Paragraf 1 (Pernyataan Utama)</label>
+                    <textarea name="tentang_kami.lead_paragraph" rows="3" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc(tk.lead_paragraph)}</textarea>
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold mb-1">Paragraf 2 (Sejarah &amp; Cara Kerja)</label>
+                    <textarea name="tentang_kami.paragraph_2" rows="3" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc(tk.paragraph_2)}</textarea>
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold mb-1">Paragraf 3 (Prinsip Slow Publishing)</label>
+                    <textarea name="tentang_kami.paragraph_3" rows="3" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc(tk.paragraph_3)}</textarea>
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold mb-1">Poin Ruang Lingkup Kerja (satu poin per baris)</label>
+                    <textarea name="tentang_kami.scope_items_lines" rows="4" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc((tk.scope_items || []).join('\n'))}</textarea>
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Label Kotak Kontak</label>
+                    <input type="text" name="tentang_kami.contact_eyebrow" value="${esc(tk.contact_eyebrow)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Email Kontak</label>
+                    <input type="email" name="tentang_kami.contact_email" value="${esc(tk.contact_email)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold mb-1">Teks Pengantar Kontak</label>
+                    <textarea name="tentang_kami.contact_description" rows="2" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc(tk.contact_description)}</textarea>
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold mb-1">Domisili Kerja</label>
+                    <input type="text" name="tentang_kami.contact_location" value="${esc(tk.contact_location)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                </div>
+              </section>
+
+              <!-- 4. Profil Co-founders & Pengantar Tim Ahli -->
+              <section class="bg-white rounded-xl border border-[#E5E4E2] p-6 space-y-5">
+                <div>
+                  <h2 class="text-sm font-extrabold text-[#171614]">4. Kerabat Kerja — Profil Co-founders &amp; Pengantar Tim Ahli</h2>
+                  <p class="text-xs text-[#657790]">Untuk menambah atau mengedit anggota Tim Ahli, gunakan menu <strong>Tim Ahli</strong> di bilah kiri.</p>
+                </div>
+                <div class="space-y-4">
+                  ${(tk.cofounders || [])
+                    .map(
+                      (cf, i) => `
+                    <div class="p-4 rounded-xl bg-[#FAFAF9] border border-[#E5E4E2] grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                      <div class="sm:col-span-2 flex flex-wrap items-center gap-3">
+                        <img id="sc-cf-preview-${i}" src="${esc(cf.photo)}" alt="${esc(cf.name)}" class="w-12 h-12 rounded-full object-cover border border-[#EB4F27] shrink-0" />
+                        <input id="sc-cf-photo-${i}" type="text" name="cf_${i}_photo" value="${esc(cf.photo)}" class="flex-1 min-w-[180px] px-3 py-2 rounded-lg border border-[#E5E4E2] bg-white font-mono" />
+                        <label class="px-3 py-2 rounded-lg border border-[#E5E4E2] bg-white hover:border-[#EB4F27] font-semibold cursor-pointer">
+                          Ganti Foto
+                          <input type="file" accept="image/*" class="hidden sc-img-upload" data-target="sc-cf-photo-${i}" data-preview="sc-cf-preview-${i}" />
+                        </label>
+                      </div>
+                      <div>
+                        <label class="block font-semibold mb-1">Nama Co-founder ${i + 1}</label>
+                        <input type="text" name="cf_${i}_name" value="${esc(cf.name)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] bg-white" />
+                      </div>
+                      <div>
+                        <label class="block font-semibold mb-1">Peran</label>
+                        <input type="text" name="cf_${i}_role" value="${esc(cf.role)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] bg-white" />
+                      </div>
+                      <div class="sm:col-span-2">
+                        <label class="block font-semibold mb-1">Biografi Singkat</label>
+                        <textarea name="cf_${i}_bio" rows="3" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] bg-white">${esc(cf.bio)}</textarea>
+                      </div>
+                    </div>`
+                    )
+                    .join('')}
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs pt-2 border-t border-[#E5E4E2]">
+                  <div>
+                    <label class="block font-semibold mb-1">Judul Seksi Tim Ahli</label>
+                    <input type="text" name="tentang_kami.tim_ahli_title" value="${esc(tk.tim_ahli_title)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Teks Saat Tim Ahli Masih Kosong</label>
+                    <input type="text" name="tentang_kami.tim_ahli_empty_title" value="${esc(tk.tim_ahli_empty_title)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold mb-1">Deskripsi Seksi Tim Ahli</label>
+                    <textarea name="tentang_kami.tim_ahli_description" rows="2" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc(tk.tim_ahli_description)}</textarea>
+                  </div>
+                </div>
+              </section>
+
+              <!-- 5. Footer & Media Sosial -->
+              <section class="bg-white rounded-xl border border-[#E5E4E2] p-6 space-y-4">
+                <div>
+                  <h2 class="text-sm font-extrabold text-[#171614]">5. Footer &amp; Media Sosial</h2>
+                  <p class="text-xs text-[#657790]">Tampil di bagian bawah seluruh halaman website.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold mb-1">Tagline Singkat di Footer</label>
+                    <textarea name="footer.tagline" rows="2" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc(d.footer.tagline)}</textarea>
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Email Footer</label>
+                    <input type="email" name="footer.email" value="${esc(d.footer.email)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Lokasi</label>
+                    <input type="text" name="footer.location" value="${esc(d.footer.location)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Nama Entitas Hak Cipta</label>
+                    <input type="text" name="footer.copyright_entity" value="${esc(d.footer.copyright_entity)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div>
+                    <label class="block font-semibold mb-1">Label Instagram</label>
+                    <input type="text" name="footer.instagram_label" value="${esc(d.footer.instagram_label)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold mb-1">URL Instagram</label>
+                    <input type="url" name="footer.instagram_url" value="${esc(d.footer.instagram_url)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] font-mono" />
+                  </div>
+                </div>
+              </section>
+
+              <div class="flex justify-end pb-8">
+                <button type="submit" class="px-6 py-2.5 rounded-lg bg-[#EB4F27] hover:bg-[#C84520] text-white text-xs font-bold cursor-pointer">
+                  Simpan Semua Teks Website
+                </button>
+              </div>
+            </form>
+          `;
+
+          // Image uploaders inside Site Copy form
+          container.querySelectorAll('.sc-img-upload').forEach((inp) => {
+            inp.addEventListener('change', async () => {
+              const file = inp.files?.[0];
+              if (!file) return;
+              try {
+                const b64 = await fileToBase64(file);
+                const res = await api('/upload-image', {
+                  method: 'POST',
+                  body: JSON.stringify({ filename: file.name, base64: b64 }),
+                });
+                const tgt = document.getElementById(inp.getAttribute('data-target'));
+                if (tgt) tgt.value = res.path;
+                const prv = document.getElementById(inp.getAttribute('data-preview'));
+                if (prv) prv.src = res.path;
+                showToast('Foto diunggah! Jangan lupa klik Simpan Teks Website.');
+              } catch (err) {
+                showToast('Gagal mengunggah foto: ' + err.message, 'error');
+              }
+            });
+          });
+
+          const scForm = document.getElementById('site-copy-form');
+          scForm?.addEventListener('submit', async (ev) => {
+            ev.preventDefault();
+            const fd = new FormData(scForm);
+            const g = (k, fallback = '') => String(fd.get(k) ?? fallback).trim();
+
+            const nextData = structuredClone(d);
+            nextData.hero.title_line_1 = g('hero.title_line_1', d.hero.title_line_1);
+            nextData.hero.title_line_2 = g('hero.title_line_2', d.hero.title_line_2);
+            nextData.hero.intro = g('hero.intro', d.hero.intro);
+            nextData.hero.cta_label = g('hero.cta_label', d.hero.cta_label);
+            nextData.hero.image = g('hero.image', d.hero.image);
+            nextData.hero.image_alt = g('hero.image_alt', d.hero.image_alt);
+
+            nextData.home_intro.statement = g('home_intro.statement', d.home_intro.statement);
+            nextData.home_intro.cta_label = g('home_intro.cta_label', d.home_intro.cta_label);
+
+            nextData.home_sections.gagasan.eyebrow = g('home_sections.gagasan.eyebrow');
+            nextData.home_sections.gagasan.title = g('home_sections.gagasan.title');
+            nextData.home_sections.gagasan.description = g('home_sections.gagasan.description');
+
+            nextData.home_sections.publikasi.eyebrow = g('home_sections.publikasi.eyebrow');
+            nextData.home_sections.publikasi.title = g('home_sections.publikasi.title');
+            nextData.home_sections.publikasi.description = g('home_sections.publikasi.description');
+
+            nextData.home_sections.jurnal.eyebrow = g('home_sections.jurnal.eyebrow');
+            nextData.home_sections.jurnal.title = g('home_sections.jurnal.title');
+
+            nextData.home_sections.kegiatan.eyebrow = g('home_sections.kegiatan.eyebrow');
+            nextData.home_sections.kegiatan.title = g('home_sections.kegiatan.title');
+
+            nextData.home_sections.dukungan.badge = g('home_sections.dukungan.badge');
+            nextData.home_sections.dukungan.title = g('home_sections.dukungan.title');
+            nextData.home_sections.dukungan.description = g('home_sections.dukungan.description');
+            nextData.home_sections.dukungan.cta_label = g('home_sections.dukungan.cta_label');
+
+            nextData.home_sections.arsip.eyebrow = g('home_sections.arsip.eyebrow');
+            nextData.home_sections.arsip.title = g('home_sections.arsip.title');
+            nextData.home_sections.arsip.description = g('home_sections.arsip.description');
+
+            nextData.home_cta.eyebrow = g('home_cta.eyebrow');
+            nextData.home_cta.title = g('home_cta.title');
+            nextData.home_cta.description = g('home_cta.description');
+            nextData.home_cta.primary_label = g('home_cta.primary_label');
+            nextData.home_cta.secondary_label = g('home_cta.secondary_label');
+
+            nextData.tentang_kami.eyebrow = g('tentang_kami.eyebrow');
+            nextData.tentang_kami.headline = g('tentang_kami.headline');
+            nextData.tentang_kami.lead_paragraph = g('tentang_kami.lead_paragraph');
+            nextData.tentang_kami.paragraph_2 = g('tentang_kami.paragraph_2');
+            nextData.tentang_kami.paragraph_3 = g('tentang_kami.paragraph_3');
+            nextData.tentang_kami.scope_title = g('tentang_kami.scope_title');
+            nextData.tentang_kami.scope_items = g('tentang_kami.scope_items_lines')
+              .split('\n')
+              .map((line) => line.trim())
+              .filter(Boolean);
+            nextData.tentang_kami.contact_eyebrow = g('tentang_kami.contact_eyebrow');
+            nextData.tentang_kami.contact_description = g('tentang_kami.contact_description');
+            nextData.tentang_kami.contact_email = g('tentang_kami.contact_email');
+            nextData.tentang_kami.contact_location = g('tentang_kami.contact_location');
+            nextData.tentang_kami.tim_ahli_title = g('tentang_kami.tim_ahli_title');
+            nextData.tentang_kami.tim_ahli_description = g('tentang_kami.tim_ahli_description');
+            nextData.tentang_kami.tim_ahli_empty_title = g('tentang_kami.tim_ahli_empty_title');
+
+            nextData.tentang_kami.cofounders = (d.tentang_kami.cofounders || []).map((cf, i) => ({
+              name: g(`cf_${i}_name`, cf.name),
+              role: g(`cf_${i}_role`, cf.role),
+              bio: g(`cf_${i}_bio`, cf.bio),
+              photo: g(`cf_${i}_photo`, cf.photo),
+            }));
+
+            nextData.footer.tagline = g('footer.tagline');
+            nextData.footer.email = g('footer.email');
+            nextData.footer.location = g('footer.location');
+            nextData.footer.copyright_entity = g('footer.copyright_entity');
+            nextData.footer.instagram_url = g('footer.instagram_url');
+            nextData.footer.instagram_label = g('footer.instagram_label');
+
+            try {
+              await api('/site-copy', {
+                method: 'POST',
+                body: JSON.stringify({ data: nextData }),
+              });
+              showToast('Teks Website berhasil disimpan! Perubahan sudah aktif di pratinjau lokal.');
+              await loadSummary();
+            } catch (err) {
+              showToast('Gagal menyimpan teks website: ' + err.message, 'error');
+            }
+          });
+        } catch (err) {
+          container.innerHTML = `<div class="p-6 rounded-xl bg-red-50 border border-red-200 text-xs text-red-800">Gagal memuat Teks Website: ${esc(err.message)}</div>`;
+        }
+      }
+
+      // ================================================================
+      // VIEW: TIM AHLI (src/data/tim-ahli.json)
+      // ================================================================
+      let timAhliMembers = [];
+      let timAhliEditIndex = null;
+
+      async function renderTimAhliManager() {
+        const container = document.getElementById('studio-body');
+        try {
+          const res = await api('/tim-ahli');
+          timAhliMembers = Array.isArray(res.members) ? res.members : [];
+          drawTimAhliUI();
+        } catch (err) {
+          container.innerHTML = `<div class="p-6 rounded-xl bg-red-50 border border-red-200 text-xs text-red-800">Gagal memuat daftar Tim Ahli: ${esc(err.message)}</div>`;
+        }
+      }
+
+      function drawTimAhliUI() {
+        const container = document.getElementById('studio-body');
+        const editing = timAhliEditIndex !== null ? timAhliMembers[timAhliEditIndex] || {} : null;
+
+        container.innerHTML = `
+          <div class="max-w-4xl space-y-6">
+            <div class="bg-white rounded-xl border border-[#E5E4E2] p-5 flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h2 class="text-sm font-extrabold text-[#171614]">Daftar Profil Tim Ahli (${timAhliMembers.length})</h2>
+                <p class="text-xs text-[#657790]">Tampil otomatis di bagian <strong>Kerabat Kerja → Tim Ahli</strong> pada halaman Tentang Kami.</p>
+              </div>
+              <button type="button" id="btn-tim-add" class="px-4 py-2 rounded-lg bg-[#EB4F27] hover:bg-[#C84520] text-white text-xs font-bold cursor-pointer">
+                + Tambah Anggota Tim Ahli
+              </button>
+            </div>
+
+            <!-- Form Tambah / Edit Anggota Tim Ahli -->
+            <form id="tim-ahli-form" class="${editing ? '' : 'hidden'} bg-white rounded-xl border-2 border-[#EB4F27]/40 p-6 space-y-4 text-xs">
+              <div class="flex items-center justify-between">
+                <h3 class="text-sm font-extrabold text-[#EB4F27]">
+                  ${timAhliEditIndex === -1 ? 'Tambah Anggota Tim Ahli Baru' : 'Edit Profil Tim Ahli'}
+                </h3>
+                <button type="button" id="btn-tim-cancel" class="text-[#657790] hover:text-[#171614] font-semibold cursor-pointer">Batal ✕</button>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block font-semibold mb-1">Nama Lengkap *</label>
+                  <input type="text" name="name" value="${esc(editing?.name || '')}" required placeholder="Contoh: Dr. Rina Kusuma" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                </div>
+                <div>
+                  <label class="block font-semibold mb-1">Peran di Tim Ahli *</label>
+                  <input type="text" name="role" value="${esc(editing?.role || '')}" required placeholder="Contoh: Peneliti Kebijakan Budaya" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                </div>
+                <div class="sm:col-span-2">
+                  <label class="block font-semibold mb-1">Bidang Keahlian (opsional)</label>
+                  <input type="text" name="expertise" value="${esc(editing?.expertise || '')}" placeholder="Contoh: Tata Kelola Festival · Riset Komunitas" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                </div>
+                <div class="sm:col-span-2">
+                  <label class="block font-semibold mb-1">Biografi Singkat</label>
+                  <textarea name="bio" rows="3" placeholder="Tuliskan latar belakang praktik, riset, dan kontribusi singkat..." class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc(editing?.bio || '')}</textarea>
+                </div>
+                <div class="sm:col-span-2">
+                  <label class="block font-semibold mb-1">Foto Profil (opsional — jika kosong akan tampil inisial nama)</label>
+                  <div class="flex flex-wrap items-center gap-3">
+                    <img id="tim-photo-preview" src="${esc(editing?.photo || '/images/design-2025/photo-6.jpg')}" alt="Pratinjau" class="w-12 h-12 rounded-full object-cover border border-[#E5E4E2] ${editing?.photo ? '' : 'hidden'}" />
+                    <input id="tim-photo-input" type="text" name="photo" value="${esc(editing?.photo || '')}" placeholder="/images/uploads/..." class="flex-1 min-w-[200px] px-3 py-2 rounded-lg border border-[#E5E4E2] font-mono" />
+                    <label class="px-3 py-2 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] hover:border-[#EB4F27] font-semibold cursor-pointer">
+                      Unggah Foto
+                      <input id="tim-photo-file" type="file" accept="image/*" class="hidden" />
+                    </label>
+                  </div>
+                </div>
+              </div>
+              <div class="flex justify-end gap-2 pt-2">
+                <button type="button" id="btn-tim-cancel-2" class="px-4 py-2 rounded-lg border border-[#E5E4E2] font-semibold cursor-pointer">Batal</button>
+                <button type="submit" class="px-5 py-2 rounded-lg bg-[#EB4F27] hover:bg-[#C84520] text-white font-bold cursor-pointer">Simpan Anggota</button>
+              </div>
+            </form>
+
+            <!-- Daftar Kartu Tim Ahli -->
+            ${
+              timAhliMembers.length === 0
+                ? `<div class="bg-white rounded-xl border border-dashed border-[#E5E4E2] p-10 text-center space-y-2">
+                    <div class="text-sm font-bold text-[#171614]">Belum ada profil Tim Ahli</div>
+                    <p class="text-xs text-[#657790] max-w-md mx-auto">
+                      Saat ini halaman Tentang Kami menampilkan pesan &ldquo;Daftar Profil Tim Ahli Sedang Disusun&rdquo;. Begitu Anda menambahkan 1 profil di sini, kartu Tim Ahli akan langsung muncul secara otomatis.
+                    </p>
+                  </div>`
+                : `<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    ${timAhliMembers
+                      .map(
+                        (m, idx) => `
+                      <div class="bg-white rounded-xl border border-[#E5E4E2] p-5 flex flex-col justify-between gap-4">
+                        <div class="flex items-start gap-3.5">
+                          ${
+                            m.photo
+                              ? `<img src="${esc(m.photo)}" alt="${esc(m.name)}" class="w-12 h-12 rounded-full object-cover border border-[#E5E4E2] shrink-0" />`
+                              : `<div class="w-12 h-12 rounded-full bg-[#FBE6DC] text-[#EB4F27] font-bold text-sm flex items-center justify-center shrink-0">${esc(m.name.slice(0, 2).toUpperCase())}</div>`
+                          }
+                          <div class="min-w-0">
+                            <div class="text-sm font-bold text-[#171614]">${esc(m.name)}</div>
+                            <div class="text-xs font-semibold text-[#EB4F27]">${esc(m.role)}</div>
+                            ${m.expertise ? `<div class="text-[11px] text-[#657790] uppercase tracking-wide mt-1">${esc(m.expertise)}</div>` : ''}
+                            ${m.bio ? `<p class="text-xs text-[#657790] mt-2 leading-relaxed">${esc(m.bio)}</p>` : ''}
+                          </div>
+                        </div>
+                        <div class="flex items-center justify-between pt-3 border-t border-[#E5E4E2] text-xs">
+                          <div class="flex items-center gap-1.5">
+                            <button type="button" data-tim-move="${idx}:-1" ${idx === 0 ? 'disabled' : ''} class="px-2 py-1 rounded border border-[#E5E4E2] disabled:opacity-40 cursor-pointer" title="Geser ke atas">↑</button>
+                            <button type="button" data-tim-move="${idx}:1" ${idx === timAhliMembers.length - 1 ? 'disabled' : ''} class="px-2 py-1 rounded border border-[#E5E4E2] disabled:opacity-40 cursor-pointer" title="Geser ke bawah">↓</button>
+                          </div>
+                          <div class="flex items-center gap-2">
+                            <button type="button" data-tim-edit="${idx}" class="px-3 py-1 rounded border border-[#E5E4E2] hover:border-[#EB4F27] font-semibold cursor-pointer">Edit</button>
+                            <button type="button" data-tim-del="${idx}" class="px-3 py-1 rounded border border-red-200 text-red-700 hover:bg-red-50 font-semibold cursor-pointer">Hapus</button>
+                          </div>
+                        </div>
+                      </div>`
+                      )
+                      .join('')}
+                  </div>`
+            }
+          </div>
+        `;
+
+        const persistTimAhli = async (nextList, msg) => {
+          try {
+            await api('/tim-ahli', {
+              method: 'POST',
+              body: JSON.stringify({ members: nextList }),
+            });
+            timAhliMembers = nextList;
+            timAhliEditIndex = null;
+            showToast(msg);
+            await loadSummary();
+            drawTimAhliUI();
+          } catch (err) {
+            showToast('Gagal menyimpan Tim Ahli: ' + err.message, 'error');
+          }
+        };
+
+        document.getElementById('btn-tim-add')?.addEventListener('click', () => {
+          timAhliEditIndex = -1;
+          drawTimAhliUI();
+        });
+        document.getElementById('btn-tim-cancel')?.addEventListener('click', () => {
+          timAhliEditIndex = null;
+          drawTimAhliUI();
+        });
+        document.getElementById('btn-tim-cancel-2')?.addEventListener('click', () => {
+          timAhliEditIndex = null;
+          drawTimAhliUI();
+        });
+
+        document.getElementById('tim-photo-file')?.addEventListener('change', async (ev) => {
+          const file = ev.target.files?.[0];
+          if (!file) return;
+          try {
+            const b64 = await fileToBase64(file);
+            const res = await api('/upload-image', {
+              method: 'POST',
+              body: JSON.stringify({ filename: file.name, base64: b64 }),
+            });
+            const inp = document.getElementById('tim-photo-input');
+            const prv = document.getElementById('tim-photo-preview');
+            if (inp) inp.value = res.path;
+            if (prv) {
+              prv.src = res.path;
+              prv.classList.remove('hidden');
+            }
+            showToast('Foto profil diunggah!');
+          } catch (err) {
+            showToast('Gagal mengunggah foto: ' + err.message, 'error');
+          }
+        });
+
+        document.getElementById('tim-ahli-form')?.addEventListener('submit', async (ev) => {
+          ev.preventDefault();
+          const fd = new FormData(ev.target);
+          const item = {
+            name: String(fd.get('name') || '').trim(),
+            role: String(fd.get('role') || '').trim(),
+            expertise: String(fd.get('expertise') || '').trim(),
+            bio: String(fd.get('bio') || '').trim(),
+            photo: String(fd.get('photo') || '').trim(),
+          };
+          const nextList = [...timAhliMembers];
+          if (timAhliEditIndex === -1) {
+            nextList.push(item);
+          } else if (timAhliEditIndex >= 0) {
+            nextList[timAhliEditIndex] = item;
+          }
+          await persistTimAhli(nextList, 'Profil Tim Ahli berhasil disimpan!');
+        });
+
+        container.querySelectorAll('[data-tim-edit]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            timAhliEditIndex = Number(btn.getAttribute('data-tim-edit'));
+            drawTimAhliUI();
+          });
+        });
+
+        container.querySelectorAll('[data-tim-del]').forEach((btn) => {
+          btn.addEventListener('click', async () => {
+            const idx = Number(btn.getAttribute('data-tim-del'));
+            const target = timAhliMembers[idx];
+            if (!target || !confirm(`Hapus "${target.name}" dari daftar Tim Ahli?`)) return;
+            const nextList = timAhliMembers.filter((_, i) => i !== idx);
+            await persistTimAhli(nextList, 'Anggota Tim Ahli telah dihapus.');
+          });
+        });
+
+        container.querySelectorAll('[data-tim-move]').forEach((btn) => {
+          btn.addEventListener('click', async () => {
+            const [idxStr, dirStr] = btn.getAttribute('data-tim-move').split(':');
+            const idx = Number(idxStr);
+            const dir = Number(dirStr);
+            const swap = idx + dir;
+            if (swap < 0 || swap >= timAhliMembers.length) return;
+            const nextList = [...timAhliMembers];
+            [nextList[idx], nextList[swap]] = [nextList[swap], nextList[idx]];
+            await persistTimAhli(nextList, 'Urutan Tim Ahli diperbarui.');
+          });
+        });
+      }
 
       // Boot
       switchView('dashboard');
