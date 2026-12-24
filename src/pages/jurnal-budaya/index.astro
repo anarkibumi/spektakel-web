@@ -91,11 +91,19 @@ const allTags = Array.from(new Set(allJurnal.flatMap((a) => a.data.tags))).sort(
             </a>
             <div class="flex items-center justify-between gap-2 text-xs mb-2">
               <div class="flex flex-wrap gap-1.5">
-                <span class="px-2.5 py-0.5 rounded bg-brand-tint text-brand-primary font-semibold">
+                <a
+                  href={`/jurnal-budaya?rubrik=${art.data.rubrik}`}
+                  class="px-2.5 py-0.5 rounded bg-brand-tint text-brand-primary font-semibold hover:bg-brand-primary hover:text-white transition"
+                >
                   {RUBRIK_LABELS[art.data.rubrik]}
-                </span>
+                </a>
                 {art.data.tags.slice(0, 2).map((t) => (
-                  <span class="px-2 py-0.5 rounded bg-surface-muted text-ink-muted">{t}</span>
+                  <a
+                    href={`/jurnal-budaya?tag=${encodeURIComponent(t)}`}
+                    class="px-2 py-0.5 rounded bg-surface-muted text-ink-muted hover:bg-brand-tint hover:text-brand-primary transition"
+                  >
+                    {t}
+                  </a>
                 ))}
               </div>
               <span class="font-mono text-ink-muted shrink-0">{art.data.reading_time} mnt</span>
@@ -127,7 +135,13 @@ const allTags = Array.from(new Set(allJurnal.flatMap((a) => a.data.tags))).sort(
     const descEl = document.getElementById('rubrik-description');
     const emptyEl = document.getElementById('jurnal-empty');
 
-    let activeRubrik = new URLSearchParams(window.location.search).get('rubrik') || 'semua';
+    const urlParams = new URLSearchParams(window.location.search);
+    let activeRubrik = urlParams.get('rubrik') || 'semua';
+    const initialTag = urlParams.get('tag');
+    if (initialTag && tagSelect) {
+      const hasOpt = Array.from(tagSelect.options).some((o) => o.value === initialTag);
+      if (hasOpt) tagSelect.value = initialTag;
+    }
 
     function applyFilter() {
       const activeTag = tagSelect?.value || 'semua';

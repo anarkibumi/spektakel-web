@@ -84,7 +84,12 @@ const { Content } = await render(entry);
       <header class="mb-8">
         <div class="flex flex-wrap items-center gap-2 text-xs mb-4">
           {entry.data.tags.map((tag) => (
-            <span class="px-2.5 py-1 rounded bg-brand-tint text-brand-primary font-semibold">{tag}</span>
+            <a
+              href={`/en/ideas?tag=${encodeURIComponent(tag)}`}
+              class="px-2.5 py-1 rounded bg-brand-tint text-brand-primary font-semibold hover:bg-brand-primary hover:text-white transition"
+            >
+              {tag}
+            </a>
           ))}
           <span class="font-mono text-ink-muted ml-auto">{entry.data.reading_time} min read</span>
         </div>

@@ -131,9 +131,12 @@ const arsipList = arsipAll
               />
             </a>
             <div class="flex items-center justify-between gap-2 text-xs mb-2">
-              <span class="px-2.5 py-0.5 rounded bg-surface-muted font-medium text-ink-primary">
+              <a
+                href={`/en/ideas?tag=${encodeURIComponent(item.data.tags[0] ?? 'Cultural Policy')}`}
+                class="px-2.5 py-0.5 rounded bg-surface-muted font-medium text-ink-primary hover:bg-brand-tint hover:text-brand-primary transition"
+              >
                 {item.data.tags[0] ?? 'Cultural Policy'}
-              </span>
+              </a>
               <span class="font-mono text-ink-muted">{item.data.reading_time} min read</span>
             </div>
             <h3 class="text-base font-bold leading-snug text-ink-primary group-hover:text-brand-primary transition mb-1.5">
@@ -228,9 +231,12 @@ const arsipList = arsipAll
               />
             </a>
             <div class="flex items-center gap-2 text-xs mb-2">
-              <span class="px-2.5 py-0.5 rounded bg-surface-muted font-medium text-ink-primary">
+              <a
+                href={`/en/journal?rubrik=${featuredJurnal.data.rubrik}`}
+                class="px-2.5 py-0.5 rounded bg-surface-muted font-medium text-ink-primary hover:bg-brand-tint hover:text-brand-primary transition"
+              >
                 {RUBRIK_LABELS_EN[featuredJurnal.data.rubrik]}
-              </span>
+              </a>
             </div>
             <h3 class="text-xl font-bold leading-snug text-ink-primary group-hover:text-brand-primary transition mb-2">
               <a href={`/en/journal/${featuredJurnal.id}`}>{featuredJurnal.data.title}</a>
@@ -258,9 +264,12 @@ const arsipList = arsipAll
               </a>
               <div class="min-w-0 flex-1">
                 <div class="flex items-center gap-1.5 mb-1.5">
-                  <span class="inline-block px-2 py-0.5 rounded bg-surface-muted text-[11px] font-medium text-ink-primary">
+                  <a
+                    href={`/en/journal?rubrik=${art.data.rubrik}`}
+                    class="inline-block px-2 py-0.5 rounded bg-surface-muted text-[11px] font-medium text-ink-primary hover:bg-brand-tint hover:text-brand-primary transition"
+                  >
                     {RUBRIK_LABELS_EN[art.data.rubrik]}
-                  </span>
+                  </a>
                 </div>
                 <h4 class="text-sm sm:text-base font-bold leading-snug text-ink-primary group-hover:text-brand-primary transition mb-1">
                   <a href={`/en/journal/${art.id}`}>{art.data.title}</a>

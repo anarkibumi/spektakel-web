@@ -116,11 +116,19 @@ const hasEN = hasEnglishArticle('jurnal', entry.id);
       <!-- Header Artikel -->
       <header class="mb-8 pb-6 border-b border-border-subtle">
         <div class="flex flex-wrap items-center gap-2 text-xs mb-3">
-          <span class="px-2.5 py-1 rounded bg-brand-tint text-brand-primary font-semibold">
+          <a
+            href={`/jurnal-budaya?rubrik=${entry.data.rubrik}`}
+            class="px-2.5 py-1 rounded bg-brand-tint text-brand-primary font-semibold hover:bg-brand-primary hover:text-white transition"
+          >
             {RUBRIK_LABELS[entry.data.rubrik]}
-          </span>
+          </a>
           {entry.data.tags.map((tag) => (
-            <span class="px-2.5 py-1 rounded bg-surface-muted text-ink-muted">{tag}</span>
+            <a
+              href={`/jurnal-budaya?tag=${encodeURIComponent(tag)}`}
+              class="px-2.5 py-1 rounded bg-surface-muted text-ink-muted hover:bg-brand-tint hover:text-brand-primary transition"
+            >
+              {tag}
+            </a>
           ))}
         </div>
 

@@ -66,7 +66,7 @@ const otherEssays = gagasanAll.slice(1);
               <div class="flex flex-wrap items-center gap-2 text-xs mb-3">
                 <span class="px-2.5 py-0.5 rounded bg-brand-primary text-white font-semibold">Esai Utama</span>
                 {leadEssay.data.tags.map((tag) => (
-                  <span class="px-2.5 py-0.5 rounded bg-white border border-border-subtle text-ink-muted">{tag}</span>
+                  <a href={`/gagasan?tag=${encodeURIComponent(tag)}`} class="px-2.5 py-0.5 rounded bg-white border border-border-subtle text-ink-muted hover:border-brand-primary hover:text-brand-primary transition">{tag}</a>
                 ))}
                 <span class="font-mono text-ink-muted ml-auto">{leadEssay.data.reading_time} menit baca</span>
               </div>
@@ -100,7 +100,7 @@ const otherEssays = gagasanAll.slice(1);
             <div class="flex items-center justify-between gap-2 text-xs mb-2">
               <div class="flex flex-wrap gap-1.5">
                 {essay.data.tags.slice(0, 2).map((tag) => (
-                  <span class="px-2 py-0.5 rounded bg-surface-muted text-ink-primary font-medium">{tag}</span>
+                  <a href={`/gagasan?tag=${encodeURIComponent(tag)}`} class="px-2 py-0.5 rounded bg-surface-muted text-ink-primary font-medium hover:bg-brand-tint hover:text-brand-primary transition">{tag}</a>
                 ))}
               </div>
               <span class="font-mono text-ink-muted shrink-0">{essay.data.reading_time} mnt</span>
@@ -125,21 +125,30 @@ const otherEssays = gagasanAll.slice(1);
     const tagBtns = document.querySelectorAll('.gagasan-tag-btn');
     const items = document.querySelectorAll('.gagasan-item');
 
+    function applyTagFilter(chosen: string) {
+      tagBtns.forEach((b) => {
+        const isAct = b.getAttribute('data-gagasan-tag') === chosen;
+        b.className = isAct
+          ? 'gagasan-tag-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-brand-primary text-white cursor-pointer'
+          : 'gagasan-tag-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-surface-muted border border-border-subtle text-ink-primary hover:border-brand-primary cursor-pointer';
+      });
+
+      items.forEach((el) => {
+        const tags = (el.getAttribute('data-tags') || '').split('|');
+        el.classList.toggle('hidden', chosen !== 'semua' && !tags.includes(chosen));
+      });
+    }
+
     tagBtns.forEach((btn) => {
       btn.addEventListener('click', () => {
         const chosen = btn.getAttribute('data-gagasan-tag') || 'semua';
-        tagBtns.forEach((b) => {
-          const isAct = b.getAttribute('data-gagasan-tag') === chosen;
-          b.className = isAct
-            ? 'gagasan-tag-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-brand-primary text-white cursor-pointer'
-            : 'gagasan-tag-btn px-3.5 py-1.5 rounded-md text-xs font-semibold bg-surface-muted border border-border-subtle text-ink-primary hover:border-brand-primary cursor-pointer';
-        });
-
-        items.forEach((el) => {
-          const tags = (el.getAttribute('data-tags') || '').split('|');
-          el.classList.toggle('hidden', chosen !== 'semua' && !tags.includes(chosen));
-        });
+        applyTagFilter(chosen);
       });
     });
+
+    const initialTag = new URLSearchParams(window.location.search).get('tag');
+    if (initialTag) {
+      applyTagFilter(initialTag);
+    }
   </script>
 </BaseLayout>
