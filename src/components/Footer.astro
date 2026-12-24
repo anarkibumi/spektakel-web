@@ -40,7 +40,7 @@ const year = new Date().getFullYear();
         <div>
           <h3 class="font-semibold text-xs uppercase tracking-wider text-ink-primary mb-3">Direktori</h3>
           <ul class="space-y-2.5 text-xs text-ink-muted">
-            <li><a href="/direktori-kegiatan" class="hover:text-brand-primary transition">Direktori Kegiatan Budaya</a></li>
+            <li><a href="/direktori-kegiatan" class="hover:text-brand-primary transition">Direktori Kegiatan</a></li>
             <li><a href="/direktori-dukungan" class="hover:text-brand-primary transition">Direktori Dukungan</a></li>
           </ul>
         </div>
@@ -59,9 +59,14 @@ const year = new Date().getFullYear();
     <div class="mt-10 pt-6 border-t border-border-subtle flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-xs text-ink-muted">
       <p>© {year} Spektakel. Hak cipta dilindungi.</p>
       <div class="flex items-center gap-5">
-        <a href="https://www.instagram.com/spektakel.id" target="_blank" rel="noopener noreferrer" class="hover:text-brand-primary transition">Instagram</a>
-        <a href="https://www.youtube.com/spektakelid" target="_blank" rel="noopener noreferrer" class="hover:text-brand-primary transition">YouTube</a>
-        <a href="https://www.facebook.com/spektakel.id" target="_blank" rel="noopener noreferrer" class="hover:text-brand-primary transition">Facebook</a>
+        <a href="https://www.instagram.com/spektakel.id" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-brand-primary transition">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+            <circle cx="12" cy="12" r="4.5" />
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+          </svg>
+          <span>Instagram (@spektakel.id)</span>
+        </a>
       </div>
     </div>
   </div>

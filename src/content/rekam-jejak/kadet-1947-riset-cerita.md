@@ -8,7 +8,7 @@ role_scope:
   - "Riset Konteks"
   - "Pendampingan"
 featured: true
-cover_image: "/images/design-2025/photo-1.jpg"
+cover_image: "/images/rekam-jejak/kadet-1947-riset-cerita.jpg"
 cover_caption: "Pendalaman konteks sejarah dan budaya dalam proses penulisan skenario."
 context_challenge: "Pengembangan naskah film berlatar sejarah 1947 membutuhkan kedalaman konteks budaya, bahasa, dan laku keseharian zaman agar cerita tidak jatuh menjadi kronik kaku atau anakronistis."
 governance_approach: "Spektakel melakukan riset sejarah dan pembacaan konteks budaya secara simultan bersama penulis skenario dan sutradara—memberikan catatan kritis pada setiap draf naskah serta masukan konteks dialog melalui seri diskusi terarah."

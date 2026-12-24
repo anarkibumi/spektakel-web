@@ -9,7 +9,7 @@ role_scope:
   - "Arsitektur Program"
   - "Tata Kelola"
 featured: true
-cover_image: "/images/design-2025/photo-6.jpg"
+cover_image: "/images/rekam-jejak/platform-indonesiana-dan-buku-direktori.jpg"
 cover_caption: "Kerangka komunikasi dan kurasi tata kelola festival daerah dalam ekosistem Indonesiana."
 context_challenge: "Diperlukan standar tata kelola festival daerah serta kurasi direktori kegiatan seni budaya nasional yang mampu merepresentasikan keragaman Indonesia bagi jaringan publik maupun perwakilan diplomatik di luar negeri."
 governance_approach: "Berangkat dari basis data direktori kegiatan yang dikumpulkan Spektakel secara konsisten, Spektakel melakukan riset pemetaan, penyusunan buku direktori dwibahasa, perumusan strategi komunikasi lintas komunitas, serta pengembangan arsitektur informasi platform Indonesiana."

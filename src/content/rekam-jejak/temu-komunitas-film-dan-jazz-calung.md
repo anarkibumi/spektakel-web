@@ -9,7 +9,7 @@ role_scope:
   - "Tata Kelola"
   - "Pendampingan"
 featured: false
-cover_image: "/images/design-2025/photo-2.jpg"
+cover_image: "/images/rekam-jejak/temu-komunitas-film-dan-jazz-calung.jpg"
 cover_caption: "Pertemuan lintas komunitas dan residensi kolaboratif berbasis tuan rumah lokal."
 context_challenge: "Komunitas budaya di luar kota besar sering kekurangan ruang temu lintas daerah dan akses terhadap tata kelola proyek kolaboratif berskala nasional maupun internasional."
 governance_approach: "Di Sukabumi, Spektakel mendampingi komunitas tuan rumah lewat pelatihan organisasi selama tiga bulan dan menyinkronkan program dengan lembaga terkait. Di Banyumas, Spektakel merancang format residensi singkat antara kelompok musik Prancis Ozma dan kelompok calung Kencana Laras dengan mekanisme pembagian hasil tiket sebagai hibah komunitas."

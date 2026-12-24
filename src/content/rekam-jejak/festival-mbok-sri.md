@@ -10,7 +10,7 @@ role_scope:
   - "Tata Kelola"
   - "Pendampingan"
 featured: true
-cover_image: "/images/design-2025/photo-14.jpg"
+cover_image: "/images/rekam-jejak/festival-mbok-sri.jpg"
 cover_caption: "Ritual panen dan perayaan komunitas tani bersama Sanggar Rojolele di Delanggu."
 context_challenge: "Sejak 2018, Sanggar Rojolele menghadapi tantangan membangun festival budaya agraris yang tidak berhenti sebagai tontonan seremonial, sekaligus menjawab krisis regenerasi petani muda dan kemandirian ekonomi warga di Desa Delanggu."
 governance_approach: "Spektakel mendampingi secara berkala sepanjang tahun melalui serangkaian lokakarya daring dan luring—memetakan nilai lokal, menyusun kerangka organisasi festival, model pembiayaan komunitas, serta merancang struktur program yang memadukan ritual tradisi, pertunjukan seni, forum diskusi pangan, dan perayaan produk warga."

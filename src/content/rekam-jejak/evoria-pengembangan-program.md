@@ -8,7 +8,7 @@ role_scope:
   - "Arsitektur Program"
   - "Tata Kelola"
 featured: true
-cover_image: "/images/design-2025/photo-7.jpg"
+cover_image: "/images/rekam-jejak/evoria-pengembangan-program.jpg"
 cover_caption: "Perancangan kerangka inkubasi lintas disiplin bagi kreator."
 context_challenge: "Misi memperluas jangkauan gerakan Evoria—yang sebelumnya lekat dengan ekosistem musik di M Bloc Space—ke sektor kreatif lintas disiplin tanpa kehilangan kedalaman kuratorialnya."
 governance_approach: "Spektakel merancang ulang arsitektur program inkubasi dan festival dengan pendekatan laboratorium pengembangan kekayaan intelektual (IP), membantu finalis memetakan model bisnis sekaligus struktur karya mereka."

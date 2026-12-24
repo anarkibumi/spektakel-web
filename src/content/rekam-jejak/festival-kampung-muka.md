@@ -9,7 +9,7 @@ role_scope:
   - "Tata Kelola"
   - "Pendampingan"
 featured: false
-cover_image: "/images/design-2025/photo-8.jpg"
+cover_image: "/images/rekam-jejak/festival-kampung-muka.jpg"
 cover_caption: "Penguatan tata kelola festival warga urban di Pademangan, Jakarta Utara."
 context_challenge: "Inisiatif Karang Taruna Kampung Muka menampilkan wajah positif kampung kota sambil merespons persoalan sosial-ekonomi warga membutuhkan sistem pengorganisasian yang rapi agar tidak kelelahan secara tim."
 governance_approach: "Spektakel memfasilitasi rangkaian lokakarya tata kelola organisasi, perencanaan pendanaan dasar, dan penyusunan alur program bersama penggerak muda setempat."

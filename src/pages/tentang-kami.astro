@@ -2,6 +2,17 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SectionHeading from '../components/SectionHeading.astro';
+import timAhliData from '../data/tim-ahli.json';
+
+interface TimAhliMember {
+  name: string;
+  role: string;
+  expertise?: string;
+  bio: string;
+  photo?: string;
+}
+
+const timAhli: TimAhliMember[] = timAhliData as TimAhliMember[];
 
 const featuredProjects = (await getCollection('rekam-jejak', ({ data }) => data.status === 'published'))
   .sort((a, b) => b.data.sort_year - a.data.sort_year)
@@ -100,10 +111,10 @@ const featuredProjects = (await getCollection('rekam-jejak', ({ data }) => data.
     </div>
   </section>
 
-  <!-- Profil Pendiri / Principal (diringkas & disesuaikan dari Company Profile) -->
+  <!-- Kerabat Kerja: Co-founders & Tim Ahli -->
   <section class="border-t border-border-subtle bg-bg-subtle">
     <div class="max-w-[1280px] mx-auto px-5 md:px-10 py-12 md:py-14">
-      <SectionHeading eyebrow="Jejak Kepemimpinan" title="Penggerak Utama & Co-Founders" />
+      <SectionHeading eyebrow="Kerabat Kerja" title="Co-founders" />
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
         <div class="bg-white rounded-xl border border-border-subtle p-6 flex flex-col sm:flex-row gap-5 items-start">
@@ -114,7 +125,7 @@ const featuredProjects = (await getCollection('rekam-jejak', ({ data }) => data.
           />
           <div>
             <h3 class="text-base font-bold text-ink-primary">Dimas Jayasrana</h3>
-            <p class="text-xs font-semibold text-brand-primary mb-2">Principal · Co-founder (Strategi, Riset &amp; Tata Kelola)</p>
+            <p class="text-xs font-semibold text-brand-primary mb-2">Co-founder · Strategi, Riset &amp; Tata Kelola</p>
             <p class="text-xs text-ink-muted leading-relaxed">
               Mendalami teater, film, dan manajemen kebudayaan—termasuk pernah bertugas sebagai Wakil Atase Kebudayaan di Institut Prancis di Jakarta (2012) sebelum mendirikan Spektakel pada 2017 untuk memperkuat kemandirian organisasi seni dan komunitas daerah.
             </p>
@@ -129,12 +140,73 @@ const featuredProjects = (await getCollection('rekam-jejak', ({ data }) => data.
           />
           <div>
             <h3 class="text-base font-bold text-ink-primary">Shuliya Ratanavara</h3>
-            <p class="text-xs font-semibold text-brand-primary mb-2">Co-founder (Editorial, Narasi &amp; Jejaring Komunitas)</p>
+            <p class="text-xs font-semibold text-brand-primary mb-2">Co-founder · Editorial, Narasi &amp; Jejaring Komunitas</p>
             <p class="text-xs text-ink-muted leading-relaxed">
               Berlatar belakang jurnalisme dan penerbitan (Kepustakaan Populer Gramedia, Dewi Magazine, LaSalle College Indonesia), berperan membangun fondasi penceritaan, fotografi analog, serta penguatan jejaring komunitas lintas subkultur sejak pendirian Spektakel.
             </p>
           </div>
         </div>
+      </div>
+
+      <!-- Tim Ahli (Non Co-founders resmi Spektakel) -->
+      <div class="mt-12 pt-10 border-t border-border-subtle">
+        <div class="mb-6">
+          <p class="text-xs font-semibold uppercase tracking-wider text-brand-primary mb-1.5">
+            Kerabat Kerja
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-ink-primary">
+            Tim Ahli
+          </h2>
+          <p class="text-sm text-ink-muted mt-2 max-w-2xl leading-relaxed">
+            Individu lintas disiplin non-co-founders yang berperan sebagai tim ahli khusus resmi Spektakel dalam riset kontekstual, kurasi, dan pendampingan tata kelola ekosistem seni budaya.
+          </p>
+        </div>
+
+        {timAhli.length > 0 ? (
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {timAhli.map((member) => (
+              <div class="bg-white rounded-xl border border-border-subtle p-6 flex flex-col gap-3">
+                <div class="flex items-center gap-4">
+                  {member.photo ? (
+                    <img
+                      src={member.photo}
+                      alt={member.name}
+                      class="w-14 h-14 rounded-full object-cover border border-border-subtle shrink-0"
+                    />
+                  ) : (
+                    <div class="w-14 h-14 rounded-full bg-brand-tint text-brand-primary font-bold text-base flex items-center justify-center shrink-0">
+                      {member.name.slice(0, 2).toUpperCase()}
+                    </div>
+                  )}
+                  <div class="min-w-0">
+                    <h3 class="text-sm font-bold text-ink-primary">{member.name}</h3>
+                    <p class="text-xs font-semibold text-brand-primary">{member.role}</p>
+                  </div>
+                </div>
+                {member.expertise && (
+                  <p class="text-[11px] font-medium text-ink-muted uppercase tracking-wide">{member.expertise}</p>
+                )}
+                <p class="text-xs text-ink-muted leading-relaxed">{member.bio}</p>
+              </div>
+            ))}
+          </div>
+        ) : (
+          <div class="rounded-xl border border-dashed border-border-subtle bg-white/80 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div>
+              <h3 class="text-sm font-bold text-ink-primary mb-1">Daftar Profil Tim Ahli Sedang Disusun</h3>
+              <p class="text-xs text-ink-muted leading-relaxed max-w-xl">
+                Profil para praktisi, peneliti, dan kurator yang tergabung dalam Tim Ahli khusus Spektakel akan segera ditampilkan di bagian ini.
+              </p>
+            </div>
+            <a
+              href="mailto:kontak@spektakel.id"
+              class="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-primary hover:underline shrink-0"
+            >
+              <span>Hubungi Studio</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        )}
       </div>
     </div>
   </section>

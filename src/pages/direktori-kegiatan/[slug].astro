@@ -15,14 +15,14 @@ const { entry } = Astro.props;
 ---
 
 <BaseLayout
-  title={`${entry.data.title} — Direktori Kegiatan Budaya Spektakel`}
+  title={`${entry.data.title} — Direktori Kegiatan Spektakel`}
   description={entry.data.description}
   currentPath={`/direktori-kegiatan/${entry.id}`}
 >
   <article class="bg-bg-page">
     <div class="max-w-[920px] mx-auto px-5 md:px-10 py-10 md:py-14">
       <nav class="flex items-center gap-2 text-xs text-ink-muted mb-6" aria-label="Breadcrumb">
-        <a href="/direktori-kegiatan" class="text-brand-primary font-semibold hover:underline">← Direktori Kegiatan Budaya</a>
+        <a href="/direktori-kegiatan" class="text-brand-primary font-semibold hover:underline">← Direktori Kegiatan</a>
       </nav>
 
       <div class="aspect-[16/9] rounded-xl overflow-hidden border border-border-subtle bg-surface-muted mb-7">
