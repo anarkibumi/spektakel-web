@@ -1,7 +1,7 @@
 {
   "settings": {
-    "schedule_note": "Setiap Senin 06:00 WIB (1× seminggu untuk menjaga kuota gratis Apify)",
-    "max_posts_per_account": 6,
+    "schedule_note": "Setiap Senin 06:00 WIB (1× seminggu untuk menjaga kuota gratis Apify $5/bulan)",
+    "max_posts_per_account": 5,
     "lookback_days": 7,
     "require_human_approval": true
   },
@@ -61,6 +61,96 @@
       "active": true
     }
   ],
-  "kegiatan": [],
-  "dukungan": []
+  "kegiatan": [
+    { "username": "kemenkebud", "label": "[Nasional] Kementerian Kebudayaan RI", "city_hint": "Kota Jakarta Pusat", "active": true },
+    { "username": "budayasaya", "label": "[Nasional] Budaya Saya — Kemendikbud/Kemenbud", "city_hint": "Kota Jakarta Pusat", "active": true },
+    { "username": "indonesiana.tv", "label": "[Nasional] Indonesiana.TV — Balai Media Kebudayaan", "city_hint": "Kota Jakarta Pusat", "active": true },
+    { "username": "indonesianheritageagency", "label": "[Nasional] Museum dan Cagar Budaya (IHA)", "city_hint": "Kota Jakarta Pusat", "active": true },
+    { "username": "museumnasionalindonesia", "label": "[Nasional] Museum Nasional Indonesia", "city_hint": "Kota Jakarta Pusat", "active": true },
+    { "username": "galerinasional", "label": "[Nasional] Galeri Nasional Indonesia", "city_hint": "Kota Jakarta Pusat", "active": true },
+    { "username": "jakartscouncil", "label": "[Nasional] Dewan Kesenian Jakarta (DKJ)", "city_hint": "Kota Jakarta Pusat", "active": true },
+    { "username": "tim_cikini", "label": "[Nasional] Taman Ismail Marzuki (TIM)", "city_hint": "Kota Jakarta Pusat", "active": true },
+
+    { "username": "disbuddki", "label": "[Provinsi] Dinas Kebudayaan DKI Jakarta", "city_hint": "Kota Jakarta Selatan", "active": true },
+    { "username": "dinaskebudayaandiy", "label": "[Provinsi] Dinas Kebudayaan (Kundha Kabudayan) DIY", "city_hint": "Kota Yogyakarta", "active": true },
+    { "username": "tamanbudayayogyakarta", "label": "[Provinsi] Taman Budaya Yogyakarta (TBY)", "city_hint": "Kota Yogyakarta", "active": true },
+    { "username": "disbudprovbali", "label": "[Provinsi] Dinas Kebudayaan Provinsi Bali", "city_hint": "Kota Denpasar", "active": true },
+    { "username": "disparbudjabar", "label": "[Provinsi] Disparbud Provinsi Jawa Barat", "city_hint": "Kota Bandung", "active": true },
+    { "username": "tamanbudaya_jateng", "label": "[Provinsi] Taman Budaya Jawa Tengah (TBJT)", "city_hint": "Kota Surakarta", "active": true },
+    { "username": "disbudparjatimprov", "label": "[Provinsi] Disbudpar Provinsi Jawa Timur", "city_hint": "Kota Surabaya", "active": true },
+    { "username": "dinaskebudayaansumbar", "label": "[Provinsi] Dinas Kebudayaan Provinsi Sumatera Barat", "city_hint": "Kota Padang", "active": true },
+
+    { "username": "bp_kebudayaan_aceh", "label": "[BPK Wilayah] BPK Wilayah I — Aceh", "city_hint": "Kota Banda Aceh", "active": true },
+    { "username": "bpkebudayaan_kalbar", "label": "[BPK Wilayah] BPK — Kalimantan Barat", "city_hint": "Kota Pontianak", "active": true },
+    { "username": "bpkebudayaansulsel", "label": "[BPK Wilayah] BPK Wilayah XIX — Sulsel & Sultra", "city_hint": "Kota Makassar", "active": true },
+    { "username": "bpkebudayaan.maluku", "label": "[BPK Wilayah] BPK Wilayah XX — Maluku", "city_hint": "Kota Ambon", "active": true },
+    { "username": "bp.kebudayaan_papua", "label": "[BPK Wilayah] BPK Wilayah XXII — Papua", "city_hint": "Kota Jayapura", "active": true },
+
+    { "username": "komunitas_salihara", "label": "[Ruang Seni] Komunitas Salihara", "city_hint": "Kota Jakarta Selatan", "active": true },
+    { "username": "cemeti_art", "label": "[Ruang Seni] Cemeti — Institute for Art and Society", "city_hint": "Kota Yogyakarta", "active": true },
+    { "username": "museummacan", "label": "[Museum] Museum MACAN", "city_hint": "Kota Jakarta Barat", "active": true },
+    { "username": "selasarsunaryo", "label": "[Ruang Seni] Selasar Sunaryo Art Space", "city_hint": "Kota Bandung", "active": true },
+    { "username": "bentarabudaya", "label": "[Ruang Seni] Bentara Budaya", "city_hint": "Kota Jakarta Pusat", "active": true },
+    { "username": "gudskul", "label": "[Kolektif] Gudskul Ekosistem Seni Rupa", "city_hint": "Kota Jakarta Selatan", "active": true },
+    { "username": "mblocspace", "label": "[Ruang Publik] M Bloc Space", "city_hint": "Kota Jakarta Selatan", "active": true },
+    { "username": "indonesia_kaya", "label": "[Ruang Seni] Galeri Indonesia Kaya", "city_hint": "Kota Jakarta Pusat", "active": true },
+    { "username": "kineforum", "label": "[Film] Kineforum DKJ", "city_hint": "Kota Jakarta Pusat", "active": true },
+    { "username": "psbk_jogja", "label": "[Ruang Seni] Padepokan Seni Bagong Kussudiardja", "city_hint": "Kabupaten Bantul", "active": true },
+    { "username": "kedaikebunforum", "label": "[Ruang Seni] Kedai Kebun Forum (KKF)", "city_hint": "Kota Yogyakarta", "active": true },
+    { "username": "rumataartspace", "label": "[Ruang Seni] Rumata' Artspace Makassar", "city_hint": "Kota Makassar", "active": true },
+    { "username": "jatiwangiartfactory", "label": "[Kolektif] Jatiwangi art Factory (JaF)", "city_hint": "Kabupaten Majalengka", "active": true },
+    { "username": "teatergarasi", "label": "[Teater] Teater Garasi", "city_hint": "Kota Yogyakarta", "active": true },
+
+    { "username": "tamanbudayajawabarat", "label": "[Provinsi · Cadangan] Taman Budaya Jawa Barat (Dago Tea House)", "city_hint": "Kota Bandung", "active": false },
+    { "username": "tamanbudayajatim", "label": "[Provinsi · Cadangan] Taman Budaya Jawa Timur (Cak Durasim)", "city_hint": "Kota Surabaya", "active": false },
+    { "username": "disporaparjateng", "label": "[Provinsi · Cadangan] Disporapar Provinsi Jawa Tengah", "city_hint": "Kota Semarang", "active": false },
+    { "username": "visitjawatengah", "label": "[Provinsi · Cadangan] Visit Jawa Tengah (Event & Budaya)", "city_hint": "Kota Semarang", "active": false },
+    { "username": "budayaaceh", "label": "[Provinsi · Cadangan] Disbudpar Aceh — Budaya Aceh", "city_hint": "Kota Banda Aceh", "active": false },
+    { "username": "disbudparekrafsu", "label": "[Provinsi · Cadangan] Disbudparekraf Sumatera Utara", "city_hint": "Kota Medan", "active": false },
+    { "username": "disbud.provriau", "label": "[Provinsi · Cadangan] Dinas Kebudayaan Provinsi Riau", "city_hint": "Kota Pekanbaru", "active": false },
+    { "username": "disbudparsumsel", "label": "[Provinsi · Cadangan] Disbudpar Provinsi Sumatera Selatan", "city_hint": "Kota Palembang", "active": false },
+    { "username": "budparsulsel", "label": "[Provinsi · Cadangan] Disbudpar Provinsi Sulawesi Selatan", "city_hint": "Kota Makassar", "active": false },
+    { "username": "disdikbud_maluku", "label": "[Provinsi · Cadangan] Disdikbud Provinsi Maluku", "city_hint": "Kota Ambon", "active": false },
+
+    { "username": "bp_kebudayaan_bali", "label": "[BPK · Cadangan] BPK Wilayah XV — Bali", "city_hint": "Kabupaten Gianyar", "active": false },
+    { "username": "bpkebudayaan_kaltim", "label": "[BPK · Cadangan] BPK — Kalimantan Timur & Utara", "city_hint": "Kota Samarinda", "active": false },
+    { "username": "bp.kebudayaan_kalteng", "label": "[BPK · Cadangan] BPK — Kalimantan Tengah", "city_hint": "Kota Palangka Raya", "active": false },
+    { "username": "bp.kebudayaan_sulut", "label": "[BPK · Cadangan] BPK — Sulawesi Utara & Gorontalo", "city_hint": "Kota Manado", "active": false },
+    { "username": "bpkebudayaansulteng", "label": "[BPK · Cadangan] BPK — Sulawesi Tengah", "city_hint": "Kota Palu", "active": false },
+    { "username": "bpkebudayaan.ntt", "label": "[BPK · Cadangan] BPK — Nusa Tenggara Timur", "city_hint": "Kota Kupang", "active": false },
+    { "username": "bpkebudayaan.pbd", "label": "[BPK · Cadangan] BPK — Papua Barat & Papua Barat Daya", "city_hint": "Kota Sorong", "active": false },
+
+    { "username": "disbudparska", "label": "[Kota · Cadangan] Disbudpar Kota Surakarta (Solo)", "city_hint": "Kota Surakarta", "active": false },
+    { "username": "pariwisatasolo", "label": "[Kota · Cadangan] Agenda Budaya & Pariwisata Solo", "city_hint": "Kota Surakarta", "active": false },
+    { "username": "disbudpar.bdg", "label": "[Kota · Cadangan] Disbudpar Kota Bandung", "city_hint": "Kota Bandung", "active": false },
+    { "username": "disbudporaparsby", "label": "[Kota · Cadangan] Disbudporapar Kota Surabaya", "city_hint": "Kota Surabaya", "active": false },
+    { "username": "disbudparkotasemarang", "label": "[Kota · Cadangan] Disbudpar Kota Semarang", "city_hint": "Kota Semarang", "active": false },
+    { "username": "disbudbantul", "label": "[Kab · Cadangan] Kundha Kabudayan Kabupaten Bantul", "city_hint": "Kabupaten Bantul", "active": false },
+    { "username": "slemanberbudaya", "label": "[Kab · Cadangan] Kundha Kabudayan Kabupaten Sleman", "city_hint": "Kabupaten Sleman", "active": false },
+    { "username": "dinporabudpar_banyumas", "label": "[Kab · Cadangan] Dinporabudpar Kabupaten Banyumas", "city_hint": "Kabupaten Banyumas", "active": false },
+    { "username": "banyuwangi_tourism", "label": "[Kab · Cadangan] Disbudpar Kabupaten Banyuwangi", "city_hint": "Kabupaten Banyuwangi", "active": false },
+    { "username": "disparbudkabmalang", "label": "[Kab · Cadangan] Disparbud Kabupaten Malang", "city_hint": "Kabupaten Malang", "active": false },
+    { "username": "kebudayaanpalembang", "label": "[Kota · Cadangan] Dinas Kebudayaan Kota Palembang", "city_hint": "Kota Palembang", "active": false },
+    { "username": "disdikbud_padang", "label": "[Kota · Cadangan] Disdikbud Kota Padang", "city_hint": "Kota Padang", "active": false },
+    { "username": "disdikbud.medan", "label": "[Kota · Cadangan] Disdikbud Kota Medan", "city_hint": "Kota Medan", "active": false },
+    { "username": "museum.soegarda", "label": "[Kab · Cadangan] Museum Prof. Dr. R. Soegarda Purbalingga", "city_hint": "Kabupaten Purbalingga", "active": false },
+
+    { "username": "artjog.id", "label": "[Festival · Cadangan] ARTJOG", "city_hint": "Kota Yogyakarta", "active": false },
+    { "username": "jaffjogja", "label": "[Festival · Cadangan] Jogja-NETPAC Asian Film Festival (JAFF)", "city_hint": "Kota Yogyakarta", "active": false },
+    { "username": "ffdjogja", "label": "[Festival · Cadangan] Festival Film Dokumenter (FFD)", "city_hint": "Kota Yogyakarta", "active": false },
+    { "username": "biennalejogja", "label": "[Festival · Cadangan] Biennale Jogja", "city_hint": "Kota Yogyakarta", "active": false },
+    { "username": "jakartabiennale", "label": "[Festival · Cadangan] Jakarta Biennale", "city_hint": "Kota Jakarta Pusat", "active": false },
+    { "username": "ubudwritersfest", "label": "[Festival · Cadangan] Ubud Writers & Readers Festival", "city_hint": "Kabupaten Gianyar", "active": false },
+    { "username": "makassarwriters", "label": "[Festival · Cadangan] Makassar International Writers Festival", "city_hint": "Kota Makassar", "active": false },
+    { "username": "papermoonpuppet", "label": "[Teater · Cadangan] Papermoon Puppet Theatre", "city_hint": "Kabupaten Bantul", "active": false },
+    { "username": "sangkanparan", "label": "[Film · Cadangan] Sangkanparan (CLC Purbalingga)", "city_hint": "Kabupaten Purbalingga", "active": false },
+    { "username": "erasmushuis_jakarta", "label": "[Pusat Budaya · Cadangan] Erasmus Huis Jakarta", "city_hint": "Kota Jakarta Selatan", "active": false },
+    { "username": "goetheinstitut_bandung", "label": "[Pusat Budaya · Cadangan] Goethe-Institut Bandung", "city_hint": "Kota Bandung", "active": false }
+  ],
+  "dukungan": [
+    { "username": "koalisiseni", "label": "[Nasional] Koalisi Seni Indonesia", "city_hint": "Kota Jakarta Selatan", "active": true },
+    { "username": "goetheinstitut_indonesien", "label": "[Internasional] Goethe-Institut Indonesien", "city_hint": "Kota Jakarta Pusat", "active": true },
+    { "username": "jf_jakarta", "label": "[Regional] The Japan Foundation Jakarta", "city_hint": "Kota Jakarta Pusat", "active": true },
+    { "username": "ifi_indonesia", "label": "[Internasional] Institut Français d'Indonésie (IFI)", "city_hint": "Kota Jakarta Pusat", "active": true }
+  ]
 }
