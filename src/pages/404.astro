@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Halaman Tidak Ditemukan — Spektakel"
+  description="Halaman yang Anda cari tidak ditemukan atau telah berpindah dalam penataan ulang website Spektakel."
+  currentPath="/404"
+>
+  <section class="bg-bg-page">
+    <div class="max-w-[760px] mx-auto px-5 md:px-10 py-20 md:py-28 text-center">
+      <p class="font-mono text-xs font-bold uppercase tracking-widest text-brand-primary mb-3">
+        404 · Halaman Tidak Ditemukan / Page Not Found
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink-primary mb-4">
+        Tautan ini telah berpindah atau sudah tidak tersedia.
+      </h1>
+      <p class="text-sm md:text-base text-ink-muted leading-relaxed max-w-xl mx-auto mb-8">
+        Website Spektakel baru saja ditata ulang sebagai studio riset dan tata kelola seni budaya. Anda dapat menelusuri ulang arsip tulisan, gagasan, publikasi, dan direktori kami melalui tautan di bawah ini.
+      </p>
+
+      <div class="flex flex-wrap items-center justify-center gap-3 mb-10">
+        <a
+          href="/"
+          class="px-5 py-2.5 rounded-lg bg-brand-primary hover:bg-brand-hover text-white text-xs font-bold transition"
+        >
+          Kembali ke Beranda (ID)
+        </a>
+        <a
+          href="/en"
+          class="px-5 py-2.5 rounded-lg border border-border-subtle bg-white hover:border-brand-primary hover:text-brand-primary text-xs font-semibold transition"
+        >
+          English Home (EN)
+        </a>
+      </div>
+
+      <div class="pt-8 border-t border-border-subtle flex flex-wrap items-center justify-center gap-2 text-xs">
+        <a href="/jurnal-budaya" class="px-3 py-1.5 rounded-md bg-bg-subtle border border-border-subtle hover:border-brand-primary transition">Jurnal Budaya</a>
+        <a href="/gagasan" class="px-3 py-1.5 rounded-md bg-bg-subtle border border-border-subtle hover:border-brand-primary transition">Gagasan</a>
+        <a href="/publikasi" class="px-3 py-1.5 rounded-md bg-bg-subtle border border-border-subtle hover:border-brand-primary transition">Publikasi</a>
+        <a href="/arsip" class="px-3 py-1.5 rounded-md bg-bg-subtle border border-border-subtle hover:border-brand-primary transition">Arsip</a>
+        <a href="/direktori-kegiatan" class="px-3 py-1.5 rounded-md bg-bg-subtle border border-border-subtle hover:border-brand-primary transition">Direktori Kegiatan</a>
+        <a href="/direktori-dukungan" class="px-3 py-1.5 rounded-md bg-bg-subtle border border-border-subtle hover:border-brand-primary transition">Direktori Dukungan</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

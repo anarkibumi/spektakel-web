@@ -2,9 +2,16 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
-import yaml from 'js-yaml';
 
 const execFileAsync = promisify(execFile);
+let _yaml = null;
+async function getYaml() {
+  if (!_yaml) {
+    const mod = await import('js-yaml');
+    _yaml = mod.default || mod;
+  }
+  return _yaml;
+}
 
 const COLLECTIONS = {
   jurnal: { ext: 'md', label: 'Jurnal Budaya' },
@@ -28,7 +35,7 @@ function slugify(text) {
     .slice(0, 85) || 'item';
 }
 
-function parseMarkdownFile(raw) {
+function parseMarkdownFile(raw, yaml) {
   const m = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
   if (!m) {
     return { data: {}, body: raw };
@@ -40,7 +47,7 @@ function parseMarkdownFile(raw) {
   return { data, body: m[2].trimStart() };
 }
 
-function serializeMarkdownFile(data, body) {
+function serializeMarkdownFile(data, body, yaml) {
   const cleanData = { ...data };
   const dumped = yaml.dump(cleanData, { lineWidth: -1, noRefs: true });
   return `---\n${dumped}---\n\n${(body || '').trim()}\n`;
@@ -100,7 +107,7 @@ function validateItem(col, data) {
   return null;
 }
 
-function listCollection(root, col) {
+function listCollection(root, col, yaml) {
   const cfg = COLLECTIONS[col];
   if (!cfg) return [];
   const dir = path.join(root, 'src', 'content', col);
@@ -114,7 +121,7 @@ function listCollection(root, col) {
       const data = JSON.parse(raw);
       return { slug, collection: col, ...data };
     }
-    const { data, body } = parseMarkdownFile(raw);
+    const { data, body } = parseMarkdownFile(raw, yaml);
     return { slug, collection: col, ...data, body_preview: body.slice(0, 140) };
   });
 }
@@ -129,6 +136,7 @@ export default function spektakelStudioPlugin() {
 
       server.middlewares.use('/api/studio', async (req, res, next) => {
         try {
+          const yaml = await getYaml();
           const reqUrl = new URL(req.url || '/', 'http://localhost');
           const pathname = reqUrl.pathname;
 
@@ -137,7 +145,7 @@ export default function spektakelStudioPlugin() {
             const counts = {};
             const drafts = [];
             for (const col of Object.keys(COLLECTIONS)) {
-              const items = listCollection(root, col);
+              const items = listCollection(root, col, yaml);
               counts[col] = {
                 total: items.length,
                 published: items.filter((i) => i.status === 'published').length,
@@ -150,7 +158,7 @@ export default function spektakelStudioPlugin() {
 
             // Dukungan reminders (< 21 days or closed)
             const today = new Date().toISOString().slice(0, 10);
-            const dukunganItems = listCollection(root, 'dukungan').filter((i) => i.status === 'published');
+            const dukunganItems = listCollection(root, 'dukungan', yaml).filter((i) => i.status === 'published');
             const reminders = dukunganItems.map((d) => {
               if (d.is_rolling) return { slug: d.slug, title: d.title, state: 'rolling', daysLeft: null, deadline: null };
               if (!d.deadline_date) return { slug: d.slug, title: d.title, state: 'unknown', daysLeft: null, deadline: null };
@@ -263,7 +271,7 @@ export default function spektakelStudioPlugin() {
           if (req.method === 'GET' && listMatch) {
             const col = listMatch[1];
             if (!COLLECTIONS[col]) return sendJson(res, 404, { error: 'Koleksi tidak dikenal' });
-            const items = listCollection(root, col);
+            const items = listCollection(root, col, yaml);
             return sendJson(res, 200, { items });
           }
 
@@ -280,7 +288,7 @@ export default function spektakelStudioPlugin() {
             if (cfg.ext === 'json') {
               return sendJson(res, 200, { slug: safeSlug, collection: col, data: JSON.parse(raw) });
             }
-            const parsed = parseMarkdownFile(raw);
+            const parsed = parseMarkdownFile(raw, yaml);
             return sendJson(res, 200, { slug: safeSlug, collection: col, data: parsed.data, body: parsed.body });
           }
 
@@ -312,7 +320,7 @@ export default function spektakelStudioPlugin() {
               if (!data.reading_time && (col === 'jurnal' || col === 'gagasan' || col === 'jurnal-en' || col === 'gagasan-en')) {
                 data.reading_time = Math.max(1, Math.round(words / 200));
               }
-              fs.writeFileSync(targetPath, serializeMarkdownFile(data, payload.body || ''), 'utf-8');
+              fs.writeFileSync(targetPath, serializeMarkdownFile(data, payload.body || '', yaml), 'utf-8');
             }
             return sendJson(res, 200, { ok: true, slug });
           }
@@ -333,9 +341,9 @@ export default function spektakelStudioPlugin() {
               if ('last_verified_at' in d) d.last_verified_at = new Date().toISOString().slice(0, 10);
               fs.writeFileSync(fpath, JSON.stringify(d, null, 2) + '\n', 'utf-8');
             } else {
-              const parsed = parseMarkdownFile(raw);
+              const parsed = parseMarkdownFile(raw, yaml);
               parsed.data.status = 'published';
-              fs.writeFileSync(fpath, serializeMarkdownFile(parsed.data, parsed.body), 'utf-8');
+              fs.writeFileSync(fpath, serializeMarkdownFile(parsed.data, parsed.body, yaml), 'utf-8');
             }
             return sendJson(res, 200, { ok: true });
           }
