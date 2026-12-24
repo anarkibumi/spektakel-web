@@ -3459,6 +3459,9 @@ import '../styles/global.css';
       // ================================================================
       let watchlistData = null;
       let activeWatchlistTab = 'kegiatan';
+      let watchlistPage = 1;
+      let watchlistQuery = '';
+      let watchlistStatusFilter = 'all';
 
       async function renderWatchlistManager() {
         const container = document.getElementById('studio-body');
@@ -3485,6 +3488,65 @@ import '../styles/global.css';
         const activeList = activeWatchlistTab === 'dukungan' ? dList : kList;
         const totalIgActive = kList.filter((a) => a.active !== false).length + dList.filter((a) => a.active !== false).length;
         const estMonthlyPosts = totalIgActive * (Number(s.max_posts_per_account) || 6) * 4;
+
+        const WL_PAGE_SIZE = 10;
+        const wlQ = watchlistQuery.trim().toLowerCase();
+        const rawTabList = activeWatchlistTab === 'dukungan_web' ? webList : activeList;
+        const indexedTabList = rawTabList
+          .map((item, origIdx) => ({ item, origIdx }))
+          .filter(({ item }) => {
+            const isAct = item.active !== false;
+            if (watchlistStatusFilter === 'active' && !isAct) return false;
+            if (watchlistStatusFilter === 'inactive' && isAct) return false;
+            if (!wlQ) return true;
+            const hay = `${item.username || ''} ${item.name || ''} ${item.url || ''} ${item.label || ''} ${item.city_hint || ''} ${item.scope_hint || ''}`.toLowerCase();
+            return hay.includes(wlQ);
+          });
+        const wlTotal = indexedTabList.length;
+        const wlTotalPages = Math.max(1, Math.ceil(wlTotal / WL_PAGE_SIZE));
+        if (watchlistPage > wlTotalPages) watchlistPage = wlTotalPages;
+        const wlStart = (watchlistPage - 1) * WL_PAGE_SIZE;
+        const wlSlice = indexedTabList.slice(wlStart, wlStart + WL_PAGE_SIZE);
+        const wlPageNums = buildPageNumbers(watchlistPage, wlTotalPages);
+        const wlFilterBarHtml = `
+          <div class="p-3.5 border-b border-[#E5E4E2] bg-[#FAFAF9] flex flex-wrap items-center gap-2.5 text-xs">
+            <input
+              id="wl-table-search"
+              type="search"
+              value="${esc(watchlistQuery)}"
+              placeholder="Cari akun, instansi, atau kota..."
+              class="flex-1 min-w-[180px] sm:max-w-xs px-3 py-1.5 rounded-lg border border-[#E5E4E2] bg-white focus:outline-none focus:border-[#EB4F27]"
+            />
+            <select id="wl-table-status" class="px-3 py-1.5 rounded-lg border border-[#E5E4E2] bg-white font-medium text-[#171614] focus:outline-none focus:border-[#EB4F27]">
+              <option value="all" ${watchlistStatusFilter === 'all' ? 'selected' : ''}>Semua Status</option>
+              <option value="active" ${watchlistStatusFilter === 'active' ? 'selected' : ''}>Aktif saja</option>
+              <option value="inactive" ${watchlistStatusFilter === 'inactive' ? 'selected' : ''}>Nonaktif (Cadangan)</option>
+            </select>
+            <span class="text-[#657790] font-mono ml-auto">
+              ${wlTotal === 0 ? '0 akun' : `Menampilkan ${wlStart + 1}–${Math.min(wlStart + WL_PAGE_SIZE, wlTotal)} dari ${wlTotal}`}
+            </span>
+          </div>`;
+        const wlPagerHtml =
+          wlTotalPages > 1
+            ? `<div class="px-4 py-3 border-t border-[#E5E4E2] bg-[#FAFAF9] flex flex-wrap items-center justify-between gap-2 text-xs">
+                <span class="text-[#657790]">Halaman ${watchlistPage} dari ${wlTotalPages} (10 data / halaman)</span>
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <button type="button" data-wlpg="${watchlistPage - 1}" ${watchlistPage <= 1 ? 'disabled' : ''} class="px-2.5 py-1 rounded border border-[#E5E4E2] bg-white font-semibold disabled:opacity-40 cursor-pointer hover:border-[#EB4F27]">← Sebelumnya</button>
+                  ${wlPageNums
+                    .map((n) =>
+                      n === '...'
+                        ? '<span class="px-1.5 text-[#657790]">…</span>'
+                        : `<button type="button" data-wlpg="${n}" class="min-w-[30px] px-2 py-1 rounded font-semibold cursor-pointer ${
+                            n === watchlistPage
+                              ? 'bg-[#EB4F27] text-white border border-[#EB4F27]'
+                              : 'bg-white border border-[#E5E4E2] text-[#171614] hover:border-[#EB4F27]'
+                          }">${n}</button>`
+                    )
+                    .join('')}
+                  <button type="button" data-wlpg="${watchlistPage + 1}" ${watchlistPage >= wlTotalPages ? 'disabled' : ''} class="px-2.5 py-1 rounded border border-[#E5E4E2] bg-white font-semibold disabled:opacity-40 cursor-pointer hover:border-[#EB4F27]">Berikutnya →</button>
+                </div>
+              </div>`
+            : '';
 
         container.innerHTML = `
           <div class="max-w-5xl space-y-6">
@@ -3607,43 +3669,51 @@ import '../styles/global.css';
                     </div>
                   </form>
 
-                  <div class="bg-white rounded-xl border border-[#E5E4E2] overflow-hidden">
-                    <table class="w-full text-left text-xs border-collapse">
-                      <thead class="bg-[#FAFAF9] text-[#657790] border-b border-[#E5E4E2]">
-                        <tr>
-                          <th class="py-2.5 px-4 font-semibold">Lembaga / Halaman</th>
-                          <th class="py-2.5 px-4 font-semibold">Wilayah</th>
-                          <th class="py-2.5 px-4 font-semibold">Status</th>
-                          <th class="py-2.5 px-4 font-semibold text-right">Aksi</th>
-                        </tr>
-                      </thead>
-                      <tbody class="divide-y divide-[#E5E4E2]">
-                        ${webList
-                          .map(
-                            (w, idx) => `
-                          <tr class="hover:bg-[#FAFAF9]">
-                            <td class="py-2.5 px-4">
-                              <div class="font-bold text-[#171614]">${esc(w.name)}</div>
-                              <a href="${esc(w.url)}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-mono text-[#657790] hover:text-[#EB4F27] break-all">${esc(w.url)} ↗</a>
-                            </td>
-                            <td class="py-2.5 px-4">
-                              <span class="px-2 py-0.5 rounded bg-[#F2F2F1] text-[#171614] font-medium">${esc(w.scope_hint || 'Internasional')}</span>
-                            </td>
-                            <td class="py-2.5 px-4">
-                              <button type="button" data-wlweb-toggle="${idx}" class="px-2.5 py-0.5 rounded font-semibold cursor-pointer ${
-                                w.active !== false ? 'bg-emerald-50 text-emerald-700' : 'bg-stone-100 text-stone-600'
-                              }">
-                                ${w.active !== false ? 'Aktif' : 'Nonaktif'}
-                              </button>
-                            </td>
-                            <td class="py-2.5 px-4 text-right">
-                              <button type="button" data-wlweb-del="${idx}" class="px-2.5 py-1 rounded border border-red-200 text-red-700 hover:bg-red-50 font-semibold cursor-pointer">Hapus</button>
-                            </td>
-                          </tr>`
-                          )
-                          .join('')}
-                      </tbody>
-                    </table>
+                  <div id="wl-table-card" class="bg-white rounded-xl border border-[#E5E4E2] overflow-hidden">
+                    ${wlFilterBarHtml}
+                    <div class="overflow-x-auto">
+                      <table class="w-full text-left text-xs border-collapse">
+                        <thead class="bg-[#FAFAF9] text-[#657790] border-b border-[#E5E4E2]">
+                          <tr>
+                            <th class="py-2.5 px-4 font-semibold">Lembaga / Halaman</th>
+                            <th class="py-2.5 px-4 font-semibold">Wilayah</th>
+                            <th class="py-2.5 px-4 font-semibold">Status</th>
+                            <th class="py-2.5 px-4 font-semibold text-right">Aksi</th>
+                          </tr>
+                        </thead>
+                        <tbody class="divide-y divide-[#E5E4E2]">
+                          ${
+                            wlSlice.length === 0
+                              ? '<tr><td colspan="4" class="py-8 text-center text-[#657790]">Tidak ada sumber web yang cocok.</td></tr>'
+                              : wlSlice
+                                  .map(
+                                    ({ item: w, origIdx }) => `
+                                <tr class="hover:bg-[#FAFAF9]">
+                                  <td class="py-2.5 px-4">
+                                    <div class="font-bold text-[#171614]">${esc(w.name)}</div>
+                                    <a href="${esc(w.url)}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-mono text-[#657790] hover:text-[#EB4F27] break-all">${esc(w.url)} ↗</a>
+                                  </td>
+                                  <td class="py-2.5 px-4">
+                                    <span class="px-2 py-0.5 rounded bg-[#F2F2F1] text-[#171614] font-medium">${esc(w.scope_hint || 'Internasional')}</span>
+                                  </td>
+                                  <td class="py-2.5 px-4">
+                                    <button type="button" data-wlweb-toggle="${origIdx}" class="px-2.5 py-0.5 rounded font-semibold cursor-pointer ${
+                                      w.active !== false ? 'bg-emerald-50 text-emerald-700' : 'bg-stone-100 text-stone-600'
+                                    }">
+                                      ${w.active !== false ? 'Aktif' : 'Nonaktif'}
+                                    </button>
+                                  </td>
+                                  <td class="py-2.5 px-4 text-right">
+                                    <button type="button" data-wlweb-del="${origIdx}" class="px-2.5 py-1 rounded border border-red-200 text-red-700 hover:bg-red-50 font-semibold cursor-pointer">Hapus</button>
+                                  </td>
+                                </tr>`
+                                  )
+                                  .join('')
+                          }
+                        </tbody>
+                      </table>
+                    </div>
+                    ${wlPagerHtml}
                   </div>
                 `
                 : `
@@ -3681,53 +3751,61 @@ import '../styles/global.css';
                     </div>
                   </form>
 
-                  <!-- Tabel Daftar Akun IG Watchlist -->
-                  <div class="bg-white rounded-xl border border-[#E5E4E2] overflow-hidden">
+                  <!-- Tabel Daftar Akun IG Watchlist (Paginasi per 10 data) -->
+                  <div id="wl-table-card" class="bg-white rounded-xl border border-[#E5E4E2] overflow-hidden">
                     ${
                       activeList.length === 0
                         ? `<div class="p-10 text-center text-xs text-[#657790] space-y-1.5">
                             <div class="text-sm font-bold text-[#171614]">Belum ada akun Instagram di daftar ini</div>
                             <p>Masukkan satu atau beberapa <code>@username</code> Instagram terpercaya di atas, lalu klik <strong>Simpan &amp; Tayangkan ↑</strong>.</p>
                           </div>`
-                        : `<table class="w-full text-left text-xs border-collapse">
-                            <thead class="bg-[#FAFAF9] text-[#657790] border-b border-[#E5E4E2]">
-                              <tr>
-                                <th class="py-2.5 px-4 font-semibold">Akun Instagram</th>
-                                <th class="py-2.5 px-4 font-semibold">Nama / Catatan</th>
-                                <th class="py-2.5 px-4 font-semibold">Kota Acuan</th>
-                                <th class="py-2.5 px-4 font-semibold">Status</th>
-                                <th class="py-2.5 px-4 font-semibold text-right">Aksi</th>
-                              </tr>
-                            </thead>
-                            <tbody class="divide-y divide-[#E5E4E2]">
-                              ${activeList
-                                .map(
-                                  (acc, idx) => `
-                                <tr class="hover:bg-[#FAFAF9]">
-                                  <td class="py-2.5 px-4 font-mono font-bold text-[#171614]">
-                                    <a href="https://instagram.com/${esc(acc.username)}" target="_blank" rel="noopener noreferrer" class="hover:text-[#EB4F27]">
-                                      @${esc(acc.username)} ↗
-                                    </a>
-                                  </td>
-                                  <td class="py-2.5 px-4 text-[#171614]">${esc(acc.label || '-')}</td>
-                                  <td class="py-2.5 px-4 text-[#657790]">${esc(acc.city_hint || '-')}</td>
-                                  <td class="py-2.5 px-4">
-                                    <button type="button" data-wl-toggle="${idx}" class="px-2.5 py-0.5 rounded font-semibold cursor-pointer ${
-                                      acc.active !== false ? 'bg-emerald-50 text-emerald-700' : 'bg-stone-100 text-stone-600'
-                                    }">
-                                      ${acc.active !== false ? 'Aktif' : 'Nonaktif'}
-                                    </button>
-                                  </td>
-                                  <td class="py-2.5 px-4 text-right">
-                                    <button type="button" data-wl-del="${idx}" class="px-2.5 py-1 rounded border border-red-200 text-red-700 hover:bg-red-50 font-semibold cursor-pointer">
-                                      Hapus
-                                    </button>
-                                  </td>
-                                </tr>`
-                                )
-                                .join('')}
-                            </tbody>
-                          </table>`
+                        : `${wlFilterBarHtml}
+                          <div class="overflow-x-auto">
+                            <table class="w-full text-left text-xs border-collapse">
+                              <thead class="bg-[#FAFAF9] text-[#657790] border-b border-[#E5E4E2]">
+                                <tr>
+                                  <th class="py-2.5 px-4 font-semibold">Akun Instagram</th>
+                                  <th class="py-2.5 px-4 font-semibold">Nama / Catatan</th>
+                                  <th class="py-2.5 px-4 font-semibold">Kota Acuan</th>
+                                  <th class="py-2.5 px-4 font-semibold">Status</th>
+                                  <th class="py-2.5 px-4 font-semibold text-right">Aksi</th>
+                                </tr>
+                              </thead>
+                              <tbody class="divide-y divide-[#E5E4E2]">
+                                ${
+                                  wlSlice.length === 0
+                                    ? '<tr><td colspan="5" class="py-8 text-center text-[#657790]">Tidak ada akun yang cocok dengan filter.</td></tr>'
+                                    : wlSlice
+                                        .map(
+                                          ({ item: acc, origIdx }) => `
+                                      <tr class="hover:bg-[#FAFAF9]">
+                                        <td class="py-2.5 px-4 font-mono font-bold text-[#171614]">
+                                          <a href="https://instagram.com/${esc(acc.username)}" target="_blank" rel="noopener noreferrer" class="hover:text-[#EB4F27]">
+                                            @${esc(acc.username)} ↗
+                                          </a>
+                                        </td>
+                                        <td class="py-2.5 px-4 text-[#171614]">${esc(acc.label || '-')}</td>
+                                        <td class="py-2.5 px-4 text-[#657790]">${esc(acc.city_hint || '-')}</td>
+                                        <td class="py-2.5 px-4">
+                                          <button type="button" data-wl-toggle="${origIdx}" class="px-2.5 py-0.5 rounded font-semibold cursor-pointer ${
+                                            acc.active !== false ? 'bg-emerald-50 text-emerald-700' : 'bg-stone-100 text-stone-600'
+                                          }">
+                                            ${acc.active !== false ? 'Aktif' : 'Nonaktif'}
+                                          </button>
+                                        </td>
+                                        <td class="py-2.5 px-4 text-right">
+                                          <button type="button" data-wl-del="${origIdx}" class="px-2.5 py-1 rounded border border-red-200 text-red-700 hover:bg-red-50 font-semibold cursor-pointer">
+                                            Hapus
+                                          </button>
+                                        </td>
+                                      </tr>`
+                                        )
+                                        .join('')
+                                }
+                              </tbody>
+                            </table>
+                          </div>
+                          ${wlPagerHtml}`
                     }
                   </div>
                 `
@@ -3753,7 +3831,39 @@ import '../styles/global.css';
         container.querySelectorAll('[data-wltab]').forEach((btn) => {
           btn.addEventListener('click', () => {
             activeWatchlistTab = btn.getAttribute('data-wltab');
+            watchlistPage = 1;
+            watchlistQuery = '';
+            watchlistStatusFilter = 'all';
             drawWatchlistUI();
+          });
+        });
+
+        const wlSearchInp = document.getElementById('wl-table-search');
+        wlSearchInp?.addEventListener('input', () => {
+          watchlistQuery = wlSearchInp.value;
+          watchlistPage = 1;
+          drawWatchlistUI();
+          const re = document.getElementById('wl-table-search');
+          if (re) {
+            re.focus();
+            re.setSelectionRange(re.value.length, re.value.length);
+          }
+        });
+
+        document.getElementById('wl-table-status')?.addEventListener('change', (ev) => {
+          watchlistStatusFilter = ev.target.value || 'all';
+          watchlistPage = 1;
+          drawWatchlistUI();
+        });
+
+        container.querySelectorAll('[data-wlpg]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const p = Number(btn.getAttribute('data-wlpg'));
+            if (p >= 1 && p <= wlTotalPages && p !== watchlistPage) {
+              watchlistPage = p;
+              drawWatchlistUI();
+              document.getElementById('wl-table-card')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
           });
         });
 
