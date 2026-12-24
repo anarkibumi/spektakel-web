@@ -1,15 +1,20 @@
 ---
-title: "Layar Besar Yang Tak Tergenggam"
-published_at: "2026-03-23"
-authors: ["Dimas Jayasrana"]
-photographers: ["Dari berbagai sumber"]
-lead: "“Film sebagai wahana hiburan dan film sebagai media ekspresi dramatik, bukanlah satu dikotomi yang terpisah serta saling berhadapan – melainkan dua unsur dalam film yang tidak terpisahkan dari perkembangan yang terjadi dalam masyarakat.” — Umar Kayam."
-cover_image: "/images/migrated/articles/20260323095440.jpeg"
-tags: ["Kegiatan Budaya"]
+title: Layar Besar Yang Tak Tergenggam
+status: published
+published_at: '2026-03-23'
+authors:
+  - Dimas Jayasrana
+photographers:
+  - Dari berbagai sumber
+tags:
+  - Kegiatan Budaya
 reading_time: 6
 featured: false
-status: "published"
-references: []
+cover_image: /images/migrated/articles/20260323095440.jpeg
+cover_caption: ''
+cover_credit: ''
+lead: “Film sebagai wahana hiburan dan film sebagai media ekspresi dramatik, bukanlah satu dikotomi yang terpisah serta saling berhadapan – melainkan dua unsur dalam film yang tidak terpisahkan dari perkembangan yang terjadi dalam masyarakat.” — Umar Kayam.
+related_slugs: []
 ---
 
 Pernyataan Umar Kayam pada 1981 itu sebenarnya bukan sekadar refleksi estetika, tetapi diagnosis struktural. Ia menolak perdebatan dangkal tentang “film serius” versus “film hiburan”, dan justru menunjuk persoalan yang lebih dalam: apakah perkembangan perfilman mengikuti perkembangan masyarakatnya?
@@ -23,7 +28,7 @@ Jika pada masa Umar Kayam masyarakat utamanya berperan sebagai penonton, maka ha
 *Smartphone* yang kini menjadi perangkat paling umum, telah mengubah relasi manusia dengan gambar bergerak. Kamera tidak lagi eksklusif milik industri. *Editing* tidak lagi memerlukan studio. Distribusi tidak lagi bergantung pada jaringan bioskop atau televisi.
 
 <figure>
-  <img src="/images/migrated/inline/foto-pelatihan-produksi-oleh-komunitas-film-33d031.jpeg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <img src="/images/migrated/inline/foto-pelatihan-produksi-oleh-komunitas-film-33d031.jpeg" alt="Dokumentasi Spektakel" />
   <figcaption>Produksi tidak lagi eksklusif. Kamera dan cerita kini berada di tangan masyarakat—mengubah penonton menjadi produsen, dan industri menjadi hanya salah satu pemain dalam ekosistem yang lebih luas. (Foto: Arsip Sangkanparan)</figcaption>
 </figure>
 
@@ -31,7 +36,7 @@ Hampir setiap orang memiliki kamera di sakunya, lengkap dengan *editing software
 
 Dalam konteks Indonesia, jutaan orang tidak hanya mengkonsumsi film, namun secara aktif menciptakan narasi visual mereka sendiri.
 
-### Teknologi yang Membudaya: Vertical Cinema
+### Teknologi yang Membudaya: *Vertical Cinema*
 
 Salah satu manifestasi paling konkret dari “teknologi yang membudaya” adalah *vertical cinema*. Format ini awalnya dianggap “kesalahan”; cara yang salah memegang kamera. Namun hari ini, ia menjadi standar dominan dalam konsumsi audiovisual, terutama di platform seperti TikTok, Instagram (Reels), serta YouTube (Shorts).
 
@@ -40,13 +45,13 @@ Salah satu manifestasi paling konkret dari “teknologi yang membudaya” adalah
 *Vertical cinema* melahirkan *frame* yang lebih intim dengan fokus pada raut wajah serta ekspresi. Ritme narasi lebih cepat dibangun dengan cara fragmentatif, Bersama *hook* yang muncul dalam rentang 1-3 detik.
 
 <figure>
-  <img src="/images/migrated/inline/foto-produksi-vertical-cinema-di-china-9cb8ba.jpeg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <img src="/images/migrated/inline/foto-produksi-vertical-cinema-di-china-9cb8ba.jpeg" alt="Dokumentasi Spektakel" />
   <figcaption>Format berubah mengikuti kebiasaan melihat. Vertical cinema bukan penyimpangan, melainkan bukti bahwa teknologi yang membudaya membentuk ulang bahasa sinema itu sendiri. (Foto: The World of Chinese)</figcaption>
 </figure>
 
 Bagi sebagian, mungkin ini dianggap sebagai degradasi sinema, tetapi kita juga bisa melihatnya sebagai sebuah adaptasi cara manusia melihat. Dan di sinilah argumen Umar Kayam menjadi relevan kembali: bukan soal format mana yang “benar”, tetapi apakah format pertumbuhan film selaras dengan format pengalaman masyarakat.
 
-### Economy of Attention dan Perubahan Perilaku
+### *Economy of Attention* dan Perubahan Perilaku
 
 Perubahan teknologi membawa perubahan lain yang lebih fundamental: *economy of attention*.
 
@@ -57,7 +62,7 @@ Data global menunjukkan bahwa rata-rata waktu penggunaan smartphone mencapai 4�
 Platform berbasis algoritma mendorong konsumsi konten yang cepat, repetitif, dan adiktif. Dalam konteks ini, film bioskop tidak lagi bersaing hanya dengan film lain. Ia bersaing dengan ritual *scroll* tanpa akhir untuk mengkonsumsi video 30 detik atau *live streaming* dengan konten personal dari sesama pengguna.
 
 <figure>
-  <img src="/images/migrated/inline/foto-menonton-film-di-handphone-728d9e.jpeg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <img src="/images/migrated/inline/foto-menonton-film-di-handphone-728d9e.jpeg" alt="Dokumentasi Spektakel" />
   <figcaption>Hari ini, layar berpindah ke genggaman. Menonton bukan lagi peristiwa kolektif, melainkan aktivitas individual yang bersaing dengan notifikasi, scroll, dan distraksi tanpa henti. (Foto: Shutterstock)</figcaption>
 </figure>
 
@@ -78,7 +83,7 @@ Artinya masyarakat masih menonton, tetapi tidak banyak varian film ditonton. Ini
 Jika pada masa Umar Kayam film masih bisa membayangkan “penonton umum”, hari ini kategori itu hampir tidak ada. Selera telah terfragmentasi menjadi komunitas yang *niche*, dari genre yang spesifik (horor, misalnya), dengan preferensi algoritmik dan lahir dari *micro-culture*digital.
 
 <figure>
-  <img src="/images/migrated/inline/foto-bioskop-lama-1-7c8e1b.jpeg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <img src="/images/migrated/inline/foto-bioskop-lama-1-7c8e1b.jpeg" alt="Dokumentasi Spektakel" />
   <figcaption>Bioskop pernah menjadi pusat pengalaman kolektif, ruang di mana cerita dibagikan, bukan dipilih secara personal. Di sini, film tumbuh bersama ritme sosial masyarakat. (Foto: Puskom Unsoed)</figcaption>
 </figure>
 
@@ -97,7 +102,7 @@ Dengan kata lain, bioskop bertahan bukan karena teknologi, tetapi karena fungsi 
 Namun di sinilah masalah klasik muncul kembali. Jika mengikuti perspektif Umar Kayam, persoalan utama bukan pada pilihan antara hiburan atau ekspresi dramatik, tetapi pada format pertumbuhan masyarakat.
 
 <figure>
-  <img src="/images/migrated/inline/foto-pemutaran-film-di-kampung-4c7501.jpeg" alt="Dokumentasi Spektakel" loading="lazy" />
+  <img src="/images/migrated/inline/foto-pemutaran-film-di-kampung-4c7501.jpeg" alt="Dokumentasi Spektakel" />
   <figcaption>Di luar bioskop, film tetap hidup sebagai ruang sosial. Pemutaran komunitas mengingatkan bahwa nilai sinema bukan hanya pada layar, tetapi pada pengalaman bersama. (Foto: Arsip Spektakel)</figcaption>
 </figure>
 
