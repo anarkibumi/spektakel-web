@@ -1,0 +1,756 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+
+let _yaml = null;
+async function getYaml() {
+  if (!_yaml) {
+    const mod = await import('js-yaml');
+    _yaml = mod.default || mod;
+  }
+  return _yaml;
+}
+
+const COLLECTIONS = {
+  jurnal: { ext: 'md', label: 'Jurnal Budaya' },
+  gagasan: { ext: 'md', label: 'Gagasan' },
+  'jurnal-en': { ext: 'md', label: 'Jurnal Budaya (EN)' },
+  'gagasan-en': { ext: 'md', label: 'Gagasan (EN)' },
+  publikasi: { ext: 'json', label: 'Publikasi' },
+  arsip: { ext: 'json', label: 'Arsip' },
+  kegiatan: { ext: 'json', label: 'Direktori Kegiatan' },
+  dukungan: { ext: 'json', label: 'Direktori Dukungan' },
+  'rekam-jejak': { ext: 'md', label: 'Rekam Jejak' },
+};
+
+const COOKIE_NAME = 'spektakel_studio_session';
+const SESSION_TTL_SECONDS = 60 * 60 * 24 * 7; // 7 days
+const RATE_WINDOW_MS = 15 * 60 * 1000; // 15 minutes
+const RATE_MAX_FAILS = 5;
+
+const loginAttempts = new Map();
+// Map<repoRelPath, { action: 'upsert' | 'delete', encoding?: 'utf-8' | 'base64', content?: string }>
+const pendingChanges = new Map();
+
+function getStudioConfig() {
+  const user = (process.env.STUDIO_USER || 'spektakel').trim();
+  const password = (process.env.STUDIO_PASSWORD || '').trim();
+  const githubToken = (process.env.GITHUB_TOKEN || '').trim();
+  const githubRepo = (process.env.GITHUB_REPO || 'anarkibumi/spektakel-web').trim();
+  const githubBranch = (process.env.GITHUB_BRANCH || 'main').trim();
+  const rawSecret = (process.env.STUDIO_SESSION_SECRET || '').trim();
+  const sessionSecret = rawSecret
+    ? rawSecret
+    : crypto
+        .createHash('sha256')
+        .update(`spektakel-studio::${user}::${password}::${githubRepo}`)
+        .digest('hex');
+
+  return {
+    user,
+    password,
+    configured: Boolean(password),
+    githubToken,
+    githubReady: Boolean(githubToken),
+    githubRepo,
+    githubBranch,
+    sessionSecret,
+  };
+}
+
+function safeEqual(a, b) {
+  const ha = crypto.createHash('sha256').update(String(a)).digest();
+  const hb = crypto.createHash('sha256').update(String(b)).digest();
+  return crypto.timingSafeEqual(ha, hb);
+}
+
+function base64UrlEncode(input) {
+  const buf = Buffer.isBuffer(input) ? input : Buffer.from(String(input), 'utf-8');
+  return buf.toString('base64').replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/g, '');
+}
+
+function base64UrlDecode(str) {
+  const padded = String(str).replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((String(str).length + 3) % 4);
+  return Buffer.from(padded, 'base64').toString('utf-8');
+}
+
+function signSession(username, secret) {
+  const now = Math.floor(Date.now() / 1000);
+  const payload = { u: username, iat: now, exp: now + SESSION_TTL_SECONDS };
+  const body = base64UrlEncode(JSON.stringify(payload));
+  const sig = base64UrlEncode(crypto.createHmac('sha256', secret).update(body).digest());
+  return `${body}.${sig}`;
+}
+
+function verifySession(token, secret) {
+  if (!token || typeof token !== 'string') return null;
+  const parts = token.split('.');
+  if (parts.length !== 2) return null;
+  const [body, sig] = parts;
+  const expected = base64UrlEncode(crypto.createHmac('sha256', secret).update(body).digest());
+  if (!safeEqual(sig, expected)) return null;
+  try {
+    const payload = JSON.parse(base64UrlDecode(body));
+    const now = Math.floor(Date.now() / 1000);
+    if (!payload?.u || !payload?.exp || payload.exp < now) return null;
+    return payload;
+  } catch {
+    return null;
+  }
+}
+
+function parseCookies(req) {
+  const header = String(req.headers.cookie || '');
+  const out = {};
+  for (const part of header.split(';')) {
+    const idx = part.indexOf('=');
+    if (idx < 0) continue;
+    const k = part.slice(0, idx).trim();
+    const v = part.slice(idx + 1).trim();
+    if (k) out[k] = decodeURIComponent(v);
+  }
+  return out;
+}
+
+function isSecureRequest(req) {
+  const proto = String(req.headers['x-forwarded-proto'] || '').split(',')[0].trim().toLowerCase();
+  if (proto === 'https') return true;
+  const host = String(req.headers.host || '');
+  return !host.startsWith('localhost') && !host.startsWith('127.0.0.1');
+}
+
+function getClientIp(req) {
+  const xff = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim();
+  return xff || req.socket?.remoteAddress || 'unknown';
+}
+
+function checkRateLimit(ip) {
+  const now = Date.now();
+  const rec = loginAttempts.get(ip);
+  if (!rec) return { blocked: false };
+  if (now - rec.firstAt > RATE_WINDOW_MS) {
+    loginAttempts.delete(ip);
+    return { blocked: false };
+  }
+  if (rec.count >= RATE_MAX_FAILS) {
+    const mins = Math.max(1, Math.ceil((RATE_WINDOW_MS - (now - rec.firstAt)) / 60000));
+    return { blocked: true, waitMinutes: mins };
+  }
+  return { blocked: false };
+}
+
+function recordFailedLogin(ip) {
+  const now = Date.now();
+  const rec = loginAttempts.get(ip);
+  if (!rec || now - rec.firstAt > RATE_WINDOW_MS) {
+    loginAttempts.set(ip, { count: 1, firstAt: now });
+  } else {
+    rec.count += 1;
+  }
+}
+
+function clearFailedLogin(ip) {
+  loginAttempts.delete(ip);
+}
+
+function slugify(text) {
+  return (
+    String(text || '')
+      .toLowerCase()
+      .normalize('NFKD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-+|-+$/g, '')
+      .slice(0, 85) || 'item'
+  );
+}
+
+function parseMarkdownFile(raw, yaml) {
+  const m = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
+  if (!m) return { data: {}, body: raw };
+  const data = yaml.load(m[1]) || {};
+  if (data.published_at instanceof Date) {
+    data.published_at = data.published_at.toISOString().slice(0, 10);
+  }
+  return { data, body: m[2].trimStart() };
+}
+
+function serializeMarkdownFile(data, body, yaml) {
+  const cleanData = { ...data };
+  const dumped = yaml.dump(cleanData, { lineWidth: -1, noRefs: true });
+  return `---\n${dumped}---\n\n${(body || '').trim()}\n`;
+}
+
+function readJsonBody(req) {
+  return new Promise((resolve, reject) => {
+    const chunks = [];
+    let size = 0;
+    req.on('data', (c) => {
+      size += c.length;
+      if (size > 25 * 1024 * 1024) {
+        reject(new Error('Ukuran berkas terlalu besar (maksimal 25 MB).'));
+        return;
+      }
+      chunks.push(c);
+    });
+    req.on('end', () => {
+      try {
+        const str = Buffer.concat(chunks).toString('utf-8');
+        resolve(str ? JSON.parse(str) : {});
+      } catch (e) {
+        reject(new Error('Format permintaan tidak valid.'));
+      }
+    });
+    req.on('error', reject);
+  });
+}
+
+function sendJson(res, status, payload, extraHeaders = {}) {
+  res.statusCode = status;
+  res.setHeader('Content-Type', 'application/json; charset=utf-8');
+  res.setHeader('Cache-Control', 'private, no-store');
+  res.setHeader('X-Robots-Tag', 'noindex, nofollow, noarchive');
+  for (const [k, v] of Object.entries(extraHeaders)) {
+    res.setHeader(k, v);
+  }
+  res.end(JSON.stringify(payload));
+}
+
+function validateItem(col, data) {
+  if (!data.title || !String(data.title).trim()) {
+    return 'Judul wajib diisi.';
+  }
+  if (col === 'kegiatan') {
+    if (!data.start_date || !data.end_date) return 'Tanggal mulai dan selesai wajib diisi.';
+    if (data.end_date < data.start_date) {
+      return `Tanggal selesai (${data.end_date}) tidak boleh lebih awal dari tanggal mulai (${data.start_date}).`;
+    }
+    if (!data.source_url || !/^https?:\/\//.test(data.source_url)) {
+      return 'Tautan sumber asli (https://...) wajib diisi.';
+    }
+  }
+  if (col === 'dukungan') {
+    if (!data.is_rolling && !data.deadline_date) {
+      return 'Tanggal tenggat wajib diisi kecuali program berstatus Sepanjang Tahun (Rolling).';
+    }
+    if (!data.source_url || !/^https?:\/\//.test(data.source_url)) {
+      return 'Tautan pengumuman resmi (https://...) wajib diisi.';
+    }
+  }
+  return null;
+}
+
+function listCollection(root, col, yaml) {
+  const cfg = COLLECTIONS[col];
+  if (!cfg) return [];
+  const dir = path.join(root, 'src', 'content', col);
+  if (!fs.existsSync(dir)) return [];
+
+  const files = fs.readdirSync(dir).filter((f) => f.endsWith('.' + cfg.ext));
+  return files.map((file) => {
+    const slug = file.replace(new RegExp(`\\.${cfg.ext}$`), '');
+    const raw = fs.readFileSync(path.join(dir, file), 'utf-8');
+    if (cfg.ext === 'json') {
+      const data = JSON.parse(raw);
+      return { slug, collection: col, ...data };
+    }
+    const { data, body } = parseMarkdownFile(raw, yaml);
+    return { slug, collection: col, ...data, body_preview: body.slice(0, 140) };
+  });
+}
+
+function stageTextChange(root, repoRelPath, text) {
+  const absPath = path.join(root, repoRelPath);
+  fs.mkdirSync(path.dirname(absPath), { recursive: true });
+  fs.writeFileSync(absPath, text, 'utf-8');
+  pendingChanges.set(repoRelPath, { action: 'upsert', encoding: 'utf-8', content: text });
+}
+
+function stageBinaryChange(root, distDir, repoRelPath, publicRelPath, buffer) {
+  const absPublic = path.join(root, repoRelPath);
+  fs.mkdirSync(path.dirname(absPublic), { recursive: true });
+  fs.writeFileSync(absPublic, buffer);
+
+  // Also mirror to dist/ so the newly uploaded image/file previews immediately before rebuild
+  if (publicRelPath) {
+    const absDist = path.join(distDir, publicRelPath.replace(/^\/+/, ''));
+    try {
+      fs.mkdirSync(path.dirname(absDist), { recursive: true });
+      fs.writeFileSync(absDist, buffer);
+    } catch {
+      // non-fatal if dist isn't writable
+    }
+  }
+
+  pendingChanges.set(repoRelPath, {
+    action: 'upsert',
+    encoding: 'base64',
+    content: buffer.toString('base64'),
+  });
+}
+
+function stageDelete(root, repoRelPath) {
+  const absPath = path.join(root, repoRelPath);
+  if (fs.existsSync(absPath)) fs.unlinkSync(absPath);
+  pendingChanges.set(repoRelPath, { action: 'delete' });
+}
+
+async function githubFetch(cfg, apiPath, options = {}) {
+  const url = `https://api.github.com/repos/${cfg.githubRepo}${apiPath}`;
+  const res = await fetch(url, {
+    ...options,
+    headers: {
+      Authorization: `Bearer ${cfg.githubToken}`,
+      Accept: 'application/vnd.github+json',
+      'X-GitHub-Api-Version': '2022-11-28',
+      'User-Agent': 'Spektakel-Studio-Online/1.0',
+      ...(options.body ? { 'Content-Type': 'application/json' } : {}),
+      ...(options.headers || {}),
+    },
+  });
+  const text = await res.text();
+  let json = null;
+  try {
+    json = text ? JSON.parse(text) : {};
+  } catch {
+    json = { message: text };
+  }
+  if (!res.ok) {
+    const msg = json?.message || `GitHub HTTP ${res.status}`;
+    throw new Error(`GitHub API gagal (${res.status}): ${msg}`);
+  }
+  return json;
+}
+
+async function commitPendingToGitHub(cfg, commitMessage) {
+  if (!cfg.githubToken) {
+    throw new Error(
+      'GITHUB_TOKEN belum dipasang di Railway Variables. Tambahkan token GitHub terlebih dahulu agar Studio Online dapat menayangkan perubahan.'
+    );
+  }
+  if (pendingChanges.size === 0) {
+    return {
+      ok: true,
+      changedCount: 0,
+      message: 'Tidak ada perubahan baru yang perlu ditayangkan.',
+    };
+  }
+
+  const branchRef = `heads/${cfg.githubBranch}`;
+  // 1. Get latest commit on target branch
+  const refData = await githubFetch(cfg, `/git/ref/${branchRef}`);
+  const latestCommitSha = refData.object.sha;
+
+  // 2. Get base tree SHA
+  const commitData = await githubFetch(cfg, `/git/commits/${latestCommitSha}`);
+  const baseTreeSha = commitData.tree.sha;
+
+  // 3. Build tree entries (create blobs for upserts, null sha for deletes)
+  const treeEntries = [];
+  for (const [repoRelPath, change] of pendingChanges.entries()) {
+    if (change.action === 'delete') {
+      treeEntries.push({
+        path: repoRelPath,
+        mode: '100644',
+        type: 'blob',
+        sha: null,
+      });
+    } else {
+      const blob = await githubFetch(cfg, '/git/blobs', {
+        method: 'POST',
+        body: JSON.stringify({
+          content: change.content,
+          encoding: change.encoding,
+        }),
+      });
+      treeEntries.push({
+        path: repoRelPath,
+        mode: '100644',
+        type: 'blob',
+        sha: blob.sha,
+      });
+    }
+  }
+
+  // 4. Create new tree
+  const newTree = await githubFetch(cfg, '/git/trees', {
+    method: 'POST',
+    body: JSON.stringify({
+      base_tree: baseTreeSha,
+      tree: treeEntries,
+    }),
+  });
+
+  // 5. Create commit
+  const newCommit = await githubFetch(cfg, '/git/commits', {
+    method: 'POST',
+    body: JSON.stringify({
+      message: commitMessage,
+      tree: newTree.sha,
+      parents: [latestCommitSha],
+    }),
+  });
+
+  // 6. Update branch ref
+  await githubFetch(cfg, `/git/refs/${branchRef}`, {
+    method: 'PATCH',
+    body: JSON.stringify({
+      sha: newCommit.sha,
+      force: false,
+    }),
+  });
+
+  const changedCount = pendingChanges.size;
+  pendingChanges.clear();
+
+  return {
+    ok: true,
+    changedCount,
+    commitSha: newCommit.sha.slice(0, 7),
+    message: `${changedCount} berkas berhasil dikirim ke GitHub (${newCommit.sha.slice(0, 7)})! Website akan otomatis diperbarui oleh Railway dalam ±1 menit.`,
+  };
+}
+
+export async function handleOnlineStudioApi(req, res, { root, distDir }) {
+  try {
+    const cfg = getStudioConfig();
+    const reqUrl = new URL(req.url || '/', 'http://localhost');
+    const pathname = reqUrl.pathname.replace(/^\/api\/studio/, '') || '/';
+    const cookies = parseCookies(req);
+    const session = cfg.configured ? verifySession(cookies[COOKIE_NAME], cfg.sessionSecret) : null;
+
+    // 0a. Check session status (public endpoint)
+    if (req.method === 'GET' && pathname === '/auth/me') {
+      return sendJson(res, 200, {
+        mode: 'online',
+        configured: cfg.configured,
+        githubReady: cfg.githubReady,
+        authenticated: Boolean(session),
+        user: session?.u || null,
+      });
+    }
+
+    // 0b. Login endpoint
+    if (req.method === 'POST' && pathname === '/auth/login') {
+      if (!cfg.configured) {
+        return sendJson(res, 503, {
+          error: 'Password Studio belum diatur di Railway. Tambahkan STUDIO_PASSWORD di menu Variables Railway terlebih dahulu.',
+        });
+      }
+      const ip = getClientIp(req);
+      const limit = checkRateLimit(ip);
+      if (limit.blocked) {
+        return sendJson(res, 429, {
+          error: `Terlalu banyak percobaan login gagal. Coba lagi dalam ${limit.waitMinutes} menit.`,
+        });
+      }
+
+      const payload = await readJsonBody(req);
+      const inputUser = String(payload?.username || '').trim();
+      const inputPass = String(payload?.password || '');
+
+      if (!safeEqual(inputUser, cfg.user) || !safeEqual(inputPass, cfg.password)) {
+        recordFailedLogin(ip);
+        return sendJson(res, 401, { error: 'Username atau password salah.' });
+      }
+
+      clearFailedLogin(ip);
+      const token = signSession(cfg.user, cfg.sessionSecret);
+      const secureFlag = isSecureRequest(req) ? '; Secure' : '';
+      const cookie = `${COOKIE_NAME}=${encodeURIComponent(token)}; Path=/; HttpOnly; SameSite=Lax; Max-Age=${SESSION_TTL_SECONDS}${secureFlag}`;
+      return sendJson(
+        res,
+        200,
+        { ok: true, user: cfg.user, githubReady: cfg.githubReady },
+        { 'Set-Cookie': cookie }
+      );
+    }
+
+    // 0c. Logout endpoint
+    if (req.method === 'POST' && pathname === '/auth/logout') {
+      const secureFlag = isSecureRequest(req) ? '; Secure' : '';
+      const cookie = `${COOKIE_NAME}=; Path=/; HttpOnly; SameSite=Lax; Max-Age=0${secureFlag}`;
+      return sendJson(res, 200, { ok: true }, { 'Set-Cookie': cookie });
+    }
+
+    // Auth gate for all data/write endpoints
+    if (!cfg.configured) {
+      return sendJson(res, 503, {
+        error: 'Spektakel Studio Online belum dikonfigurasi (STUDIO_PASSWORD belum diatur di Railway).',
+        code: 'NOT_CONFIGURED',
+      });
+    }
+    if (!session) {
+      return sendJson(res, 401, {
+        error: 'Sesi login tidak ditemukan atau telah berakhir. Silakan masuk kembali.',
+        code: 'AUTH_REQUIRED',
+      });
+    }
+
+    const yaml = await getYaml();
+
+    // 1. Summary Dashboard + Reminders
+    if (req.method === 'GET' && pathname === '/summary') {
+      const counts = {};
+      const drafts = [];
+      for (const col of Object.keys(COLLECTIONS)) {
+        const items = listCollection(root, col, yaml);
+        counts[col] = {
+          total: items.length,
+          published: items.filter((i) => i.status === 'published').length,
+          draft: items.filter((i) => i.status === 'draft').length,
+        };
+        items
+          .filter((i) => i.status === 'draft')
+          .forEach((d) =>
+            drafts.push({ collection: col, label: COLLECTIONS[col].label, slug: d.slug, title: d.title })
+          );
+      }
+
+      const today = new Date().toISOString().slice(0, 10);
+      const dukunganItems = listCollection(root, 'dukungan', yaml).filter((i) => i.status === 'published');
+      const reminders = dukunganItems.map((d) => {
+        if (d.is_rolling) return { slug: d.slug, title: d.title, state: 'rolling', daysLeft: null, deadline: null };
+        if (!d.deadline_date) return { slug: d.slug, title: d.title, state: 'unknown', daysLeft: null, deadline: null };
+        const diff = Math.ceil((new Date(d.deadline_date).getTime() - new Date(today).getTime()) / 86400000);
+        return {
+          slug: d.slug,
+          title: d.title,
+          deadline: d.deadline_date,
+          daysLeft: diff,
+          state: diff < 0 ? 'closed' : diff <= 21 ? 'urgent' : 'active',
+        };
+      });
+
+      let timAhliCount = 0;
+      const timAhliPath = path.join(root, 'src', 'data', 'tim-ahli.json');
+      if (fs.existsSync(timAhliPath)) {
+        try {
+          const arr = JSON.parse(fs.readFileSync(timAhliPath, 'utf-8'));
+          if (Array.isArray(arr)) timAhliCount = arr.length;
+        } catch {
+          // ignore
+        }
+      }
+
+      return sendJson(res, 200, {
+        counts,
+        drafts,
+        reminders,
+        inboxCounts: {},
+        timAhliCount,
+        git: {
+          dirty: pendingChanges.size,
+          ahead: 0,
+          mode: 'online',
+          githubReady: cfg.githubReady,
+        },
+      });
+    }
+
+    // 1b. Site Copy (ID / EN)
+    if (pathname === '/site-copy') {
+      const langParam = reqUrl.searchParams.get('lang') === 'en' ? 'en' : 'id';
+      const copyFile = langParam === 'en' ? 'site-copy.en.json' : 'site-copy.json';
+      const relPath = `src/data/${copyFile}`;
+      const absPath = path.join(root, relPath);
+      if (req.method === 'GET') {
+        if (!fs.existsSync(absPath)) return sendJson(res, 404, { error: `Berkas ${copyFile} tidak ditemukan.` });
+        const data = JSON.parse(fs.readFileSync(absPath, 'utf-8'));
+        return sendJson(res, 200, { lang: langParam, data });
+      }
+      if (req.method === 'POST') {
+        const payload = await readJsonBody(req);
+        const nextData = payload.data;
+        if (!nextData || typeof nextData !== 'object' || !nextData.hero || !nextData.tentang_kami || !nextData.footer) {
+          return sendJson(res, 400, { error: 'Struktur data teks website tidak lengkap.' });
+        }
+        stageTextChange(root, relPath, JSON.stringify(nextData, null, 2) + '\n');
+        return sendJson(res, 200, { ok: true, lang: langParam, pendingCount: pendingChanges.size });
+      }
+    }
+
+    // 1c. Tim Ahli
+    if (pathname === '/tim-ahli') {
+      const relPath = 'src/data/tim-ahli.json';
+      const absPath = path.join(root, relPath);
+      if (req.method === 'GET') {
+        const members = fs.existsSync(absPath) ? JSON.parse(fs.readFileSync(absPath, 'utf-8')) : [];
+        return sendJson(res, 200, { members: Array.isArray(members) ? members : [] });
+      }
+      if (req.method === 'POST') {
+        const payload = await readJsonBody(req);
+        if (!Array.isArray(payload.members)) {
+          return sendJson(res, 400, { error: 'Format daftar Tim Ahli harus berupa array.' });
+        }
+        const cleaned = [];
+        for (const m of payload.members) {
+          const name = String(m?.name || '').trim();
+          const role = String(m?.role || '').trim();
+          if (!name || !role) {
+            return sendJson(res, 400, { error: 'Setiap anggota Tim Ahli wajib memiliki Nama dan Peran.' });
+          }
+          cleaned.push({
+            name,
+            role,
+            expertise: String(m?.expertise || '').trim(),
+            bio: String(m?.bio || '').trim(),
+            bio_en: String(m?.bio_en || '').trim(),
+            photo: String(m?.photo || '').trim(),
+          });
+        }
+        stageTextChange(root, relPath, JSON.stringify(cleaned, null, 2) + '\n');
+        return sendJson(res, 200, { ok: true, count: cleaned.length, pendingCount: pendingChanges.size });
+      }
+    }
+
+    // 2. List Collection Items
+    const listMatch = pathname.match(/^\/items\/([a-z-]+)$/);
+    if (req.method === 'GET' && listMatch) {
+      const col = listMatch[1];
+      if (!COLLECTIONS[col]) return sendJson(res, 404, { error: 'Koleksi tidak dikenal' });
+      const items = listCollection(root, col, yaml);
+      return sendJson(res, 200, { items });
+    }
+
+    // 3. Get Single Item
+    const itemMatch = pathname.match(/^\/item\/([a-z-]+)\/([^/]+)$/);
+    if (req.method === 'GET' && itemMatch) {
+      const [, col, slug] = itemMatch;
+      const cfgCol = COLLECTIONS[col];
+      if (!cfgCol) return sendJson(res, 404, { error: 'Koleksi tidak dikenal' });
+      const safeSlug = path.basename(slug);
+      const fpath = path.join(root, 'src', 'content', col, `${safeSlug}.${cfgCol.ext}`);
+      if (!fs.existsSync(fpath)) return sendJson(res, 404, { error: 'Item tidak ditemukan' });
+      const raw = fs.readFileSync(fpath, 'utf-8');
+      if (cfgCol.ext === 'json') {
+        return sendJson(res, 200, { slug: safeSlug, collection: col, data: JSON.parse(raw) });
+      }
+      const parsed = parseMarkdownFile(raw, yaml);
+      return sendJson(res, 200, { slug: safeSlug, collection: col, data: parsed.data, body: parsed.body });
+    }
+
+    // 4. Create / Update Item
+    const saveMatch = pathname.match(/^\/item\/([a-z-]+)$/);
+    if (req.method === 'POST' && saveMatch) {
+      const col = saveMatch[1];
+      const cfgCol = COLLECTIONS[col];
+      if (!cfgCol) return sendJson(res, 404, { error: 'Koleksi tidak dikenal' });
+      const payload = await readJsonBody(req);
+      const data = payload.data || {};
+      const err = validateItem(col, data);
+      if (err) return sendJson(res, 400, { error: err });
+
+      const slug = path.basename(payload.slug ? slugify(payload.slug) : slugify(data.title));
+      const relPath = `src/content/${col}/${slug}.${cfgCol.ext}`;
+
+      if (payload.originalSlug && payload.originalSlug !== slug) {
+        const oldRel = `src/content/${col}/${path.basename(payload.originalSlug)}.${cfgCol.ext}`;
+        stageDelete(root, oldRel);
+      }
+
+      if (cfgCol.ext === 'json') {
+        stageTextChange(root, relPath, JSON.stringify(data, null, 2) + '\n');
+      } else {
+        const words = (payload.body || '').trim().split(/\s+/).filter(Boolean).length;
+        if (!data.reading_time && (col === 'jurnal' || col === 'gagasan' || col === 'jurnal-en' || col === 'gagasan-en')) {
+          data.reading_time = Math.max(1, Math.round(words / 200));
+        }
+        stageTextChange(root, relPath, serializeMarkdownFile(data, payload.body || '', yaml));
+      }
+      return sendJson(res, 200, { ok: true, slug, pendingCount: pendingChanges.size });
+    }
+
+    // 5. Quick Approve Draft -> Published
+    if (req.method === 'POST' && pathname === '/approve') {
+      const { collection: col, slug } = await readJsonBody(req);
+      const cfgCol = COLLECTIONS[col];
+      if (!cfgCol) return sendJson(res, 404, { error: 'Koleksi tidak dikenal' });
+      const safeSlug = path.basename(slug);
+      const relPath = `src/content/${col}/${safeSlug}.${cfgCol.ext}`;
+      const fpath = path.join(root, relPath);
+      if (!fs.existsSync(fpath)) return sendJson(res, 404, { error: 'Item tidak ditemukan' });
+      const raw = fs.readFileSync(fpath, 'utf-8');
+      if (cfgCol.ext === 'json') {
+        const d = JSON.parse(raw);
+        const err = validateItem(col, d);
+        if (err) return sendJson(res, 400, { error: err });
+        d.status = 'published';
+        if ('last_verified_at' in d) d.last_verified_at = new Date().toISOString().slice(0, 10);
+        stageTextChange(root, relPath, JSON.stringify(d, null, 2) + '\n');
+      } else {
+        const parsed = parseMarkdownFile(raw, yaml);
+        parsed.data.status = 'published';
+        stageTextChange(root, relPath, serializeMarkdownFile(parsed.data, parsed.body, yaml));
+      }
+      return sendJson(res, 200, { ok: true, pendingCount: pendingChanges.size });
+    }
+
+    // 6. Delete Item
+    if (req.method === 'DELETE' && itemMatch) {
+      const [, col, slug] = itemMatch;
+      const cfgCol = COLLECTIONS[col];
+      if (!cfgCol) return sendJson(res, 404, { error: 'Koleksi tidak dikenal' });
+      const relPath = `src/content/${col}/${path.basename(slug)}.${cfgCol.ext}`;
+      stageDelete(root, relPath);
+      return sendJson(res, 200, { ok: true, pendingCount: pendingChanges.size });
+    }
+
+    // 7. Upload Image
+    if (req.method === 'POST' && pathname === '/upload-image') {
+      const { filename, base64 } = await readJsonBody(req);
+      if (!base64) return sendJson(res, 400, { error: 'Data gambar kosong.' });
+      const ext = (path.extname(filename || '.jpg') || '.jpg').toLowerCase();
+      const safeExt = ['.jpg', '.jpeg', '.png', '.webp'].includes(ext) ? ext : '.jpg';
+      const cleanName = `${slugify(path.basename(filename || 'foto', ext))}-${Date.now().toString().slice(-4)}${safeExt}`;
+      const buf = Buffer.from(base64, 'base64');
+      if (buf.length > 8 * 1024 * 1024) {
+        return sendJson(res, 400, { error: 'Ukuran gambar melebihi batas 8 MB.' });
+      }
+      const publicPath = `/images/uploads/${cleanName}`;
+      stageBinaryChange(root, distDir, `public/images/uploads/${cleanName}`, publicPath, buf);
+      return sendJson(res, 200, { ok: true, path: publicPath, pendingCount: pendingChanges.size });
+    }
+
+    // 8. Analyze PDF (pure JS — works cleanly on Linux Railway)
+    if (req.method === 'POST' && pathname === '/analyze-pdf') {
+      const { filename, base64, kind } = await readJsonBody(req);
+      if (!base64) return sendJson(res, 400, { error: 'Data PDF kosong.' });
+      const targetKind = kind === 'publikasi' ? 'publikasi' : 'arsip';
+      const cleanSlug = slugify(path.basename(filename || 'dokumen', '.pdf'));
+      const pdfName = `${cleanSlug}.pdf`;
+      const buf = Buffer.from(base64, 'base64');
+      const sizeMb = Number((buf.length / (1024 * 1024)).toFixed(2));
+      const publicPath = `/files/${targetKind}/${pdfName}`;
+      stageBinaryChange(root, distDir, `public/files/${targetKind}/${pdfName}`, publicPath, buf);
+
+      const title = path.basename(filename || 'Dokumen', '.pdf').replace(/[_-]+/g, ' ').trim();
+      const year = new Date().getFullYear();
+
+      return sendJson(res, 200, {
+        ok: true,
+        slug: cleanSlug,
+        title,
+        year,
+        sizeMb,
+        fileSizeLabel: `${sizeMb.toFixed(2)} MB`,
+        pages: null,
+        pdfUrl: publicPath,
+        coverImage: targetKind === 'publikasi' ? '/images/design-2025/photo-6.jpg' : '',
+        pendingCount: pendingChanges.size,
+      });
+    }
+
+    // 9. Publish all pending changes to GitHub in 1 atomic commit
+    if (req.method === 'POST' && pathname === '/publish') {
+      const payload = await readJsonBody(req);
+      const commitMsg = (payload?.message || 'Pembaruan konten melalui Spektakel Studio Online').trim();
+      const result = await commitPendingToGitHub(cfg, commitMsg);
+      return sendJson(res, 200, result);
+    }
+
+    return sendJson(res, 404, { error: 'Endpoint Studio tidak ditemukan.' });
+  } catch (err) {
+    return sendJson(res, 500, { error: err?.message || String(err) });
+  }
+}

@@ -3,8 +3,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';
 import crypto from 'node:crypto';
+import { handleOnlineStudioApi } from './studio-online-api.mjs';
 
-const DIST_DIR = path.resolve(process.cwd(), 'dist');
+const ROOT_DIR = process.cwd();
+const DIST_DIR = path.resolve(ROOT_DIR, 'dist');
 const PORT = Number(process.env.PORT || 4321);
 const HOST = process.env.HOST || '0.0.0.0';
 
@@ -178,11 +180,15 @@ function sendFile(req, res, filePath, statusCode = 200) {
   const contentType = MIME_TYPES[ext] || 'application/octet-stream';
   const urlPath = new URL(req.url || '/', 'http://localhost').pathname;
 
+  const isPrivateRoute = urlPath === '/studio' || urlPath.startsWith('/studio/') || urlPath === '/admin' || urlPath.startsWith('/admin/');
   res.setHeader('Content-Type', contentType);
-  res.setHeader('Cache-Control', statusCode === 404 ? 'no-store' : cacheControlFor(urlPath, ext));
+  res.setHeader(
+    'Cache-Control',
+    statusCode === 404 || isPrivateRoute ? 'private, no-store' : cacheControlFor(urlPath, ext)
+  );
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
-  if (IS_STAGING) {
+  if (IS_STAGING || isPrivateRoute) {
     res.setHeader('X-Robots-Tag', 'noindex, nofollow, noarchive');
   }
 
@@ -239,14 +245,25 @@ function sendFile(req, res, filePath, statusCode = 200) {
 }
 
 const server = http.createServer((req, res) => {
+  const reqUrl = new URL(req.url || '/', 'http://localhost');
+  const pathname = reqUrl.pathname;
+
+  // Online Spektakel Studio API (authenticated via HttpOnly signed cookie)
+  if (pathname.startsWith('/api/studio/') || pathname === '/api/studio') {
+    if (!['GET', 'POST', 'DELETE'].includes(req.method || '')) {
+      res.statusCode = 405;
+      res.end('Method Not Allowed');
+      return;
+    }
+    handleOnlineStudioApi(req, res, { root: ROOT_DIR, distDir: DIST_DIR });
+    return;
+  }
+
   if (req.method !== 'GET' && req.method !== 'HEAD') {
     res.statusCode = 405;
     res.end('Method Not Allowed');
     return;
   }
-
-  const reqUrl = new URL(req.url || '/', 'http://localhost');
-  const pathname = reqUrl.pathname;
 
   // Always allow Railway health checks without Basic Auth
   if (pathname === '/healthz') {

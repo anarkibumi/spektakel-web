@@ -140,6 +140,17 @@ export default function spektakelStudioPlugin() {
           const reqUrl = new URL(req.url || '/', 'http://localhost');
           const pathname = reqUrl.pathname;
 
+          // 0. Session Check (local laptop mode is always authenticated)
+          if (req.method === 'GET' && pathname === '/auth/me') {
+            return sendJson(res, 200, {
+              mode: 'local',
+              configured: true,
+              githubReady: true,
+              authenticated: true,
+              user: 'Studio Lokal',
+            });
+          }
+
           // 1. Summary Dashboard + Smart Reminders + Git Status
           if (req.method === 'GET' && pathname === '/summary') {
             const counts = {};

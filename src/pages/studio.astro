@@ -116,7 +116,85 @@ import '../styles/global.css';
     </style>
   </head>
   <body class="bg-[#FAFAF9] text-[#171614] antialiased m-0 min-h-screen">
-    <div id="studio-app" class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Loading State saat mengecek sesi -->
+    <div id="studio-boot-loader" class="min-h-screen flex items-center justify-center p-6">
+      <div class="text-center space-y-3">
+        <img src="/images/brand/logo-spektakel-orange.png" alt="Spektakel" class="h-6 w-auto mx-auto" />
+        <p class="text-xs text-[#657790] font-medium">Memuat Spektakel Studio...</p>
+      </div>
+    </div>
+
+    <!-- Layar Login Aman (Mode Online Railway) -->
+    <div id="studio-login-screen" class="hidden min-h-screen flex items-center justify-center p-5 bg-[#FAFAF9]">
+      <div class="w-full max-w-md bg-white rounded-2xl border border-[#E5E4E2] shadow-sm p-7 sm:p-8">
+        <div class="text-center mb-6">
+          <img src="/images/brand/logo-spektakel-orange.png" alt="Spektakel" class="h-6 w-auto mx-auto mb-3" />
+          <h1 class="text-xl font-extrabold tracking-tight text-[#171614]">Spektakel Studio</h1>
+          <p class="text-xs text-[#657790] mt-1">
+            Masuk untuk mengelola tulisan, arsip, direktori, dan teks website Spektakel.
+          </p>
+        </div>
+
+        <div id="login-unconfigured" class="hidden mb-5 p-4 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 leading-relaxed">
+          <strong class="block font-bold mb-1">Password Studio Online belum dipasang di Railway</strong>
+          Buka proyek Railway → <strong>Variables</strong>, lalu tambahkan <code>STUDIO_PASSWORD</code> (dan <code>GITHUB_TOKEN</code> untuk menayangkan perubahan), lalu tunggu Railway selesai restart.
+        </div>
+
+        <div id="login-error" class="hidden mb-4 px-3.5 py-2.5 rounded-lg bg-red-50 border border-red-200 text-xs font-semibold text-red-700"></div>
+
+        <form id="studio-login-form" class="space-y-4 text-xs sm:text-sm">
+          <div>
+            <label for="login-username" class="block text-xs font-semibold text-[#171614] mb-1.5">Username</label>
+            <input
+              id="login-username"
+              name="username"
+              type="text"
+              autocomplete="username"
+              required
+              placeholder="spektakel"
+              class="w-full px-3.5 py-2.5 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] focus:bg-white focus:outline-none focus:border-[#EB4F27] text-sm"
+            />
+          </div>
+
+          <div>
+            <label for="login-password" class="block text-xs font-semibold text-[#171614] mb-1.5">Password</label>
+            <div class="relative">
+              <input
+                id="login-password"
+                name="password"
+                type="password"
+                autocomplete="current-password"
+                required
+                placeholder="Masukkan password Studio"
+                class="w-full px-3.5 py-2.5 pr-16 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] focus:bg-white focus:outline-none focus:border-[#EB4F27] text-sm"
+              />
+              <button
+                id="toggle-login-pass"
+                type="button"
+                class="absolute right-2.5 top-1/2 -translate-y-1/2 px-2 py-1 text-[11px] font-semibold text-[#657790] hover:text-[#171614] cursor-pointer"
+              >
+                Lihat
+              </button>
+            </div>
+          </div>
+
+          <button
+            id="btn-login-submit"
+            type="submit"
+            class="w-full py-2.5 px-4 rounded-lg bg-[#EB4F27] hover:bg-[#C84520] text-white text-sm font-bold transition cursor-pointer disabled:opacity-50"
+          >
+            Masuk ke Studio
+          </button>
+        </form>
+
+        <div class="mt-6 pt-5 border-t border-[#E5E4E2] flex items-center justify-between text-xs text-[#657790]">
+          <a href="/" class="hover:text-[#EB4F27] font-medium">← Kembali ke Website</a>
+          <span class="text-[11px]">Sesi aman 7 hari</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="studio-app" class="hidden min-h-screen flex flex-col lg:flex-row">
       <!-- Sidebar Navigasi -->
       <aside class="w-full lg:w-64 bg-white border-b lg:border-b-0 lg:border-r border-[#E5E4E2] shrink-0 flex flex-col justify-between">
         <div>
@@ -201,7 +279,7 @@ import '../styles/global.css';
             <span>Buka Website Publik</span>
             <span>↗</span>
           </a>
-          <p class="text-[11px] text-[#657790] px-1">
+          <p id="studio-mode-label" class="text-[11px] text-[#657790] px-1">
             Mode Studio Lokal · Aman di laptop Anda
           </p>
         </div>
@@ -239,11 +317,24 @@ import '../styles/global.css';
               <span>Simpan &amp; Tayangkan</span>
               <span>↑</span>
             </button>
+            <button
+              id="btn-studio-logout"
+              type="button"
+              class="hidden px-3 py-2 rounded-lg border border-[#E5E4E2] bg-white hover:border-red-300 hover:text-red-700 text-xs font-semibold transition cursor-pointer"
+              title="Keluar dari sesi Studio"
+            >
+              Keluar
+            </button>
           </div>
         </header>
 
         <!-- Toast Notification Banner -->
         <div id="studio-toast" class="hidden mx-5 md:mx-8 mt-4 px-4 py-3 rounded-lg text-xs font-medium border"></div>
+
+        <!-- Warning jika GITHUB_TOKEN belum diatur di Railway (Mode Online) -->
+        <div id="github-warning" class="hidden mx-5 md:mx-8 mt-4 p-4 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 leading-relaxed">
+          <strong class="font-bold">GITHUB_TOKEN belum terpasang di Railway:</strong> Anda sudah bisa melihat dan mengedit konten, tetapi tombol <strong>Simpan &amp; Tayangkan ↑</strong> membutuhkan <code>GITHUB_TOKEN</code> di Railway Variables agar perubahan bisa dikirim ke GitHub.
+        </div>
 
         <!-- Local-only notice if opened on static production build -->
         <div id="static-warning" class="hidden mx-5 md:mx-8 mt-6 p-6 rounded-xl bg-[#FBE6DC] border border-[#EB4F27]/30 text-sm">
@@ -478,6 +569,8 @@ import '../styles/global.css';
       let summaryData = null;
       let currentItems = [];
       let editingState = null;
+      let studioMode = 'local';
+      let studioPendingCount = 0;
 
       function esc(s) {
         return String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -491,11 +584,31 @@ import '../styles/global.css';
           tone === 'error'
             ? 'mx-5 md:mx-8 mt-4 px-4 py-3 rounded-lg text-xs font-semibold border bg-red-50 border-red-200 text-red-800'
             : 'mx-5 md:mx-8 mt-4 px-4 py-3 rounded-lg text-xs font-semibold border bg-emerald-50 border-emerald-200 text-emerald-800';
-        setTimeout(() => el.classList.add('hidden'), 6000);
+        setTimeout(() => el.classList.add('hidden'), 6500);
+      }
+
+      function showLoginScreen(unconfigured = false, errorMsg = '') {
+        document.getElementById('studio-boot-loader')?.classList.add('hidden');
+        document.getElementById('studio-app')?.classList.add('hidden');
+        document.getElementById('studio-login-screen')?.classList.remove('hidden');
+        const uncEl = document.getElementById('login-unconfigured');
+        const subBtn = document.getElementById('btn-login-submit');
+        if (uncEl) uncEl.classList.toggle('hidden', !unconfigured);
+        if (subBtn) subBtn.disabled = unconfigured;
+        const errEl = document.getElementById('login-error');
+        if (errEl) {
+          if (errorMsg) {
+            errEl.textContent = errorMsg;
+            errEl.classList.remove('hidden');
+          } else {
+            errEl.classList.add('hidden');
+          }
+        }
       }
 
       async function api(path, opts = {}) {
         const res = await fetch('/api/studio' + path, {
+          credentials: 'same-origin',
           headers: { 'Content-Type': 'application/json' },
           ...opts,
         });
@@ -504,6 +617,10 @@ import '../styles/global.css';
           throw new Error('STATIC_MODE');
         }
         const json = await res.json();
+        if (res.status === 401 && path !== '/auth/login') {
+          showLoginScreen(false, json.error || 'Sesi berakhir. Silakan masuk kembali.');
+          throw new Error('AUTH_REQUIRED');
+        }
         if (!res.ok) throw new Error(json.error || 'Terjadi kesalahan sistem');
         return json;
       }
@@ -522,6 +639,7 @@ import '../styles/global.css';
           const pill = document.getElementById('git-status-pill');
           if (pill) {
             const { dirty, ahead } = summaryData.git;
+            studioPendingCount = Number(dirty || 0) + Number(ahead || 0);
             if (dirty > 0 || ahead > 0) {
               pill.textContent = `${dirty} perubahan belum ditayangkan`;
               pill.className = 'px-3 py-1.5 rounded-full text-xs font-semibold bg-[#FBE6DC] text-[#EB4F27]';
@@ -1683,6 +1801,58 @@ import '../styles/global.css';
       }
 
       function fileToBase64(file) {
+        const isOptimizableImage =
+          file &&
+          typeof file.type === 'string' &&
+          file.type.startsWith('image/') &&
+          !file.type.includes('svg') &&
+          !file.type.includes('gif');
+
+        if (isOptimizableImage) {
+          return new Promise((resolve, reject) => {
+            const objUrl = URL.createObjectURL(file);
+            const img = new Image();
+            img.onload = () => {
+              URL.revokeObjectURL(objUrl);
+              const maxDim = 1600;
+              const needsResize = img.width > maxDim || img.height > maxDim || file.size > 900 * 1024;
+              if (!needsResize) {
+                const reader = new FileReader();
+                reader.onload = () => resolve(String(reader.result).split(',')[1]);
+                reader.onerror = reject;
+                reader.readAsDataURL(file);
+                return;
+              }
+              const scale = Math.min(1, maxDim / Math.max(img.width, img.height));
+              const w = Math.max(1, Math.round(img.width * scale));
+              const h = Math.max(1, Math.round(img.height * scale));
+              const canvas = document.createElement('canvas');
+              canvas.width = w;
+              canvas.height = h;
+              const ctx = canvas.getContext('2d');
+              if (!ctx) {
+                const reader = new FileReader();
+                reader.onload = () => resolve(String(reader.result).split(',')[1]);
+                reader.onerror = reject;
+                reader.readAsDataURL(file);
+                return;
+              }
+              ctx.drawImage(img, 0, 0, w, h);
+              const outMime = file.type === 'image/png' && file.size < 1.5 * 1024 * 1024 ? 'image/png' : 'image/jpeg';
+              const dataUrl = canvas.toDataURL(outMime, 0.86);
+              resolve(dataUrl.split(',')[1]);
+            };
+            img.onerror = () => {
+              URL.revokeObjectURL(objUrl);
+              const reader = new FileReader();
+              reader.onload = () => resolve(String(reader.result).split(',')[1]);
+              reader.onerror = reject;
+              reader.readAsDataURL(file);
+            };
+            img.src = objUrl;
+          });
+        }
+
         return new Promise((resolve, reject) => {
           const reader = new FileReader();
           reader.onload = () => resolve(String(reader.result).split(',')[1]);
@@ -2507,8 +2677,110 @@ import '../styles/global.css';
         });
       }
 
-      // Boot
-      switchView('dashboard');
+      // Login, Logout & Boot Sequence
+      window.addEventListener('beforeunload', (e) => {
+        if (studioMode === 'online' && studioPendingCount > 0) {
+          e.preventDefault();
+          e.returnValue = '';
+        }
+      });
+
+      document.getElementById('toggle-login-pass')?.addEventListener('click', () => {
+        const inp = document.getElementById('login-password');
+        const btn = document.getElementById('toggle-login-pass');
+        if (!inp || !btn) return;
+        const isPass = inp.type === 'password';
+        inp.type = isPass ? 'text' : 'password';
+        btn.textContent = isPass ? 'Sembunyikan' : 'Lihat';
+      });
+
+      document.getElementById('studio-login-form')?.addEventListener('submit', async (ev) => {
+        ev.preventDefault();
+        const errEl = document.getElementById('login-error');
+        const subBtn = document.getElementById('btn-login-submit');
+        const username = document.getElementById('login-username')?.value.trim() || '';
+        const password = document.getElementById('login-password')?.value || '';
+        if (errEl) errEl.classList.add('hidden');
+        if (subBtn) {
+          subBtn.disabled = true;
+          subBtn.textContent = 'Memverifikasi...';
+        }
+        try {
+          await api('/auth/login', {
+            method: 'POST',
+            body: JSON.stringify({ username, password }),
+          });
+          document.getElementById('login-password').value = '';
+          await bootStudio();
+        } catch (err) {
+          if (errEl) {
+            errEl.textContent = err.message || 'Gagal masuk.';
+            errEl.classList.remove('hidden');
+          }
+        } finally {
+          if (subBtn) {
+            subBtn.disabled = false;
+            subBtn.textContent = 'Masuk ke Studio';
+          }
+        }
+      });
+
+      document.getElementById('btn-studio-logout')?.addEventListener('click', async () => {
+        if (studioPendingCount > 0 && !confirm(`Masih ada ${studioPendingCount} perubahan yang belum ditayangkan ke GitHub. Tetap keluar?`)) {
+          return;
+        }
+        try {
+          await api('/auth/logout', { method: 'POST' });
+        } catch {
+          // ignore
+        }
+        studioPendingCount = 0;
+        showLoginScreen(false);
+      });
+
+      async function bootStudio() {
+        try {
+          const auth = await api('/auth/me');
+          studioMode = auth.mode === 'online' ? 'online' : 'local';
+
+          if (!auth.authenticated) {
+            showLoginScreen(!auth.configured);
+            return;
+          }
+
+          document.getElementById('studio-boot-loader')?.classList.add('hidden');
+          document.getElementById('studio-login-screen')?.classList.add('hidden');
+          document.getElementById('studio-app')?.classList.remove('hidden');
+
+          const modeLabel = document.getElementById('studio-mode-label');
+          const logoutBtn = document.getElementById('btn-studio-logout');
+          const ghWarn = document.getElementById('github-warning');
+
+          if (studioMode === 'online') {
+            if (modeLabel) modeLabel.textContent = `Mode Online · Masuk sebagai ${auth.user || 'Admin'}`;
+            logoutBtn?.classList.remove('hidden');
+            ghWarn?.classList.toggle('hidden', Boolean(auth.githubReady));
+          } else {
+            if (modeLabel) modeLabel.textContent = 'Mode Studio Lokal · Aman di laptop Anda';
+            logoutBtn?.classList.add('hidden');
+            ghWarn?.classList.add('hidden');
+          }
+
+          await switchView('dashboard');
+        } catch (err) {
+          if (err.message === 'STATIC_MODE') {
+            document.getElementById('studio-boot-loader')?.classList.add('hidden');
+            document.getElementById('studio-app')?.classList.remove('hidden');
+            document.getElementById('static-warning')?.classList.remove('hidden');
+            const pill = document.getElementById('git-status-pill');
+            if (pill) pill.textContent = 'Mode Online (Read-only)';
+          } else {
+            showLoginScreen(false, err.message);
+          }
+        }
+      }
+
+      bootStudio();
     </script>
   </body>
 </html>
