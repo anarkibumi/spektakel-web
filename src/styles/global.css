@@ -18,6 +18,7 @@
   --color-surface-muted: #F2F2F1;
   --color-border-subtle: #E5E4E2;
   --color-ink-primary: #171614;
+  --color-ink-secondary: #33312E;
   --color-ink-muted: #657790;
 
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -113,7 +114,7 @@
   border-left: 3px solid var(--color-brand-primary);
   padding: 0.35rem 0 0.35rem 1.25rem;
   margin: 1.5rem 0;
-  color: var(--color-ink-muted);
+  color: var(--color-ink-secondary);
 }
 .prose-spektakel figure {
   margin: 2rem 0;
