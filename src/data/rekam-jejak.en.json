@@ -81,20 +81,40 @@
     ],
     "note": ""
   },
-  "temu-komunitas-film-dan-jazz-calung": {
-    "title": "Indonesian Film Communities Gathering & Jazz Calung Residency",
+  "temu-komunitas-film-indonesia": {
+    "title": "Indonesian Film Communities Gathering (TKFI)",
     "year_range": "2018",
-    "partner": "National Film Community Network, Kencana Laras & IFI",
-    "location": "Sukabumi & Banyumas",
+    "partner": "Sukabumi Film Community, Cinema Poetica, BEKRAF, Indonesian Film Board (BPI), MoEC & Sukabumi Regency Government",
+    "location": "Sukabumi Regency, West Java",
     "role_scope": ["Program Architecture", "Governance", "Accompaniment"],
-    "cover_caption": "Cross-regional community gathering and collaborative residency anchored by local hosts.",
-    "context_challenge": "Cultural communities outside metropolitan centers often lack cross-regional meeting spaces and practical governance access for collaborative national and international projects.",
-    "governance_approach": "In Sukabumi, Spektakel accompanied the local host community through three months of organizational training and institutional coordination. In Banyumas, Spektakel designed a short residency pairing French ensemble Ozma with traditional calung group Kencana Laras, using ticket proceeds as a direct community grant.",
-    "impact_learnings": "Local-host ownership and community-centered residencies generate far more durable organizational knowledge transfer than top-down touring events.",
+    "cover_caption": "Open-air screening and national gathering of 98 film communities in Sukabumi at TKFI 2018.",
+    "context_challenge": "Independent film communities across Indonesia needed a dedicated national forum to gather, share information, exchange knowledge, and strengthen networks so new regional cinema ideas could grow collaboratively. At this scale, the core challenge was ensuring a host community outside major metropolitan centers possessed resilient organizational capacity and cross-institutional backing—especially with participants traveling at their own expense across islands while accommodation and meals during the forum were covered by the organizer.",
+    "governance_approach": "Spektakel partnered with Sukabumi Film Community as the local host and delivered three months of intensive organizational training prior to the gathering. At the ecosystem level, Spektakel collaborated with the Creative Economy Agency (BEKRAF), the Indonesian Film Board (BPI), the Ministry of Education and Culture, the Sukabumi Regency Government, and Cinema Poetica—aligning each institution's programs to reinforce the gathering's shared agenda.",
+    "impact_learnings": "Centering a local community as host alongside coordinated public-institutional support created an inclusive national forum—bringing together 335 participants from 98 communities across 41 cities and regencies (spanning Java, 3 communities from Sumatra, 2 from Kalimantan, 2 from Sulawesi, and 1 from Maluku) while transferring durable organizational capacity to the host region.",
     "key_outcomes": [
-      "335 participants from 98 film communities across 41 cities and regencies exchanging practice and governance",
-      "3 collaborative musical works and direct ticket-proceeds grant for Kencana Laras calung ensemble (1,200 attendees)"
+      "National-scale film community gathering anchored by a local host community",
+      "335 participants from 98 film communities across 41 cities and regencies spanning Java, Sumatra, Kalimantan, Sulawesi, and Maluku",
+      "25 speakers and mentors across film practice and community governance",
+      "10+ national and regional media coverages"
     ],
-    "note": ""
+    "note": "The 2018 Indonesian Film Communities Gathering in Sukabumi demonstrated that strengthening Indonesia's film ecosystem relies on peer-to-peer regional exchange—where three months of shared organizational preparation matter just as much as the forum itself."
+  },
+  "residensi-jazz-calung": {
+    "title": "Jazz Calung Residency",
+    "year_range": "2018",
+    "partner": "Kencana Laras, Tsang Dao Production, Institut Français d'Indonésie (IFI) & Caping Park",
+    "location": "Banyumas, Central Java",
+    "role_scope": ["Program Architecture", "Governance", "Accompaniment"],
+    "cover_caption": "Two-day collaborative music residency between French jazz ensemble Ozma and traditional calung group Kencana Laras at their rehearsal house in Banyumas.",
+    "context_challenge": "During French jazz group Ozma's tour of Indonesia, their agent Tsang Dao Production approached Spektakel to design a project offering a deeper cultural encounter rather than a routine tour stop. Spektakel proposed a short collaborative residency with traditional calung ensemble Kencana Laras in Banyumas, Central Java—supported by the French Institute in Indonesia (IFI) / Embassy of France—culminating in a public concert.",
+    "governance_approach": "Spektakel collaborated directly with Kencana Laras and Banyumas creative communities, providing short residency project-management training so local partners could co-manage cross-cultural production. Partnering with Caping Park as venue and co-marketing collaborator, the two-day residency took place at Kencana Laras's own rehearsal space—producing three collaborative pieces blending traditional calung with modern jazz and electronics for a large open-air stage.",
+    "impact_learnings": "Grounding an international residency inside a traditional ensemble's own rehearsal space—paired with channeling concert ticket proceeds back as a direct community grant—fostered genuine artistic reciprocity and inspired local communities in Banyumas to initiate similar collaborative projects.",
+    "key_outcomes": [
+      "3 collaborative musical compositions created by Ozma (France) and Kencana Laras during the 2-day residency",
+      "1,200 attendees at the open-air collaborative concert at Caping Park, Banyumas",
+      "Direct grant from concert ticket sales supporting Kencana Laras calung ensemble",
+      "Inspired local creative communities in Banyumas to initiate similar cross-cultural collaborations"
+    ],
+    "note": "The Jazz Calung Residency showed that cross-border cultural collaboration can go well beyond a single concert night when traditional artists' rehearsal spaces become the primary meeting ground and ticketing economics directly reinvest in the host community."
   }
 }
