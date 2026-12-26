@@ -6,6 +6,7 @@ interface ContributorRecord {
   slug: string;
   name: string;
   bio: string;
+  bio_en?: string;
   url?: string;
   avatar?: string;
   roles: string[];
@@ -43,7 +44,7 @@ for (const c of allContributors) {
 
 const IGNORE_NAMES = new Set(['dari berbagai sumber', 'various', 'istimewa', 'dok. pribadi', 'dokumentasi']);
 
-const merged = new Map<string, { name: string; slug: string; roles: string[]; bio: string; avatar: string; url: string; totalWorks: number }>();
+const merged = new Map<string, { name: string; slug: string; roles: string[]; bio: string; bio_en: string; avatar: string; url: string; totalWorks: number }>();
 
 function addPerson(rawName: string, roleLabel: string) {
   const clean = (rawName || '').trim();
@@ -56,6 +57,7 @@ function addPerson(rawName: string, roleLabel: string) {
       slug: key,
       roles: [roleLabel],
       bio: match?.bio || '',
+      bio_en: match?.bio_en || '',
       avatar: match?.avatar || '',
       url: match?.url || '',
       totalWorks: match?.articles?.length || 0,
@@ -112,13 +114,13 @@ const list = Array.from(merged.values());
               </span>
               {person.totalWorks > 1 && (
                 <span class="text-[11px] font-mono text-ink-muted">
-                  · {person.totalWorks} {isEN ? 'works' : 'karya'}
+                  {`· ${person.totalWorks} ${isEN ? 'works' : 'karya'}`}
                 </span>
               )}
             </div>
 
-            {person.bio ? (
-              <p class="text-xs text-ink-muted leading-relaxed">{person.bio}</p>
+            {(isEN && person.bio_en ? person.bio_en : person.bio) ? (
+              <p class="text-xs text-ink-muted leading-relaxed">{isEN && person.bio_en ? person.bio_en : person.bio}</p>
             ) : (
               <p class="text-xs text-ink-muted leading-relaxed">
                 {isEN
