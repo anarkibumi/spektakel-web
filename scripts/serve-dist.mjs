@@ -244,6 +244,76 @@ function sendFile(req, res, filePath, statusCode = 200) {
   }
 }
 
+const LEGACY_STATIC_REDIRECTS = new Map([
+  ['/terbaru', '/jurnal-budaya'],
+  ['/page/tentang-kami', '/tentang-kami'],
+  ['/page/bekerja-sama-dengan-kami', '/tentang-kami'],
+  ['/page/menulis-untuk-kami', '/tentang-kami'],
+  ['/page/faq', '/tentang-kami'],
+  ['/page/kebijakan-privasi', '/tentang-kami'],
+  ['/page/kontributor', '/kontributor'],
+  ['/rubrik/sorotan', '/jurnal-budaya?rubrik=sorotan'],
+  ['/rubrik/ini-indonesia', '/jurnal-budaya?rubrik=ini-indonesia'],
+  ['/rubrik/eksplorasi', '/jurnal-budaya?rubrik=eksplorasi'],
+  ['/rubrik/opini', '/gagasan'],
+  ['/sorotan', '/jurnal-budaya?rubrik=sorotan'],
+  ['/ini-indonesia', '/jurnal-budaya?rubrik=ini-indonesia'],
+  ['/eksplorasi', '/jurnal-budaya?rubrik=eksplorasi'],
+  ['/opini', '/gagasan'],
+]);
+
+function hasDistPage(routePrefix, slug) {
+  const target = path.join(DIST_DIR, routePrefix, slug, 'index.html');
+  if (!target.startsWith(DIST_DIR)) return false;
+  try {
+    return fs.statSync(target).isFile();
+  } catch {
+    return false;
+  }
+}
+
+function resolveLegacyRedirect(urlPathname) {
+  let decoded;
+  try {
+    decoded = decodeURIComponent(urlPathname);
+  } catch {
+    return null;
+  }
+  const trimmed = decoded.length > 1 ? decoded.replace(/\/+$/, '') : decoded;
+  const lower = trimmed.toLowerCase();
+
+  if (LEGACY_STATIC_REDIRECTS.has(lower)) {
+    return LEGACY_STATIC_REDIRECTS.get(lower);
+  }
+
+  // Legacy Jurnal Budaya article paths: /sorotan/<slug>, /ini-indonesia/<slug>, /eksplorasi/<slug>, /budaya-teknologi/<slug>
+  const jurnalMatch = trimmed.match(/^\/(?:sorotan|ini-indonesia|eksplorasi|budaya-teknologi)\/([a-z0-9-]+)$/i);
+  if (jurnalMatch) {
+    const slug = jurnalMatch[1].toLowerCase();
+    if (hasDistPage('jurnal-budaya', slug)) return `/jurnal-budaya/${slug}`;
+    if (hasDistPage('gagasan', slug)) return `/gagasan/${slug}`;
+    return null;
+  }
+
+  // Legacy Gagasan / Opini article paths: /opini/<slug>
+  const opiniMatch = trimmed.match(/^\/opini\/([a-z0-9-]+)$/i);
+  if (opiniMatch) {
+    const slug = opiniMatch[1].toLowerCase();
+    if (hasDistPage('gagasan', slug)) return `/gagasan/${slug}`;
+    if (hasDistPage('jurnal-budaya', slug)) return `/jurnal-budaya/${slug}`;
+    return null;
+  }
+
+  // Legacy contributor profile paths: /author/<slug>
+  const authorMatch = trimmed.match(/^\/author\/([a-z0-9-]+)$/i);
+  if (authorMatch) {
+    const slug = authorMatch[1].toLowerCase();
+    return `/kontributor#${slug}`;
+  }
+
+  return null;
+}
+
 const server = http.createServer((req, res) => {
   const reqUrl = new URL(req.url || '/', 'http://localhost');
   const pathname = reqUrl.pathname;
@@ -306,6 +376,18 @@ const server = http.createServer((req, res) => {
   const found = resolveFile(pathname);
   if (found) {
     return sendFile(req, res, found.filePath, 200);
+  }
+
+  // 301 Permanent Redirects for legacy pre-v1.0.0 Spektakel URLs
+  const legacyTarget = resolveLegacyRedirect(pathname);
+  if (legacyTarget) {
+    res.statusCode = 301;
+    res.setHeader('Location', legacyTarget);
+    res.setHeader('Cache-Control', IS_STAGING ? 'private, no-store' : 'public, max-age=86400');
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    if (IS_STAGING) res.setHeader('X-Robots-Tag', 'noindex, nofollow, noarchive');
+    res.end();
+    return;
   }
 
   const notFoundPage = path.join(DIST_DIR, '404.html');
