@@ -16,7 +16,7 @@
  * - Selalu menulis status: "draft" agar melewati Gerbang Kurasi 10 Menit di /studio!
  *
  * Penggunaan:
- *   GEMINI_API_KEY=... [APIFY_TOKEN=...] node scripts/ingest-direktori.mjs [--mode=all|web|ig] [--dry-run]
+ *   GEMINI_API_KEY=... [APIFY_TOKEN=...] node scripts/ingest-direktori.mjs [--mode=all|web|ig|kegiatan|dukungan] [--dry-run]
  */
 
 import fs from 'node:fs';
@@ -35,7 +35,7 @@ const TODAY = new Date().toISOString().slice(0, 10);
 
 const args = process.argv.slice(2);
 const modeArg = (args.find((a) => a.startsWith('--mode=')) || '--mode=all').split('=')[1];
-const MODE = ['all', 'web', 'ig'].includes(modeArg) ? modeArg : 'all';
+const MODE = ['all', 'web', 'ig', 'kegiatan', 'dukungan'].includes(modeArg) ? modeArg : 'all';
 const DRY_RUN = args.includes('--dry-run');
 
 const GEMINI_API_KEY = (process.env.GEMINI_API_KEY || '').trim();
@@ -733,15 +733,17 @@ ${serialized}`;
   }
 }
 
-async function runInstagramApifyPipeline(watchlist, existingKegiatan, existingDukungan, report) {
+async function runInstagramApifyPipeline(watchlist, existingKegiatan, existingDukungan, report, target = 'both') {
   const maxPosts = Math.min(15, Math.max(1, Number(watchlist.settings?.max_posts_per_account) || 5));
   const lookbackDays = Math.min(30, Math.max(1, Number(watchlist.settings?.lookback_days) || 7));
 
-  const igKegiatan = (watchlist.kegiatan || []).filter((a) => a.active !== false && a.username);
-  const igDukungan = (watchlist.dukungan || []).filter((a) => a.active !== false && a.username);
+  const runKeg = target === 'both' || target === 'kegiatan';
+  const runDuk = target === 'both' || target === 'dukungan';
+  const igKegiatan = runKeg ? (watchlist.kegiatan || []).filter((a) => a.active !== false && a.username) : [];
+  const igDukungan = runDuk ? (watchlist.dukungan || []).filter((a) => a.active !== false && a.username) : [];
 
   if (igKegiatan.length === 0 && igDukungan.length === 0) {
-    console.log('\n[Instagram Apify] Daftar akun IG Watchlist masih kosong — dilewati.');
+    console.log('\n[Instagram Apify] Daftar akun IG Watchlist untuk target ini masih kosong — dilewati.');
     return;
   }
   if (!APIFY_TOKEN) {
@@ -803,11 +805,15 @@ async function main() {
     errors: [],
   };
 
-  if (MODE === 'all' || MODE === 'web') {
+  if (MODE === 'all' || MODE === 'web' || MODE === 'dukungan') {
     await runWebDukunganPipeline(watchlist, existingDukungan, report);
   }
   if (MODE === 'all' || MODE === 'ig') {
-    await runInstagramApifyPipeline(watchlist, existingKegiatan, existingDukungan, report);
+    await runInstagramApifyPipeline(watchlist, existingKegiatan, existingDukungan, report, 'both');
+  } else if (MODE === 'kegiatan') {
+    await runInstagramApifyPipeline(watchlist, existingKegiatan, existingDukungan, report, 'kegiatan');
+  } else if (MODE === 'dukungan') {
+    await runInstagramApifyPipeline(watchlist, existingKegiatan, existingDukungan, report, 'dukungan');
   }
 
   console.log('\n==================== RINGKASAN KURASI (STATUS: DRAFT) ====================');

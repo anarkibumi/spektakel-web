@@ -857,7 +857,7 @@ export async function handleOnlineStudioApi(req, res, { root, distDir }) {
       }
 
       const payload = await readJsonBody(req);
-      const mode = ['all', 'web', 'ig'].includes(payload?.mode) ? payload.mode : 'all';
+      const mode = ['all', 'web', 'ig', 'kegiatan', 'dukungan'].includes(payload?.mode) ? payload.mode : 'all';
 
       const snapDir = (dir) => (fs.existsSync(dir) ? new Set(fs.readdirSync(dir)) : new Set());
       const kegDir = path.join(root, 'src', 'content', 'kegiatan');

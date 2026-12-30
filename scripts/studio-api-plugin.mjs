@@ -511,7 +511,7 @@ export default function spektakelStudioPlugin() {
               return sendJson(res, 200, { ok: true, running: true, alreadyRunning: true, mode: localIngestJob.mode, output: localIngestJob.output });
             }
             const payload = await readJsonBody(req);
-            const mode = ['all', 'web', 'ig'].includes(payload?.mode) ? payload.mode : 'all';
+            const mode = ['all', 'web', 'ig', 'kegiatan', 'dukungan'].includes(payload?.mode) ? payload.mode : 'all';
             const envArgs = fs.existsSync(path.join(root, '.env')) ? ['--env-file=.env'] : [];
             localIngestJob.running = true;
             localIngestJob.mode = mode;
