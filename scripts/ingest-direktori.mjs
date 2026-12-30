@@ -318,6 +318,11 @@ Ekstrak HANYA peluang nyata (hibah, pendanaan, residensi, kompetisi, lokakarya, 
 1. Terbuka untuk pelaku/komunitas/peneliti seni budaya dari Indonesia (Global, Asia, Asia Tenggara, atau khusus Indonesia). TOLAK peluang yang secara tegas dibatasi hanya untuk warga/domisili wilayah lain di luar Indonesia (misalnya "for artists in the Baltics", "EU citizens only", "UK/US residents only", "Africa only").
 2. Masih BUKA (deadline >= ${TODAY}) atau terbuka sepanjang tahun (is_rolling: true).
 3. BUKAN berita umum, BUKAN pengumuman pemenang, BUKAN laporan acara yang sudah lewat.
+4. KEBIJAKAN KURASI WAJIB — BEBAS BIAYA PENDAFTARAN (NO PAY-TO-PLAY):
+   - TOLAK kompetisi, open call, penghargaan, atau pameran yang mengenakan biaya pendaftaran (entry fee / submission fee / application fee), terlebih yang bersifat non-refundable atau rasio biaya masuk vs. manfaat/hadiahnya timpang.
+   - TOLAK "residensi" atau "lokakarya" komersial / berbayar penuh (self-funded) yang tidak menyediakan dukungan dana, beasiswa penuh, akomodasi, uang saku, atau dukungan produksi yang nyata.
+   - HANYA terima program yang benar-benar memberi dukungan nyata (bebas biaya pendaftaran, atau residensi/beasiswa/lokakarya dengan dukungan dana/ruang/pendampingan yang jelas dan kredibel).
+   - Jika tidak yakin apakah suatu kompetisi/residensi gratis atau berbayar dan ada indikasi biaya masuk/fee, LEBIH BAIK TOLAK daripada meloloskan program pay-to-play.
 
 ATURAN KETAT:
 - support_type WAJIB salah satu dari: ${DUKUNGAN_TYPES.join(', ')}
@@ -654,6 +659,10 @@ async function processIgDukunganBatch(posts, metaByUser, existingDukungan, repor
 Analisis ${batch.length} postingan Instagram berikut sekaligus.
 Ekstrak HANYA pengumuman OPEN CALL / HIBAH / RESIDENSI / KOMPETISI / LOKAKARYA / BEASISWA seni budaya yang masih BUKA (deadline >= ${TODAY} atau rolling) dan terbuka bagi pelaku budaya Indonesia.
 TOLAK recap, ucapan, berita umum, atau pengumuman pemenang.
+KEBIJAKAN KURASI WAJIB — BEBAS BIAYA PENDAFTARAN (NO PAY-TO-PLAY):
+- TOLAK kompetisi, open call, atau penghargaan yang menarik biaya pendaftaran (entry fee / submission fee / registration fee), terlebih yang non-refundable atau berpola pay-to-play.
+- TOLAK residensi/lokakarya komersial berbayar penuh (self-funded) tanpa hibah, beasiswa penuh, tunjangan, atau dukungan produksi nyata.
+- HANYA loloskan peluang yang gratis didaftar dan benar-benar memberi dukungan nyata serta kredibel bagi pelaku budaya Indonesia.
 support_type WAJIB salah satu dari: ${DUKUNGAN_TYPES.join(', ')}.
 scope WAJIB salah satu dari: Nasional, Regional, Internasional.
 
