@@ -72,6 +72,11 @@ export function getAlternatePaths(currentPath: string = '/'): { id: string; en: 
     return { id: `/jurnal-budaya/${slug}`, en: `/en/journal/${slug}` };
   }
 
+  // Direktori Sumber <-> Sources Directory
+  if (clean === '/direktori-sumber' || clean === '/en/sources-directory') {
+    return { id: '/direktori-sumber', en: '/en/sources-directory' };
+  }
+
   return { id: clean, en: '/en' };
 }
 

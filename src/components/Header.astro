@@ -14,13 +14,25 @@ const {
 const isEN = lang === 'en';
 const alt = getAlternatePaths(currentPath);
 
+const directorySubLinks = isEN
+  ? [
+      { label: 'Cultural Events', href: '/direktori-kegiatan' },
+      { label: 'Support Directory', href: '/direktori-dukungan' },
+      { label: 'Sources Directory', href: '/en/sources-directory' },
+    ]
+  : [
+      { label: 'Direktori Kegiatan', href: '/direktori-kegiatan' },
+      { label: 'Direktori Dukungan', href: '/direktori-dukungan' },
+      { label: 'Direktori Sumber', href: '/direktori-sumber' },
+    ];
+
 const navLinks = isEN
   ? [
       { label: 'Journal', href: '/en/journal' },
       { label: 'Ideas', href: '/en/ideas' },
       { label: 'Publications', href: '/publikasi' },
       { label: 'Archive', href: '/arsip' },
-      { label: 'Directory', href: '/direktori-kegiatan', matchPrefix: '/direktori' },
+      { label: 'Directory', href: '/direktori-kegiatan', matchGroup: ['/direktori', '/en/sources-directory'], dropdown: directorySubLinks },
       { label: 'About', href: '/en/about', matchGroup: ['/en/about', '/en/track-record', '/tentang-kami', '/rekam-jejak'] },
     ]
   : [
@@ -28,7 +40,7 @@ const navLinks = isEN
       { label: 'Gagasan', href: '/gagasan' },
       { label: 'Publikasi', href: '/publikasi' },
       { label: 'Arsip', href: '/arsip' },
-      { label: 'Direktori', href: '/direktori-kegiatan', matchPrefix: '/direktori' },
+      { label: 'Direktori', href: '/direktori-kegiatan', matchGroup: ['/direktori', '/en/sources-directory'], dropdown: directorySubLinks },
       { label: 'Tentang Kami', href: '/tentang-kami', matchGroup: ['/tentang-kami', '/rekam-jejak'] },
     ];
 
@@ -58,17 +70,49 @@ function isActive(link: (typeof navLinks)[number]): boolean {
 
     <!-- Navigasi Utama Desktop -->
     <nav class="hidden lg:flex items-center gap-7 text-sm font-medium" aria-label={isEN ? 'Main Navigation' : 'Navigasi Utama'}>
-      {navLinks.map((link) => (
-        <a
-          href={link.href}
-          class:list={[
-            'transition-opacity hover:opacity-100 py-1',
-            isActive(link) ? 'opacity-100 underline underline-offset-4 font-semibold' : 'opacity-90',
-          ]}
-        >
-          {link.label}
-        </a>
-      ))}
+      {navLinks.map((link) =>
+        link.dropdown ? (
+          <div class="relative group">
+            <a
+              href={link.href}
+              class:list={[
+                'inline-flex items-center gap-1 transition-opacity hover:opacity-100 py-1',
+                isActive(link) ? 'opacity-100 underline underline-offset-4 font-semibold' : 'opacity-90',
+              ]}
+            >
+              <span>{link.label}</span>
+              <svg class="w-3.5 h-3.5 opacity-80" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+              </svg>
+            </a>
+            <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition duration-150 absolute left-0 top-full pt-2 w-52 z-50">
+              <div class="rounded-lg border border-border-subtle bg-white text-ink-primary py-1.5 shadow-lg">
+                {link.dropdown.map((sub) => (
+                  <a
+                    href={sub.href}
+                    class:list={[
+                      'block px-4 py-2 text-xs font-medium hover:bg-bg-subtle hover:text-brand-primary transition',
+                      currentPath.startsWith(sub.href) ? 'text-brand-primary font-semibold bg-bg-subtle/60' : 'text-ink-primary',
+                    ]}
+                  >
+                    {sub.label}
+                  </a>
+                ))}
+              </div>
+            </div>
+          </div>
+        ) : (
+          <a
+            href={link.href}
+            class:list={[
+              'transition-opacity hover:opacity-100 py-1',
+              isActive(link) ? 'opacity-100 underline underline-offset-4 font-semibold' : 'opacity-90',
+            ]}
+          >
+            {link.label}
+          </a>
+        )
+      )}
     </nav>
 
     <!-- Kanan: Sakelar Bahasa ID/EN + Ikon Search (+ Toggle Menu Mobile) -->
@@ -138,6 +182,7 @@ function isActive(link: (typeof navLinks)[number]): boolean {
         <span class="text-xs uppercase tracking-wider text-white/70">{isEN ? 'Directory' : 'Direktori'}</span>
         <a href="/direktori-kegiatan" class="py-1 pl-2 hover:underline">{isEN ? 'Cultural Events' : 'Direktori Kegiatan'}</a>
         <a href="/direktori-dukungan" class="py-1 pl-2 hover:underline">{isEN ? 'Support & Grants' : 'Direktori Dukungan'}</a>
+        <a href={isEN ? '/en/sources-directory' : '/direktori-sumber'} class="py-1 pl-2 hover:underline">{isEN ? 'Sources Directory' : 'Direktori Sumber'}</a>
       </div>
       <div class="border-t border-white/15 pt-2 flex flex-col gap-2">
         <span class="text-xs uppercase tracking-wider text-white/70">Studio</span>
@@ -185,6 +230,7 @@ function isActive(link: (typeof navLinks)[number]): boolean {
         <a href="/publikasi" class="px-2 py-0.5 rounded bg-surface-muted text-ink-primary hover:bg-brand-tint">{isEN ? 'Publications PDF' : 'Publikasi PDF'}</a>
         <a href="/direktori-kegiatan" class="px-2 py-0.5 rounded bg-surface-muted text-ink-primary hover:bg-brand-tint">{isEN ? 'Cultural Events' : 'Kegiatan Budaya'}</a>
         <a href="/direktori-dukungan" class="px-2 py-0.5 rounded bg-surface-muted text-ink-primary hover:bg-brand-tint">{isEN ? 'Support' : 'Dukungan'}</a>
+        <a href={isEN ? '/en/sources-directory' : '/direktori-sumber'} class="px-2 py-0.5 rounded bg-surface-muted text-ink-primary hover:bg-brand-tint">{isEN ? 'Sources Directory' : 'Direktori Sumber'}</a>
       </div>
     </div>
   </div>

@@ -21,6 +21,7 @@ export async function GET() {
     '/arsip',
     '/direktori-kegiatan',
     '/direktori-dukungan',
+    '/direktori-sumber',
     '/tentang-kami',
     '/rekam-jejak',
     '/kontributor',
@@ -29,6 +30,7 @@ export async function GET() {
     '/en/track-record',
     '/en/ideas',
     '/en/journal',
+    '/en/sources-directory',
   ];
 
   const dynamicRoutes = [

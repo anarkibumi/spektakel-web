@@ -1,5 +1,5 @@
 import { defineCollection, z } from 'astro:content';
-import { glob } from 'astro/loaders';
+import { glob, file } from 'astro/loaders';
 
 const jurnal = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/jurnal' }),
@@ -225,6 +225,41 @@ const gagasanEn = defineCollection({
   }),
 });
 
+const sumberCategoryEnum = z.enum([
+  'Musik & Arsip Suara',
+  'Seni Rupa & Memori Visual',
+  'Sastra, Manuskrip & Bahasa',
+  'Film & Seni Pertunjukan',
+  'Warisan Budaya & Data Publik',
+  'Riset, Sejarah & Jejaring Kota',
+  'Wastra & Tekstil Nusantara',
+  'Arsitektur Vernakular',
+  'Kuliner & Gastronomi Nusantara',
+]);
+
+const sumber = defineCollection({
+  loader: file('./src/data/direktori-sumber.json'),
+  schema: z
+    .object({
+      id: z.string(),
+      slug: z.string(),
+      category: sumberCategoryEnum,
+      name: z.string(),
+      url: z.string(),
+      focus: z.string(),
+      verification_status: z.string(),
+      access_group: z.enum(['aktif', 'catatan_khusus']),
+      access_note: z.string().default(''),
+      internal_note: z.string().default(''),
+      status: z.enum(['draft', 'published']).default('draft'),
+      last_verified: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    })
+    .refine((data) => data.status !== 'published' || /^https?:\/\/.+/.test(data.url), {
+      message: 'Entri berstatus published wajib memiliki tautan http:// atau https:// yang valid',
+      path: ['url'],
+    }),
+});
+
 export const collections = {
   jurnal,
   gagasan,
@@ -234,5 +269,6 @@ export const collections = {
   arsip,
   kegiatan,
   dukungan,
+  sumber,
   'rekam-jejak': rekamJejak,
 };
