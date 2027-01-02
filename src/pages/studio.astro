@@ -273,6 +273,10 @@ import '../styles/global.css';
               <span>Direktori Dukungan</span>
               <span data-badge="dukungan" class="font-mono text-[11px] text-[#45433E]">-</span>
             </button>
+            <button data-view="sumber" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
+              <span>Direktori Sumber</span>
+              <span data-badge="sumber" class="font-mono text-[11px] text-[#45433E]">-</span>
+            </button>
             <button data-view="watchlist" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-left hover:bg-[#F2F2F1] transition cursor-pointer">
               <span>Sumber &amp; Watchlist</span>
               <span data-badge="watchlist" class="font-mono text-[11px] text-[#45433E]">-</span>
@@ -738,6 +742,10 @@ import '../styles/global.css';
           if (wlBadge && typeof summaryData.watchlistCount === 'number') {
             wlBadge.textContent = String(summaryData.watchlistCount);
           }
+          const sumberBadge = document.querySelector('[data-badge="sumber"]');
+          if (sumberBadge && summaryData.sumberStats && typeof summaryData.sumberStats.total === 'number') {
+            sumberBadge.textContent = String(summaryData.sumberStats.total);
+          }
           const pill = document.getElementById('git-status-pill');
           if (pill) {
             const { dirty, ahead } = summaryData.git;
@@ -770,6 +778,7 @@ import '../styles/global.css';
           { key: 'dukungan', label: 'Direktori Dukungan', sub: `${c.dukungan.published} program`, color: 'border-l-emerald-600' },
           { key: 'rekam-jejak', label: 'Rekam Jejak', sub: `${c['rekam-jejak'].published} studi kasus`, color: 'border-l-[#171614]' },
         ];
+        const sStat = summaryData.sumberStats || { total: 0, published: 0, draft: 0 };
 
         const inboxTotal = Object.values(summaryData.inboxCounts || {}).reduce((a, b) => a + b, 0);
 
@@ -792,6 +801,11 @@ import '../styles/global.css';
               <div class="text-2xl font-extrabold font-mono text-[#171614]">${inboxTotal}</div>
               <div class="text-[11px] text-[#45433E] mt-1">File menunggu di <code>KOTAK MASUK KONTEN</code></div>
             </div>
+            <button onclick="switchView('sumber')" class="text-left bg-white p-5 rounded-xl border border-[#E5E4E2] border-l-4 border-l-[#171614] hover:border-[#EB4F27] transition cursor-pointer">
+              <div class="text-xs font-semibold text-[#45433E] mb-1">Direktori Sumber</div>
+              <div class="text-2xl font-extrabold font-mono text-[#171614]">${sStat.total}</div>
+              <div class="text-[11px] text-[#45433E] mt-1">${sStat.published} situs tayang ${sStat.draft ? `· <span class="text-[#EB4F27] font-semibold">${sStat.draft} draft</span>` : ''}</div>
+            </button>
           </div>
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
@@ -877,6 +891,7 @@ import '../styles/global.css';
               <button onclick="openNew('publikasi')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">+ Tambah Publikasi PDF</button>
               <button onclick="openNew('kegiatan')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">+ Tambah Agenda Kegiatan</button>
               <button onclick="openNew('dukungan')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">+ Tambah Info Dukungan</button>
+              <button onclick="switchView('sumber')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">+ Kelola Direktori Sumber</button>
               <button onclick="switchView('site-copy')" class="px-4 py-2 rounded-lg bg-[#FBE6DC]/60 border border-[#EB4F27]/30 hover:border-[#EB4F27] text-[#EB4F27] text-xs font-semibold cursor-pointer">✎ Edit Teks Beranda &amp; Tentang Kami</button>
               <button onclick="switchView('tim-ahli')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">★ Kelola Profil Tim Ahli</button>
               <button onclick="switchView('kontributor')" class="px-4 py-2 rounded-lg bg-[#FAFAF9] border border-[#E5E4E2] hover:border-[#EB4F27] text-xs font-semibold cursor-pointer">✎ Profil Kontributor</button>
@@ -1297,6 +1312,11 @@ import '../styles/global.css';
           document.getElementById('topbar-subtitle').textContent = 'Kelola terjemahan bahasa Inggris studi kasus Rekam Jejak untuk halaman /en/track-record.';
           newBtn?.classList.add('hidden');
           await renderRekamJejakEnManager();
+        } else if (view === 'sumber') {
+          document.getElementById('topbar-title').textContent = 'Direktori Sumber (Sources Directory)';
+          document.getElementById('topbar-subtitle').textContent = 'Kelola daftar terkurasi situs arsip, basis data, katalog museum, dan lembaga riset seni budaya Indonesia.';
+          newBtn?.classList.add('hidden');
+          await renderSumberManager();
         } else if (view === 'watchlist') {
           document.getElementById('topbar-title').textContent = 'Watchlist Akun Instagram';
           document.getElementById('topbar-subtitle').textContent = 'Daftar akun sumber terpercaya untuk penarikan mingguan Apify + AI Redaktur (Direktori Kegiatan & Dukungan).';
@@ -3172,6 +3192,433 @@ import '../styles/global.css';
             const nextList = [...timAhliMembers];
             [nextList[idx], nextList[swap]] = [nextList[swap], nextList[idx]];
             await persistTimAhli(nextList, 'Urutan Tim Ahli diperbarui.');
+          });
+        });
+      }
+
+      // ================================================================
+      // VIEW: DIREKTORI SUMBER (src/data/direktori-sumber.json)
+      // ================================================================
+      const SUMBER_CATEGORIES = [
+        'Musik & Arsip Suara',
+        'Seni Rupa & Memori Visual',
+        'Sastra, Manuskrip & Bahasa',
+        'Film & Seni Pertunjukan',
+        'Warisan Budaya & Data Publik',
+        'Riset, Sejarah & Jejaring Kota',
+        'Wastra & Tekstil Nusantara',
+        'Arsitektur Vernakular',
+        'Kuliner & Gastronomi Nusantara',
+      ];
+      let sumberItems = [];
+      let sumberEditId = null; // null = closed, '__new__' = adding new, else item.id
+      let sumberQuery = '';
+      let sumberCatFilter = 'all';
+      let sumberStatusFilter = 'all';
+      let sumberPage = 1;
+
+      async function renderSumberManager() {
+        const container = document.getElementById('studio-body');
+        try {
+          const res = await api('/sumber');
+          sumberItems = Array.isArray(res.items) ? res.items : [];
+          drawSumberUI();
+        } catch (err) {
+          container.innerHTML = `<div class="p-6 rounded-xl bg-red-50 border border-red-200 text-xs text-red-800">Gagal memuat Direktori Sumber: ${esc(err.message)}</div>`;
+        }
+      }
+
+      function drawSumberUI() {
+        const container = document.getElementById('studio-body');
+        const today = new Date().toISOString().slice(0, 10);
+        const editing =
+          sumberEditId === '__new__'
+            ? {
+                id: '',
+                slug: '',
+                category: SUMBER_CATEGORIES[0],
+                name: '',
+                url: '',
+                focus: '',
+                verification_status: 'Aktif terverifikasi',
+                access_group: 'aktif',
+                access_note: '',
+                internal_note: '',
+                status: 'published',
+                last_verified: today,
+              }
+            : sumberEditId
+            ? sumberItems.find((s) => s.id === sumberEditId) || null
+            : null;
+
+        const pubCount = sumberItems.filter((s) => s.status === 'published').length;
+        const draftCount = sumberItems.filter((s) => s.status !== 'published').length;
+        const specialCount = sumberItems.filter((s) => s.access_group === 'catatan_khusus').length;
+
+        const q = sumberQuery.trim().toLowerCase();
+        const filtered = sumberItems.filter((s) => {
+          if (sumberCatFilter !== 'all' && s.category !== sumberCatFilter) return false;
+          if (sumberStatusFilter === 'published' && s.status !== 'published') return false;
+          if (sumberStatusFilter === 'draft' && s.status === 'published') return false;
+          if (sumberStatusFilter === 'catatan_khusus' && s.access_group !== 'catatan_khusus') return false;
+          if (q) {
+            const hay = `${s.name} ${s.category} ${s.url} ${s.focus} ${s.verification_status} ${s.access_note} ${s.internal_note}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        const PAGE_SIZE = 10;
+        const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+        if (sumberPage > totalPages) sumberPage = totalPages;
+        const startIdx = (sumberPage - 1) * PAGE_SIZE;
+        const pageRows = filtered.slice(startIdx, startIdx + PAGE_SIZE);
+        const pageNums = buildPageNumbers(sumberPage, totalPages);
+
+        container.innerHTML = `
+          <div class="max-w-5xl space-y-5">
+            <!-- Header Ringkasan & Tombol Tambah -->
+            <div class="bg-white rounded-xl border border-[#E5E4E2] p-5 flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h2 class="text-sm font-extrabold text-[#171614]">
+                  Direktori Sumber (${sumberItems.length} situs · ${pubCount} tayang${draftCount ? ` · ${draftCount} draft` : ''} · ${specialCount} catatan khusus)
+                </h2>
+                <p class="text-xs text-[#45433E] mt-0.5">
+                  Tampil otomatis di <code>/direktori-sumber</code> (ID) dan <code>/en/sources-directory</code> (EN). Simpan perubahan lalu klik <strong>Tayangkan Perubahan</strong> di kanan atas.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center gap-2">
+                <a href="/direktori-sumber" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] hover:border-[#EB4F27] text-xs font-semibold text-[#171614] transition">
+                  Lihat Halaman Publik ↗
+                </a>
+                <button type="button" id="btn-sumber-add" class="px-4 py-2 rounded-lg bg-[#EB4F27] hover:bg-[#C84520] text-white text-xs font-bold cursor-pointer">
+                  + Tambah Sumber Baru
+                </button>
+              </div>
+            </div>
+
+            <!-- Form Tambah / Edit Sumber -->
+            <form id="sumber-form" class="${editing ? '' : 'hidden'} bg-white rounded-xl border-2 border-[#EB4F27]/40 p-6 space-y-4 text-xs">
+              <div class="flex items-center justify-between">
+                <h3 class="text-sm font-extrabold text-[#EB4F27]">
+                  ${sumberEditId === '__new__' ? 'Tambah Sumber Referensi Baru' : `Edit Sumber: ${esc(editing?.name || '')}`}
+                </h3>
+                <button type="button" id="btn-sumber-cancel" class="text-[#45433E] hover:text-[#171614] font-semibold cursor-pointer">Batal ✕</button>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block font-semibold mb-1">Nama Situs / Inisiatif *</label>
+                  <input type="text" name="name" value="${esc(editing?.name || '')}" required placeholder="Contoh: Irama Nusantara" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                </div>
+                <div>
+                  <label class="block font-semibold mb-1">Kategori Bidang (9 Bidang Baku) *</label>
+                  <select name="category" required class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] bg-white">
+                    ${SUMBER_CATEGORIES.map(
+                      (cat) => `<option value="${esc(cat)}" ${editing?.category === cat ? 'selected' : ''}>${esc(cat)}</option>`
+                    ).join('')}
+                  </select>
+                </div>
+
+                <div class="sm:col-span-2">
+                  <label class="block font-semibold mb-1">Tautan Situs (URL)</label>
+                  <input type="text" name="url" value="${esc(editing?.url || '')}" placeholder="https://contoh-situs.org/ (wajib https:// jika Tayang; boleh kosong jika Draft)" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] font-mono" />
+                </div>
+
+                <div class="sm:col-span-2">
+                  <label class="block font-semibold mb-1">Fokus Data &amp; Pengetahuan *</label>
+                  <textarea name="focus" rows="2" required placeholder="Ringkasan koleksi, cakupan data, dan manfaat utama situs ini..." class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]">${esc(editing?.focus || '')}</textarea>
+                </div>
+
+                <div>
+                  <label class="block font-semibold mb-1">Status Publikasi *</label>
+                  <select name="status" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] bg-white">
+                    <option value="published" ${editing?.status === 'published' ? 'selected' : ''}>Tayang di Website Publik (published)</option>
+                    <option value="draft" ${editing?.status === 'draft' ? 'selected' : ''}>Draft — Disembunyikan dari Publik (draft)</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label class="block font-semibold mb-1">Kelompok Status Akses *</label>
+                  <select name="access_group" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] bg-white">
+                    <option value="aktif" ${editing?.access_group !== 'catatan_khusus' ? 'selected' : ''}>Aktif terverifikasi</option>
+                    <option value="catatan_khusus" ${editing?.access_group === 'catatan_khusus' ? 'selected' : ''}>Catatan khusus (migrasi / pemutakhiran / cermin / sekunder)</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label class="block font-semibold mb-1">Keterangan Verifikasi (Tampil di Publik)</label>
+                  <input type="text" name="verification_status" value="${esc(editing?.verification_status || 'Aktif terverifikasi')}" placeholder="Contoh: Aktif terverifikasi" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                </div>
+
+                <div>
+                  <label class="block font-semibold mb-1">Tanggal Verifikasi Terakhir</label>
+                  <input type="date" name="last_verified" value="${esc(editing?.last_verified || today)}" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] font-mono" />
+                </div>
+
+                <div class="sm:col-span-2">
+                  <label class="block font-semibold mb-1">Catatan Akses Publik (opsional — tampil di kartu website)</label>
+                  <input type="text" name="access_note" value="${esc(editing?.access_note || '')}" placeholder="Contoh: Akses dengar gratis, lisensi CC-BY-SA 4.0, dll." class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2]" />
+                </div>
+
+                <div class="sm:col-span-2">
+                  <label class="block font-semibold mb-1 text-[#45433E]">Catatan Dapur Internal (HANYA untuk redaksi di /studio — TIDAK tampil di website publik)</label>
+                  <input type="text" name="internal_note" value="${esc(editing?.internal_note || '')}" placeholder="Mis. catatan pemakaian internal, kandidat 00_MASTER_INDEX, atau link cadangan" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9]" />
+                </div>
+              </div>
+
+              <div class="flex justify-end gap-2 pt-2">
+                <button type="button" id="btn-sumber-cancel-2" class="px-4 py-2 rounded-lg border border-[#E5E4E2] font-semibold cursor-pointer">Batal</button>
+                <button type="submit" class="px-5 py-2 rounded-lg bg-[#EB4F27] hover:bg-[#C84520] text-white font-bold cursor-pointer">Simpan Sumber</button>
+              </div>
+            </form>
+
+            <!-- Bar Pencarian & Saringan -->
+            <div class="bg-white rounded-xl border border-[#E5E4E2] p-4 grid grid-cols-1 md:grid-cols-12 gap-3 text-xs">
+              <div class="md:col-span-5">
+                <input
+                  id="sumber-studio-search"
+                  type="search"
+                  value="${esc(sumberQuery)}"
+                  placeholder="Cari nama situs, fokus, URL, atau catatan..."
+                  class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] focus:outline-none focus:border-[#EB4F27]"
+                />
+              </div>
+              <div class="md:col-span-4">
+                <select id="sumber-studio-cat" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9]">
+                  <option value="all" ${sumberCatFilter === 'all' ? 'selected' : ''}>Semua Bidang (${sumberItems.length})</option>
+                  ${SUMBER_CATEGORIES.map((cat) => {
+                    const cnt = sumberItems.filter((s) => s.category === cat).length;
+                    return `<option value="${esc(cat)}" ${sumberCatFilter === cat ? 'selected' : ''}>${esc(cat)} (${cnt})</option>`;
+                  }).join('')}
+                </select>
+              </div>
+              <div class="md:col-span-3">
+                <select id="sumber-studio-status" class="w-full px-3 py-2 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9]">
+                  <option value="all" ${sumberStatusFilter === 'all' ? 'selected' : ''}>Semua Status</option>
+                  <option value="published" ${sumberStatusFilter === 'published' ? 'selected' : ''}>Tayang saja (${pubCount})</option>
+                  <option value="draft" ${sumberStatusFilter === 'draft' ? 'selected' : ''}>Draft saja (${draftCount})</option>
+                  <option value="catatan_khusus" ${sumberStatusFilter === 'catatan_khusus' ? 'selected' : ''}>Catatan Khusus (${specialCount})</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Daftar Sumber (Paginasi 10 per Halaman) -->
+            <div class="bg-white rounded-xl border border-[#E5E4E2] overflow-hidden">
+              <div class="px-5 py-3 border-b border-[#E5E4E2] bg-[#FAFAF9] flex flex-wrap items-center justify-between gap-2 text-xs text-[#45433E]">
+                <span>Menampilkan <strong>${filtered.length === 0 ? 0 : startIdx + 1}–${Math.min(startIdx + PAGE_SIZE, filtered.length)}</strong> dari <strong>${filtered.length}</strong> sumber</span>
+                <span>Halaman ${sumberPage} dari ${totalPages}</span>
+              </div>
+
+              ${
+                pageRows.length === 0
+                  ? `<div class="p-10 text-center text-xs text-[#45433E]">Tidak ada sumber yang cocok dengan pencarian atau filter ini.</div>`
+                  : `<div class="divide-y divide-[#E5E4E2]">
+                      ${pageRows
+                        .map(
+                          (s) => `
+                        <div class="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-start justify-between gap-4 hover:bg-[#FAFAF9]/70 transition">
+                          <div class="min-w-0 space-y-1.5">
+                            <div class="flex flex-wrap items-center gap-1.5 text-[11px]">
+                              <span class="px-2 py-0.5 rounded font-semibold ${
+                                s.status === 'published'
+                                  ? 'bg-emerald-50 text-emerald-800'
+                                  : 'bg-[#FBE6DC] text-[#EB4F27]'
+                              }">${s.status === 'published' ? 'Tayang' : 'Draft'}</span>
+                              <span class="px-2 py-0.5 rounded bg-[#F2F2F1] text-[#171614] font-medium">${esc(s.category)}</span>
+                              ${
+                                s.access_group === 'catatan_khusus'
+                                  ? `<span class="px-2 py-0.5 rounded bg-amber-50 text-amber-900 border border-amber-200 font-semibold">Catatan Khusus</span>`
+                                  : ''
+                              }
+                            </div>
+                            <div class="text-sm font-bold text-[#171614]">${esc(s.name)}</div>
+                            <p class="text-xs text-[#45433E] leading-relaxed">${esc(s.focus)}</p>
+                            <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-[#45433E]">
+                              ${
+                                s.url
+                                  ? `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" class="font-mono text-[#EB4F27] hover:underline break-all">${esc(s.url)} ↗</a>`
+                                  : `<span class="font-mono text-amber-800">(Belum ada tautan URL)</span>`
+                              }
+                              <span>· Verifikasi: ${esc(s.verification_status)}</span>
+                            </div>
+                            ${
+                              s.internal_note
+                                ? `<div class="text-[11px] font-mono text-[#45433E] bg-[#FAFAF9] border border-[#E5E4E2] rounded px-2 py-1 inline-block">Internal (privat): ${esc(s.internal_note)}</div>`
+                                : ''
+                            }
+                          </div>
+
+                          <div class="flex sm:flex-col items-center sm:items-end gap-2 shrink-0 text-xs">
+                            <button type="button" data-sumber-edit="${esc(s.id)}" class="px-3 py-1.5 rounded-lg border border-[#E5E4E2] bg-white hover:border-[#EB4F27] font-semibold cursor-pointer">Edit</button>
+                            <button type="button" data-sumber-toggle="${esc(s.id)}" class="px-3 py-1.5 rounded-lg border border-[#E5E4E2] bg-[#FAFAF9] hover:border-[#EB4F27] font-semibold cursor-pointer">
+                              ${s.status === 'published' ? 'Jadikan Draft' : 'Tayangkan'}
+                            </button>
+                            <button type="button" data-sumber-del="${esc(s.id)}" class="px-3 py-1.5 rounded-lg border border-red-200 text-red-700 hover:bg-red-50 font-semibold cursor-pointer">Hapus</button>
+                          </div>
+                        </div>`
+                        )
+                        .join('')}
+                    </div>`
+              }
+
+              ${
+                totalPages > 1
+                  ? `<div class="px-5 py-3 border-t border-[#E5E4E2] bg-[#FAFAF9] flex flex-wrap items-center justify-between gap-2 text-xs">
+                      <span class="text-[#45433E]">Halaman ${sumberPage} dari ${totalPages} (10 data / halaman)</span>
+                      <div class="flex flex-wrap items-center gap-1">
+                        <button type="button" data-sumber-pg="${sumberPage - 1}" ${sumberPage <= 1 ? 'disabled' : ''} class="px-2.5 py-1 rounded border border-[#E5E4E2] bg-white font-semibold disabled:opacity-40 cursor-pointer hover:border-[#EB4F27]">← Sebelumnya</button>
+                        ${pageNums
+                          .map((n) =>
+                            n === '...'
+                              ? `<span class="px-1.5 text-[#45433E]">…</span>`
+                              : `<button type="button" data-sumber-pg="${n}" class="px-2.5 py-1 rounded border font-semibold cursor-pointer ${
+                                  n === sumberPage
+                                    ? 'border-[#EB4F27] bg-[#EB4F27] text-white'
+                                    : 'border-[#E5E4E2] bg-white hover:border-[#EB4F27]'
+                                }">${n}</button>`
+                          )
+                          .join('')}
+                        <button type="button" data-sumber-pg="${sumberPage + 1}" ${sumberPage >= totalPages ? 'disabled' : ''} class="px-2.5 py-1 rounded border border-[#E5E4E2] bg-white font-semibold disabled:opacity-40 cursor-pointer hover:border-[#EB4F27]">Berikutnya →</button>
+                      </div>
+                    </div>`
+                  : ''
+              }
+            </div>
+          </div>
+        `;
+
+        const persistSumber = async (nextList, msg) => {
+          try {
+            await api('/sumber', {
+              method: 'POST',
+              body: JSON.stringify({ items: nextList }),
+            });
+            const reloaded = await api('/sumber');
+            sumberItems = Array.isArray(reloaded.items) ? reloaded.items : nextList;
+            sumberEditId = null;
+            showToast(msg);
+            await loadSummary();
+            drawSumberUI();
+          } catch (err) {
+            showToast('Gagal menyimpan Direktori Sumber: ' + err.message, 'error');
+          }
+        };
+
+        document.getElementById('btn-sumber-add')?.addEventListener('click', () => {
+          sumberEditId = '__new__';
+          drawSumberUI();
+          document.getElementById('sumber-form')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+        document.getElementById('btn-sumber-cancel')?.addEventListener('click', () => {
+          sumberEditId = null;
+          drawSumberUI();
+        });
+        document.getElementById('btn-sumber-cancel-2')?.addEventListener('click', () => {
+          sumberEditId = null;
+          drawSumberUI();
+        });
+
+        const searchEl = document.getElementById('sumber-studio-search');
+        searchEl?.addEventListener('input', (ev) => {
+          const pos = ev.target.selectionStart;
+          sumberQuery = ev.target.value;
+          sumberPage = 1;
+          drawSumberUI();
+          const re = document.getElementById('sumber-studio-search');
+          if (re) {
+            re.focus();
+            try { re.setSelectionRange(pos, pos); } catch {}
+          }
+        });
+        document.getElementById('sumber-studio-cat')?.addEventListener('change', (ev) => {
+          sumberCatFilter = ev.target.value;
+          sumberPage = 1;
+          drawSumberUI();
+        });
+        document.getElementById('sumber-studio-status')?.addEventListener('change', (ev) => {
+          sumberStatusFilter = ev.target.value;
+          sumberPage = 1;
+          drawSumberUI();
+        });
+
+        document.getElementById('sumber-form')?.addEventListener('submit', async (ev) => {
+          ev.preventDefault();
+          const fd = new FormData(ev.target);
+          const payloadItem = {
+            id: editing?.id || '',
+            slug: editing?.slug || '',
+            name: String(fd.get('name') || '').trim(),
+            category: String(fd.get('category') || SUMBER_CATEGORIES[0]).trim(),
+            url: String(fd.get('url') || '').trim(),
+            focus: String(fd.get('focus') || '').trim(),
+            status: String(fd.get('status') || 'draft').trim(),
+            access_group: String(fd.get('access_group') || 'aktif').trim(),
+            verification_status: String(fd.get('verification_status') || 'Aktif terverifikasi').trim(),
+            access_note: String(fd.get('access_note') || '').trim(),
+            internal_note: String(fd.get('internal_note') || '').trim(),
+            last_verified: String(fd.get('last_verified') || today).trim(),
+          };
+          if (payloadItem.status === 'published' && !/^https?:\/\/\S+$/.test(payloadItem.url)) {
+            showToast('Situs berstatus Tayang wajib memiliki tautan aktif diawali https:// atau http://.', 'error');
+            return;
+          }
+          const nextList = [...sumberItems];
+          if (sumberEditId === '__new__') {
+            nextList.unshift(payloadItem);
+          } else {
+            const idx = nextList.findIndex((s) => s.id === sumberEditId);
+            if (idx >= 0) nextList[idx] = payloadItem;
+            else nextList.unshift(payloadItem);
+          }
+          await persistSumber(nextList, 'Data Direktori Sumber disimpan! Klik "Tayangkan Perubahan" untuk mengirim ke website.');
+        });
+
+        container.querySelectorAll('[data-sumber-edit]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            sumberEditId = btn.getAttribute('data-sumber-edit');
+            drawSumberUI();
+            document.getElementById('sumber-form')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          });
+        });
+
+        container.querySelectorAll('[data-sumber-toggle]').forEach((btn) => {
+          btn.addEventListener('click', async () => {
+            const id = btn.getAttribute('data-sumber-toggle');
+            const target = sumberItems.find((s) => s.id === id);
+            if (!target) return;
+            const nextStatus = target.status === 'published' ? 'draft' : 'published';
+            if (nextStatus === 'published' && !/^https?:\/\/\S+$/.test(String(target.url || '').trim())) {
+              showToast('Isi tautan https:// terlebih dahulu (klik Edit) sebelum menayangkan situs ini.', 'error');
+              return;
+            }
+            const nextList = sumberItems.map((s) => (s.id === id ? { ...s, status: nextStatus } : s));
+            await persistSumber(
+              nextList,
+              nextStatus === 'published'
+                ? `"${target.name}" diubah ke Tayang.`
+                : `"${target.name}" dipindahkan ke Draft (disembunyikan dari publik).`
+            );
+          });
+        });
+
+        container.querySelectorAll('[data-sumber-del]').forEach((btn) => {
+          btn.addEventListener('click', async () => {
+            const id = btn.getAttribute('data-sumber-del');
+            const target = sumberItems.find((s) => s.id === id);
+            if (!target || !confirm(`Hapus "${target.name}" dari Direktori Sumber?`)) return;
+            const nextList = sumberItems.filter((s) => s.id !== id);
+            await persistSumber(nextList, `"${target.name}" dihapus dari Direktori Sumber.`);
+          });
+        });
+
+        container.querySelectorAll('[data-sumber-pg]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const p = Number(btn.getAttribute('data-sumber-pg'));
+            if (!Number.isNaN(p) && p >= 1 && p <= totalPages) {
+              sumberPage = p;
+              drawSumberUI();
+            }
           });
         });
       }

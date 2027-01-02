@@ -36,6 +36,89 @@ const COLLECTIONS = {
   'rekam-jejak': { ext: 'md', label: 'Rekam Jejak' },
 };
 
+const SUMBER_CATEGORIES = [
+  'Musik & Arsip Suara',
+  'Seni Rupa & Memori Visual',
+  'Sastra, Manuskrip & Bahasa',
+  'Film & Seni Pertunjukan',
+  'Warisan Budaya & Data Publik',
+  'Riset, Sejarah & Jejaring Kota',
+  'Wastra & Tekstil Nusantara',
+  'Arsitektur Vernakular',
+  'Kuliner & Gastronomi Nusantara',
+];
+
+function sanitizeSumberList(items) {
+  if (!Array.isArray(items)) {
+    return { error: 'Format data Direktori Sumber harus berupa daftar (array).' };
+  }
+  const today = new Date().toISOString().slice(0, 10);
+  const usedIds = new Set();
+  const usedSlugs = new Set();
+  const cleaned = [];
+
+  for (let i = 0; i < items.length; i += 1) {
+    const raw = items[i] || {};
+    const name = String(raw.name || '').trim();
+    const category = String(raw.category || '').trim();
+    const url = String(raw.url || '').trim();
+    const focus = String(raw.focus || '').replace(/;\s*/g, ', ').trim();
+    const status = raw.status === 'published' ? 'published' : 'draft';
+    const accessGroup = raw.access_group === 'catatan_khusus' ? 'catatan_khusus' : 'aktif';
+    const verificationStatus = String(raw.verification_status || (accessGroup === 'aktif' ? 'Aktif terverifikasi' : 'Catatan khusus'))
+      .replace(/;\s*/g, ', ')
+      .trim();
+    const accessNote = String(raw.access_note || '').replace(/;\s*/g, ', ').trim();
+    const internalNote = String(raw.internal_note || '').trim();
+    const lastVerified = /^\d{4}-\d{2}-\d{2}$/.test(String(raw.last_verified || '').trim())
+      ? String(raw.last_verified).trim()
+      : today;
+
+    if (!name) return { error: `Baris ke-${i + 1}: Nama situs wajib diisi.` };
+    if (!SUMBER_CATEGORIES.includes(category)) {
+      return { error: `Situs "${name}": Kategori "${category}" tidak sesuai 9 bidang baku.` };
+    }
+    if (!focus) return { error: `Situs "${name}": Fokus data & pengetahuan wajib diisi.` };
+    if (status === 'published' && !/^https?:\/\/\S+$/.test(url)) {
+      return {
+        error: `Situs "${name}" berstatus Tayang wajib memiliki tautan aktif diawali https:// atau http://. Ubah ke Draft bila tautan belum siap.`,
+      };
+    }
+
+    let id = String(raw.id || '').trim();
+    if (!id || usedIds.has(id)) {
+      let n = i + 1;
+      while (usedIds.has(`sumber-${String(n).padStart(3, '0')}`)) n += 1;
+      id = `sumber-${String(n).padStart(3, '0')}`;
+    }
+    usedIds.add(id);
+
+    let slug = String(raw.slug || '').trim() || slugify(name);
+    if (usedSlugs.has(slug)) {
+      let k = 2;
+      while (usedSlugs.has(`${slug}-${k}`)) k += 1;
+      slug = `${slug}-${k}`;
+    }
+    usedSlugs.add(slug);
+
+    cleaned.push({
+      id,
+      slug,
+      category,
+      name,
+      url,
+      focus,
+      verification_status: verificationStatus,
+      access_group: accessGroup,
+      access_note: accessNote,
+      internal_note: internalNote,
+      status,
+      last_verified: lastVerified,
+    });
+  }
+  return { data: cleaned };
+}
+
 const COOKIE_NAME = 'spektakel_studio_session';
 const SESSION_TTL_SECONDS = 60 * 60 * 24 * 7; // 7 days
 const RATE_WINDOW_MS = 15 * 60 * 1000; // 15 minutes
@@ -573,6 +656,23 @@ export async function handleOnlineStudioApi(req, res, { root, distDir }) {
         }
       }
 
+      let sumberStats = { total: 0, published: 0, draft: 0 };
+      const sumberPath = path.join(root, 'src', 'data', 'direktori-sumber.json');
+      if (fs.existsSync(sumberPath)) {
+        try {
+          const arr = JSON.parse(fs.readFileSync(sumberPath, 'utf-8'));
+          if (Array.isArray(arr)) {
+            sumberStats = {
+              total: arr.length,
+              published: arr.filter((s) => s.status === 'published').length,
+              draft: arr.filter((s) => s.status !== 'published').length,
+            };
+          }
+        } catch {
+          // ignore
+        }
+      }
+
       return sendJson(res, 200, {
         counts,
         drafts,
@@ -581,6 +681,7 @@ export async function handleOnlineStudioApi(req, res, { root, distDir }) {
         timAhliCount,
         kontributorCount,
         watchlistCount,
+        sumberStats,
         git: {
           dirty: pendingChanges.size,
           ahead: 0,
@@ -643,6 +744,34 @@ export async function handleOnlineStudioApi(req, res, { root, distDir }) {
         }
         stageTextChange(root, relPath, JSON.stringify(cleaned, null, 2) + '\n');
         return sendJson(res, 200, { ok: true, count: cleaned.length, pendingCount: pendingChanges.size });
+      }
+    }
+
+    // 1c-2. Direktori Sumber (src/data/direktori-sumber.json)
+    if (pathname === '/sumber') {
+      const relPath = 'src/data/direktori-sumber.json';
+      const absPath = path.join(root, relPath);
+      if (req.method === 'GET') {
+        const items = fs.existsSync(absPath) ? JSON.parse(fs.readFileSync(absPath, 'utf-8')) : [];
+        return sendJson(res, 200, {
+          items: Array.isArray(items) ? items : [],
+          categories: SUMBER_CATEGORIES,
+        });
+      }
+      if (req.method === 'POST') {
+        const payload = await readJsonBody(req);
+        const result = sanitizeSumberList(payload.items);
+        if (result.error) {
+          return sendJson(res, 400, { error: result.error });
+        }
+        stageTextChange(root, relPath, JSON.stringify(result.data, null, 2) + '\n');
+        return sendJson(res, 200, {
+          ok: true,
+          count: result.data.length,
+          published: result.data.filter((s) => s.status === 'published').length,
+          draft: result.data.filter((s) => s.status !== 'published').length,
+          pendingCount: pendingChanges.size,
+        });
       }
     }
 
