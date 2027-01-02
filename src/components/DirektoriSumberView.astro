@@ -215,15 +215,14 @@ const copy = isEN
       </div>
 
       <!-- Penghitung Hasil & Reset -->
-      <div class="flex flex-wrap items-center justify-between gap-3 text-xs text-ink-muted mb-6">
+      <div id="sumber-list-top" class="flex flex-wrap items-center justify-between gap-3 text-xs text-ink-muted mb-6">
         <p
           id="sumber-count"
           class="font-mono font-medium text-ink-primary"
-          data-total={String(items.length)}
-          data-tpl-all={copy.countSingle}
-          data-tpl-filtered={copy.countFiltered}
+          data-lang={lang}
+          data-item-label={isEN ? 'sources' : 'sumber'}
         >
-          {copy.countSingle.replace('{shown}', String(items.length))}
+          {isEN ? `Showing 1–${Math.min(20, items.length)} of ${items.length} sources` : `Menampilkan 1–${Math.min(20, items.length)} dari ${items.length} sumber`}
         </p>
         <button
           id="sumber-reset"
@@ -314,10 +313,14 @@ const copy = isEN
           {copy.resetLabel}
         </button>
       </div>
+
+      <div id="sumber-pagination" class="mt-10 pt-8 border-t border-border-subtle"></div>
     </div>
   </section>
 
   <script>
+    import { renderPagination, getInitialPageFromUrl, resetPageParamInUrl } from '../utils/pagination';
+
     const searchInput = document.getElementById('sumber-search') as HTMLInputElement | null;
     const statusSelect = document.getElementById('sumber-status') as HTMLSelectElement | null;
     const catButtons = Array.from(document.querySelectorAll('.sumber-cat-btn')) as HTMLButtonElement[];
@@ -326,12 +329,14 @@ const copy = isEN
     const resetBtn = document.getElementById('sumber-reset');
     const emptyEl = document.getElementById('sumber-empty');
     const emptyResetBtn = document.getElementById('sumber-empty-reset');
+    const paginationEl = document.getElementById('sumber-pagination');
+    const listTop = document.getElementById('sumber-list-top');
 
-    const total = Number(countEl?.getAttribute('data-total') || cards.length);
-    const tplAll = countEl?.getAttribute('data-tpl-all') || 'Menampilkan {shown} sumber';
-    const tplFiltered = countEl?.getAttribute('data-tpl-filtered') || 'Menampilkan {shown} dari {total} sumber';
+    const lang = (countEl?.getAttribute('data-lang') === 'en' ? 'en' : 'id') as 'id' | 'en';
+    const itemLabel = countEl?.getAttribute('data-item-label') || (lang === 'en' ? 'sources' : 'sumber');
 
     let selectedCat = 'semua';
+    let currentPage = getInitialPageFromUrl();
 
     function updateCatPillStyles() {
       catButtons.forEach((btn) => {
@@ -347,28 +352,44 @@ const copy = isEN
       });
     }
 
-    function applyFilter() {
+    function applyFilter(resetPage = false) {
+      if (resetPage) {
+        currentPage = 1;
+        resetPageParamInUrl();
+      }
       const q = (searchInput?.value || '').trim().toLowerCase();
       const status = statusSelect?.value || 'semua';
-      let shown = 0;
+      const matched: HTMLElement[] = [];
 
       cards.forEach((card) => {
         const catOk = selectedCat === 'semua' || card.getAttribute('data-category') === selectedCat;
         const statusOk = status === 'semua' || card.getAttribute('data-access') === status;
         const searchOk = !q || (card.getAttribute('data-search') || '').includes(q);
-        const visible = catOk && statusOk && searchOk;
-        card.classList.toggle('hidden', !visible);
-        if (visible) shown += 1;
+        if (catOk && statusOk && searchOk) {
+          matched.push(card);
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      currentPage = renderPagination({
+        container: paginationEl,
+        infoEl: countEl,
+        items: matched,
+        perPage: 20,
+        currentPage,
+        lang,
+        itemLabel,
+        scrollTarget: listTop,
+        onPageChange: (p) => {
+          currentPage = p;
+          applyFilter(false);
+        },
       });
 
       const isFiltered = selectedCat !== 'semua' || status !== 'semua' || q.length > 0;
-      if (countEl) {
-        countEl.textContent = (isFiltered ? tplFiltered : tplAll)
-          .replace('{shown}', String(shown))
-          .replace('{total}', String(total));
-      }
       resetBtn?.classList.toggle('hidden', !isFiltered);
-      emptyEl?.classList.toggle('hidden', shown > 0);
+      emptyEl?.classList.toggle('hidden', matched.length > 0);
     }
 
     function resetAll() {
@@ -376,20 +397,21 @@ const copy = isEN
       if (searchInput) searchInput.value = '';
       if (statusSelect) statusSelect.value = 'semua';
       updateCatPillStyles();
-      applyFilter();
+      applyFilter(true);
     }
 
     catButtons.forEach((btn) => {
       btn.addEventListener('click', () => {
         selectedCat = btn.getAttribute('data-cat') || 'semua';
         updateCatPillStyles();
-        applyFilter();
+        applyFilter(true);
       });
     });
 
-    searchInput?.addEventListener('input', applyFilter);
-    statusSelect?.addEventListener('change', applyFilter);
+    searchInput?.addEventListener('input', () => applyFilter(true));
+    statusSelect?.addEventListener('change', () => applyFilter(true));
     resetBtn?.addEventListener('click', resetAll);
     emptyResetBtn?.addEventListener('click', resetAll);
+    applyFilter(false);
   </script>
 </BaseLayout>
